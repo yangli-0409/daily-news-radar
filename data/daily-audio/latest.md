@@ -2,26 +2,26 @@
 
 ## 播报稿
 
-2026年11月28日人工智能热点分享
-1、MiniMax 评估内部模型逆向能力，重点是200 万行 Rust 克隆知名二进制分析软件。
-2、Hugging Face 上带隐藏恶意软件的 GGUF 大模型已致 2400 人受害。
-3、Donald Knuth suspends error bounties due to an influx of AI-generated reports。
-4、难道只有我觉得在公共场合跟AI说话很奇怪吗？，这条新闻关注相关变化背后的原因和影响。
-5、OpenAI 就苹果涉嫌窃取商业秘密一事提起反诉。
-6、Show HN，重点是Fleetlayer——用于在多台机器上运行多个AI代理的框架。
-7、Claude Code sabotage，重点是preliminary benchmarking。
-8、这款备受瞩目的新“置顶”iPhone联系人其实是一个AI助手。
-9、GTA 6，重点是The AI race to clone the biggest video game for PC。
-10、房东的AI助手告诉一名女子她可以推迟交房租，结果该女子被驱逐出境。
+2026年11月29日人工智能热点分享
+1、@namespacelabs @20thr @southpolesteve claude + cloudflare + 命名空间 = <3 https，重点是//t.co/elUNK6smEL 不错 https://t.co/On6vl1HkNv。
+2、稍微不同意的是，我发现 imagegen 模型在提供现有 ui 的设计迭代方面更具“创意”和“美观”（而不是 0 到 1，正如 simon 和 claude design 在这里强调的那样）。正如你所想象的那样，兄弟……。
+3、Anthropic 的 Edwin 更新，重点是https://t.co/cDVuvs6hRf。
+4、.@PaulSolt 在我关注的所有人中测试 GPT 6.2 最多。我很佩服他的坚持。昨晚我也尝试再次使用它。不幸的是，6.2仍然很懒，没有跟进。我认为这是一个度...。
+5、老实说，我对“克劳德破坏”的说法表示怀疑，但数据已经出来了，看起来真的很糟糕。 Hal9000坏了。我希望这是安全培训的一些奇怪的产物，而不是一些有意的设计决定。 https，重点是/...。
+6、态势感知信中的许多结论都相当极端。但输入变量和近期趋势值得注意，因为人工智能的进步速度绝对在加快……。
+7、Datadog 将生产环境实验能力引入 AI 智能体可观测性，Datadog 正在为其智能体可观测性平台新增在线实验功能，让工程团队能够基于真实生产流量对比不同版本的 AI 智能体，不必完全依赖预设评估数据集。
+8、微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端，说明 AI 编码能力正在嵌入协作和生产力工具。
+9、DeepSeek成了知乎的答案，放弃执念，成为DeepSeek“概念股”。
+10、全网苦AI垃圾久矣？多个国外社交平台出手，终于能屏蔽了，国内平台啥时候能跟上。
 
 ## 原始链接
-1. MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件（公众号：MiniMax） - https://aihot.news/items/j903zx9d0v80rsxi3aw7yj12s
-2. Hugging Face 上带隐藏恶意软件的 GGUF 大模型已致 2400 人受害（Readhub · AI） - https://malspark.com/blog/malicious-gguf-models-hugging-face
-3. Donald Knuth suspends error bounties due to an influx of AI-generated reports（Hacker News · 24h最热） - https://cs.stanford.edu/~knuth/moratorium.html
-4. 难道只有我觉得在公共场合跟AI说话很奇怪吗？（www.businessinsider.com） - https://www.businessinsider.com/talking-to-ai-voice-public-feels-weird-2026-11
-5. OpenAI 就苹果涉嫌窃取商业秘密一事提起反诉（www.bbc.co.uk） - https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss
-6. Show HN: Fleetlayer——用于在多台机器上运行多个AI代理的框架（fleetlayer.ai） - https://fleetlayer.ai
-7. Claude Code sabotage: preliminary benchmarking（Hacker News · 24h最热） - https://xinyadu.github.io/blog/claude-code-sabotage.html
-8. 这款备受瞩目的新“置顶”iPhone联系人其实是一个AI助手（www.businessinsider.com） - https://www.businessinsider.com/ai-agents-pinned-imessage-contacts-2026-11
-9. GTA 6: The AI race to clone the biggest video game for PC（Hacker News · 24h最热） - https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo
-10. 房东的AI助手告诉一名女子她可以推迟交房租，结果该女子被驱逐出境（drmahfouz.substack.com） - https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai
+1. @namespacelabs @20thr @southpolesteve claude + cloudflare + 命名空间 = <3 https://t.co/elUNK6smEL 不错 https://t.co/On6vl1HkNv（Follow Builders · X · Swyx） - https://x.com/swyx/status/2126922536336425038
+2. 稍微不同意的是，我发现 imagegen 模型在提供现有 ui 的设计迭代方面更具“创意”和“美观”（而不是 0 到 1，正如 simon 和 claude design 在这里强调的那样）。正如你所想象的那样，兄弟……（Follow Builders · X · Swyx） - https://x.com/swyx/status/2126892227586863557
+3. Anthropic 的 Edwin 更新：https://t.co/cDVuvs6hRf（Follow Builders · X · Amjad Masad） - https://x.com/amasad/status/2126858681723887988
+4. .@PaulSolt 在我关注的所有人中测试 GPT 6.2 最多。我很佩服他的坚持。昨晚我也尝试再次使用它。不幸的是，6.2仍然很懒，没有跟进。我认为这是一个度...（Follow Builders · X · Peter Yang） - https://x.com/petergyang/status/2126748772466298885
+5. 老实说，我对“克劳德破坏”的说法表示怀疑，但数据已经出来了，看起来真的很糟糕。 Hal9000坏了。我希望这是安全培训的一些奇怪的产物，而不是一些有意的设计决定。 https：/...（Follow Builders · X · Amjad Masad） - https://x.com/amasad/status/2126732153560170710
+6. 态势感知信中的许多结论都相当极端。但输入变量和近期趋势值得注意，因为人工智能的进步速度绝对在加快……（Follow Builders · X · Aaron Levie） - https://x.com/levie/status/2126799282208710821
+7. Datadog 将生产环境实验能力引入 AI 智能体可观测性（InfoQ CN） - https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7
+8. 微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端（InfoQ CN） - https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA
+9. DeepSeek成了知乎的答案（36氪 · 24小时热榜） - https://www.36kr.com/p/4090360491244169
+10. 全网苦AI垃圾久矣？多个国外社交平台出手，终于能屏蔽了（36氪 · 24小时热榜） - https://www.36kr.com/p/4089344380655237
