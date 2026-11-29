@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T00:44:37.696877Z",
+  "generated_at": "2026-11-29T08:10:28.905668Z",
   "window_hours": 24,
-  "total_items": 12,
+  "total_items": 9,
   "items": [
     {
       "story_id": "story_a47ff2eccf68",
@@ -76,14 +76,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5253,
-      "importance": 0.5253,
-      "importance_score": 0.5253,
+      "score": 0.4634,
+      "importance": 0.4634,
+      "importance_score": 0.4634,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7617,
+        "recency": 0.452,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -118,15 +118,6 @@
           "published_at": "2026-11-28T17:53:02Z"
         },
         {
-          "id": "c2fe4f7340a68f563b91aa3153941cf590863d05",
-          "title": "由于人工智能生成的报告大量涌入，Donald Knuth 暂停了错误赏金 / Donald Knuth suspends error bounties due to an influx of AI-generated reports",
-          "url": "https://news.ycombinator.com/item?id=50680168",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-28T17:53:02Z"
-        },
-        {
           "id": "9dead436605af41f8a70c646b11eb373d02a92bc",
           "title": "暂停 / Moratorium",
           "url": "https://cs.stanford.edu/~knuth/moratorium.html",
@@ -136,10 +127,9 @@
           "published_at": "2026-11-28T17:53:02Z"
         }
       ],
-      "source_count": 3,
+      "source_count": 2,
       "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
+        "Hacker News · 24h最热"
       ],
       "items": [
         {
@@ -152,15 +142,6 @@
           "published_at": "2026-11-28T17:53:02Z"
         },
         {
-          "id": "c2fe4f7340a68f563b91aa3153941cf590863d05",
-          "title": "由于人工智能生成的报告大量涌入，Donald Knuth 暂停了错误赏金 / Donald Knuth suspends error bounties due to an influx of AI-generated reports",
-          "url": "https://news.ycombinator.com/item?id=50680168",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-28T17:53:02Z"
-        },
-        {
           "id": "9dead436605af41f8a70c646b11eb373d02a92bc",
           "title": "暂停 / Moratorium",
           "url": "https://cs.stanford.edu/~knuth/moratorium.html",
@@ -170,19 +151,19 @@
           "published_at": "2026-11-28T17:53:02Z"
         }
       ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5158,
-      "importance": 0.5158,
-      "importance_score": 0.5158,
-      "importance_label": "多源热议",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.4289,
+      "importance": 0.4289,
+      "importance_score": 0.4289,
+      "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7142,
-        "story_heat": 0.5
+        "recency": 0.4045,
+        "story_heat": 0.25
       },
-      "category": "multi_source",
+      "category": "watch",
       "reasons": [
         "multi_source"
       ],
@@ -249,14 +230,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4852,
-      "importance": 0.4852,
-      "importance_score": 0.4852,
+      "score": 0.4233,
+      "importance": 0.4233,
+      "importance_score": 0.4233,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.686,
+        "recency": 0.3763,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -327,14 +308,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4462,
-      "importance": 0.4462,
-      "importance_score": 0.4462,
+      "score": 0.3843,
+      "importance": 0.3843,
+      "importance_score": 0.3843,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.4912,
+        "recency": 0.1816,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -405,14 +386,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.444,
-      "importance": 0.444,
-      "importance_score": 0.444,
+      "score": 0.3821,
+      "importance": 0.3821,
+      "importance_score": 0.3821,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.4801,
+        "recency": 0.1704,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -502,14 +483,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.4401,
-      "importance": 0.4401,
-      "importance_score": 0.4401,
+      "score": 0.3782,
+      "importance": 0.3782,
+      "importance_score": 0.3782,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.3354,
+        "recency": 0.0258,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -616,14 +597,14 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.4804,
-      "importance": 0.4804,
-      "importance_score": 0.4804,
+      "score": 0.4184,
+      "importance": 0.4184,
+      "importance_score": 0.4184,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.4118,
+        "recency": 0.1022,
         "story_heat": 0.75
       },
       "category": "multi_source",
@@ -638,103 +619,6 @@
         "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
         "source": "Hacker News · 24h最热",
         "source_name": "Zeli"
-      }
-    },
-    {
-      "story_id": "story_4e825df2be8b",
-      "title": "房东的AI助手告诉一名女子她可以推迟交房租，结果该女子被驱逐出境",
-      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-      "primary_url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-      "source": "drmahfouz.substack.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "ae732f2d3e8a2149f230ac3245bd930efb1dff52",
-          "title": "房东的AI助手告诉一名女子她可以推迟交房租，结果该女子被驱逐出境",
-          "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-          "source": "drmahfouz.substack.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-11-28T04:31:49.729000Z"
-        },
-        {
-          "id": "2b9c8715d0408b12df2ad1a87ad9e67e6557fa5b",
-          "title": "房东的AI助手告诉一名女子她可以推迟交房租，结果该女子被驱逐出境 / Woman evicted after landlord's AI assistant told her she could delay rent",
-          "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T01:32:56Z"
-        },
-        {
-          "id": "b71a7525da42301b3dfc9709c9659517047bfece",
-          "title": "房东的人工智能助理告诉她可以推迟租金后，一名女子被驱逐 / Woman evicted after landlord's AI assistant told her she could delay rent",
-          "url": "https://news.ycombinator.com/item?id=50673521",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-28T01:32:56Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "drmahfouz.substack.com",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "ae732f2d3e8a2149f230ac3245bd930efb1dff52",
-          "title": "房东的AI助手告诉一名女子她可以推迟交房租，结果该女子被驱逐出境",
-          "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-          "source": "drmahfouz.substack.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-11-28T04:31:49.729000Z"
-        },
-        {
-          "id": "2b9c8715d0408b12df2ad1a87ad9e67e6557fa5b",
-          "title": "房东的AI助手告诉一名女子她可以推迟交房租，结果该女子被驱逐出境 / Woman evicted after landlord's AI assistant told her she could delay rent",
-          "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T01:32:56Z"
-        },
-        {
-          "id": "b71a7525da42301b3dfc9709c9659517047bfece",
-          "title": "房东的人工智能助理告诉她可以推迟租金后，一名女子被驱逐 / Woman evicted after landlord's AI assistant told her she could delay rent",
-          "url": "https://news.ycombinator.com/item?id=50673521",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-28T01:32:56Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.4046,
-      "importance": 0.4046,
-      "importance_score": 0.4046,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.1578,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-28T01:32:56Z",
-      "latest_at": "2026-11-28T04:31:49.729000Z",
-      "primary_item": {
-        "id": "ae732f2d3e8a2149f230ac3245bd930efb1dff52",
-        "title": "房东的AI助手告诉一名女子她可以推迟交房租，结果该女子被驱逐出境",
-        "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-        "source": "drmahfouz.substack.com",
-        "source_name": "Buzzing"
       }
     },
     {
@@ -791,14 +675,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4284,
-      "importance": 0.4284,
-      "importance_score": 0.4284,
+      "score": 0.3665,
+      "importance": 0.3665,
+      "importance_score": 0.3665,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.4021,
+        "recency": 0.0925,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -869,14 +753,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4598,
-      "importance": 0.4598,
-      "importance_score": 0.4598,
+      "score": 0.3979,
+      "importance": 0.3979,
+      "importance_score": 0.3979,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.559,
+        "recency": 0.2494,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -889,161 +773,6 @@
         "id": "1d715a31727dab7ecbf498ea8943fec157bf094a",
         "title": "为什么停在 Emacs 上？您或 AI 在运行时在 Clojure 中重新编程的本机应用程序 / Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
         "url": "https://github.com/RiccardoSottini/AffrescoUI",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      }
-    },
-    {
-      "story_id": "story_50f0be167f44",
-      "title": "GTA 6：人工智能竞赛克隆最大的 PC 视频游戏 / GTA 6: The AI race to clone the biggest video game for PC",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
-      "primary_url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "2daf3e8b572370365e3345dacc021d01623ebee1",
-          "title": "GTA 6：人工智能竞赛克隆最大的 PC 视频游戏 / GTA 6: The AI race to clone the biggest video game for PC",
-          "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T09:59:57Z"
-        },
-        {
-          "id": "32b36ed513a6a0737fdcd3e77ae68f1e466960ad",
-          "title": "游戏玩家如何利用 AI 和泄露的文件来克隆《侠盗猎车手 6》 / How gamers are using AI and leaked files to clone Grand Theft Auto 6",
-          "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-11-28T01:30:50Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "BBC News",
-        "Hacker News · 24h最热"
-      ],
-      "items": [
-        {
-          "id": "2daf3e8b572370365e3345dacc021d01623ebee1",
-          "title": "GTA 6：人工智能竞赛克隆最大的 PC 视频游戏 / GTA 6: The AI race to clone the biggest video game for PC",
-          "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T09:59:57Z"
-        },
-        {
-          "id": "32b36ed513a6a0737fdcd3e77ae68f1e466960ad",
-          "title": "游戏玩家如何利用 AI 和泄露的文件来克隆《侠盗猎车手 6》 / How gamers are using AI and leaked files to clone Grand Theft Auto 6",
-          "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-11-28T01:30:50Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4251,
-      "importance": 0.4251,
-      "importance_score": 0.4251,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.3856,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-28T01:30:50Z",
-      "latest_at": "2026-11-28T09:59:57Z",
-      "primary_item": {
-        "id": "2daf3e8b572370365e3345dacc021d01623ebee1",
-        "title": "GTA 6：人工智能竞赛克隆最大的 PC 视频游戏 / GTA 6: The AI race to clone the biggest video game for PC",
-        "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      }
-    },
-    {
-      "story_id": "story_c3a8b50ae7df",
-      "title": "克努斯：暂停受理错误报告 / Knuth: Moratorium on Error Reports",
-      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-      "primary_url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "7cc65c0c380d83beaf4bb9acc340f6a7365a113a",
-          "title": "克努斯：暂停受理错误报告 / Knuth: Moratorium on Error Reports",
-          "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T03:49:21Z"
-        },
-        {
-          "id": "dd1f37d8c36aa0b04a12353c481e10c8670c2bc7",
-          "title": "克努斯：暂停受理错误报告 / Moratorium",
-          "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T03:49:21Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "items": [
-        {
-          "id": "7cc65c0c380d83beaf4bb9acc340f6a7365a113a",
-          "title": "克努斯：暂停受理错误报告 / Knuth: Moratorium on Error Reports",
-          "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T03:49:21Z"
-        },
-        {
-          "id": "dd1f37d8c36aa0b04a12353c481e10c8670c2bc7",
-          "title": "克努斯：暂停受理错误报告 / Moratorium",
-          "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T03:49:21Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.3737,
-      "importance": 0.3737,
-      "importance_score": 0.3737,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.1283,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-28T03:49:21Z",
-      "latest_at": "2026-11-28T03:49:21Z",
-      "primary_item": {
-        "id": "7cc65c0c380d83beaf4bb9acc340f6a7365a113a",
-        "title": "克努斯：暂停受理错误报告 / Knuth: Moratorium on Error Reports",
-        "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
         "source": "Hacker News · 24h最热",
         "source_name": "Zeli"
       }
