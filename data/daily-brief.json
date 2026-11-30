@@ -1,29 +1,90 @@
 {
-  "generated_at": "2026-11-30T04:22:49.990139Z",
+  "generated_at": "2026-11-30T15:55:19.169394Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_c2a4f085eac6",
-      "title": "HungerG 揭开神秘面纱，阶跃星辰新一代旗舰模型 Step5进入倒计时",
-      "url": "https://www.aibase.com/news/32596",
-      "primary_url": "https://www.aibase.com/news/32596",
+      "story_id": "story_39c5aa0c0843",
+      "title": "AutoFA：迈向有针对性的人工智能改进 / AutoFA: Towards Targeted AI Improvement",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "primary_url": "https://huggingface.co/blog/nvidia/autofa",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "7b17c17fca8b3ecbe60295f78306effa51b5a052",
+          "title": "AutoFA：迈向有针对性的人工智能改进 / AutoFA: Towards Targeted AI Improvement",
+          "url": "https://huggingface.co/blog/nvidia/autofa",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T13:56:10Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "7b17c17fca8b3ecbe60295f78306effa51b5a052",
+          "title": "AutoFA：迈向有针对性的人工智能改进 / AutoFA: Towards Targeted AI Improvement",
+          "url": "https://huggingface.co/blog/nvidia/autofa",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T13:56:10Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8685,
+      "importance": 0.8685,
+      "importance_score": 0.8685,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.9173,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T13:56:10Z",
+      "latest_at": "2026-11-30T13:56:10Z",
+      "primary_item": {
+        "id": "7b17c17fca8b3ecbe60295f78306effa51b5a052",
+        "title": "AutoFA：迈向有针对性的人工智能改进 / AutoFA: Towards Targeted AI Improvement",
+        "url": "https://huggingface.co/blog/nvidia/autofa",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_503a85c4e2a1",
+      "title": "火山引擎发布Seed Audio1.5:首次支持视频参考，单次生成6分钟、30语种一键翻配",
+      "url": "https://www.aibase.com/news/32611",
+      "primary_url": "https://www.aibase.com/news/32611",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "2994a91c80a1b092d12ab2fab674653f3e614782",
-          "title": "HungerG 揭开神秘面纱，阶跃星辰新一代旗舰模型 Step5进入倒计时",
-          "url": "https://www.aibase.com/news/32596",
+          "id": "bf5bc9a5f09f70c55af473d3a075daa738057070",
+          "title": "火山引擎发布Seed Audio1.5:首次支持视频参考，单次生成6分钟、30语种一键翻配",
+          "url": "https://www.aibase.com/news/32611",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-11-30T04:22:49.990139Z"
+          "published_at": "2026-11-30T15:55:19.169394Z"
         },
         {
-          "id": "ada2e2a0903a3921acb2e4f61bf454221127799b",
-          "title": "HungerG 揭开神秘面纱，阶跃星辰新一代旗舰模型 Step5 进入倒计时",
-          "url": "https://www.aibase.com/zh/news/32596",
+          "id": "2834c63a11c38b801f913cb47bfec26e9263fe45",
+          "title": "火山引擎发布 Seed Audio1.5：首次支持视频参考，单次生成 6 分钟、30 语种一键翻配",
+          "url": "https://www.aibase.com/zh/news/32611",
           "source": "Readhub · AI",
           "source_name": "TopHub",
           "site_id": "tophub",
@@ -37,18 +98,18 @@
       ],
       "items": [
         {
-          "id": "2994a91c80a1b092d12ab2fab674653f3e614782",
-          "title": "HungerG 揭开神秘面纱，阶跃星辰新一代旗舰模型 Step5进入倒计时",
-          "url": "https://www.aibase.com/news/32596",
+          "id": "bf5bc9a5f09f70c55af473d3a075daa738057070",
+          "title": "火山引擎发布Seed Audio1.5:首次支持视频参考，单次生成6分钟、30语种一键翻配",
+          "url": "https://www.aibase.com/news/32611",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-11-30T04:22:49.990139Z"
+          "published_at": "2026-11-30T15:55:19.169394Z"
         },
         {
-          "id": "ada2e2a0903a3921acb2e4f61bf454221127799b",
-          "title": "HungerG 揭开神秘面纱，阶跃星辰新一代旗舰模型 Step5 进入倒计时",
-          "url": "https://www.aibase.com/zh/news/32596",
+          "id": "2834c63a11c38b801f913cb47bfec26e9263fe45",
+          "title": "火山引擎发布 Seed Audio1.5：首次支持视频参考，单次生成 6 分钟、30 语种一键翻配",
+          "url": "https://www.aibase.com/zh/news/32611",
           "source": "Readhub · AI",
           "source_name": "TopHub",
           "site_id": "tophub",
@@ -73,512 +134,93 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-11-30T04:22:49.990139Z",
-      "latest_at": "2026-11-30T04:22:49.990139Z",
+      "earliest_at": "2026-11-30T15:55:19.169394Z",
+      "latest_at": "2026-11-30T15:55:19.169394Z",
       "primary_item": {
-        "id": "2994a91c80a1b092d12ab2fab674653f3e614782",
-        "title": "HungerG 揭开神秘面纱，阶跃星辰新一代旗舰模型 Step5进入倒计时",
-        "url": "https://www.aibase.com/news/32596",
+        "id": "bf5bc9a5f09f70c55af473d3a075daa738057070",
+        "title": "火山引擎发布Seed Audio1.5:首次支持视频参考，单次生成6分钟、30语种一键翻配",
+        "url": "https://www.aibase.com/news/32611",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_8bf7f7a31a97",
-      "title": "MiniMax披露内部模型评估:调度2000个智能体，软件逆向还原率超90%",
-      "url": "https://www.aibase.com/news/32591",
-      "primary_url": "https://www.aibase.com/news/32591",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_3032eb2f1af8",
+      "title": "仙境中的边缘人工智能 / Edge AI in wonderland",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "primary_url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "4ea5dcef9caaed8606fd99ceb10ba6f14e596f77",
-          "title": "MiniMax披露内部模型评估:调度2000个智能体，软件逆向还原率超90%",
-          "url": "https://www.aibase.com/news/32591",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T04:22:49.990139Z"
-        },
-        {
-          "id": "b151f474bbd4f9aebdce5e19080be226f9d8ce07",
-          "title": "MiniMax 披露内部模型评估：调度 2000 个智能体，软件逆向还原率超 90%",
-          "url": "https://www.aibase.com/zh/news/32591",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
+          "id": "809050b9ec0e7557d0dba9fa81a795e071438a77",
+          "title": "仙境中的边缘人工智能 / Edge AI in wonderland",
+          "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T11:16:32Z"
         }
       ],
-      "source_count": 2,
+      "source_count": 1,
       "source_names": [
-        "AIbase",
-        "Readhub · AI"
+        "Hugging Face Blog"
       ],
       "items": [
         {
-          "id": "4ea5dcef9caaed8606fd99ceb10ba6f14e596f77",
-          "title": "MiniMax披露内部模型评估:调度2000个智能体，软件逆向还原率超90%",
-          "url": "https://www.aibase.com/news/32591",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T04:22:49.990139Z"
-        },
-        {
-          "id": "b151f474bbd4f9aebdce5e19080be226f9d8ce07",
-          "title": "MiniMax 披露内部模型评估：调度 2000 个智能体，软件逆向还原率超 90%",
-          "url": "https://www.aibase.com/zh/news/32591",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
+          "id": "809050b9ec0e7557d0dba9fa81a795e071438a77",
+          "title": "仙境中的边缘人工智能 / Edge AI in wonderland",
+          "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T11:16:32Z"
         }
       ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.837,
-      "importance": 0.837,
-      "importance_score": 0.837,
-      "importance_label": "行业动态",
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8463,
+      "importance": 0.8463,
+      "importance_score": 0.8463,
+      "importance_label": "官方更新",
       "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.25
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.8064,
+        "story_heat": 0.0
       },
-      "category": "industry",
+      "category": "official",
       "reasons": [
-        "multi_source",
+        "official_source",
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-11-30T04:22:49.990139Z",
-      "latest_at": "2026-11-30T04:22:49.990139Z",
+      "earliest_at": "2026-11-30T11:16:32Z",
+      "latest_at": "2026-11-30T11:16:32Z",
       "primary_item": {
-        "id": "4ea5dcef9caaed8606fd99ceb10ba6f14e596f77",
-        "title": "MiniMax披露内部模型评估:调度2000个智能体，软件逆向还原率超90%",
-        "url": "https://www.aibase.com/news/32591",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "id": "809050b9ec0e7557d0dba9fa81a795e071438a77",
+        "title": "仙境中的边缘人工智能 / Edge AI in wonderland",
+        "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_4cd8f1e8c5e2",
-      "title": "教育部发布中小学生 AI 素养框架：四个维度 12 项指标，分小学初中高中三学段培养",
-      "url": "https://www.aibase.com/news/32595",
-      "primary_url": "https://www.aibase.com/news/32595",
+      "story_id": "story_379b17aed00f",
+      "title": "月之暗面启动「Kimi for Science」：入选研究者最高获 2 万美元 API 额度，首批 12 月 8 日截止",
+      "url": "https://www.aibase.com/news/32612",
+      "primary_url": "https://www.aibase.com/news/32612",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "8f078a71e819b2a7eecc49e157e6e7a354f66364",
-          "title": "教育部发布中小学生 AI 素养框架：四个维度 12 项指标，分小学初中高中三学段培养",
-          "url": "https://www.aibase.com/news/32595",
+          "id": "76dac2865a743b7aaa7eeba730ae3ea98f38d3c3",
+          "title": "月之暗面启动「Kimi for Science」：入选研究者最高获 2 万美元 API 额度，首批 12 月 8 日截止",
+          "url": "https://www.aibase.com/news/32612",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-11-30T04:22:49.990139Z"
-        },
-        {
-          "id": "a8e9c4b4828461177587f73ebd5bee5fec2f9f2e",
-          "title": "教育部发布中小学生 AI 素养框架：四个维度 12 项指标，分小学初中高中三学段培养",
-          "url": "https://www.aibase.com/zh/news/32595",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "AIbase",
-        "Readhub · AI"
-      ],
-      "items": [
-        {
-          "id": "8f078a71e819b2a7eecc49e157e6e7a354f66364",
-          "title": "教育部发布中小学生 AI 素养框架：四个维度 12 项指标，分小学初中高中三学段培养",
-          "url": "https://www.aibase.com/news/32595",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T04:22:49.990139Z"
-        },
-        {
-          "id": "a8e9c4b4828461177587f73ebd5bee5fec2f9f2e",
-          "title": "教育部发布中小学生 AI 素养框架：四个维度 12 项指标，分小学初中高中三学段培养",
-          "url": "https://www.aibase.com/zh/news/32595",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.837,
-      "importance": 0.837,
-      "importance_score": 0.837,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "industry",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T04:22:49.990139Z",
-      "latest_at": "2026-11-30T04:22:49.990139Z",
-      "primary_item": {
-        "id": "8f078a71e819b2a7eecc49e157e6e7a354f66364",
-        "title": "教育部发布中小学生 AI 素养框架：四个维度 12 项指标，分小学初中高中三学段培养",
-        "url": "https://www.aibase.com/news/32595",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_4d088b87835c",
-      "title": "用AI转录约会并生成“情报报告”后被封号，消费级AI的隐私与伦理边界再受拷问",
-      "url": "https://www.aibase.com/news/32593",
-      "primary_url": "https://www.aibase.com/news/32593",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "7ee950f502628fd0066962a3c795784cae7c2168",
-          "title": "用AI转录约会并生成“情报报告”后被封号，消费级AI的隐私与伦理边界再受拷问",
-          "url": "https://www.aibase.com/news/32593",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T04:22:49.990139Z"
-        },
-        {
-          "id": "1fb48fdc8cd1de4f2bcf19778d3f004121c0a917",
-          "title": "用 AI 转录约会并生成「情报报告」后被封号，消费级 AI 的隐私与伦理边界再受拷问",
-          "url": "https://www.aibase.com/zh/news/32593",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "AIbase",
-        "Readhub · AI"
-      ],
-      "items": [
-        {
-          "id": "7ee950f502628fd0066962a3c795784cae7c2168",
-          "title": "用AI转录约会并生成“情报报告”后被封号，消费级AI的隐私与伦理边界再受拷问",
-          "url": "https://www.aibase.com/news/32593",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T04:22:49.990139Z"
-        },
-        {
-          "id": "1fb48fdc8cd1de4f2bcf19778d3f004121c0a917",
-          "title": "用 AI 转录约会并生成「情报报告」后被封号，消费级 AI 的隐私与伦理边界再受拷问",
-          "url": "https://www.aibase.com/zh/news/32593",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.837,
-      "importance": 0.837,
-      "importance_score": 0.837,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "industry",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T04:22:49.990139Z",
-      "latest_at": "2026-11-30T04:22:49.990139Z",
-      "primary_item": {
-        "id": "7ee950f502628fd0066962a3c795784cae7c2168",
-        "title": "用AI转录约会并生成“情报报告”后被封号，消费级AI的隐私与伦理边界再受拷问",
-        "url": "https://www.aibase.com/news/32593",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_dae4613fed64",
-      "title": "苹果收紧 Siri AI 使用额度，免费用户单设备每日额度降至20次",
-      "url": "https://www.aibase.com/news/32587",
-      "primary_url": "https://www.aibase.com/news/32587",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "50c939a692ca0d12e042f53c8f132170e09ba921",
-          "title": "苹果收紧 Siri AI 使用额度，免费用户单设备每日额度降至20次",
-          "url": "https://www.aibase.com/news/32587",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T04:22:49.990139Z"
-        },
-        {
-          "id": "c1a71d72ececb79b000bbbca16f2e490e6769ea8",
-          "title": "苹果收紧 Siri AI 使用额度，免费用户单设备每日额度降至 20 次",
-          "url": "https://www.aibase.com/zh/news/32587",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "AIbase",
-        "Readhub · AI"
-      ],
-      "items": [
-        {
-          "id": "50c939a692ca0d12e042f53c8f132170e09ba921",
-          "title": "苹果收紧 Siri AI 使用额度，免费用户单设备每日额度降至20次",
-          "url": "https://www.aibase.com/news/32587",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T04:22:49.990139Z"
-        },
-        {
-          "id": "c1a71d72ececb79b000bbbca16f2e490e6769ea8",
-          "title": "苹果收紧 Siri AI 使用额度，免费用户单设备每日额度降至 20 次",
-          "url": "https://www.aibase.com/zh/news/32587",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.837,
-      "importance": 0.837,
-      "importance_score": 0.837,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "industry",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T04:22:49.990139Z",
-      "latest_at": "2026-11-30T04:22:49.990139Z",
-      "primary_item": {
-        "id": "50c939a692ca0d12e042f53c8f132170e09ba921",
-        "title": "苹果收紧 Siri AI 使用额度，免费用户单设备每日额度降至20次",
-        "url": "https://www.aibase.com/news/32587",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_25d9be387478",
-      "title": "谷歌电子电气工程师年薪超 40 万美元：AI 浪潮中被忽视的高薪硬件岗位",
-      "url": "https://www.aibase.com/news/32588",
-      "primary_url": "https://www.aibase.com/news/32588",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "c1e98056b61bd0eeb4bfee56cf4ebf0142817068",
-          "title": "谷歌电子电气工程师年薪超 40 万美元：AI 浪潮中被忽视的高薪硬件岗位",
-          "url": "https://www.aibase.com/news/32588",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T04:22:49.990139Z"
-        },
-        {
-          "id": "c400115f09c4a03030df2e361808efa0ecaba4f6",
-          "title": "谷歌电子电气工程师年薪超 40 万美元：AI 浪潮中被忽视的高薪硬件岗位",
-          "url": "https://www.aibase.com/zh/news/32588",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "AIbase",
-        "Readhub · AI"
-      ],
-      "items": [
-        {
-          "id": "c1e98056b61bd0eeb4bfee56cf4ebf0142817068",
-          "title": "谷歌电子电气工程师年薪超 40 万美元：AI 浪潮中被忽视的高薪硬件岗位",
-          "url": "https://www.aibase.com/news/32588",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T04:22:49.990139Z"
-        },
-        {
-          "id": "c400115f09c4a03030df2e361808efa0ecaba4f6",
-          "title": "谷歌电子电气工程师年薪超 40 万美元：AI 浪潮中被忽视的高薪硬件岗位",
-          "url": "https://www.aibase.com/zh/news/32588",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.837,
-      "importance": 0.837,
-      "importance_score": 0.837,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "industry",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T04:22:49.990139Z",
-      "latest_at": "2026-11-30T04:22:49.990139Z",
-      "primary_item": {
-        "id": "c1e98056b61bd0eeb4bfee56cf4ebf0142817068",
-        "title": "谷歌电子电气工程师年薪超 40 万美元：AI 浪潮中被忽视的高薪硬件岗位",
-        "url": "https://www.aibase.com/news/32588",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_40d23ef16df8",
-      "title": "韩国满分考生 AI 作弊疑案调查升级：警方查扣其生前手机开展数字取证",
-      "url": "https://www.aibase.com/news/32594",
-      "primary_url": "https://www.aibase.com/news/32594",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "0005a12062cccb3ecc23429c2b84fdbcf33b87f6",
-          "title": "韩国满分考生 AI 作弊疑案调查升级：警方查扣其生前手机开展数字取证",
-          "url": "https://www.aibase.com/news/32594",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T04:22:49.990139Z"
-        },
-        {
-          "id": "68735919b10817046060ce2c618a5def900ee5c3",
-          "title": "韩国满分考生 AI 作弊疑案调查升级：警方查扣其生前手机开展数字取证",
-          "url": "https://www.aibase.com/zh/news/32594",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "AIbase",
-        "Readhub · AI"
-      ],
-      "items": [
-        {
-          "id": "0005a12062cccb3ecc23429c2b84fdbcf33b87f6",
-          "title": "韩国满分考生 AI 作弊疑案调查升级：警方查扣其生前手机开展数字取证",
-          "url": "https://www.aibase.com/news/32594",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T04:22:49.990139Z"
-        },
-        {
-          "id": "68735919b10817046060ce2c618a5def900ee5c3",
-          "title": "韩国满分考生 AI 作弊疑案调查升级：警方查扣其生前手机开展数字取证",
-          "url": "https://www.aibase.com/zh/news/32594",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.837,
-      "importance": 0.837,
-      "importance_score": 0.837,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "industry",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T04:22:49.990139Z",
-      "latest_at": "2026-11-30T04:22:49.990139Z",
-      "primary_item": {
-        "id": "0005a12062cccb3ecc23429c2b84fdbcf33b87f6",
-        "title": "韩国满分考生 AI 作弊疑案调查升级：警方查扣其生前手机开展数字取证",
-        "url": "https://www.aibase.com/news/32594",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_f5790cec95bf",
-      "title": "Anthropic 封禁 Claude 协助游戏逆向：《GTA 6》非官方 PC 移植开发者转用本地 AI 续命",
-      "url": "https://www.aibase.com/news/32584",
-      "primary_url": "https://www.aibase.com/news/32584",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "f3dc04afe6b38418e16d111277d5368266ef398a",
-          "title": "Anthropic 封禁 Claude 协助游戏逆向：《GTA 6》非官方 PC 移植开发者转用本地 AI 续命",
-          "url": "https://www.aibase.com/news/32584",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T04:22:49.990139Z"
+          "published_at": "2026-11-30T15:55:19.169394Z"
         }
       ],
       "source_count": 1,
@@ -587,13 +229,13 @@
       ],
       "items": [
         {
-          "id": "f3dc04afe6b38418e16d111277d5368266ef398a",
-          "title": "Anthropic 封禁 Claude 协助游戏逆向：《GTA 6》非官方 PC 移植开发者转用本地 AI 续命",
-          "url": "https://www.aibase.com/news/32584",
+          "id": "76dac2865a743b7aaa7eeba730ae3ea98f38d3c3",
+          "title": "月之暗面启动「Kimi for Science」：入选研究者最高获 2 万美元 API 额度，首批 12 月 8 日截止",
+          "url": "https://www.aibase.com/news/32612",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-11-30T04:22:49.990139Z"
+          "published_at": "2026-11-30T15:55:19.169394Z"
         }
       ],
       "item_count": 1,
@@ -613,32 +255,92 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-11-30T04:22:49.990139Z",
-      "latest_at": "2026-11-30T04:22:49.990139Z",
+      "earliest_at": "2026-11-30T15:55:19.169394Z",
+      "latest_at": "2026-11-30T15:55:19.169394Z",
       "primary_item": {
-        "id": "f3dc04afe6b38418e16d111277d5368266ef398a",
-        "title": "Anthropic 封禁 Claude 协助游戏逆向：《GTA 6》非官方 PC 移植开发者转用本地 AI 续命",
-        "url": "https://www.aibase.com/news/32584",
+        "id": "76dac2865a743b7aaa7eeba730ae3ea98f38d3c3",
+        "title": "月之暗面启动「Kimi for Science」：入选研究者最高获 2 万美元 API 额度，首批 12 月 8 日截止",
+        "url": "https://www.aibase.com/news/32612",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_64be30281aa6",
-      "title": "ChatGPT 上线四周年：每周超 12 亿人在用，从聊天框一路干成“工作搭子”",
-      "url": "https://www.aibase.com/news/32592",
-      "primary_url": "https://www.aibase.com/news/32592",
+      "story_id": "story_d44be2ed447f",
+      "title": "Mistral 发布开源多模态嵌入模型 Mistral Multimodal Embed（Clipstral）",
+      "url": "https://aihot.news/items/t3z2660xynyi9i8muqb28juns",
+      "primary_url": "https://aihot.news/items/t3z2660xynyi9i8muqb28juns",
+      "source": "Mistral AI：News",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "3df153e34c14ef2a88a8cd2d9081fca4c9a15cb1",
+          "title": "Mistral 发布开源多模态嵌入模型 Mistral Multimodal Embed（Clipstral）",
+          "url": "https://aihot.news/items/t3z2660xynyi9i8muqb28juns",
+          "source": "Mistral AI：News",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-11-30T12:00:18Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Mistral AI：News"
+      ],
+      "items": [
+        {
+          "id": "3df153e34c14ef2a88a8cd2d9081fca4c9a15cb1",
+          "title": "Mistral 发布开源多模态嵌入模型 Mistral Multimodal Embed（Clipstral）",
+          "url": "https://aihot.news/items/t3z2660xynyi9i8muqb28juns",
+          "source": "Mistral AI：News",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-11-30T12:00:18Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7794,
+      "importance": 0.7794,
+      "importance_score": 0.7794,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8368,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T12:00:18Z",
+      "latest_at": "2026-11-30T12:00:18Z",
+      "primary_item": {
+        "id": "3df153e34c14ef2a88a8cd2d9081fca4c9a15cb1",
+        "title": "Mistral 发布开源多模态嵌入模型 Mistral Multimodal Embed（Clipstral）",
+        "url": "https://aihot.news/items/t3z2660xynyi9i8muqb28juns",
+        "source": "Mistral AI：News",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_0ae43661b323",
+      "title": "阿里云宣布虚拟数字人停止新购，将于2027年11月底全面下线",
+      "url": "https://www.aibase.com/news/32609",
+      "primary_url": "https://www.aibase.com/news/32609",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "bb6476aeaa2d0665b148388302dd6efc0f39fac9",
-          "title": "ChatGPT 上线四周年：每周超 12 亿人在用，从聊天框一路干成“工作搭子”",
-          "url": "https://www.aibase.com/news/32592",
+          "id": "858cb05b891242d3236562551c835fc9a2334ec6",
+          "title": "阿里云宣布虚拟数字人停止新购，将于2027年11月底全面下线",
+          "url": "https://www.aibase.com/news/32609",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-11-30T04:22:49.990139Z"
+          "published_at": "2026-11-30T15:50:19.169394Z"
         }
       ],
       "source_count": 1,
@@ -647,25 +349,25 @@
       ],
       "items": [
         {
-          "id": "bb6476aeaa2d0665b148388302dd6efc0f39fac9",
-          "title": "ChatGPT 上线四周年：每周超 12 亿人在用，从聊天框一路干成“工作搭子”",
-          "url": "https://www.aibase.com/news/32592",
+          "id": "858cb05b891242d3236562551c835fc9a2334ec6",
+          "title": "阿里云宣布虚拟数字人停止新购，将于2027年11月底全面下线",
+          "url": "https://www.aibase.com/news/32609",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-11-30T04:22:49.990139Z"
+          "published_at": "2026-11-30T15:50:19.169394Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
+      "score": 0.8113,
+      "importance": 0.8113,
+      "importance_score": 0.8113,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9965,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -673,32 +375,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-11-30T04:22:49.990139Z",
-      "latest_at": "2026-11-30T04:22:49.990139Z",
+      "earliest_at": "2026-11-30T15:50:19.169394Z",
+      "latest_at": "2026-11-30T15:50:19.169394Z",
       "primary_item": {
-        "id": "bb6476aeaa2d0665b148388302dd6efc0f39fac9",
-        "title": "ChatGPT 上线四周年：每周超 12 亿人在用，从聊天框一路干成“工作搭子”",
-        "url": "https://www.aibase.com/news/32592",
+        "id": "858cb05b891242d3236562551c835fc9a2334ec6",
+        "title": "阿里云宣布虚拟数字人停止新购，将于2027年11月底全面下线",
+        "url": "https://www.aibase.com/news/32609",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_288693dd5313",
-      "title": "ChatGPT上线四周年周活达12亿，Claude Code企业渗透率升至58%",
-      "url": "https://www.aibase.com/news/32586",
-      "primary_url": "https://www.aibase.com/news/32586",
+      "story_id": "story_f9790dde713e",
+      "title": "台积电先进工艺路线图：2nm 家族长期服役，A16 主攻 AI 芯片",
+      "url": "https://www.aibase.com/news/32608",
+      "primary_url": "https://www.aibase.com/news/32608",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "058d65306ff29900ded6d275d06c526deb7a233b",
-          "title": "ChatGPT上线四周年周活达12亿，Claude Code企业渗透率升至58%",
-          "url": "https://www.aibase.com/news/32586",
+          "id": "3e5bf3b2e3161279a73eea82b9f03dab0e426729",
+          "title": "台积电先进工艺路线图：2nm 家族长期服役，A16 主攻 AI 芯片",
+          "url": "https://www.aibase.com/news/32608",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-11-30T04:22:49.990139Z"
+          "published_at": "2026-11-30T15:48:19.169394Z"
         }
       ],
       "source_count": 1,
@@ -707,25 +409,25 @@
       ],
       "items": [
         {
-          "id": "058d65306ff29900ded6d275d06c526deb7a233b",
-          "title": "ChatGPT上线四周年周活达12亿，Claude Code企业渗透率升至58%",
-          "url": "https://www.aibase.com/news/32586",
+          "id": "3e5bf3b2e3161279a73eea82b9f03dab0e426729",
+          "title": "台积电先进工艺路线图：2nm 家族长期服役，A16 主攻 AI 芯片",
+          "url": "https://www.aibase.com/news/32608",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-11-30T04:22:49.990139Z"
+          "published_at": "2026-11-30T15:48:19.169394Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
+      "score": 0.811,
+      "importance": 0.811,
+      "importance_score": 0.811,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9951,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -733,41 +435,401 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-11-30T04:22:49.990139Z",
-      "latest_at": "2026-11-30T04:22:49.990139Z",
+      "earliest_at": "2026-11-30T15:48:19.169394Z",
+      "latest_at": "2026-11-30T15:48:19.169394Z",
       "primary_item": {
-        "id": "058d65306ff29900ded6d275d06c526deb7a233b",
-        "title": "ChatGPT上线四周年周活达12亿，Claude Code企业渗透率升至58%",
-        "url": "https://www.aibase.com/news/32586",
+        "id": "3e5bf3b2e3161279a73eea82b9f03dab0e426729",
+        "title": "台积电先进工艺路线图：2nm 家族长期服役，A16 主攻 AI 芯片",
+        "url": "https://www.aibase.com/news/32608",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_6542b3c9f059",
-      "title": "研究人员在不改变输出的情况下使 AI 文本生成速度提高了 7.5 倍 / Researchers make AI text generation up to 7.5x faster without changing output",
-      "url": "https://arxiv.org/abs/2611.33896",
-      "primary_url": "https://arxiv.org/abs/2611.33896",
+      "story_id": "story_4b8a6ad7f046",
+      "title": "Claude 证明黎曼猜想 9 天后：00 后洪乐潼的 Axiom 再拓扩展黎曼假设",
+      "url": "https://www.aibase.com/news/32607",
+      "primary_url": "https://www.aibase.com/news/32607",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "58935fd585c1dc6e080d5e2751c9bba62347248f",
+          "title": "Claude 证明黎曼猜想 9 天后：00 后洪乐潼的 Axiom 再拓扩展黎曼假设",
+          "url": "https://www.aibase.com/news/32607",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T15:10:19.169394Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "58935fd585c1dc6e080d5e2751c9bba62347248f",
+          "title": "Claude 证明黎曼猜想 9 天后：00 后洪乐潼的 Axiom 再拓扩展黎曼假设",
+          "url": "https://www.aibase.com/news/32607",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T15:10:19.169394Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8058,
+      "importance": 0.8058,
+      "importance_score": 0.8058,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9688,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T15:10:19.169394Z",
+      "latest_at": "2026-11-30T15:10:19.169394Z",
+      "primary_item": {
+        "id": "58935fd585c1dc6e080d5e2751c9bba62347248f",
+        "title": "Claude 证明黎曼猜想 9 天后：00 后洪乐潼的 Axiom 再拓扩展黎曼假设",
+        "url": "https://www.aibase.com/news/32607",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_6fc48619a585",
+      "title": "DeepSeek 周调用破 100 万亿 Token 创纪录：中国大模型连续 31 周登顶 OpenRouter",
+      "url": "https://www.aibase.com/news/32606",
+      "primary_url": "https://www.aibase.com/news/32606",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "e2aaf0dbc6d40a58093c8e05d3c42fd8f03dae11",
+          "title": "DeepSeek 周调用破 100 万亿 Token 创纪录：中国大模型连续 31 周登顶 OpenRouter",
+          "url": "https://www.aibase.com/news/32606",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T15:08:19.169394Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "e2aaf0dbc6d40a58093c8e05d3c42fd8f03dae11",
+          "title": "DeepSeek 周调用破 100 万亿 Token 创纪录：中国大模型连续 31 周登顶 OpenRouter",
+          "url": "https://www.aibase.com/news/32606",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T15:08:19.169394Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8055,
+      "importance": 0.8055,
+      "importance_score": 0.8055,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9674,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T15:08:19.169394Z",
+      "latest_at": "2026-11-30T15:08:19.169394Z",
+      "primary_item": {
+        "id": "e2aaf0dbc6d40a58093c8e05d3c42fd8f03dae11",
+        "title": "DeepSeek 周调用破 100 万亿 Token 创纪录：中国大模型连续 31 周登顶 OpenRouter",
+        "url": "https://www.aibase.com/news/32606",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_bdf9b4238900",
+      "title": "中国农科院联合百图生科发布“智远蔬菜大模型”",
+      "url": "https://www.aibase.com/news/32605",
+      "primary_url": "https://www.aibase.com/news/32605",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "0dfb83564c9fcb4f55f721dea56c0725d0af0094",
+          "title": "中国农科院联合百图生科发布“智远蔬菜大模型”",
+          "url": "https://www.aibase.com/news/32605",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T15:05:19.169394Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "0dfb83564c9fcb4f55f721dea56c0725d0af0094",
+          "title": "中国农科院联合百图生科发布“智远蔬菜大模型”",
+          "url": "https://www.aibase.com/news/32605",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T15:05:19.169394Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8051,
+      "importance": 0.8051,
+      "importance_score": 0.8051,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9653,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T15:05:19.169394Z",
+      "latest_at": "2026-11-30T15:05:19.169394Z",
+      "primary_item": {
+        "id": "0dfb83564c9fcb4f55f721dea56c0725d0af0094",
+        "title": "中国农科院联合百图生科发布“智远蔬菜大模型”",
+        "url": "https://www.aibase.com/news/32605",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_5cfc0520c4ad",
+      "title": "亚马逊拟对外出售自研 AI 芯片挑战英伟达：贾西称相当于年入 500 亿美元的业务",
+      "url": "https://www.aibase.com/news/32604",
+      "primary_url": "https://www.aibase.com/news/32604",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "8695372b2c8c5d76e839d90db1b697ac862273e5",
+          "title": "亚马逊拟对外出售自研 AI 芯片挑战英伟达：贾西称相当于年入 500 亿美元的业务",
+          "url": "https://www.aibase.com/news/32604",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T14:58:19.169394Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "8695372b2c8c5d76e839d90db1b697ac862273e5",
+          "title": "亚马逊拟对外出售自研 AI 芯片挑战英伟达：贾西称相当于年入 500 亿美元的业务",
+          "url": "https://www.aibase.com/news/32604",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T14:58:19.169394Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8041,
+      "importance": 0.8041,
+      "importance_score": 0.8041,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9604,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T14:58:19.169394Z",
+      "latest_at": "2026-11-30T14:58:19.169394Z",
+      "primary_item": {
+        "id": "8695372b2c8c5d76e839d90db1b697ac862273e5",
+        "title": "亚马逊拟对外出售自研 AI 芯片挑战英伟达：贾西称相当于年入 500 亿美元的业务",
+        "url": "https://www.aibase.com/news/32604",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_bb2fcaeeb8d4",
+      "title": "千问发布 Qwen-Audio-3.1-Live:语音助手首次实现\"边听边说边办事\"",
+      "url": "https://www.aibase.com/news/32603",
+      "primary_url": "https://www.aibase.com/news/32603",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "d394dd0bebb501f5e7edaffb64d84742e473cb18",
+          "title": "千问发布 Qwen-Audio-3.1-Live:语音助手首次实现\"边听边说边办事\"",
+          "url": "https://www.aibase.com/news/32603",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T14:55:19.169394Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "d394dd0bebb501f5e7edaffb64d84742e473cb18",
+          "title": "千问发布 Qwen-Audio-3.1-Live:语音助手首次实现\"边听边说边办事\"",
+          "url": "https://www.aibase.com/news/32603",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T14:55:19.169394Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8037,
+      "importance": 0.8037,
+      "importance_score": 0.8037,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9583,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T14:55:19.169394Z",
+      "latest_at": "2026-11-30T14:55:19.169394Z",
+      "primary_item": {
+        "id": "d394dd0bebb501f5e7edaffb64d84742e473cb18",
+        "title": "千问发布 Qwen-Audio-3.1-Live:语音助手首次实现\"边听边说边办事\"",
+        "url": "https://www.aibase.com/news/32603",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_1b52ffc0520a",
+      "title": "单周100万亿Token刷新纪录!DeepSeek领衔国产模型占据全球API调用七席",
+      "url": "https://www.aibase.com/news/32601",
+      "primary_url": "https://www.aibase.com/news/32601",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "f1f0b09f1c1ca2b36fa6c6e36a7ed1c9c0f8c635",
+          "title": "单周100万亿Token刷新纪录!DeepSeek领衔国产模型占据全球API调用七席",
+          "url": "https://www.aibase.com/news/32601",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T14:55:19.169394Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "f1f0b09f1c1ca2b36fa6c6e36a7ed1c9c0f8c635",
+          "title": "单周100万亿Token刷新纪录!DeepSeek领衔国产模型占据全球API调用七席",
+          "url": "https://www.aibase.com/news/32601",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T14:55:19.169394Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8037,
+      "importance": 0.8037,
+      "importance_score": 0.8037,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9583,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T14:55:19.169394Z",
+      "latest_at": "2026-11-30T14:55:19.169394Z",
+      "primary_item": {
+        "id": "f1f0b09f1c1ca2b36fa6c6e36a7ed1c9c0f8c635",
+        "title": "单周100万亿Token刷新纪录!DeepSeek领衔国产模型占据全球API调用七席",
+        "url": "https://www.aibase.com/news/32601",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_00395f0f8414",
+      "title": "显示 HN：Symphony – 您像门票一样管理的沙盒编码代理 / Show HN: Symphony – sandboxed coding agents you manage like tickets",
+      "url": "https://symphony.stavros.io",
+      "primary_url": "https://symphony.stavros.io",
       "source": "Hacker News · 24h最热",
       "source_name": "Zeli",
       "sources": [
         {
-          "id": "b3dceaac3c20ea5011a889c03b52a989396ddac7",
-          "title": "研究人员在不改变输出的情况下使 AI 文本生成速度提高了 7.5 倍 / Researchers make AI text generation up to 7.5x faster without changing output",
-          "url": "https://arxiv.org/abs/2611.33896",
+          "id": "38d92f6df35db2e3e50b506162af92efee9d14fc",
+          "title": "显示 HN：Symphony – 您像门票一样管理的沙盒编码代理 / Show HN: Symphony – sandboxed coding agents you manage like tickets",
+          "url": "https://symphony.stavros.io",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-11-30T01:08:47Z"
+          "published_at": "2026-11-30T13:12:59Z"
         },
         {
-          "id": "a5e398a629ecaf3d0add947ff3c75ec6ad5e6da1",
-          "title": "研究人员在不改变输出的情况下使 AI 文本生成速度提高了 7.5 倍 / Researchers make AI text generation up to 7.5x faster without changing output",
-          "url": "https://news.ycombinator.com/item?id=50694426",
+          "id": "67ae5b711a04618fb9fc026548c4bfcbfb602292",
+          "title": "显示 HN：Symphony – 您像门票一样管理的沙盒编码代理 / Show HN: Symphony – sandboxed coding agents you manage like tickets",
+          "url": "https://news.ycombinator.com/item?id=50699367",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-11-30T01:08:47Z"
+          "published_at": "2026-11-30T13:12:59Z"
         }
       ],
       "source_count": 2,
@@ -777,66 +839,66 @@
       ],
       "items": [
         {
-          "id": "b3dceaac3c20ea5011a889c03b52a989396ddac7",
-          "title": "研究人员在不改变输出的情况下使 AI 文本生成速度提高了 7.5 倍 / Researchers make AI text generation up to 7.5x faster without changing output",
-          "url": "https://arxiv.org/abs/2611.33896",
+          "id": "38d92f6df35db2e3e50b506162af92efee9d14fc",
+          "title": "显示 HN：Symphony – 您像门票一样管理的沙盒编码代理 / Show HN: Symphony – sandboxed coding agents you manage like tickets",
+          "url": "https://symphony.stavros.io",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-11-30T01:08:47Z"
+          "published_at": "2026-11-30T13:12:59Z"
         },
         {
-          "id": "a5e398a629ecaf3d0add947ff3c75ec6ad5e6da1",
-          "title": "研究人员在不改变输出的情况下使 AI 文本生成速度提高了 7.5 倍 / Researchers make AI text generation up to 7.5x faster without changing output",
-          "url": "https://news.ycombinator.com/item?id=50694426",
+          "id": "67ae5b711a04618fb9fc026548c4bfcbfb602292",
+          "title": "显示 HN：Symphony – 您像门票一样管理的沙盒编码代理 / Show HN: Symphony – sandboxed coding agents you manage like tickets",
+          "url": "https://news.ycombinator.com/item?id=50699367",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-11-30T01:08:47Z"
+          "published_at": "2026-11-30T13:12:59Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.521,
-      "importance": 0.521,
-      "importance_score": 0.521,
+      "score": 0.5255,
+      "importance": 0.5255,
+      "importance_score": 0.5255,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8652,
+        "recency": 0.8873,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-11-30T01:08:47Z",
-      "latest_at": "2026-11-30T01:08:47Z",
+      "earliest_at": "2026-11-30T13:12:59Z",
+      "latest_at": "2026-11-30T13:12:59Z",
       "primary_item": {
-        "id": "b3dceaac3c20ea5011a889c03b52a989396ddac7",
-        "title": "研究人员在不改变输出的情况下使 AI 文本生成速度提高了 7.5 倍 / Researchers make AI text generation up to 7.5x faster without changing output",
-        "url": "https://arxiv.org/abs/2611.33896",
+        "id": "38d92f6df35db2e3e50b506162af92efee9d14fc",
+        "title": "显示 HN：Symphony – 您像门票一样管理的沙盒编码代理 / Show HN: Symphony – sandboxed coding agents you manage like tickets",
+        "url": "https://symphony.stavros.io",
         "source": "Hacker News · 24h最热",
         "source_name": "Zeli"
       }
     },
     {
-      "story_id": "story_4addb2150c9a",
-      "title": "Claude 拒绝协助《GTA6》PC 移植，开发者转向本地 AI",
-      "url": "https://www.aibase.com/news/32585",
-      "primary_url": "https://www.aibase.com/news/32585",
+      "story_id": "story_eebf3f79b251",
+      "title": "腾讯发布 AI 原生语音助手 Chatterfly：Windows/macOS/Android/iOS 四端首发，鸿蒙版“即将发布”",
+      "url": "https://www.aibase.com/news/32600",
+      "primary_url": "https://www.aibase.com/news/32600",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "92cb3fba9c981bdd4dd2f6a0e96a9af2dd5174a5",
-          "title": "Claude 拒绝协助《GTA6》PC 移植，开发者转向本地 AI",
-          "url": "https://www.aibase.com/news/32585",
+          "id": "1b193354599dad2e5cd92e790e6bc2c755245fa6",
+          "title": "腾讯发布 AI 原生语音助手 Chatterfly：Windows/macOS/Android/iOS 四端首发，鸿蒙版“即将发布”",
+          "url": "https://www.aibase.com/news/32600",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-11-30T04:22:49.990139Z"
+          "published_at": "2026-11-30T14:55:19.169394Z"
         }
       ],
       "source_count": 1,
@@ -845,25 +907,25 @@
       ],
       "items": [
         {
-          "id": "92cb3fba9c981bdd4dd2f6a0e96a9af2dd5174a5",
-          "title": "Claude 拒绝协助《GTA6》PC 移植，开发者转向本地 AI",
-          "url": "https://www.aibase.com/news/32585",
+          "id": "1b193354599dad2e5cd92e790e6bc2c755245fa6",
+          "title": "腾讯发布 AI 原生语音助手 Chatterfly：Windows/macOS/Android/iOS 四端首发，鸿蒙版“即将发布”",
+          "url": "https://www.aibase.com/news/32600",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-11-30T04:22:49.990139Z"
+          "published_at": "2026-11-30T14:55:19.169394Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
+      "score": 0.8037,
+      "importance": 0.8037,
+      "importance_score": 0.8037,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9583,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -871,12 +933,288 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-11-30T04:22:49.990139Z",
-      "latest_at": "2026-11-30T04:22:49.990139Z",
+      "earliest_at": "2026-11-30T14:55:19.169394Z",
+      "latest_at": "2026-11-30T14:55:19.169394Z",
       "primary_item": {
-        "id": "92cb3fba9c981bdd4dd2f6a0e96a9af2dd5174a5",
-        "title": "Claude 拒绝协助《GTA6》PC 移植，开发者转向本地 AI",
-        "url": "https://www.aibase.com/news/32585",
+        "id": "1b193354599dad2e5cd92e790e6bc2c755245fa6",
+        "title": "腾讯发布 AI 原生语音助手 Chatterfly：Windows/macOS/Android/iOS 四端首发，鸿蒙版“即将发布”",
+        "url": "https://www.aibase.com/news/32600",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_ced071965c2e",
+      "title": "我构建了一个 LLM，其中 Gemini 4 将初始权重编写为代码（97% 的字节） / I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+      "url": "https://weights-as-code.pages.dev",
+      "primary_url": "https://weights-as-code.pages.dev",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "789bf0f2082b2fddc03c7d3bc9c4d81c5ae1ae05",
+          "title": "我构建了一个 LLM，其中 Gemini 4 将初始权重编写为代码（97% 的字节） / I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+          "url": "https://weights-as-code.pages.dev",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-11-30T13:00:19Z"
+        },
+        {
+          "id": "eeaaf27f18e0fb6d12d44336b5dcb40323e372fe",
+          "title": "我构建了一个 LLM，其中 Gemini 4 将初始权重编写为代码（97% 的字节） / I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+          "url": "https://news.ycombinator.com/item?id=50699217",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-30T13:00:19Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "789bf0f2082b2fddc03c7d3bc9c4d81c5ae1ae05",
+          "title": "我构建了一个 LLM，其中 Gemini 4 将初始权重编写为代码（97% 的字节） / I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+          "url": "https://weights-as-code.pages.dev",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-11-30T13:00:19Z"
+        },
+        {
+          "id": "eeaaf27f18e0fb6d12d44336b5dcb40323e372fe",
+          "title": "我构建了一个 LLM，其中 Gemini 4 将初始权重编写为代码（97% 的字节） / I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+          "url": "https://news.ycombinator.com/item?id=50699217",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-30T13:00:19Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5237,
+      "importance": 0.5237,
+      "importance_score": 0.5237,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8785,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-11-30T13:00:19Z",
+      "latest_at": "2026-11-30T13:00:19Z",
+      "primary_item": {
+        "id": "789bf0f2082b2fddc03c7d3bc9c4d81c5ae1ae05",
+        "title": "我构建了一个 LLM，其中 Gemini 4 将初始权重编写为代码（97% 的字节） / I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+        "url": "https://weights-as-code.pages.dev",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
+      }
+    },
+    {
+      "story_id": "story_bb2b2384ad5d",
+      "title": "腾讯微信开源电商多模态模型WeMM-Ecom",
+      "url": "https://www.aibase.com/news/32602",
+      "primary_url": "https://www.aibase.com/news/32602",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "d13eb28800a21ae0fac38c667ffad0d52a5b5dd6",
+          "title": "腾讯微信开源电商多模态模型WeMM-Ecom",
+          "url": "https://www.aibase.com/news/32602",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T14:55:19.169394Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "d13eb28800a21ae0fac38c667ffad0d52a5b5dd6",
+          "title": "腾讯微信开源电商多模态模型WeMM-Ecom",
+          "url": "https://www.aibase.com/news/32602",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T14:55:19.169394Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8037,
+      "importance": 0.8037,
+      "importance_score": 0.8037,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9583,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T14:55:19.169394Z",
+      "latest_at": "2026-11-30T14:55:19.169394Z",
+      "primary_item": {
+        "id": "d13eb28800a21ae0fac38c667ffad0d52a5b5dd6",
+        "title": "腾讯微信开源电商多模态模型WeMM-Ecom",
+        "url": "https://www.aibase.com/news/32602",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_b4c6ceb95bef",
+      "title": "人们报告 Claude 破坏任何与 ML 相关的项目/任务 / People report Claude sabotages any ML-related projects/tasks",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people",
+      "primary_url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "b1b83dbe6f46b155ebafc05bb98f7b821b54ffe8",
+          "title": "人们报告 Claude 破坏任何与 ML 相关的项目/任务 / People report Claude sabotages any ML-related projects/tasks",
+          "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-11-30T12:09:28Z"
+        },
+        {
+          "id": "fc454baaf75bb6d51221198a449f2731c9fe1c1c",
+          "title": "人们报告 Claude 破坏任何与 ML 相关的项目/任务 / People report Claude sabotages any ML-related projects/tasks",
+          "url": "https://news.ycombinator.com/item?id=50698797",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-30T12:09:28Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "b1b83dbe6f46b155ebafc05bb98f7b821b54ffe8",
+          "title": "人们报告 Claude 破坏任何与 ML 相关的项目/任务 / People report Claude sabotages any ML-related projects/tasks",
+          "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-11-30T12:09:28Z"
+        },
+        {
+          "id": "fc454baaf75bb6d51221198a449f2731c9fe1c1c",
+          "title": "人们报告 Claude 破坏任何与 ML 相关的项目/任务 / People report Claude sabotages any ML-related projects/tasks",
+          "url": "https://news.ycombinator.com/item?id=50698797",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-30T12:09:28Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5166,
+      "importance": 0.5166,
+      "importance_score": 0.5166,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8432,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-11-30T12:09:28Z",
+      "latest_at": "2026-11-30T12:09:28Z",
+      "primary_item": {
+        "id": "b1b83dbe6f46b155ebafc05bb98f7b821b54ffe8",
+        "title": "人们报告 Claude 破坏任何与 ML 相关的项目/任务 / People report Claude sabotages any ML-related projects/tasks",
+        "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
+      }
+    },
+    {
+      "story_id": "story_384a36b0aef6",
+      "title": "特朗普力推把 AI 改叫 SI：SEC 拟强制上市公司统一使用“超级智能”术语",
+      "url": "https://www.aibase.com/news/32599",
+      "primary_url": "https://www.aibase.com/news/32599",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "a1431d8adf5a09c93fe5cbc134b8f493f856b6c8",
+          "title": "特朗普力推把 AI 改叫 SI：SEC 拟强制上市公司统一使用“超级智能”术语",
+          "url": "https://www.aibase.com/news/32599",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T13:55:19.169394Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "a1431d8adf5a09c93fe5cbc134b8f493f856b6c8",
+          "title": "特朗普力推把 AI 改叫 SI：SEC 拟强制上市公司统一使用“超级智能”术语",
+          "url": "https://www.aibase.com/news/32599",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T13:55:19.169394Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7953,
+      "importance": 0.7953,
+      "importance_score": 0.7953,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9167,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T13:55:19.169394Z",
+      "latest_at": "2026-11-30T13:55:19.169394Z",
+      "primary_item": {
+        "id": "a1431d8adf5a09c93fe5cbc134b8f493f856b6c8",
+        "title": "特朗普力推把 AI 改叫 SI：SEC 拟强制上市公司统一使用“超级智能”术语",
+        "url": "https://www.aibase.com/news/32599",
         "source": "AIbase",
         "source_name": "AIbase"
       }
@@ -935,14 +1273,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5052,
-      "importance": 0.5052,
-      "importance_score": 0.5052,
+      "score": 0.409,
+      "importance": 0.409,
+      "importance_score": 0.409,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7861,
+        "recency": 0.3052,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -957,498 +1295,6 @@
         "url": "https://www.techradar.com/pro/security/insanely-dangerous-flaw-in-electric-trailer-braking-system-found-after-claude-reverse-engineers-software",
         "source": "Readhub · AI",
         "source_name": "TopHub"
-      }
-    },
-    {
-      "story_id": "story_3eff6f28ed82",
-      "title": "机器人学习的终结和最后的研究议程 / The End of Robot Learning and the Last Research Agenda",
-      "url": "https://news.ycombinator.com/item?id=50692592",
-      "primary_url": "https://news.ycombinator.com/item?id=50692592",
-      "source": "hackernews",
-      "source_name": "NewsNow",
-      "sources": [
-        {
-          "id": "ea65edcd66d32e38c73f480fe57582e97393501d",
-          "title": "机器人学习的终结和最后的研究议程 / The End of Robot Learning and the Last Research Agenda",
-          "url": "https://news.ycombinator.com/item?id=50692592",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-29T21:48:10Z"
-        },
-        {
-          "id": "1bf8f4c337b266cc3cd0c80e2804af7a034812ac",
-          "title": "机器人学习的终结和最后的研究议程 / The End of Robot Learning and the Last Research Agenda",
-          "url": "https://vedder.io/misc/end_of_robot_learning.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-29T21:48:10Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "ea65edcd66d32e38c73f480fe57582e97393501d",
-          "title": "机器人学习的终结和最后的研究议程 / The End of Robot Learning and the Last Research Agenda",
-          "url": "https://news.ycombinator.com/item?id=50692592",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-29T21:48:10Z"
-        },
-        {
-          "id": "1bf8f4c337b266cc3cd0c80e2804af7a034812ac",
-          "title": "机器人学习的终结和最后的研究议程 / The End of Robot Learning and the Last Research Agenda",
-          "url": "https://vedder.io/misc/end_of_robot_learning.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-29T21:48:10Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4932,
-      "importance": 0.4932,
-      "importance_score": 0.4932,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7259,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-29T21:48:10Z",
-      "latest_at": "2026-11-29T21:48:10Z",
-      "primary_item": {
-        "id": "ea65edcd66d32e38c73f480fe57582e97393501d",
-        "title": "机器人学习的终结和最后的研究议程 / The End of Robot Learning and the Last Research Agenda",
-        "url": "https://news.ycombinator.com/item?id=50692592",
-        "source": "hackernews",
-        "source_name": "NewsNow"
-      }
-    },
-    {
-      "story_id": "story_0b6019bffea3",
-      "title": "OpenAI反诉苹果非法向供应链施压，指控其窃取商业机密",
-      "url": "https://www.aibase.com/news/32582",
-      "primary_url": "https://www.aibase.com/news/32582",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "d76107bf8f9dd3267cfaa2f6210ad441a1aa37db",
-          "title": "OpenAI反诉苹果非法向供应链施压，指控其窃取商业机密",
-          "url": "https://www.aibase.com/news/32582",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T04:22:49.990139Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "d76107bf8f9dd3267cfaa2f6210ad441a1aa37db",
-          "title": "OpenAI反诉苹果非法向供应链施压，指控其窃取商业机密",
-          "url": "https://www.aibase.com/news/32582",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T04:22:49.990139Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T04:22:49.990139Z",
-      "latest_at": "2026-11-30T04:22:49.990139Z",
-      "primary_item": {
-        "id": "d76107bf8f9dd3267cfaa2f6210ad441a1aa37db",
-        "title": "OpenAI反诉苹果非法向供应链施压，指控其窃取商业机密",
-        "url": "https://www.aibase.com/news/32582",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_ba7e4e05a7c0",
-      "title": "克劳德和我找到了一颗矮行星候选者 / Claude and I found a dwarf planet candidate",
-      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-      "primary_url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "12cbacc41475a83ba73b5092a88acf1293acc7a4",
-          "title": "克劳德和我找到了一颗矮行星候选者 / Claude and I found a dwarf planet candidate",
-          "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-29T23:39:37Z"
-        },
-        {
-          "id": "53ed09ab03a27e340264f0d067370a849b7a2b82",
-          "title": "克劳德和我找到了一颗矮行星候选者 / Claude and I found a dwarf planet candidate",
-          "url": "https://news.ycombinator.com/item?id=50693649",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-29T23:39:37Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "12cbacc41475a83ba73b5092a88acf1293acc7a4",
-          "title": "克劳德和我找到了一颗矮行星候选者 / Claude and I found a dwarf planet candidate",
-          "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-29T23:39:37Z"
-        },
-        {
-          "id": "53ed09ab03a27e340264f0d067370a849b7a2b82",
-          "title": "克劳德和我找到了一颗矮行星候选者 / Claude and I found a dwarf planet candidate",
-          "url": "https://news.ycombinator.com/item?id=50693649",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-29T23:39:37Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5087,
-      "importance": 0.5087,
-      "importance_score": 0.5087,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8033,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-29T23:39:37Z",
-      "latest_at": "2026-11-29T23:39:37Z",
-      "primary_item": {
-        "id": "12cbacc41475a83ba73b5092a88acf1293acc7a4",
-        "title": "克劳德和我找到了一颗矮行星候选者 / Claude and I found a dwarf planet candidate",
-        "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      }
-    },
-    {
-      "story_id": "story_3e1c5e5350aa",
-      "title": "SK 目标扩容 K-AI 联盟至 100 家企业：打造 100 万亿韩元 AI 生态",
-      "url": "https://www.aibase.com/news/32590",
-      "primary_url": "https://www.aibase.com/news/32590",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "ee89597a0cdfb0c666a51c4638d1d5f1072a36ba",
-          "title": "SK 目标扩容 K-AI 联盟至 100 家企业：打造 100 万亿韩元 AI 生态",
-          "url": "https://www.aibase.com/news/32590",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T04:22:49.990139Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "ee89597a0cdfb0c666a51c4638d1d5f1072a36ba",
-          "title": "SK 目标扩容 K-AI 联盟至 100 家企业：打造 100 万亿韩元 AI 生态",
-          "url": "https://www.aibase.com/news/32590",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T04:22:49.990139Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T04:22:49.990139Z",
-      "latest_at": "2026-11-30T04:22:49.990139Z",
-      "primary_item": {
-        "id": "ee89597a0cdfb0c666a51c4638d1d5f1072a36ba",
-        "title": "SK 目标扩容 K-AI 联盟至 100 家企业：打造 100 万亿韩元 AI 生态",
-        "url": "https://www.aibase.com/news/32590",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_1af241637b31",
-      "title": "麻省理工学院密码学研讨会有一个关于“理解人择结果”的小组讨论 / MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
-      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-      "primary_url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "2be6047cddfc03ccc152a3d4aaaa126699a67588",
-          "title": "麻省理工学院密码学研讨会有一个关于“理解人择结果”的小组讨论 / MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
-          "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-29T21:46:02Z"
-        },
-        {
-          "id": "f8f030d10199cf6d375395c69d6cd4e52eb79e22",
-          "title": "麻省理工学院密码学研讨会有一个关于“理解人择结果”的小组讨论 / MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
-          "url": "https://news.ycombinator.com/item?id=50692564",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-29T21:46:02Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "2be6047cddfc03ccc152a3d4aaaa126699a67588",
-          "title": "麻省理工学院密码学研讨会有一个关于“理解人择结果”的小组讨论 / MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
-          "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-29T21:46:02Z"
-        },
-        {
-          "id": "f8f030d10199cf6d375395c69d6cd4e52eb79e22",
-          "title": "麻省理工学院密码学研讨会有一个关于“理解人择结果”的小组讨论 / MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
-          "url": "https://news.ycombinator.com/item?id=50692564",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-29T21:46:02Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4929,
-      "importance": 0.4929,
-      "importance_score": 0.4929,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7244,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-29T21:46:02Z",
-      "latest_at": "2026-11-29T21:46:02Z",
-      "primary_item": {
-        "id": "2be6047cddfc03ccc152a3d4aaaa126699a67588",
-        "title": "麻省理工学院密码学研讨会有一个关于“理解人择结果”的小组讨论 / MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
-        "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      }
-    },
-    {
-      "story_id": "story_49fd564e881c",
-      "title": "一份技术报告专门辟出一节给芯片厂商提建议，英伟达 CEO 为此亲自登门",
-      "url": "https://www.aibase.com/news/32583",
-      "primary_url": "https://www.aibase.com/news/32583",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "486218b7ae99421ace3295bda794c07a476b712f",
-          "title": "一份技术报告专门辟出一节给芯片厂商提建议，英伟达 CEO 为此亲自登门",
-          "url": "https://www.aibase.com/news/32583",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T04:22:49.990139Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "486218b7ae99421ace3295bda794c07a476b712f",
-          "title": "一份技术报告专门辟出一节给芯片厂商提建议，英伟达 CEO 为此亲自登门",
-          "url": "https://www.aibase.com/news/32583",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T04:22:49.990139Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T04:22:49.990139Z",
-      "latest_at": "2026-11-30T04:22:49.990139Z",
-      "primary_item": {
-        "id": "486218b7ae99421ace3295bda794c07a476b712f",
-        "title": "一份技术报告专门辟出一节给芯片厂商提建议，英伟达 CEO 为此亲自登门",
-        "url": "https://www.aibase.com/news/32583",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_df7354f9899b",
-      "title": "谷歌账户因 Gemini 使用而被禁止 / Google account banned due to Gemini usage",
-      "url": "https://news.ycombinator.com/item?id=50687973",
-      "primary_url": "https://news.ycombinator.com/item?id=50687973",
-      "source": "hackernews",
-      "source_name": "NewsNow",
-      "sources": [
-        {
-          "id": "2851448bb649333c3351ed9a3cc1a052187af122",
-          "title": "谷歌账户因 Gemini 使用而被禁止 / Google account banned due to Gemini usage",
-          "url": "https://news.ycombinator.com/item?id=50687973",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-29T14:01:07Z"
-        },
-        {
-          "id": "c30b1e346ce0a10172336bc41c211f1c72c056e2",
-          "title": "Google 帐户因 Gemini 使用而被禁止？ / Google account banned due to Gemini usage?",
-          "url": "https://twitter.com/complex_maths/status/2126864616538165581",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-29T14:01:07Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "2851448bb649333c3351ed9a3cc1a052187af122",
-          "title": "谷歌账户因 Gemini 使用而被禁止 / Google account banned due to Gemini usage",
-          "url": "https://news.ycombinator.com/item?id=50687973",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-29T14:01:07Z"
-        },
-        {
-          "id": "c30b1e346ce0a10172336bc41c211f1c72c056e2",
-          "title": "Google 帐户因 Gemini 使用而被禁止？ / Google account banned due to Gemini usage?",
-          "url": "https://twitter.com/complex_maths/status/2126864616538165581",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-29T14:01:07Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4283,
-      "importance": 0.4283,
-      "importance_score": 0.4283,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.4016,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-29T14:01:07Z",
-      "latest_at": "2026-11-29T14:01:07Z",
-      "primary_item": {
-        "id": "2851448bb649333c3351ed9a3cc1a052187af122",
-        "title": "谷歌账户因 Gemini 使用而被禁止 / Google account banned due to Gemini usage",
-        "url": "https://news.ycombinator.com/item?id=50687973",
-        "source": "hackernews",
-        "source_name": "NewsNow"
       }
     }
   ]
