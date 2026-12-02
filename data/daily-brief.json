@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-01T06:20:40.679850Z",
+  "generated_at": "2026-12-02T03:15:16.642902Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_4acf63ce6a23",
-      "title": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
-      "url": "https://www.aibase.com/news/32629",
-      "primary_url": "https://www.aibase.com/news/32629",
+      "story_id": "story_a0b2ed7b5dd0",
+      "title": "AI定价软件Kalibrate被指帮加油站暗中抬价，遭美国消费者集体起诉",
+      "url": "https://www.aibase.com/news/32654",
+      "primary_url": "https://www.aibase.com/news/32654",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "da48f5e083f5117f32fa62744ef36131f7725882",
-          "title": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
-          "url": "https://www.aibase.com/news/32629",
+          "id": "5104a2be0ded7edd3dc7803849595393760adb78",
+          "title": "AI定价软件Kalibrate被指帮加油站暗中抬价，遭美国消费者集体起诉",
+          "url": "https://www.aibase.com/news/32654",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-01T06:20:40.679850Z"
+          "published_at": "2026-12-02T03:15:16.642902Z"
         },
         {
-          "id": "cbbe89937749d996575038fadea314a830c33bae",
-          "title": "Anthropic 推迟下一代模型训练至少六周，CEO 提出前沿 AI 监管五项原则",
-          "url": "https://www.aibase.com/zh/news/32629",
+          "id": "980d6815e5f844f0a9684089eeaa4abfba0019d2",
+          "title": "AI 定价软件 Kalibrate 被指帮加油站暗中抬价，遭美国消费者集体起诉",
+          "url": "https://www.aibase.com/zh/news/32654",
           "source": "Readhub · AI",
           "source_name": "TopHub",
           "site_id": "tophub",
@@ -37,18 +37,18 @@
       ],
       "items": [
         {
-          "id": "da48f5e083f5117f32fa62744ef36131f7725882",
-          "title": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
-          "url": "https://www.aibase.com/news/32629",
+          "id": "5104a2be0ded7edd3dc7803849595393760adb78",
+          "title": "AI定价软件Kalibrate被指帮加油站暗中抬价，遭美国消费者集体起诉",
+          "url": "https://www.aibase.com/news/32654",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-01T06:20:40.679850Z"
+          "published_at": "2026-12-02T03:15:16.642902Z"
         },
         {
-          "id": "cbbe89937749d996575038fadea314a830c33bae",
-          "title": "Anthropic 推迟下一代模型训练至少六周，CEO 提出前沿 AI 监管五项原则",
-          "url": "https://www.aibase.com/zh/news/32629",
+          "id": "980d6815e5f844f0a9684089eeaa4abfba0019d2",
+          "title": "AI 定价软件 Kalibrate 被指帮加油站暗中抬价，遭美国消费者集体起诉",
+          "url": "https://www.aibase.com/zh/news/32654",
           "source": "Readhub · AI",
           "source_name": "TopHub",
           "site_id": "tophub",
@@ -73,173 +73,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-01T06:20:40.679850Z",
-      "latest_at": "2026-12-01T06:20:40.679850Z",
+      "earliest_at": "2026-12-02T03:15:16.642902Z",
+      "latest_at": "2026-12-02T03:15:16.642902Z",
       "primary_item": {
-        "id": "da48f5e083f5117f32fa62744ef36131f7725882",
-        "title": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
-        "url": "https://www.aibase.com/news/32629",
+        "id": "5104a2be0ded7edd3dc7803849595393760adb78",
+        "title": "AI定价软件Kalibrate被指帮加油站暗中抬价，遭美国消费者集体起诉",
+        "url": "https://www.aibase.com/news/32654",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_e093bb0035b6",
-      "title": "Hushing Face 上的开源现状：2026 年秋季 / State of Open Source on Hugging Face: Fall 2026",
-      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "primary_url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "801d85cce492324102bb178c3b491cdc19b2893f",
-          "title": "Hushing Face 上的开源现状：2026 年秋季 / State of Open Source on Hugging Face: Fall 2026",
-          "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-30T22:15:02Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "801d85cce492324102bb178c3b491cdc19b2893f",
-          "title": "Hushing Face 上的开源现状：2026 年秋季 / State of Open Source on Hugging Face: Fall 2026",
-          "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-30T22:15:02Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8175,
-      "importance": 0.8175,
-      "importance_score": 0.8175,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.6627,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T22:15:02Z",
-      "latest_at": "2026-11-30T22:15:02Z",
-      "primary_item": {
-        "id": "801d85cce492324102bb178c3b491cdc19b2893f",
-        "title": "Hushing Face 上的开源现状：2026 年秋季 / State of Open Source on Hugging Face: Fall 2026",
-        "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_9e8e27272819",
-      "title": "OpenAI 正式关停 Agent Builder，距 AgentKit 发布仅14个月",
-      "url": "https://www.aibase.com/news/32625",
-      "primary_url": "https://www.aibase.com/news/32625",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "63c1aedee8951b5c31edd7ad3dded8378620147f",
-          "title": "OpenAI 正式关停 Agent Builder，距 AgentKit 发布仅14个月",
-          "url": "https://www.aibase.com/news/32625",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-01T06:20:40.679850Z"
-        },
-        {
-          "id": "b15d55909c9f234d698446fdf0eefb38aac078ad",
-          "title": "OpenAI 正式关停 Agent Builder，距 AgentKit 发布仅 14 个月",
-          "url": "https://www.aibase.com/zh/news/32625",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "AIbase",
-        "Readhub · AI"
-      ],
-      "items": [
-        {
-          "id": "63c1aedee8951b5c31edd7ad3dded8378620147f",
-          "title": "OpenAI 正式关停 Agent Builder，距 AgentKit 发布仅14个月",
-          "url": "https://www.aibase.com/news/32625",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-01T06:20:40.679850Z"
-        },
-        {
-          "id": "b15d55909c9f234d698446fdf0eefb38aac078ad",
-          "title": "OpenAI 正式关停 Agent Builder，距 AgentKit 发布仅 14 个月",
-          "url": "https://www.aibase.com/zh/news/32625",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.837,
-      "importance": 0.837,
-      "importance_score": 0.837,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "industry",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-01T06:20:40.679850Z",
-      "latest_at": "2026-12-01T06:20:40.679850Z",
-      "primary_item": {
-        "id": "63c1aedee8951b5c31edd7ad3dded8378620147f",
-        "title": "OpenAI 正式关停 Agent Builder，距 AgentKit 发布仅14个月",
-        "url": "https://www.aibase.com/news/32625",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_c641562b9a5e",
-      "title": "弃用 OAuth 和 GitHub 应用程序的重定向 URI 片段 / Deprecating redirect URI fragments for OAuth and GitHub Apps",
-      "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
-      "primary_url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+      "story_id": "story_0e28fd2de1a6",
+      "title": "目标组织模型规则正在关闭 / Targeted organization model rules are closing down",
+      "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
+      "primary_url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "5fc53949e64eb48bdd5c130f9113bb632ed505dd",
-          "title": "弃用 OAuth 和 GitHub 应用程序的重定向 URI 片段 / Deprecating redirect URI fragments for OAuth and GitHub Apps",
-          "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+          "id": "59714c1818156c823bc2214a9506d53973ce6b10",
+          "title": "目标组织模型规则正在关闭 / Targeted organization model rules are closing down",
+          "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-11-30T23:04:03Z"
+          "published_at": "2026-12-01T22:10:45Z"
         }
       ],
       "source_count": 1,
@@ -248,25 +107,25 @@
       ],
       "items": [
         {
-          "id": "5fc53949e64eb48bdd5c130f9113bb632ed505dd",
-          "title": "弃用 OAuth 和 GitHub 应用程序的重定向 URI 片段 / Deprecating redirect URI fragments for OAuth and GitHub Apps",
-          "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+          "id": "59714c1818156c823bc2214a9506d53973ce6b10",
+          "title": "目标组织模型规则正在关闭 / Targeted organization model rules are closing down",
+          "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-11-30T23:04:03Z"
+          "published_at": "2026-12-01T22:10:45Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8004,
-      "importance": 0.8004,
-      "importance_score": 0.8004,
+      "score": 0.8187,
+      "importance": 0.8187,
+      "importance_score": 0.8187,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.6968,
+        "recency": 0.7885,
         "story_heat": 0.0
       },
       "category": "official",
@@ -275,157 +134,37 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-11-30T23:04:03Z",
-      "latest_at": "2026-11-30T23:04:03Z",
+      "earliest_at": "2026-12-01T22:10:45Z",
+      "latest_at": "2026-12-01T22:10:45Z",
       "primary_item": {
-        "id": "5fc53949e64eb48bdd5c130f9113bb632ed505dd",
-        "title": "弃用 OAuth 和 GitHub 应用程序的重定向 URI 片段 / Deprecating redirect URI fragments for OAuth and GitHub Apps",
-        "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+        "id": "59714c1818156c823bc2214a9506d53973ce6b10",
+        "title": "目标组织模型规则正在关闭 / Targeted organization model rules are closing down",
+        "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_aa73a0191a3b",
-      "title": "字节上线全模态音频模型 Seed Audio 1.5，作者实测视频翻译、配音与音频分离三大玩法",
-      "url": "https://aihot.news/items/dxauelcxf3pj0ww7nrulzh4ot",
-      "primary_url": "https://aihot.news/items/dxauelcxf3pj0ww7nrulzh4ot",
-      "source": "公众号：数字生命卡兹克",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "4916d304b670e554aae592458dbcffc517858552",
-          "title": "字节上线全模态音频模型 Seed Audio 1.5，作者实测视频翻译、配音与音频分离三大玩法",
-          "url": "https://aihot.news/items/dxauelcxf3pj0ww7nrulzh4ot",
-          "source": "公众号：数字生命卡兹克",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-01T03:11:07Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "公众号：数字生命卡兹克"
-      ],
-      "items": [
-        {
-          "id": "4916d304b670e554aae592458dbcffc517858552",
-          "title": "字节上线全模态音频模型 Seed Audio 1.5，作者实测视频翻译、配音与音频分离三大玩法",
-          "url": "https://aihot.news/items/dxauelcxf3pj0ww7nrulzh4ot",
-          "source": "公众号：数字生命卡兹克",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-01T03:11:07Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7857,
-      "importance": 0.7857,
-      "importance_score": 0.7857,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.8684,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-01T03:11:07Z",
-      "latest_at": "2026-12-01T03:11:07Z",
-      "primary_item": {
-        "id": "4916d304b670e554aae592458dbcffc517858552",
-        "title": "字节上线全模态音频模型 Seed Audio 1.5，作者实测视频翻译、配音与音频分离三大玩法",
-        "url": "https://aihot.news/items/dxauelcxf3pj0ww7nrulzh4ot",
-        "source": "公众号：数字生命卡兹克",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_eef0d4535c85",
-      "title": "阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构",
-      "url": "https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4",
-      "primary_url": "https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4",
-      "source": "阶跃星辰 StepFun",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "5c0edbfa68dcb1030daa0e46262c9ca42adbbc4b",
-          "title": "阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构",
-          "url": "https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4",
-          "source": "阶跃星辰 StepFun",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-01T02:40:44Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "阶跃星辰 StepFun"
-      ],
-      "items": [
-        {
-          "id": "5c0edbfa68dcb1030daa0e46262c9ca42adbbc4b",
-          "title": "阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构",
-          "url": "https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4",
-          "source": "阶跃星辰 StepFun",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-01T02:40:44Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7815,
-      "importance": 0.7815,
-      "importance_score": 0.7815,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.8473,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-01T02:40:44Z",
-      "latest_at": "2026-12-01T02:40:44Z",
-      "primary_item": {
-        "id": "5c0edbfa68dcb1030daa0e46262c9ca42adbbc4b",
-        "title": "阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构",
-        "url": "https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4",
-        "source": "阶跃星辰 StepFun",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_66ba8eda94fb",
-      "title": "OpenAI呼应Anthropic呼吁控制AI发展节奏，提出基于“困惑度”的动态安全阈值",
-      "url": "https://www.aibase.com/news/32614",
-      "primary_url": "https://www.aibase.com/news/32614",
+      "story_id": "story_b7f07c47c400",
+      "title": "Anthropic推出Apple Watch版Claude应用，向全量用户开放语音交互",
+      "url": "https://www.aibase.com/news/32642",
+      "primary_url": "https://www.aibase.com/news/32642",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "91e857edad4942dd46c1a449e82ee990a5eb1690",
-          "title": "OpenAI呼应Anthropic呼吁控制AI发展节奏，提出基于“困惑度”的动态安全阈值",
-          "url": "https://www.aibase.com/news/32614",
+          "id": "04e662ec3225b581b392edaf635f59c374adc023",
+          "title": "Anthropic推出Apple Watch版Claude应用，向全量用户开放语音交互",
+          "url": "https://www.aibase.com/news/32642",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-01T06:20:40.679850Z"
+          "published_at": "2026-12-02T03:15:16.642902Z"
         },
         {
-          "id": "f3e48da294e7a6ae356ea1e5b46314cc1417c2bd",
-          "title": "OpenAI 呼应 Anthropic 呼吁控制 AI 发展节奏，提出基于「困惑度」的动态安全阈值",
-          "url": "https://www.aibase.com/zh/news/32614",
+          "id": "f1074acabf9a7011ddd017ef64033dd9445588b7",
+          "title": "Anthropic 推出 Apple Watch 版 Claude 应用，向全量用户开放语音交互",
+          "url": "https://www.aibase.com/zh/news/32642",
           "source": "Readhub · AI",
           "source_name": "TopHub",
           "site_id": "tophub",
@@ -439,18 +178,18 @@
       ],
       "items": [
         {
-          "id": "91e857edad4942dd46c1a449e82ee990a5eb1690",
-          "title": "OpenAI呼应Anthropic呼吁控制AI发展节奏，提出基于“困惑度”的动态安全阈值",
-          "url": "https://www.aibase.com/news/32614",
+          "id": "04e662ec3225b581b392edaf635f59c374adc023",
+          "title": "Anthropic推出Apple Watch版Claude应用，向全量用户开放语音交互",
+          "url": "https://www.aibase.com/news/32642",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-01T06:20:40.679850Z"
+          "published_at": "2026-12-02T03:15:16.642902Z"
         },
         {
-          "id": "f3e48da294e7a6ae356ea1e5b46314cc1417c2bd",
-          "title": "OpenAI 呼应 Anthropic 呼吁控制 AI 发展节奏，提出基于「困惑度」的动态安全阈值",
-          "url": "https://www.aibase.com/zh/news/32614",
+          "id": "f1074acabf9a7011ddd017ef64033dd9445588b7",
+          "title": "Anthropic 推出 Apple Watch 版 Claude 应用，向全量用户开放语音交互",
+          "url": "https://www.aibase.com/zh/news/32642",
           "source": "Readhub · AI",
           "source_name": "TopHub",
           "site_id": "tophub",
@@ -475,32 +214,554 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-01T06:20:40.679850Z",
-      "latest_at": "2026-12-01T06:20:40.679850Z",
+      "earliest_at": "2026-12-02T03:15:16.642902Z",
+      "latest_at": "2026-12-02T03:15:16.642902Z",
       "primary_item": {
-        "id": "91e857edad4942dd46c1a449e82ee990a5eb1690",
-        "title": "OpenAI呼应Anthropic呼吁控制AI发展节奏，提出基于“困惑度”的动态安全阈值",
-        "url": "https://www.aibase.com/news/32614",
+        "id": "04e662ec3225b581b392edaf635f59c374adc023",
+        "title": "Anthropic推出Apple Watch版Claude应用，向全量用户开放语音交互",
+        "url": "https://www.aibase.com/news/32642",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_b0235dc13381",
-      "title": "Google Gemini 4 求解 3D Hadwiger 覆盖猜想，证明 8 个小副本足够覆盖任意 3D 凸体",
-      "url": "https://aihot.news/items/z4eqhh1qy74gpxp4ipt3pk2yo",
-      "primary_url": "https://aihot.news/items/z4eqhh1qy74gpxp4ipt3pk2yo",
+      "story_id": "story_32f300015a90",
+      "title": "CellGemma：预测细胞反应以帮助加速癌症研究 / CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+      "primary_url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+      "source": "Google DeepMind",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "245a7b0abaef0c6c15b0f7364e78746a949a2c69",
+          "title": "CellGemma：预测细胞反应以帮助加速癌症研究 / CellGemma: Predicting cell responses to help accelerate cancer research",
+          "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+          "source": "Google DeepMind",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-01T17:01:46Z"
+        },
+        {
+          "id": "2f8832f1929e751207f98bcfc329bcef45084943",
+          "title": "CellGemma：预测细胞反应，助力加速癌症研究 / CellGemma: Predicting cell responses to help accelerate cancer research",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-01T17:06:27Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Google DeepMind",
+        "Hacker News · 24h最热"
+      ],
+      "items": [
+        {
+          "id": "245a7b0abaef0c6c15b0f7364e78746a949a2c69",
+          "title": "CellGemma：预测细胞反应以帮助加速癌症研究 / CellGemma: Predicting cell responses to help accelerate cancer research",
+          "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+          "source": "Google DeepMind",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-01T17:01:46Z"
+        },
+        {
+          "id": "2f8832f1929e751207f98bcfc329bcef45084943",
+          "title": "CellGemma：预测细胞反应，助力加速癌症研究 / CellGemma: Predicting cell responses to help accelerate cancer research",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-01T17:06:27Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.8008,
+      "importance": 0.8008,
+      "importance_score": 0.8008,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.574,
+        "story_heat": 0.25
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-01T17:01:46Z",
+      "latest_at": "2026-12-01T17:06:27Z",
+      "primary_item": {
+        "id": "245a7b0abaef0c6c15b0f7364e78746a949a2c69",
+        "title": "CellGemma：预测细胞反应以帮助加速癌症研究 / CellGemma: Predicting cell responses to help accelerate cancer research",
+        "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+        "source": "Google DeepMind",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_e3426b2da283",
+      "title": "Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文",
+      "url": "https://aihot.news/items/w2f5x9l7dqcfh5p2kov0st39p",
+      "primary_url": "https://aihot.news/items/w2f5x9l7dqcfh5p2kov0st39p",
+      "source": "Latent Space",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "2ca04f76189cec0b44a5ce5e171e3cf57ee92d4f",
+          "title": "Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文",
+          "url": "https://aihot.news/items/w2f5x9l7dqcfh5p2kov0st39p",
+          "source": "Latent Space",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-02T00:02:51Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Latent Space"
+      ],
+      "items": [
+        {
+          "id": "2ca04f76189cec0b44a5ce5e171e3cf57ee92d4f",
+          "title": "Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文",
+          "url": "https://aihot.news/items/w2f5x9l7dqcfh5p2kov0st39p",
+          "source": "Latent Space",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-02T00:02:51Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7853,
+      "importance": 0.7853,
+      "importance_score": 0.7853,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8664,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-02T00:02:51Z",
+      "latest_at": "2026-12-02T00:02:51Z",
+      "primary_item": {
+        "id": "2ca04f76189cec0b44a5ce5e171e3cf57ee92d4f",
+        "title": "Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文",
+        "url": "https://aihot.news/items/w2f5x9l7dqcfh5p2kov0st39p",
+        "source": "Latent Space",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_ceabdb099e78",
+      "title": "OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72%",
+      "url": "https://aihot.news/items/jtih1iv07snrgl6ff8pn31jwk",
+      "primary_url": "https://aihot.news/items/jtih1iv07snrgl6ff8pn31jwk",
+      "source": "OpenRouter：Announcements",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "e6a6f1cc6559053984eb6107305c3a6db18c08a0",
+          "title": "OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72%",
+          "url": "https://aihot.news/items/jtih1iv07snrgl6ff8pn31jwk",
+          "source": "OpenRouter：Announcements",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-02T00:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenRouter：Announcements"
+      ],
+      "items": [
+        {
+          "id": "e6a6f1cc6559053984eb6107305c3a6db18c08a0",
+          "title": "OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72%",
+          "url": "https://aihot.news/items/jtih1iv07snrgl6ff8pn31jwk",
+          "source": "OpenRouter：Announcements",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-02T00:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7849,
+      "importance": 0.7849,
+      "importance_score": 0.7849,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8644,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-02T00:00:00Z",
+      "latest_at": "2026-12-02T00:00:00Z",
+      "primary_item": {
+        "id": "e6a6f1cc6559053984eb6107305c3a6db18c08a0",
+        "title": "OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72%",
+        "url": "https://aihot.news/items/jtih1iv07snrgl6ff8pn31jwk",
+        "source": "OpenRouter：Announcements",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_fa77d680c550",
+      "title": "即将推出的 GitHub 平台限制可保护客户体验 / Upcoming GitHub platform limits protect the customer experience",
+      "url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience",
+      "primary_url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "589f3a784c7cac0b561a9cb2868f89a9dbeefef8",
+          "title": "即将推出的 GitHub 平台限制可保护客户体验 / Upcoming GitHub platform limits protect the customer experience",
+          "url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-01T21:10:28Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "589f3a784c7cac0b561a9cb2868f89a9dbeefef8",
+          "title": "即将推出的 GitHub 平台限制可保护客户体验 / Upcoming GitHub platform limits protect the customer experience",
+          "url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-01T21:10:28Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8103,
+      "importance": 0.8103,
+      "importance_score": 0.8103,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.7467,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-01T21:10:28Z",
+      "latest_at": "2026-12-01T21:10:28Z",
+      "primary_item": {
+        "id": "589f3a784c7cac0b561a9cb2868f89a9dbeefef8",
+        "title": "即将推出的 GitHub 平台限制可保护客户体验 / Upcoming GitHub platform limits protect the customer experience",
+        "url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_3c23321cd9e9",
+      "title": "Meta 推出 AI 挂件 Muse Charm：299 美元独立联网使用，AI 助手还能自己下单",
+      "url": "https://www.aibase.com/news/32651",
+      "primary_url": "https://www.aibase.com/news/32651",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "0075101aba049f068185c204f64976cffb7b0002",
+          "title": "Meta 推出 AI 挂件 Muse Charm：299 美元独立联网使用，AI 助手还能自己下单",
+          "url": "https://www.aibase.com/news/32651",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-02T03:15:16.642902Z"
+        },
+        {
+          "id": "f59e1c0d1f740f5a5a3f94a26fe9e08f43781848",
+          "title": "Meta 推出 AI 挂件 Muse Charm：299 美元独立联网使用，AI 助手还能自己下单",
+          "url": "https://www.aibase.com/zh/news/32651",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "AIbase",
+        "Readhub · AI"
+      ],
+      "items": [
+        {
+          "id": "0075101aba049f068185c204f64976cffb7b0002",
+          "title": "Meta 推出 AI 挂件 Muse Charm：299 美元独立联网使用，AI 助手还能自己下单",
+          "url": "https://www.aibase.com/news/32651",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-02T03:15:16.642902Z"
+        },
+        {
+          "id": "f59e1c0d1f740f5a5a3f94a26fe9e08f43781848",
+          "title": "Meta 推出 AI 挂件 Muse Charm：299 美元独立联网使用，AI 助手还能自己下单",
+          "url": "https://www.aibase.com/zh/news/32651",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.837,
+      "importance": 0.837,
+      "importance_score": 0.837,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "industry",
+      "reasons": [
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-02T03:15:16.642902Z",
+      "latest_at": "2026-12-02T03:15:16.642902Z",
+      "primary_item": {
+        "id": "0075101aba049f068185c204f64976cffb7b0002",
+        "title": "Meta 推出 AI 挂件 Muse Charm：299 美元独立联网使用，AI 助手还能自己下单",
+        "url": "https://www.aibase.com/news/32651",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_4fc028e1801e",
+      "title": "Gemini 4 Hydrogen 登陆 Google Antigravity，面向付费用户开放",
+      "url": "https://aihot.news/items/ggc5pum8i0io0a3i00ym5ryh5",
+      "primary_url": "https://aihot.news/items/ggc5pum8i0io0a3i00ym5ryh5",
+      "source": "Google Antigravity",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "dd825c45833a88c3d3380025a8f66d751e5199ce",
+          "title": "Gemini 4 Hydrogen 登陆 Google Antigravity，面向付费用户开放",
+          "url": "https://aihot.news/items/ggc5pum8i0io0a3i00ym5ryh5",
+          "source": "Google Antigravity",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-01T22:31:11Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google Antigravity"
+      ],
+      "items": [
+        {
+          "id": "dd825c45833a88c3d3380025a8f66d751e5199ce",
+          "title": "Gemini 4 Hydrogen 登陆 Google Antigravity，面向付费用户开放",
+          "url": "https://aihot.news/items/ggc5pum8i0io0a3i00ym5ryh5",
+          "source": "Google Antigravity",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-01T22:31:11Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7725,
+      "importance": 0.7725,
+      "importance_score": 0.7725,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8027,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-01T22:31:11Z",
+      "latest_at": "2026-12-01T22:31:11Z",
+      "primary_item": {
+        "id": "dd825c45833a88c3d3380025a8f66d751e5199ce",
+        "title": "Gemini 4 Hydrogen 登陆 Google Antigravity，面向付费用户开放",
+        "url": "https://aihot.news/items/ggc5pum8i0io0a3i00ym5ryh5",
+        "source": "Google Antigravity",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_bb2fde0603bc",
+      "title": "Artificial Analysis 评测 Amazon Ergo：38 分登顶美国开放权重模型",
+      "url": "https://aihot.news/items/mqbic4to3t36cs9yolhl86lsp",
+      "primary_url": "https://aihot.news/items/mqbic4to3t36cs9yolhl86lsp",
+      "source": "Artificial Analysis",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "71d654203a9f6fe2429a7c7265345a5a4cb26483",
+          "title": "Artificial Analysis 评测 Amazon Ergo：38 分登顶美国开放权重模型",
+          "url": "https://aihot.news/items/mqbic4to3t36cs9yolhl86lsp",
+          "source": "Artificial Analysis",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-01T21:40:42Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Artificial Analysis"
+      ],
+      "items": [
+        {
+          "id": "71d654203a9f6fe2429a7c7265345a5a4cb26483",
+          "title": "Artificial Analysis 评测 Amazon Ergo：38 分登顶美国开放权重模型",
+          "url": "https://aihot.news/items/mqbic4to3t36cs9yolhl86lsp",
+          "source": "Artificial Analysis",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-01T21:40:42Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7655,
+      "importance": 0.7655,
+      "importance_score": 0.7655,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.7677,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-01T21:40:42Z",
+      "latest_at": "2026-12-01T21:40:42Z",
+      "primary_item": {
+        "id": "71d654203a9f6fe2429a7c7265345a5a4cb26483",
+        "title": "Artificial Analysis 评测 Amazon Ergo：38 分登顶美国开放权重模型",
+        "url": "https://aihot.news/items/mqbic4to3t36cs9yolhl86lsp",
+        "source": "Artificial Analysis",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_bd12f93ed767",
+      "title": "破产的 Character.AI 拟以 1000 万美元向匿名买家出售 2100 万美国账户数据",
+      "url": "https://aihot.news/items/a8e8erzrbsjxk6kj5yqzccuk6",
+      "primary_url": "https://aihot.news/items/a8e8erzrbsjxk6kj5yqzccuk6",
+      "source": "TechCrunch：AI",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "9c30456d037b8e74a633c98ec0d88b6025ab173c",
+          "title": "破产的 Character.AI 拟以 1000 万美元向匿名买家出售 2100 万美国账户数据",
+          "url": "https://aihot.news/items/a8e8erzrbsjxk6kj5yqzccuk6",
+          "source": "TechCrunch：AI",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-01T21:21:29Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "TechCrunch：AI"
+      ],
+      "items": [
+        {
+          "id": "9c30456d037b8e74a633c98ec0d88b6025ab173c",
+          "title": "破产的 Character.AI 拟以 1000 万美元向匿名买家出售 2100 万美国账户数据",
+          "url": "https://aihot.news/items/a8e8erzrbsjxk6kj5yqzccuk6",
+          "source": "TechCrunch：AI",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-01T21:21:29Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7629,
+      "importance": 0.7629,
+      "importance_score": 0.7629,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.7543,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-01T21:21:29Z",
+      "latest_at": "2026-12-01T21:21:29Z",
+      "primary_item": {
+        "id": "9c30456d037b8e74a633c98ec0d88b6025ab173c",
+        "title": "破产的 Character.AI 拟以 1000 万美元向匿名买家出售 2100 万美国账户数据",
+        "url": "https://aihot.news/items/a8e8erzrbsjxk6kj5yqzccuk6",
+        "source": "TechCrunch：AI",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_7495846175f2",
+      "title": "The Information：OpenAI 预计今年现金消耗达 450 亿美元，比 2 月预测高出 80%",
+      "url": "https://aihot.news/items/x2ksebjgu4ea86lagfzjt2rjq",
+      "primary_url": "https://aihot.news/items/x2ksebjgu4ea86lagfzjt2rjq",
       "source": "Rohan Paul",
       "source_name": "AI HOT",
       "sources": [
         {
-          "id": "ec5a873a79b3d25878f2cdefac9d6185b999931b",
-          "title": "Google Gemini 4 求解 3D Hadwiger 覆盖猜想，证明 8 个小副本足够覆盖任意 3D 凸体",
-          "url": "https://aihot.news/items/z4eqhh1qy74gpxp4ipt3pk2yo",
+          "id": "e70bc06354d5aa3c4caa6fa1aea6c60b309158ed",
+          "title": "The Information：OpenAI 预计今年现金消耗达 450 亿美元，比 2 月预测高出 80%",
+          "url": "https://aihot.news/items/x2ksebjgu4ea86lagfzjt2rjq",
           "source": "Rohan Paul",
           "source_name": "AI HOT",
           "site_id": "aihot",
-          "published_at": "2026-12-01T01:25:59Z"
+          "published_at": "2026-12-01T20:34:37Z"
         }
       ],
       "source_count": 1,
@@ -509,25 +770,25 @@
       ],
       "items": [
         {
-          "id": "ec5a873a79b3d25878f2cdefac9d6185b999931b",
-          "title": "Google Gemini 4 求解 3D Hadwiger 覆盖猜想，证明 8 个小副本足够覆盖任意 3D 凸体",
-          "url": "https://aihot.news/items/z4eqhh1qy74gpxp4ipt3pk2yo",
+          "id": "e70bc06354d5aa3c4caa6fa1aea6c60b309158ed",
+          "title": "The Information：OpenAI 预计今年现金消耗达 450 亿美元，比 2 月预测高出 80%",
+          "url": "https://aihot.news/items/x2ksebjgu4ea86lagfzjt2rjq",
           "source": "Rohan Paul",
           "source_name": "AI HOT",
           "site_id": "aihot",
-          "published_at": "2026-12-01T01:25:59Z"
+          "published_at": "2026-12-01T20:34:37Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7711,
-      "importance": 0.7711,
-      "importance_score": 0.7711,
+      "score": 0.7564,
+      "importance": 0.7564,
+      "importance_score": 0.7564,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7954,
+        "recency": 0.7218,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -535,218 +796,97 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-01T01:25:59Z",
-      "latest_at": "2026-12-01T01:25:59Z",
+      "earliest_at": "2026-12-01T20:34:37Z",
+      "latest_at": "2026-12-01T20:34:37Z",
       "primary_item": {
-        "id": "ec5a873a79b3d25878f2cdefac9d6185b999931b",
-        "title": "Google Gemini 4 求解 3D Hadwiger 覆盖猜想，证明 8 个小副本足够覆盖任意 3D 凸体",
-        "url": "https://aihot.news/items/z4eqhh1qy74gpxp4ipt3pk2yo",
+        "id": "e70bc06354d5aa3c4caa6fa1aea6c60b309158ed",
+        "title": "The Information：OpenAI 预计今年现金消耗达 450 亿美元，比 2 月预测高出 80%",
+        "url": "https://aihot.news/items/x2ksebjgu4ea86lagfzjt2rjq",
         "source": "Rohan Paul",
         "source_name": "AI HOT"
       }
     },
     {
-      "story_id": "story_6b122db809f9",
-      "title": "Claude Opus 4.8（快速）已于 2026 年 11 月 30 日弃用 / Claude Opus 4.8 (fast) deprecated on November 30, 2026",
-      "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
-      "primary_url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "3c116e234256ffc04f3825ed67d634e9df231fa0",
-          "title": "Claude Opus 4.8（快速）已于 2026 年 11 月 30 日弃用 / Claude Opus 4.8 (fast) deprecated on November 30, 2026",
-          "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-30T21:12:27Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "3c116e234256ffc04f3825ed67d634e9df231fa0",
-          "title": "Claude Opus 4.8（快速）已于 2026 年 11 月 30 日弃用 / Claude Opus 4.8 (fast) deprecated on November 30, 2026",
-          "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-30T21:12:27Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7969,
-      "importance": 0.7969,
-      "importance_score": 0.7969,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.6193,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T21:12:27Z",
-      "latest_at": "2026-11-30T21:12:27Z",
-      "primary_item": {
-        "id": "3c116e234256ffc04f3825ed67d634e9df231fa0",
-        "title": "Claude Opus 4.8（快速）已于 2026 年 11 月 30 日弃用 / Claude Opus 4.8 (fast) deprecated on November 30, 2026",
-        "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_7d2ca2b8649f",
-      "title": "更多代理，更少盲点：GitHub Copilot 代码审查内部 / More agents, fewer blind spots: Inside GitHub Copilot code review",
-      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
-      "primary_url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
-      "source": "GitHub AI & ML",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "a1a2bbc760cf76e10d3ec084f6a303062d27e54d",
-          "title": "更多代理，更少盲点：GitHub Copilot 代码审查内部 / More agents, fewer blind spots: Inside GitHub Copilot code review",
-          "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-30T17:30:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub AI & ML"
-      ],
-      "items": [
-        {
-          "id": "a1a2bbc760cf76e10d3ec084f6a303062d27e54d",
-          "title": "更多代理，更少盲点：GitHub Copilot 代码审查内部 / More agents, fewer blind spots: Inside GitHub Copilot code review",
-          "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-30T17:30:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.766,
-      "importance": 0.766,
-      "importance_score": 0.766,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.4648,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T17:30:00Z",
-      "latest_at": "2026-11-30T17:30:00Z",
-      "primary_item": {
-        "id": "a1a2bbc760cf76e10d3ec084f6a303062d27e54d",
-        "title": "更多代理，更少盲点：GitHub Copilot 代码审查内部 / More agents, fewer blind spots: Inside GitHub Copilot code review",
-        "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
-        "source": "GitHub AI & ML",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_6d3d0073aa38",
-      "title": "继 Anthropic 之后，OpenAI 奥尔特曼与布罗克曼呼吁为超级智能设动态上限",
-      "url": "https://aihot.news/items/e8bxffb0wu0rlxllo1g0army2",
-      "primary_url": "https://aihot.news/items/e8bxffb0wu0rlxllo1g0army2",
-      "source": "IT之家·人工智能",
+      "story_id": "story_067060bb1c92",
+      "title": "OpenRouter 实测 RAG 与 CAG 在三种文档规模下的准确率和成本",
+      "url": "https://aihot.news/items/rv7lgjzaibjjivjb70xxjmgju",
+      "primary_url": "https://aihot.news/items/rv7lgjzaibjjivjb70xxjmgju",
+      "source": "OpenRouter：Announcements",
       "source_name": "AI HOT",
       "sources": [
         {
-          "id": "2fcb2e19b737b8ec5689a68f303d93a9aef5d0b4",
-          "title": "继 Anthropic 之后，OpenAI 奥尔特曼与布罗克曼呼吁为超级智能设动态上限",
-          "url": "https://aihot.news/items/e8bxffb0wu0rlxllo1g0army2",
-          "source": "IT之家·人工智能",
+          "id": "1978114c8d35d704415f29d35bfef700f9e28729",
+          "title": "OpenRouter 实测 RAG 与 CAG 在三种文档规模下的准确率和成本",
+          "url": "https://aihot.news/items/rv7lgjzaibjjivjb70xxjmgju",
+          "source": "OpenRouter：Announcements",
           "source_name": "AI HOT",
           "site_id": "aihot",
-          "published_at": "2026-11-30T22:45:15Z"
+          "published_at": "2026-12-02T00:00:00Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "IT之家·人工智能"
+        "OpenRouter：Announcements"
       ],
       "items": [
         {
-          "id": "2fcb2e19b737b8ec5689a68f303d93a9aef5d0b4",
-          "title": "继 Anthropic 之后，OpenAI 奥尔特曼与布罗克曼呼吁为超级智能设动态上限",
-          "url": "https://aihot.news/items/e8bxffb0wu0rlxllo1g0army2",
-          "source": "IT之家·人工智能",
+          "id": "1978114c8d35d704415f29d35bfef700f9e28729",
+          "title": "OpenRouter 实测 RAG 与 CAG 在三种文档规模下的准确率和成本",
+          "url": "https://aihot.news/items/rv7lgjzaibjjivjb70xxjmgju",
+          "source": "OpenRouter：Announcements",
           "source_name": "AI HOT",
           "site_id": "aihot",
-          "published_at": "2026-11-30T22:45:15Z"
+          "published_at": "2026-12-02T00:00:00Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7487,
-      "importance": 0.7487,
-      "importance_score": 0.7487,
+      "score": 0.7849,
+      "importance": 0.7849,
+      "importance_score": 0.7849,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.6837,
+        "recency": 0.8644,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-11-30T22:45:15Z",
-      "latest_at": "2026-11-30T22:45:15Z",
+      "earliest_at": "2026-12-02T00:00:00Z",
+      "latest_at": "2026-12-02T00:00:00Z",
       "primary_item": {
-        "id": "2fcb2e19b737b8ec5689a68f303d93a9aef5d0b4",
-        "title": "继 Anthropic 之后，OpenAI 奥尔特曼与布罗克曼呼吁为超级智能设动态上限",
-        "url": "https://aihot.news/items/e8bxffb0wu0rlxllo1g0army2",
-        "source": "IT之家·人工智能",
+        "id": "1978114c8d35d704415f29d35bfef700f9e28729",
+        "title": "OpenRouter 实测 RAG 与 CAG 在三种文档规模下的准确率和成本",
+        "url": "https://aihot.news/items/rv7lgjzaibjjivjb70xxjmgju",
+        "source": "OpenRouter：Announcements",
         "source_name": "AI HOT"
       }
     },
     {
-      "story_id": "story_ef5028efdb4c",
-      "title": "印度明星 AI 编程平台 Rocket.new 年底关停：2500 万美元融资救不活",
-      "url": "https://www.aibase.com/news/32626",
-      "primary_url": "https://www.aibase.com/news/32626",
+      "story_id": "story_cad4c250e282",
+      "title": "OpenAI 今年现金消耗预计 450 亿美元：比最初预测高 80%，明年还要再烧 400 亿",
+      "url": "https://www.aibase.com/news/32649",
+      "primary_url": "https://www.aibase.com/news/32649",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "9032084250aabd6e3a39be4e0e86367ef16854c1",
-          "title": "印度明星 AI 编程平台 Rocket.new 年底关停：2500 万美元融资救不活",
-          "url": "https://www.aibase.com/news/32626",
+          "id": "641cf05cdb9b744b8b89a19bf48fd3322ef5d6cf",
+          "title": "OpenAI 今年现金消耗预计 450 亿美元：比最初预测高 80%，明年还要再烧 400 亿",
+          "url": "https://www.aibase.com/news/32649",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-01T06:20:40.679850Z"
+          "published_at": "2026-12-02T03:15:16.642902Z"
         },
         {
-          "id": "4bbcd24733fc24cdebbd3411ae2d8c13fc9bf3e1",
-          "title": "印度明星 AI 编程平台 Rocket.new 年底关停：2500 万美元融资救不活",
-          "url": "https://www.aibase.com/zh/news/32626",
+          "id": "0e8e97b1b6dab31bd9f7a079cf23fad3bdd816fc",
+          "title": "OpenAI 今年现金消耗预计 450 亿美元：比最初预测高 80%，明年还要再烧 400 亿",
+          "url": "https://www.aibase.com/zh/news/32649",
           "source": "Readhub · AI",
           "source_name": "TopHub",
           "site_id": "tophub",
@@ -760,18 +900,18 @@
       ],
       "items": [
         {
-          "id": "9032084250aabd6e3a39be4e0e86367ef16854c1",
-          "title": "印度明星 AI 编程平台 Rocket.new 年底关停：2500 万美元融资救不活",
-          "url": "https://www.aibase.com/news/32626",
+          "id": "641cf05cdb9b744b8b89a19bf48fd3322ef5d6cf",
+          "title": "OpenAI 今年现金消耗预计 450 亿美元：比最初预测高 80%，明年还要再烧 400 亿",
+          "url": "https://www.aibase.com/news/32649",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-01T06:20:40.679850Z"
+          "published_at": "2026-12-02T03:15:16.642902Z"
         },
         {
-          "id": "4bbcd24733fc24cdebbd3411ae2d8c13fc9bf3e1",
-          "title": "印度明星 AI 编程平台 Rocket.new 年底关停：2500 万美元融资救不活",
-          "url": "https://www.aibase.com/zh/news/32626",
+          "id": "0e8e97b1b6dab31bd9f7a079cf23fad3bdd816fc",
+          "title": "OpenAI 今年现金消耗预计 450 亿美元：比最初预测高 80%，明年还要再烧 400 亿",
+          "url": "https://www.aibase.com/zh/news/32649",
           "source": "Readhub · AI",
           "source_name": "TopHub",
           "site_id": "tophub",
@@ -796,401 +936,59 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-01T06:20:40.679850Z",
-      "latest_at": "2026-12-01T06:20:40.679850Z",
+      "earliest_at": "2026-12-02T03:15:16.642902Z",
+      "latest_at": "2026-12-02T03:15:16.642902Z",
       "primary_item": {
-        "id": "9032084250aabd6e3a39be4e0e86367ef16854c1",
-        "title": "印度明星 AI 编程平台 Rocket.new 年底关停：2500 万美元融资救不活",
-        "url": "https://www.aibase.com/news/32626",
+        "id": "641cf05cdb9b744b8b89a19bf48fd3322ef5d6cf",
+        "title": "OpenAI 今年现金消耗预计 450 亿美元：比最初预测高 80%，明年还要再烧 400 亿",
+        "url": "https://www.aibase.com/news/32649",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_4dbb5820bd85",
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "url": "https://huggingface.co/blog/allenai/olmicro",
-      "primary_url": "https://huggingface.co/blog/allenai/olmicro",
-      "source": "Hugging Face Blog",
+      "story_id": "story_6c1f442dff00",
+      "title": "使用 Google Antigravity 进行准确的科学数据管理和引文验证 / Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+      "primary_url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+      "source": "Google DeepMind",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "5fa86a5e3894c6f57607ad7f0e37e31191fd7a64",
-          "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-          "url": "https://huggingface.co/blog/allenai/olmicro",
-          "source": "Hugging Face Blog",
+          "id": "b41523ff017d3358b7f106cd96503c1cadbd7ac3",
+          "title": "使用 Google Antigravity 进行准确的科学数据管理和引文验证 / Accurate scientific data curation and citation verification with Google Antigravity",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+          "source": "Google DeepMind",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-11-30T16:17:39Z"
+          "published_at": "2026-12-01T16:58:29Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Hugging Face Blog"
+        "Google DeepMind"
       ],
       "items": [
         {
-          "id": "5fa86a5e3894c6f57607ad7f0e37e31191fd7a64",
-          "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-          "url": "https://huggingface.co/blog/allenai/olmicro",
-          "source": "Hugging Face Blog",
+          "id": "b41523ff017d3358b7f106cd96503c1cadbd7ac3",
+          "title": "使用 Google Antigravity 进行准确的科学数据管理和引文验证 / Accurate scientific data curation and citation verification with Google Antigravity",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+          "source": "Google DeepMind",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-11-30T16:17:39Z"
+          "published_at": "2026-12-01T16:58:29Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7679,
-      "importance": 0.7679,
-      "importance_score": 0.7679,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.4146,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T16:17:39Z",
-      "latest_at": "2026-11-30T16:17:39Z",
-      "primary_item": {
-        "id": "5fa86a5e3894c6f57607ad7f0e37e31191fd7a64",
-        "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-        "url": "https://huggingface.co/blog/allenai/olmicro",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_fc752a80e725",
-      "title": "GitHub Copilot for JetBrains 中的自动化及更多内容 / Automation and more in GitHub Copilot for JetBrains",
-      "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
-      "primary_url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "e96b96bd1c1f4fa57385777591d4efb349dac534",
-          "title": "GitHub Copilot for JetBrains 中的自动化及更多内容 / Automation and more in GitHub Copilot for JetBrains",
-          "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-30T19:59:59Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "e96b96bd1c1f4fa57385777591d4efb349dac534",
-          "title": "GitHub Copilot for JetBrains 中的自动化及更多内容 / Automation and more in GitHub Copilot for JetBrains",
-          "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-30T19:59:59Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7868,
-      "importance": 0.7868,
-      "importance_score": 0.7868,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.569,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T19:59:59Z",
-      "latest_at": "2026-11-30T19:59:59Z",
-      "primary_item": {
-        "id": "e96b96bd1c1f4fa57385777591d4efb349dac534",
-        "title": "GitHub Copilot for JetBrains 中的自动化及更多内容 / Automation and more in GitHub Copilot for JetBrains",
-        "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_aeeee83996d8",
-      "title": "智能指数升至40分，评测Token反降38%:阶跃旗舰模型Step5正式发布",
-      "url": "https://www.aibase.com/news/32624",
-      "primary_url": "https://www.aibase.com/news/32624",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "3c06cc4744d6d6569805bd1613a7cdc763cc4a5c",
-          "title": "智能指数升至40分，评测Token反降38%:阶跃旗舰模型Step5正式发布",
-          "url": "https://www.aibase.com/news/32624",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-01T06:20:40.679850Z"
-        },
-        {
-          "id": "4615f0e8ac2ab59e4cd5dc98ce2d9c099e37dd30",
-          "title": "智能指数升至 40 分，评测 Token 反降 38%：阶跃旗舰模型 Step5 正式发布",
-          "url": "https://www.aibase.com/zh/news/32624",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "AIbase",
-        "Readhub · AI"
-      ],
-      "items": [
-        {
-          "id": "3c06cc4744d6d6569805bd1613a7cdc763cc4a5c",
-          "title": "智能指数升至40分，评测Token反降38%:阶跃旗舰模型Step5正式发布",
-          "url": "https://www.aibase.com/news/32624",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-01T06:20:40.679850Z"
-        },
-        {
-          "id": "4615f0e8ac2ab59e4cd5dc98ce2d9c099e37dd30",
-          "title": "智能指数升至 40 分，评测 Token 反降 38%：阶跃旗舰模型 Step5 正式发布",
-          "url": "https://www.aibase.com/zh/news/32624",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.837,
-      "importance": 0.837,
-      "importance_score": 0.837,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "industry",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-01T06:20:40.679850Z",
-      "latest_at": "2026-12-01T06:20:40.679850Z",
-      "primary_item": {
-        "id": "3c06cc4744d6d6569805bd1613a7cdc763cc4a5c",
-        "title": "智能指数升至40分，评测Token反降38%:阶跃旗舰模型Step5正式发布",
-        "url": "https://www.aibase.com/news/32624",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_39c5aa0c0843",
-      "title": "AutoFA：迈向有针对性的人工智能改进 / AutoFA: Towards Targeted AI Improvement",
-      "url": "https://huggingface.co/blog/nvidia/autofa",
-      "primary_url": "https://huggingface.co/blog/nvidia/autofa",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "7b17c17fca8b3ecbe60295f78306effa51b5a052",
-          "title": "AutoFA：迈向有针对性的人工智能改进 / AutoFA: Towards Targeted AI Improvement",
-          "url": "https://huggingface.co/blog/nvidia/autofa",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-30T13:56:10Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "7b17c17fca8b3ecbe60295f78306effa51b5a052",
-          "title": "AutoFA：迈向有针对性的人工智能改进 / AutoFA: Towards Targeted AI Improvement",
-          "url": "https://huggingface.co/blog/nvidia/autofa",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-30T13:56:10Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7483,
-      "importance": 0.7483,
-      "importance_score": 0.7483,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.3163,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-11-30T13:56:10Z",
-      "latest_at": "2026-11-30T13:56:10Z",
-      "primary_item": {
-        "id": "7b17c17fca8b3ecbe60295f78306effa51b5a052",
-        "title": "AutoFA：迈向有针对性的人工智能改进 / AutoFA: Towards Targeted AI Improvement",
-        "url": "https://huggingface.co/blog/nvidia/autofa",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_9018ff7a6692",
-      "title": "百川智能Baichuan-M4完成省级私有化部署，正式接入山东省级医疗AI平台",
-      "url": "https://www.aibase.com/news/32613",
-      "primary_url": "https://www.aibase.com/news/32613",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "76e98c0497b622f5c8ad760317bbfd9f52091234",
-          "title": "百川智能Baichuan-M4完成省级私有化部署，正式接入山东省级医疗AI平台",
-          "url": "https://www.aibase.com/news/32613",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-01T06:20:40.679850Z"
-        },
-        {
-          "id": "71e4b62332ca8f9eaa8dcbfd982019c1ef82ceeb",
-          "title": "百川智能 Baichuan-M4 完成省级私有化部署，正式接入山东省级医疗 AI 平台",
-          "url": "https://www.aibase.com/zh/news/32613",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "AIbase",
-        "Readhub · AI"
-      ],
-      "items": [
-        {
-          "id": "76e98c0497b622f5c8ad760317bbfd9f52091234",
-          "title": "百川智能Baichuan-M4完成省级私有化部署，正式接入山东省级医疗AI平台",
-          "url": "https://www.aibase.com/news/32613",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-01T06:20:40.679850Z"
-        },
-        {
-          "id": "71e4b62332ca8f9eaa8dcbfd982019c1ef82ceeb",
-          "title": "百川智能 Baichuan-M4 完成省级私有化部署，正式接入山东省级医疗 AI 平台",
-          "url": "https://www.aibase.com/zh/news/32613",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.837,
-      "importance": 0.837,
-      "importance_score": 0.837,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "industry",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-01T06:20:40.679850Z",
-      "latest_at": "2026-12-01T06:20:40.679850Z",
-      "primary_item": {
-        "id": "76e98c0497b622f5c8ad760317bbfd9f52091234",
-        "title": "百川智能Baichuan-M4完成省级私有化部署，正式接入山东省级医疗AI平台",
-        "url": "https://www.aibase.com/news/32613",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_a87e7ebc2e43",
-      "title": "GitHub 代码质量启用和禁用修复 / GitHub Code Quality enablement and disablement fixes",
-      "url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
-      "primary_url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "26a967519707cddc7cc66a032d8b17a7d54e0f56",
-          "title": "GitHub 代码质量启用和禁用修复 / GitHub Code Quality enablement and disablement fixes",
-          "url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-30T19:41:45Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "26a967519707cddc7cc66a032d8b17a7d54e0f56",
-          "title": "GitHub 代码质量启用和禁用修复 / GitHub Code Quality enablement and disablement fixes",
-          "url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-30T19:41:45Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7723,
-      "importance": 0.7723,
-      "importance_score": 0.7723,
+      "score": 0.7753,
+      "importance": 0.7753,
+      "importance_score": 0.7753,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.5563,
+        "recency": 0.5717,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1199,37 +997,275 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-11-30T19:41:45Z",
-      "latest_at": "2026-11-30T19:41:45Z",
+      "earliest_at": "2026-12-01T16:58:29Z",
+      "latest_at": "2026-12-01T16:58:29Z",
       "primary_item": {
-        "id": "26a967519707cddc7cc66a032d8b17a7d54e0f56",
-        "title": "GitHub 代码质量启用和禁用修复 / GitHub Code Quality enablement and disablement fixes",
-        "url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
+        "id": "b41523ff017d3358b7f106cd96503c1cadbd7ac3",
+        "title": "使用 Google Antigravity 进行准确的科学数据管理和引文验证 / Accurate scientific data curation and citation verification with Google Antigravity",
+        "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+        "source": "Google DeepMind",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_7ac3b9b814c5",
+      "title": "重建的 GitHub 命令面板 / The GitHub command palette, rebuilt",
+      "url": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available",
+      "primary_url": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "42603a05b6644334547da39521bf6428edd1af5f",
+          "title": "重建的 GitHub 命令面板 / The GitHub command palette, rebuilt",
+          "url": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-01T20:08:10Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "42603a05b6644334547da39521bf6428edd1af5f",
+          "title": "重建的 GitHub 命令面板 / The GitHub command palette, rebuilt",
+          "url": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-01T20:08:10Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8017,
+      "importance": 0.8017,
+      "importance_score": 0.8017,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.7034,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-01T20:08:10Z",
+      "latest_at": "2026-12-01T20:08:10Z",
+      "primary_item": {
+        "id": "42603a05b6644334547da39521bf6428edd1af5f",
+        "title": "重建的 GitHub 命令面板 / The GitHub command palette, rebuilt",
+        "url": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_5efd9e41fba5",
-      "title": "谷歌撤回争议AI训练政策，将搜索历史与模型训练数据解绑",
-      "url": "https://www.aibase.com/news/32616",
-      "primary_url": "https://www.aibase.com/news/32616",
+      "story_id": "story_65b26adbceeb",
+      "title": "Google DeepMind 开源 CellGemma 细胞响应预测模型",
+      "url": "https://aihot.news/items/dty6g0cbqyqw94lwnyc6r6qg2",
+      "primary_url": "https://aihot.news/items/dty6g0cbqyqw94lwnyc6r6qg2",
+      "source": "Google DeepMind：Blog",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "b220b5a6bbd57a08e13c079b84d5fae70ed5fa14",
+          "title": "Google DeepMind 开源 CellGemma 细胞响应预测模型",
+          "url": "https://aihot.news/items/dty6g0cbqyqw94lwnyc6r6qg2",
+          "source": "Google DeepMind：Blog",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-01T17:01:46Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google DeepMind：Blog"
+      ],
+      "items": [
+        {
+          "id": "b220b5a6bbd57a08e13c079b84d5fae70ed5fa14",
+          "title": "Google DeepMind 开源 CellGemma 细胞响应预测模型",
+          "url": "https://aihot.news/items/dty6g0cbqyqw94lwnyc6r6qg2",
+          "source": "Google DeepMind：Blog",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-01T17:01:46Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7268,
+      "importance": 0.7268,
+      "importance_score": 0.7268,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.574,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-01T17:01:46Z",
+      "latest_at": "2026-12-01T17:01:46Z",
+      "primary_item": {
+        "id": "b220b5a6bbd57a08e13c079b84d5fae70ed5fa14",
+        "title": "Google DeepMind 开源 CellGemma 细胞响应预测模型",
+        "url": "https://aihot.news/items/dty6g0cbqyqw94lwnyc6r6qg2",
+        "source": "Google DeepMind：Blog",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_fd4dc2d2a563",
+      "title": "OpenAI 与 AWS 扩大合作，Cyber 模型登陆 Amazon Bedrock 并推出 Daybreak 安全方案",
+      "url": "https://aihot.news/items/dgbsz4t9tt6668g8lrvwonamh",
+      "primary_url": "https://aihot.news/items/dgbsz4t9tt6668g8lrvwonamh",
+      "source": "OpenAI 官网动态",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "b325200f1efda6adf54da21424868adfecadcca5",
+          "title": "OpenAI 与 AWS 扩大合作，Cyber 模型登陆 Amazon Bedrock 并推出 Daybreak 安全方案",
+          "url": "https://aihot.news/items/dgbsz4t9tt6668g8lrvwonamh",
+          "source": "OpenAI 官网动态",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-01T16:30:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI 官网动态"
+      ],
+      "items": [
+        {
+          "id": "b325200f1efda6adf54da21424868adfecadcca5",
+          "title": "OpenAI 与 AWS 扩大合作，Cyber 模型登陆 Amazon Bedrock 并推出 Daybreak 安全方案",
+          "url": "https://aihot.news/items/dgbsz4t9tt6668g8lrvwonamh",
+          "source": "OpenAI 官网动态",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-01T16:30:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7224,
+      "importance": 0.7224,
+      "importance_score": 0.7224,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.5519,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-01T16:30:00Z",
+      "latest_at": "2026-12-01T16:30:00Z",
+      "primary_item": {
+        "id": "b325200f1efda6adf54da21424868adfecadcca5",
+        "title": "OpenAI 与 AWS 扩大合作，Cyber 模型登陆 Amazon Bedrock 并推出 Daybreak 安全方案",
+        "url": "https://aihot.news/items/dgbsz4t9tt6668g8lrvwonamh",
+        "source": "OpenAI 官网动态",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_4e85a834bf69",
+      "title": "Anthropic 介绍 Claude Code 动态工作流：一句话让子智能体团队跑任务",
+      "url": "https://aihot.news/items/c9nzfjb17ij3wgah6fnb4go8y",
+      "primary_url": "https://aihot.news/items/c9nzfjb17ij3wgah6fnb4go8y",
+      "source": "Ado Kukic",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "c47088c72eab5a095086f9ce7e0a083e8915afed",
+          "title": "Anthropic 介绍 Claude Code 动态工作流：一句话让子智能体团队跑任务",
+          "url": "https://aihot.news/items/c9nzfjb17ij3wgah6fnb4go8y",
+          "source": "Ado Kukic",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-01T16:17:17Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Ado Kukic"
+      ],
+      "items": [
+        {
+          "id": "c47088c72eab5a095086f9ce7e0a083e8915afed",
+          "title": "Anthropic 介绍 Claude Code 动态工作流：一句话让子智能体团队跑任务",
+          "url": "https://aihot.news/items/c9nzfjb17ij3wgah6fnb4go8y",
+          "source": "Ado Kukic",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-01T16:17:17Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7206,
+      "importance": 0.7206,
+      "importance_score": 0.7206,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.5431,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-01T16:17:17Z",
+      "latest_at": "2026-12-01T16:17:17Z",
+      "primary_item": {
+        "id": "c47088c72eab5a095086f9ce7e0a083e8915afed",
+        "title": "Anthropic 介绍 Claude Code 动态工作流：一句话让子智能体团队跑任务",
+        "url": "https://aihot.news/items/c9nzfjb17ij3wgah6fnb4go8y",
+        "source": "Ado Kukic",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_609d68eee31d",
+      "title": "OpenAI模型GPT-6.2Astra5小时攻破英国最严网络防御测试",
+      "url": "https://www.aibase.com/news/32644",
+      "primary_url": "https://www.aibase.com/news/32644",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "6f210230a7e846a69a30f569d60d1b72f2b20966",
-          "title": "谷歌撤回争议AI训练政策，将搜索历史与模型训练数据解绑",
-          "url": "https://www.aibase.com/news/32616",
+          "id": "fda96f3a69e612c8857ba117fb5356b2b9bfd361",
+          "title": "OpenAI模型GPT-6.2Astra5小时攻破英国最严网络防御测试",
+          "url": "https://www.aibase.com/news/32644",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-01T06:20:40.679850Z"
+          "published_at": "2026-12-02T03:15:16.642902Z"
         },
         {
-          "id": "6818f99d104a681d66017e806c85c93b81c01400",
-          "title": "谷歌撤回争议 AI 训练政策，将搜索历史与模型训练数据解绑",
-          "url": "https://www.aibase.com/zh/news/32616",
+          "id": "fe0653dd69d74774d06e5c16873558aa583db34f",
+          "title": "OpenAI 模型 GPT-6.2Astra 5 小时攻破英国最严网络防御测试",
+          "url": "https://www.aibase.com/zh/news/32644",
           "source": "Readhub · AI",
           "source_name": "TopHub",
           "site_id": "tophub",
@@ -1243,18 +1279,18 @@
       ],
       "items": [
         {
-          "id": "6f210230a7e846a69a30f569d60d1b72f2b20966",
-          "title": "谷歌撤回争议AI训练政策，将搜索历史与模型训练数据解绑",
-          "url": "https://www.aibase.com/news/32616",
+          "id": "fda96f3a69e612c8857ba117fb5356b2b9bfd361",
+          "title": "OpenAI模型GPT-6.2Astra5小时攻破英国最严网络防御测试",
+          "url": "https://www.aibase.com/news/32644",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-01T06:20:40.679850Z"
+          "published_at": "2026-12-02T03:15:16.642902Z"
         },
         {
-          "id": "6818f99d104a681d66017e806c85c93b81c01400",
-          "title": "谷歌撤回争议 AI 训练政策，将搜索历史与模型训练数据解绑",
-          "url": "https://www.aibase.com/zh/news/32616",
+          "id": "fe0653dd69d74774d06e5c16873558aa583db34f",
+          "title": "OpenAI 模型 GPT-6.2Astra 5 小时攻破英国最严网络防御测试",
+          "url": "https://www.aibase.com/zh/news/32644",
           "source": "Readhub · AI",
           "source_name": "TopHub",
           "site_id": "tophub",
@@ -1279,74 +1315,14 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-01T06:20:40.679850Z",
-      "latest_at": "2026-12-01T06:20:40.679850Z",
+      "earliest_at": "2026-12-02T03:15:16.642902Z",
+      "latest_at": "2026-12-02T03:15:16.642902Z",
       "primary_item": {
-        "id": "6f210230a7e846a69a30f569d60d1b72f2b20966",
-        "title": "谷歌撤回争议AI训练政策，将搜索历史与模型训练数据解绑",
-        "url": "https://www.aibase.com/news/32616",
+        "id": "fda96f3a69e612c8857ba117fb5356b2b9bfd361",
+        "title": "OpenAI模型GPT-6.2Astra5小时攻破英国最严网络防御测试",
+        "url": "https://www.aibase.com/news/32644",
         "source": "AIbase",
         "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_3032eb2f1af8",
-      "title": "仙境中的边缘人工智能 / Edge AI in wonderland",
-      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "primary_url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "809050b9ec0e7557d0dba9fa81a795e071438a77",
-          "title": "仙境中的边缘人工智能 / Edge AI in wonderland",
-          "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-30T11:16:32Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "809050b9ec0e7557d0dba9fa81a795e071438a77",
-          "title": "仙境中的边缘人工智能 / Edge AI in wonderland",
-          "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-30T11:16:32Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7261,
-      "importance": 0.7261,
-      "importance_score": 0.7261,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.2055,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-11-30T11:16:32Z",
-      "latest_at": "2026-11-30T11:16:32Z",
-      "primary_item": {
-        "id": "809050b9ec0e7557d0dba9fa81a795e071438a77",
-        "title": "仙境中的边缘人工智能 / Edge AI in wonderland",
-        "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
       }
     }
   ]
