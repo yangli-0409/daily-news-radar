@@ -2,26 +2,26 @@
 
 ## 播报稿
 
-2026年12月2日人工智能热点分享
-1、OpenAI 经济研究，重点是企业对前沿推理模型的需求。
-2、Instagram收紧逼真AI内容标识规则，未披露内容将被限制推荐。
-3、攻击服务器裸奔公网：Perplexity 挡下 AI 加持网络攻击，还顺手看清对手全套打法，属于 AI 基础设施和算力成本相关信号。
-4、腾讯混元Hy4系列单日Tokens调用量突破100万亿，重点是Hy4flash每百万Tokens输入0.5元，两款模型均已开源。
-5、谷歌内部路线图曝光，重点是搜索拟升级“个人知识 AI 管家”，从帮你找转向替你办。
-6、谷歌发布 Gemini4Live 与 Live Translate，重点是首音延迟降至0.39秒，API 维持原价。
-7、OpenAI向ChatGPT Plus用户开放Dots智能体，集成超万款插件并新增独立虚拟环境。
-8、人类耗时 5 个月出题，GPT-6.2 Astra 仅用 5 小时攻克英国最难网安测试。
-9、微软调整 Copilot 通知策略，重点是2027年1月起自动触达新用户，IT 管理员退出通道关闭。
-10、当人工智能编写更多代码时，如何安全地构建？，这条新闻关注相关变化背后的原因和影响。
+2026年12月4日人工智能热点分享
+1、OpenAI年化营收约500亿美元，第四季度表现低于内部预期近20%。
+2、微软新一代语音识别模型MAI-Transcribe-2.5正式上线。
+3、GPT-6.2 反响平平拖累增长，曝 OpenAI 四季度营收落后内部目标。
+4、OpenAI 被指排放将超挪威爱尔兰总和 环保组织向联合国投诉。
+5、特斯拉Optimus人形机器人定档2027年Q4量产，马斯克预计其将贡献公司80%长期营收。
+6、火山引擎声明Seedance API无授权代理，非官方接口诈骗涉700余万元。
+7、Arena 发布首份 AI 智能体安全榜，15 款开源模型危险请求平均服从率约 15%。
+8、据 WSJ 报道 OpenAI 年化收入 500 亿美元，较内部预测低近 20%。
+9、GitHub Copilot 服务器到服务器身份验证现已普遍可用，属于 AI 基础设施和算力成本相关信号。
+10、腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver。
 
 ## 原始链接
-1. OpenAI 经济研究：企业对前沿推理模型的需求（OpenAI News） - https://openai.com/index/the-demand-for-frontier-intelligence
-2. Instagram收紧逼真AI内容标识规则，未披露内容将被限制推荐（AIbase） - https://www.aibase.com/news/32672
-3. 攻击服务器裸奔公网：Perplexity 挡下 AI 加持网络攻击，还顺手看清对手全套打法（AIbase） - https://www.aibase.com/news/32677
-4. 腾讯混元Hy4系列单日Tokens调用量突破100万亿:Hy4flash每百万Tokens输入0.5元，两款模型均已开源（AIbase） - https://www.aibase.com/news/32676
-5. 谷歌内部路线图曝光：搜索拟升级“个人知识 AI 管家”，从帮你找转向替你办（AIbase） - https://www.aibase.com/news/32669
-6. 谷歌发布 Gemini4Live 与 Live Translate:首音延迟降至0.39秒，API 维持原价（AIbase） - https://www.aibase.com/news/32673
-7. OpenAI向ChatGPT Plus用户开放Dots智能体，集成超万款插件并新增独立虚拟环境（AIbase） - https://www.aibase.com/news/32670
-8. 人类耗时 5 个月出题，GPT-6.2 Astra 仅用 5 小时攻克英国最难网安测试（AIbase） - https://www.aibase.com/news/32671
-9. 微软调整 Copilot 通知策略:2027年1月起自动触达新用户，IT 管理员退出通道关闭（AIbase） - https://www.aibase.com/news/32675
-10. 当人工智能编写更多代码时，如何安全地构建？（GitHub AI & ML） - https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code
+1. OpenAI年化营收约500亿美元，第四季度表现低于内部预期近20%（AIbase） - https://www.aibase.com/news/32714
+2. 微软新一代语音识别模型MAI-Transcribe-2.5正式上线（AIbase） - https://www.aibase.com/news/32719
+3. GPT-6.2 反响平平拖累增长，曝 OpenAI 四季度营收落后内部目标（AIbase） - https://www.aibase.com/news/32717
+4. OpenAI 被指排放将超挪威爱尔兰总和 环保组织向联合国投诉（AIbase） - https://www.aibase.com/news/32715
+5. 特斯拉Optimus人形机器人定档2027年Q4量产，马斯克预计其将贡献公司80%长期营收（AIbase） - https://www.aibase.com/news/32716
+6. 火山引擎声明Seedance API无授权代理，非官方接口诈骗涉700余万元（AIbase） - https://www.aibase.com/news/32713
+7. Arena 发布首份 AI 智能体安全榜，15 款开源模型危险请求平均服从率约 15%（AIbase） - https://www.aibase.com/news/32712
+8. 据 WSJ 报道 OpenAI 年化收入 500 亿美元，较内部预测低近 20%（The Decoder：AI News） - https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm
+9. GitHub Copilot 服务器到服务器身份验证现已普遍可用（GitHub 更新日志） - https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available
+10. 腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver（公众号：腾讯混元） - https://aihot.news/items/m9d6jt4ft6bvmh6x21eopef12
