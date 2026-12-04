@@ -1,8 +1,310 @@
 {
-  "generated_at": "2026-12-04T13:51:02.529197Z",
+  "generated_at": "2026-12-04T21:45:18.629401Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
+    {
+      "story_id": "story_9d249009f4cc",
+      "title": "VS Code 中的 GitHub Copilot，2026 年 11 月发布 / GitHub Copilot in VS Code, November 2026 releases",
+      "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
+      "primary_url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "c4625a59bba576f9b35e7c4e56e60fa32e333d26",
+          "title": "VS Code 中的 GitHub Copilot，2026 年 11 月发布 / GitHub Copilot in VS Code, November 2026 releases",
+          "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-04T20:53:47Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "c4625a59bba576f9b35e7c4e56e60fa32e333d26",
+          "title": "VS Code 中的 GitHub Copilot，2026 年 11 月发布 / GitHub Copilot in VS Code, November 2026 releases",
+          "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-04T20:53:47Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8658,
+      "importance": 0.8658,
+      "importance_score": 0.8658,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.9642,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-04T20:53:47Z",
+      "latest_at": "2026-12-04T20:53:47Z",
+      "primary_item": {
+        "id": "c4625a59bba576f9b35e7c4e56e60fa32e333d26",
+        "title": "VS Code 中的 GitHub Copilot，2026 年 11 月发布 / GitHub Copilot in VS Code, November 2026 releases",
+        "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_ad291785346f",
+      "title": "Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分，追平 Kimi K3.1 Pro 且成本不到一半",
+      "url": "https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78",
+      "primary_url": "https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78",
+      "source": "Artificial Analysis",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "07295a16c8f180819268a3cb798de19ecee962db",
+          "title": "Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分，追平 Kimi K3.1 Pro 且成本不到一半",
+          "url": "https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78",
+          "source": "Artificial Analysis",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-04T20:27:32Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Artificial Analysis"
+      ],
+      "items": [
+        {
+          "id": "07295a16c8f180819268a3cb798de19ecee962db",
+          "title": "Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分，追平 Kimi K3.1 Pro 且成本不到一半",
+          "url": "https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78",
+          "source": "Artificial Analysis",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-04T20:27:32Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8012,
+      "importance": 0.8012,
+      "importance_score": 0.8012,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.946,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-04T20:27:32Z",
+      "latest_at": "2026-12-04T20:27:32Z",
+      "primary_item": {
+        "id": "07295a16c8f180819268a3cb798de19ecee962db",
+        "title": "Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分，追平 Kimi K3.1 Pro 且成本不到一半",
+        "url": "https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78",
+        "source": "Artificial Analysis",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_95820ed58f2a",
+      "title": "存储库代码覆盖率视图现已推出公共预览版 / Repository code coverage view is now in public preview",
+      "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
+      "primary_url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "f9e9ba4c458e0e7e54e2dbb6cb36913f15ac213e",
+          "title": "存储库代码覆盖率视图现已推出公共预览版 / Repository code coverage view is now in public preview",
+          "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-04T18:06:45Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "f9e9ba4c458e0e7e54e2dbb6cb36913f15ac213e",
+          "title": "存储库代码覆盖率视图现已推出公共预览版 / Repository code coverage view is now in public preview",
+          "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-04T18:06:45Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8306,
+      "importance": 0.8306,
+      "importance_score": 0.8306,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.8482,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-04T18:06:45Z",
+      "latest_at": "2026-12-04T18:06:45Z",
+      "primary_item": {
+        "id": "f9e9ba4c458e0e7e54e2dbb6cb36913f15ac213e",
+        "title": "存储库代码覆盖率视图现已推出公共预览版 / Repository code coverage view is now in public preview",
+        "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_8a3d6a2d3dd9",
+      "title": "Anthropic 员工讲解 Claude Code prompt hook 的配置与用法",
+      "url": "https://aihot.news/items/lthd6hlvvmt4m5lwj248kgdrk",
+      "primary_url": "https://aihot.news/items/lthd6hlvvmt4m5lwj248kgdrk",
+      "source": "Ado Kukic",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "398a44b00c374d15c26b06cdacd5a25d23a2b576",
+          "title": "Anthropic 员工讲解 Claude Code prompt hook 的配置与用法",
+          "url": "https://aihot.news/items/lthd6hlvvmt4m5lwj248kgdrk",
+          "source": "Ado Kukic",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-04T19:04:15Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Ado Kukic"
+      ],
+      "items": [
+        {
+          "id": "398a44b00c374d15c26b06cdacd5a25d23a2b576",
+          "title": "Anthropic 员工讲解 Claude Code prompt hook 的配置与用法",
+          "url": "https://aihot.news/items/lthd6hlvvmt4m5lwj248kgdrk",
+          "source": "Ado Kukic",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-04T19:04:15Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7896,
+      "importance": 0.7896,
+      "importance_score": 0.7896,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8882,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-04T19:04:15Z",
+      "latest_at": "2026-12-04T19:04:15Z",
+      "primary_item": {
+        "id": "398a44b00c374d15c26b06cdacd5a25d23a2b576",
+        "title": "Anthropic 员工讲解 Claude Code prompt hook 的配置与用法",
+        "url": "https://aihot.news/items/lthd6hlvvmt4m5lwj248kgdrk",
+        "source": "Ado Kukic",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_3bb4e4a2c363",
+      "title": "纳德拉宣布 Copilot Fusion 登顶 Artificial Analysis 编码智能体指数",
+      "url": "https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c",
+      "primary_url": "https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c",
+      "source": "Satya Nadella",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "90a92e958c00afa46034ca4a8fa8f24083462154",
+          "title": "纳德拉宣布 Copilot Fusion 登顶 Artificial Analysis 编码智能体指数",
+          "url": "https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c",
+          "source": "Satya Nadella",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-04T18:04:24Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Satya Nadella"
+      ],
+      "items": [
+        {
+          "id": "90a92e958c00afa46034ca4a8fa8f24083462154",
+          "title": "纳德拉宣布 Copilot Fusion 登顶 Artificial Analysis 编码智能体指数",
+          "url": "https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c",
+          "source": "Satya Nadella",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-04T18:04:24Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7813,
+      "importance": 0.7813,
+      "importance_score": 0.7813,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8466,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-04T18:04:24Z",
+      "latest_at": "2026-12-04T18:04:24Z",
+      "primary_item": {
+        "id": "90a92e958c00afa46034ca4a8fa8f24083462154",
+        "title": "纳德拉宣布 Copilot Fusion 登顶 Artificial Analysis 编码智能体指数",
+        "url": "https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c",
+        "source": "Satya Nadella",
+        "source_name": "AI HOT"
+      }
+    },
     {
       "story_id": "story_7e1688d1c657",
       "title": "OpenAI年化营收约500亿美元，第四季度表现低于内部预期近20%",
@@ -57,14 +359,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.837,
-      "importance": 0.837,
-      "importance_score": 0.837,
+      "score": 0.7711,
+      "importance": 0.7711,
+      "importance_score": 0.7711,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.6706,
         "story_heat": 0.25
       },
       "category": "industry",
@@ -84,64 +386,123 @@
       }
     },
     {
-      "story_id": "story_ff92ea1a43f3",
-      "title": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK / CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-      "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
-      "primary_url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
+      "story_id": "story_4eab2070e4a3",
+      "title": "Comfy Agent 正式登陆 ComfyUI Desktop 本地版",
+      "url": "https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah",
+      "primary_url": "https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah",
+      "source": "Comfy Blog",
+      "source_name": "AI HOT",
       "sources": [
         {
-          "id": "7c369bf52fe5dcfc29ea91ba8db21a012902514e",
-          "title": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK / CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-          "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T09:57:29Z"
+          "id": "25270fc3a4700115fa4367d66da12f862dbdf2ae",
+          "title": "Comfy Agent 正式登陆 ComfyUI Desktop 本地版",
+          "url": "https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah",
+          "source": "Comfy Blog",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-04T16:35:14Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "GitHub Changelog"
+        "Comfy Blog"
       ],
       "items": [
         {
-          "id": "7c369bf52fe5dcfc29ea91ba8db21a012902514e",
-          "title": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK / CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-          "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T09:57:29Z"
+          "id": "25270fc3a4700115fa4367d66da12f862dbdf2ae",
+          "title": "Comfy Agent 正式登陆 ComfyUI Desktop 本地版",
+          "url": "https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah",
+          "source": "Comfy Blog",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-04T16:35:14Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8286,
-      "importance": 0.8286,
-      "importance_score": 0.8286,
-      "importance_label": "官方更新",
+      "score": 0.7689,
+      "importance": 0.7689,
+      "importance_score": 0.7689,
+      "importance_label": "行业动态",
       "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.8378,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.7847,
         "story_heat": 0.0
       },
-      "category": "official",
+      "category": "industry",
       "reasons": [
-        "official_source",
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-04T09:57:29Z",
-      "latest_at": "2026-12-04T09:57:29Z",
+      "earliest_at": "2026-12-04T16:35:14Z",
+      "latest_at": "2026-12-04T16:35:14Z",
       "primary_item": {
-        "id": "7c369bf52fe5dcfc29ea91ba8db21a012902514e",
-        "title": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK / CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-        "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
+        "id": "25270fc3a4700115fa4367d66da12f862dbdf2ae",
+        "title": "Comfy Agent 正式登陆 ComfyUI Desktop 本地版",
+        "url": "https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah",
+        "source": "Comfy Blog",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_c599d4d7ab87",
+      "title": "OpenAI 与加州政府达成合作，为州和地方政府员工提供 ChatGPT Enterprise",
+      "url": "https://aihot.news/items/o8y09hlmr0s8g7j8bce9lnqhg",
+      "primary_url": "https://aihot.news/items/o8y09hlmr0s8g7j8bce9lnqhg",
+      "source": "OpenAI 官网动态",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "b58f947d42cd6b4dec9968f1e6b5219388ec5a63",
+          "title": "OpenAI 与加州政府达成合作，为州和地方政府员工提供 ChatGPT Enterprise",
+          "url": "https://aihot.news/items/o8y09hlmr0s8g7j8bce9lnqhg",
+          "source": "OpenAI 官网动态",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-04T16:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI 官网动态"
+      ],
+      "items": [
+        {
+          "id": "b58f947d42cd6b4dec9968f1e6b5219388ec5a63",
+          "title": "OpenAI 与加州政府达成合作，为州和地方政府员工提供 ChatGPT Enterprise",
+          "url": "https://aihot.news/items/o8y09hlmr0s8g7j8bce9lnqhg",
+          "source": "OpenAI 官网动态",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-04T16:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.764,
+      "importance": 0.764,
+      "importance_score": 0.764,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.7602,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-04T16:00:00Z",
+      "latest_at": "2026-12-04T16:00:00Z",
+      "primary_item": {
+        "id": "b58f947d42cd6b4dec9968f1e6b5219388ec5a63",
+        "title": "OpenAI 与加州政府达成合作，为州和地方政府员工提供 ChatGPT Enterprise",
+        "url": "https://aihot.news/items/o8y09hlmr0s8g7j8bce9lnqhg",
+        "source": "OpenAI 官网动态",
+        "source_name": "AI HOT"
       }
     },
     {
@@ -198,14 +559,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.837,
-      "importance": 0.837,
-      "importance_score": 0.837,
+      "score": 0.7711,
+      "importance": 0.7711,
+      "importance_score": 0.7711,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.6706,
         "story_heat": 0.25
       },
       "category": "industry",
@@ -259,20 +620,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7966,
-      "importance": 0.7966,
-      "importance_score": 0.7966,
+      "score": 0.7307,
+      "importance": 0.7307,
+      "importance_score": 0.7307,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9229,
+        "recency": 0.5935,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-04T12:00:00Z",
       "latest_at": "2026-12-04T12:00:00Z",
@@ -319,20 +679,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7915,
-      "importance": 0.7915,
-      "importance_score": 0.7915,
+      "score": 0.7256,
+      "importance": 0.7256,
+      "importance_score": 0.7256,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8976,
+        "recency": 0.5682,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-04T11:23:35Z",
       "latest_at": "2026-12-04T11:23:35Z",
@@ -345,48 +704,48 @@
       }
     },
     {
-      "story_id": "story_91992ed9f82d",
-      "title": "法典 CLI 0.174.0 / Codex CLI 0.174.0",
-      "url": "https://developers.openai.com/codex/changelog",
-      "primary_url": "https://developers.openai.com/codex/changelog",
-      "source": "OpenAI Codex Changelog",
+      "story_id": "story_ff92ea1a43f3",
+      "title": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK / CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+      "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
+      "primary_url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
+      "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "587afd7c8750dc01cba7bf3366f2b09ccb6c89b0",
-          "title": "法典 CLI 0.174.0 / Codex CLI 0.174.0",
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
+          "id": "7c369bf52fe5dcfc29ea91ba8db21a012902514e",
+          "title": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK / CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+          "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
+          "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-04T00:00:00Z"
+          "published_at": "2026-12-04T09:57:29Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "OpenAI Codex Changelog"
+        "GitHub Changelog"
       ],
       "items": [
         {
-          "id": "587afd7c8750dc01cba7bf3366f2b09ccb6c89b0",
-          "title": "法典 CLI 0.174.0 / Codex CLI 0.174.0",
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
+          "id": "7c369bf52fe5dcfc29ea91ba8db21a012902514e",
+          "title": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK / CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+          "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
+          "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-04T00:00:00Z"
+          "published_at": "2026-12-04T09:57:29Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7786,
-      "importance": 0.7786,
-      "importance_score": 0.7786,
+      "score": 0.7627,
+      "importance": 0.7627,
+      "importance_score": 0.7627,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
-        "ai_relevance": 0.98,
-        "recency": 0.4229,
+        "ai_relevance": 0.87,
+        "recency": 0.5085,
         "story_heat": 0.0
       },
       "category": "official",
@@ -395,13 +754,13 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-04T00:00:00Z",
-      "latest_at": "2026-12-04T00:00:00Z",
+      "earliest_at": "2026-12-04T09:57:29Z",
+      "latest_at": "2026-12-04T09:57:29Z",
       "primary_item": {
-        "id": "587afd7c8750dc01cba7bf3366f2b09ccb6c89b0",
-        "title": "法典 CLI 0.174.0 / Codex CLI 0.174.0",
-        "url": "https://developers.openai.com/codex/changelog",
-        "source": "OpenAI Codex Changelog",
+        "id": "7c369bf52fe5dcfc29ea91ba8db21a012902514e",
+        "title": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK / CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+        "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
+        "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       }
     },
@@ -440,20 +799,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
+      "score": 0.7461,
+      "importance": 0.7461,
+      "importance_score": 0.7461,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.6706,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-04T13:51:02.529197Z",
       "latest_at": "2026-12-04T13:51:02.529197Z",
@@ -463,185 +821,6 @@
         "url": "https://www.aibase.com/news/32717",
         "source": "AIbase",
         "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_98f0ee3b52a6",
-      "title": "GitHub Copilot 服务器到服务器身份验证现已普遍可用 / GitHub Copilot server-to-server authentication is now generally available",
-      "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
-      "primary_url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "9af14a0315a96e3fbb52b04fc003156282015115",
-          "title": "GitHub Copilot 服务器到服务器身份验证现已普遍可用 / GitHub Copilot server-to-server authentication is now generally available",
-          "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T01:29:34Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "9af14a0315a96e3fbb52b04fc003156282015115",
-          "title": "GitHub Copilot 服务器到服务器身份验证现已普遍可用 / GitHub Copilot server-to-server authentication is now generally available",
-          "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T01:29:34Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.77,
-      "importance": 0.77,
-      "importance_score": 0.77,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.4851,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-04T01:29:34Z",
-      "latest_at": "2026-12-04T01:29:34Z",
-      "primary_item": {
-        "id": "9af14a0315a96e3fbb52b04fc003156282015115",
-        "title": "GitHub Copilot 服务器到服务器身份验证现已普遍可用 / GitHub Copilot server-to-server authentication is now generally available",
-        "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_11e65e564633",
-      "title": "腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver",
-      "url": "https://aihot.news/items/m9d6jt4ft6bvmh6x21eopef12",
-      "primary_url": "https://aihot.news/items/m9d6jt4ft6bvmh6x21eopef12",
-      "source": "公众号：腾讯混元",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "2cb006e6895220e9cb4c38e6427b74f78ca46261",
-          "title": "腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver",
-          "url": "https://aihot.news/items/m9d6jt4ft6bvmh6x21eopef12",
-          "source": "公众号：腾讯混元",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-04T03:37:40Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "公众号：腾讯混元"
-      ],
-      "items": [
-        {
-          "id": "2cb006e6895220e9cb4c38e6427b74f78ca46261",
-          "title": "腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver",
-          "url": "https://aihot.news/items/m9d6jt4ft6bvmh6x21eopef12",
-          "source": "公众号：腾讯混元",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-04T03:37:40Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7268,
-      "importance": 0.7268,
-      "importance_score": 0.7268,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.574,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-04T03:37:40Z",
-      "latest_at": "2026-12-04T03:37:40Z",
-      "primary_item": {
-        "id": "2cb006e6895220e9cb4c38e6427b74f78ca46261",
-        "title": "腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver",
-        "url": "https://aihot.news/items/m9d6jt4ft6bvmh6x21eopef12",
-        "source": "公众号：腾讯混元",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_1f3ed879d735",
-      "title": "Artificial Analysis 评测：Qwen4-35B-A3B 成为 150B 参数以下最智能模型",
-      "url": "https://aihot.news/items/nd9c2jktrnbqzcybrwsp9wqhz",
-      "primary_url": "https://aihot.news/items/nd9c2jktrnbqzcybrwsp9wqhz",
-      "source": "通义千问 / Qwen",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "104a1c5f9a6621987c367234de0fe25cd153d26b",
-          "title": "Artificial Analysis 评测：Qwen4-35B-A3B 成为 150B 参数以下最智能模型",
-          "url": "https://aihot.news/items/nd9c2jktrnbqzcybrwsp9wqhz",
-          "source": "通义千问 / Qwen",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-04T03:13:04Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "通义千问 / Qwen"
-      ],
-      "items": [
-        {
-          "id": "104a1c5f9a6621987c367234de0fe25cd153d26b",
-          "title": "Artificial Analysis 评测：Qwen4-35B-A3B 成为 150B 参数以下最智能模型",
-          "url": "https://aihot.news/items/nd9c2jktrnbqzcybrwsp9wqhz",
-          "source": "通义千问 / Qwen",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-04T03:13:04Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7234,
-      "importance": 0.7234,
-      "importance_score": 0.7234,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.557,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-04T03:13:04Z",
-      "latest_at": "2026-12-04T03:13:04Z",
-      "primary_item": {
-        "id": "104a1c5f9a6621987c367234de0fe25cd153d26b",
-        "title": "Artificial Analysis 评测：Qwen4-35B-A3B 成为 150B 参数以下最智能模型",
-        "url": "https://aihot.news/items/nd9c2jktrnbqzcybrwsp9wqhz",
-        "source": "通义千问 / Qwen",
-        "source_name": "AI HOT"
       }
     },
     {
@@ -679,20 +858,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
+      "score": 0.7461,
+      "importance": 0.7461,
+      "importance_score": 0.7461,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.6706,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-04T13:51:02.529197Z",
       "latest_at": "2026-12-04T13:51:02.529197Z",
@@ -702,67 +880,6 @@
         "url": "https://www.aibase.com/news/32715",
         "source": "AIbase",
         "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_9c6b57554732",
-      "title": "Copilot 代码审查：依赖漏洞和许可证合规性扫描 / Copilot code review: Dependency vulnerability and license compliance scans",
-      "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans",
-      "primary_url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "07990037535a8ae42217b4bfed892149948ab422",
-          "title": "Copilot 代码审查：依赖漏洞和许可证合规性扫描 / Copilot code review: Dependency vulnerability and license compliance scans",
-          "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-03T23:47:58Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "07990037535a8ae42217b4bfed892149948ab422",
-          "title": "Copilot 代码审查：依赖漏洞和许可证合规性扫描 / Copilot code review: Dependency vulnerability and license compliance scans",
-          "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-03T23:47:58Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7559,
-      "importance": 0.7559,
-      "importance_score": 0.7559,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.4145,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-03T23:47:58Z",
-      "latest_at": "2026-12-03T23:47:58Z",
-      "primary_item": {
-        "id": "07990037535a8ae42217b4bfed892149948ab422",
-        "title": "Copilot 代码审查：依赖漏洞和许可证合规性扫描 / Copilot code review: Dependency vulnerability and license compliance scans",
-        "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
       }
     },
     {
@@ -800,20 +917,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
+      "score": 0.7461,
+      "importance": 0.7461,
+      "importance_score": 0.7461,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.6706,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-04T13:51:02.529197Z",
       "latest_at": "2026-12-04T13:51:02.529197Z",
@@ -823,65 +939,6 @@
         "url": "https://www.aibase.com/news/32716",
         "source": "AIbase",
         "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_652e5e6d82d2",
-      "title": "Qwen4-35B-A3B 支持 SGLang 本地运行，RTX 5090 解码速度达 512.1 tok/s",
-      "url": "https://aihot.news/items/kpfau9nz82dhl4016wab9t01u",
-      "primary_url": "https://aihot.news/items/kpfau9nz82dhl4016wab9t01u",
-      "source": "通义千问 / Qwen",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "6ed6d15dfecae46c574dbeacfc9f12ddae1b8ec2",
-          "title": "Qwen4-35B-A3B 支持 SGLang 本地运行，RTX 5090 解码速度达 512.1 tok/s",
-          "url": "https://aihot.news/items/kpfau9nz82dhl4016wab9t01u",
-          "source": "通义千问 / Qwen",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-04T02:53:54Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "通义千问 / Qwen"
-      ],
-      "items": [
-        {
-          "id": "6ed6d15dfecae46c574dbeacfc9f12ddae1b8ec2",
-          "title": "Qwen4-35B-A3B 支持 SGLang 本地运行，RTX 5090 解码速度达 512.1 tok/s",
-          "url": "https://aihot.news/items/kpfau9nz82dhl4016wab9t01u",
-          "source": "通义千问 / Qwen",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-04T02:53:54Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7207,
-      "importance": 0.7207,
-      "importance_score": 0.7207,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.5437,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-04T02:53:54Z",
-      "latest_at": "2026-12-04T02:53:54Z",
-      "primary_item": {
-        "id": "6ed6d15dfecae46c574dbeacfc9f12ddae1b8ec2",
-        "title": "Qwen4-35B-A3B 支持 SGLang 本地运行，RTX 5090 解码速度达 512.1 tok/s",
-        "url": "https://aihot.news/items/kpfau9nz82dhl4016wab9t01u",
-        "source": "通义千问 / Qwen",
-        "source_name": "AI HOT"
       }
     },
     {
@@ -919,20 +976,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8114,
-      "importance": 0.8114,
-      "importance_score": 0.8114,
+      "score": 0.7456,
+      "importance": 0.7456,
+      "importance_score": 0.7456,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9972,
+        "recency": 0.6679,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-04T13:47:02.529197Z",
       "latest_at": "2026-12-04T13:47:02.529197Z",
@@ -945,63 +1001,119 @@
       }
     },
     {
-      "story_id": "story_bd52e3e93e1c",
-      "title": "拉取请求概述更新评论和评论 / Pull request Overview updates for comments and reviews",
-      "url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview",
-      "primary_url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
+      "story_id": "story_977b13d55e77",
+      "title": "Claude 仍会被旧的越狱漏洞骗过",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "primary_url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "source": "spectrum.ieee.org",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "313d4c2fd654a509977dd6dc0f3285f603cc6294",
-          "title": "拉取请求概述更新评论和评论 / Pull request Overview updates for comments and reviews",
-          "url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T00:30:02Z"
+          "id": "c0bf88cf1c9d2cbe1c6214083d19b138c07843bd",
+          "title": "Claude 仍会被旧的越狱漏洞骗过",
+          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+          "source": "spectrum.ieee.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-04T19:43:42.357000Z"
+        },
+        {
+          "id": "f00e04996b6288f048d22fb6148f3ec4ea8864dd",
+          "title": "Claude 仍会被旧的越狱漏洞骗过 / Anthropic's Claude Still Falls for Old Jailbreak Exploits",
+          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-04T18:03:19Z"
+        },
+        {
+          "id": "e700d9455702efc708fb2e3936ca748da8c86f13",
+          "title": "Claude 仍会被旧的越狱漏洞骗过 / Claude still falls for old jailbreak exploits",
+          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-04T18:03:19Z"
+        },
+        {
+          "id": "b13c71e1d10b1de41c7e006e1a6982b6c6299b7e",
+          "title": "克劳德仍然沉迷于旧的越狱漏洞 / Claude still falls for old jailbreak exploits",
+          "url": "https://news.ycombinator.com/item?id=50764475",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-04T18:03:19Z"
         }
       ],
-      "source_count": 1,
+      "source_count": 4,
       "source_names": [
-        "GitHub Changelog"
+        "Hacker News",
+        "Hacker News · 24h最热",
+        "hackernews",
+        "spectrum.ieee.org"
       ],
       "items": [
         {
-          "id": "313d4c2fd654a509977dd6dc0f3285f603cc6294",
-          "title": "拉取请求概述更新评论和评论 / Pull request Overview updates for comments and reviews",
-          "url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T00:30:02Z"
+          "id": "c0bf88cf1c9d2cbe1c6214083d19b138c07843bd",
+          "title": "Claude 仍会被旧的越狱漏洞骗过",
+          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+          "source": "spectrum.ieee.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-04T19:43:42.357000Z"
+        },
+        {
+          "id": "f00e04996b6288f048d22fb6148f3ec4ea8864dd",
+          "title": "Claude 仍会被旧的越狱漏洞骗过 / Anthropic's Claude Still Falls for Old Jailbreak Exploits",
+          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-04T18:03:19Z"
+        },
+        {
+          "id": "e700d9455702efc708fb2e3936ca748da8c86f13",
+          "title": "Claude 仍会被旧的越狱漏洞骗过 / Claude still falls for old jailbreak exploits",
+          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-04T18:03:19Z"
+        },
+        {
+          "id": "b13c71e1d10b1de41c7e006e1a6982b6c6299b7e",
+          "title": "克劳德仍然沉迷于旧的越狱漏洞 / Claude still falls for old jailbreak exploits",
+          "url": "https://news.ycombinator.com/item?id=50764475",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-04T18:03:19Z"
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7497,
-      "importance": 0.7497,
-      "importance_score": 0.7497,
-      "importance_label": "官方更新",
+      "item_count": 4,
+      "duplicate_count": 4,
+      "score": 0.5811,
+      "importance": 0.5811,
+      "importance_score": 0.5811,
+      "importance_label": "多源热议",
       "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.4437,
-        "story_heat": 0.0
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9156,
+        "story_heat": 0.75
       },
-      "category": "official",
+      "category": "multi_source",
       "reasons": [
-        "official_source",
-        "high_ai_relevance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-04T00:30:02Z",
-      "latest_at": "2026-12-04T00:30:02Z",
+      "earliest_at": "2026-12-04T18:03:19Z",
+      "latest_at": "2026-12-04T19:43:42.357000Z",
       "primary_item": {
-        "id": "313d4c2fd654a509977dd6dc0f3285f603cc6294",
-        "title": "拉取请求概述更新评论和评论 / Pull request Overview updates for comments and reviews",
-        "url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
+        "id": "c0bf88cf1c9d2cbe1c6214083d19b138c07843bd",
+        "title": "Claude 仍会被旧的越狱漏洞骗过",
+        "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+        "source": "spectrum.ieee.org",
+        "source_name": "Buzzing"
       }
     },
     {
@@ -1039,20 +1151,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8105,
-      "importance": 0.8105,
-      "importance_score": 0.8105,
+      "score": 0.7446,
+      "importance": 0.7446,
+      "importance_score": 0.7446,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9924,
+        "recency": 0.663,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-04T13:40:02.529197Z",
       "latest_at": "2026-12-04T13:40:02.529197Z",
@@ -1065,235 +1176,176 @@
       }
     },
     {
-      "story_id": "story_2f4e54ac26fb",
-      "title": "将 Azure DevOps、Trello、Cypress 等连接到 Copilot / Connect Azure DevOps, Trello, Cypress, and more to Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot",
-      "primary_url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "26ba566880638d7c8e08bce305f498714ef97843",
-          "title": "将 Azure DevOps、Trello、Cypress 等连接到 Copilot / Connect Azure DevOps, Trello, Cypress, and more to Copilot",
-          "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-03T20:05:47Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "26ba566880638d7c8e08bce305f498714ef97843",
-          "title": "将 Azure DevOps、Trello、Cypress 等连接到 Copilot / Connect Azure DevOps, Trello, Cypress, and more to Copilot",
-          "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-03T20:05:47Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.725,
-      "importance": 0.725,
-      "importance_score": 0.725,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.2602,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-03T20:05:47Z",
-      "latest_at": "2026-12-03T20:05:47Z",
-      "primary_item": {
-        "id": "26ba566880638d7c8e08bce305f498714ef97843",
-        "title": "将 Azure DevOps、Trello、Cypress 等连接到 Copilot / Connect Azure DevOps, Trello, Cypress, and more to Copilot",
-        "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_1e92f47ed2c3",
-      "title": "AI玩具教孩子认识刀具和性知识后，亚马逊收紧安全规定 - Ars Technica",
-      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex",
-      "primary_url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex",
-      "source": "arstechnica.com",
+      "story_id": "story_28b623dd60bf",
+      "title": "AI 是否重新发现了 NSA 自 2015 年以来就已知的一种密码学攻击？",
+      "url": "https://an.dywa.ng/ecc.html",
+      "primary_url": "https://an.dywa.ng/ecc.html",
+      "source": "an.dywa.ng",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "bc8e709caf751e202d84f95b72e70c232429d902",
-          "title": "AI玩具教孩子认识刀具和性知识后，亚马逊收紧安全规定 - Ars Technica",
-          "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex",
-          "source": "arstechnica.com",
+          "id": "1abff0f71045a13102ffce40c3f4ab295fe1d460",
+          "title": "AI 是否重新发现了 NSA 自 2015 年以来就已知的一种密码学攻击？",
+          "url": "https://an.dywa.ng/ecc.html",
+          "source": "an.dywa.ng",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-04T13:33:37.652000Z"
+          "published_at": "2026-12-04T17:02:10.857000Z"
         },
         {
-          "id": "29ed5f7269564bf86656716b3042a24a29fe3641",
-          "title": "AI玩具教孩子了解刀具和性知识后，亚马逊收紧安全规定",
-          "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex",
-          "source": "arstechnica.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-03T21:49:48.360000Z"
+          "id": "f5656990957888577065531795fe5e913359f9c6",
+          "title": "AI 是否重新发现了 NSA 自 2015 年以来就已知的一种密码学攻击？ / Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "url": "https://an.dywa.ng/ecc.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-04T16:00:11Z"
         },
         {
-          "id": "da58d0b410d0c1943e4325625d3e8aa0adc9984a",
-          "title": "AI玩具教孩子了解刀具和性知识后，亚马逊收紧安全规定 / Amazon tightens safety rules after AI toys teach kids about knives and sex",
-          "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex",
-          "source": "Ars Technica",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-03T21:38:30Z"
+          "id": "52c376d2296f956d6e3aa13da98c176c4692e9cc",
+          "title": "AI 是否重新发现了 NSA 自 2015 年以来已知的加密攻击？ / Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "url": "https://news.ycombinator.com/item?id=50762585",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-04T16:00:11Z"
         }
       ],
       "source_count": 3,
       "source_names": [
-        "Ars Technica",
-        "arstechnica.com"
+        "Hacker News · 24h最热",
+        "an.dywa.ng",
+        "hackernews"
       ],
       "items": [
         {
-          "id": "bc8e709caf751e202d84f95b72e70c232429d902",
-          "title": "AI玩具教孩子认识刀具和性知识后，亚马逊收紧安全规定 - Ars Technica",
-          "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex",
-          "source": "arstechnica.com",
+          "id": "1abff0f71045a13102ffce40c3f4ab295fe1d460",
+          "title": "AI 是否重新发现了 NSA 自 2015 年以来就已知的一种密码学攻击？",
+          "url": "https://an.dywa.ng/ecc.html",
+          "source": "an.dywa.ng",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-04T13:33:37.652000Z"
+          "published_at": "2026-12-04T17:02:10.857000Z"
         },
         {
-          "id": "29ed5f7269564bf86656716b3042a24a29fe3641",
-          "title": "AI玩具教孩子了解刀具和性知识后，亚马逊收紧安全规定",
-          "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex",
-          "source": "arstechnica.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-03T21:49:48.360000Z"
+          "id": "f5656990957888577065531795fe5e913359f9c6",
+          "title": "AI 是否重新发现了 NSA 自 2015 年以来就已知的一种密码学攻击？ / Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "url": "https://an.dywa.ng/ecc.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-04T16:00:11Z"
         },
         {
-          "id": "da58d0b410d0c1943e4325625d3e8aa0adc9984a",
-          "title": "AI玩具教孩子了解刀具和性知识后，亚马逊收紧安全规定 / Amazon tightens safety rules after AI toys teach kids about knives and sex",
-          "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex",
-          "source": "Ars Technica",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-03T21:38:30Z"
+          "id": "52c376d2296f956d6e3aa13da98c176c4692e9cc",
+          "title": "AI 是否重新发现了 NSA 自 2015 年以来已知的加密攻击？ / Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "url": "https://news.ycombinator.com/item?id=50762585",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-04T16:00:11Z"
         }
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5706,
-      "importance": 0.5706,
-      "importance_score": 0.5706,
+      "score": 0.5337,
+      "importance": 0.5337,
+      "importance_score": 0.5337,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9879,
+        "recency": 0.8034,
         "story_heat": 0.5
       },
       "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-03T21:38:30Z",
-      "latest_at": "2026-12-04T13:33:37.652000Z",
+      "earliest_at": "2026-12-04T16:00:11Z",
+      "latest_at": "2026-12-04T17:02:10.857000Z",
       "primary_item": {
-        "id": "bc8e709caf751e202d84f95b72e70c232429d902",
-        "title": "AI玩具教孩子认识刀具和性知识后，亚马逊收紧安全规定 - Ars Technica",
-        "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex",
-        "source": "arstechnica.com",
+        "id": "1abff0f71045a13102ffce40c3f4ab295fe1d460",
+        "title": "AI 是否重新发现了 NSA 自 2015 年以来就已知的一种密码学攻击？",
+        "url": "https://an.dywa.ng/ecc.html",
+        "source": "an.dywa.ng",
         "source_name": "Buzzing"
       }
     },
     {
-      "story_id": "story_7a5d8012639d",
-      "title": "比尔·盖茨称，人工智能应成为下一届国会的“最高优先事项” - Politico",
-      "url": "https://www.politico.com/news/2026/12/04/bill-gates-ai-congress-01192495",
-      "primary_url": "https://www.politico.com/news/2026/12/04/bill-gates-ai-congress-01192495",
-      "source": "www.politico.com",
+      "story_id": "story_21596a0985aa",
+      "title": "AI交易忧虑加剧，美股大跌，Nvidia股价下滑",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
+      "primary_url": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
+      "source": "www.bloomberg.com",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "42889e1a2b0af94541165873ecf6ed685f07ca1d",
-          "title": "比尔·盖茨称，人工智能应成为下一届国会的“最高优先事项” - Politico",
-          "url": "https://www.politico.com/news/2026/12/04/bill-gates-ai-congress-01192495",
-          "source": "www.politico.com",
+          "id": "dab14417682cb5fb4d6524e9bc9615d99864eb98",
+          "title": "AI交易忧虑加剧，美股大跌，Nvidia股价下滑",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
+          "source": "www.bloomberg.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-04T13:33:37.656000Z"
+          "published_at": "2026-12-04T19:57:38.068000Z"
         },
         {
-          "id": "634fb9e4ed461bce4fe28aacda953a9024f27bc9",
-          "title": "比尔·盖茨称，人工智能应成为下届国会的“头等大事”",
-          "url": "https://www.politico.com/news/2026/12/04/bill-gates-ai-congress-01192495",
-          "source": "www.politico.com",
+          "id": "4b7feee8da780ed27b095eb1d58b9f1751dc06b9",
+          "title": "OpenAI营收担忧及美国就业报告即将发布，期货下跌",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
+          "source": "www.bloomberg.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-04T08:13:42.819000Z"
+          "published_at": "2026-12-04T12:45:50.178000Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "www.politico.com"
+        "www.bloomberg.com"
       ],
       "items": [
         {
-          "id": "42889e1a2b0af94541165873ecf6ed685f07ca1d",
-          "title": "比尔·盖茨称，人工智能应成为下一届国会的“最高优先事项” - Politico",
-          "url": "https://www.politico.com/news/2026/12/04/bill-gates-ai-congress-01192495",
-          "source": "www.politico.com",
+          "id": "dab14417682cb5fb4d6524e9bc9615d99864eb98",
+          "title": "AI交易忧虑加剧，美股大跌，Nvidia股价下滑",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
+          "source": "www.bloomberg.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-04T13:33:37.656000Z"
+          "published_at": "2026-12-04T19:57:38.068000Z"
         },
         {
-          "id": "634fb9e4ed461bce4fe28aacda953a9024f27bc9",
-          "title": "比尔·盖茨称，人工智能应成为下届国会的“头等大事”",
-          "url": "https://www.politico.com/news/2026/12/04/bill-gates-ai-congress-01192495",
-          "source": "www.politico.com",
+          "id": "4b7feee8da780ed27b095eb1d58b9f1751dc06b9",
+          "title": "OpenAI营收担忧及美国就业报告即将发布，期货下跌",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
+          "source": "www.bloomberg.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-04T08:13:42.819000Z"
+          "published_at": "2026-12-04T12:45:50.178000Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5456,
-      "importance": 0.5456,
-      "importance_score": 0.5456,
+      "score": 0.533,
+      "importance": 0.533,
+      "importance_score": 0.533,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9879,
+        "recency": 0.9252,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-04T08:13:42.819000Z",
-      "latest_at": "2026-12-04T13:33:37.656000Z",
+      "earliest_at": "2026-12-04T12:45:50.178000Z",
+      "latest_at": "2026-12-04T19:57:38.068000Z",
       "primary_item": {
-        "id": "42889e1a2b0af94541165873ecf6ed685f07ca1d",
-        "title": "比尔·盖茨称，人工智能应成为下一届国会的“最高优先事项” - Politico",
-        "url": "https://www.politico.com/news/2026/12/04/bill-gates-ai-congress-01192495",
-        "source": "www.politico.com",
+        "id": "dab14417682cb5fb4d6524e9bc9615d99864eb98",
+        "title": "AI交易忧虑加剧，美股大跌，Nvidia股价下滑",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
+        "source": "www.bloomberg.com",
         "source_name": "Buzzing"
       }
     }
