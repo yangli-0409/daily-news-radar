@@ -1,29 +1,151 @@
 {
-  "generated_at": "2026-12-03T02:49:39.930469Z",
+  "generated_at": "2026-12-04T03:45:44.038533Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_f2921a416040",
-      "title": "OpenAI 经济研究：企业对前沿推理模型的需求 / The demand for frontier intelligence",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "primary_url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "source": "OpenAI News",
+      "story_id": "story_91992ed9f82d",
+      "title": "法典 CLI 0.174.0 / Codex CLI 0.174.0",
+      "url": "https://developers.openai.com/codex/changelog",
+      "primary_url": "https://developers.openai.com/codex/changelog",
+      "source": "OpenAI Codex Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "d3260a0246f891bcdf97571f32b79f7e8af1cd39",
-          "title": "OpenAI 经济研究：企业对前沿推理模型的需求 / The demand for frontier intelligence",
-          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-          "source": "OpenAI News",
+          "id": "587afd7c8750dc01cba7bf3366f2b09ccb6c89b0",
+          "title": "法典 CLI 0.174.0 / Codex CLI 0.174.0",
+          "url": "https://developers.openai.com/codex/changelog",
+          "source": "OpenAI Codex Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-02T20:00:00Z"
+          "published_at": "2026-12-04T00:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI Codex Changelog"
+      ],
+      "items": [
+        {
+          "id": "587afd7c8750dc01cba7bf3366f2b09ccb6c89b0",
+          "title": "法典 CLI 0.174.0 / Codex CLI 0.174.0",
+          "url": "https://developers.openai.com/codex/changelog",
+          "source": "OpenAI Codex Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-04T00:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8626,
+      "importance": 0.8626,
+      "importance_score": 0.8626,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.98,
+        "recency": 0.8432,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-04T00:00:00Z",
+      "latest_at": "2026-12-04T00:00:00Z",
+      "primary_item": {
+        "id": "587afd7c8750dc01cba7bf3366f2b09ccb6c89b0",
+        "title": "法典 CLI 0.174.0 / Codex CLI 0.174.0",
+        "url": "https://developers.openai.com/codex/changelog",
+        "source": "OpenAI Codex Changelog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_98f0ee3b52a6",
+      "title": "GitHub Copilot 服务器到服务器身份验证现已普遍可用 / GitHub Copilot server-to-server authentication is now generally available",
+      "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
+      "primary_url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "9af14a0315a96e3fbb52b04fc003156282015115",
+          "title": "GitHub Copilot 服务器到服务器身份验证现已普遍可用 / GitHub Copilot server-to-server authentication is now generally available",
+          "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-04T01:29:34Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "9af14a0315a96e3fbb52b04fc003156282015115",
+          "title": "GitHub Copilot 服务器到服务器身份验证现已普遍可用 / GitHub Copilot server-to-server authentication is now generally available",
+          "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-04T01:29:34Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8541,
+      "importance": 0.8541,
+      "importance_score": 0.8541,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.9054,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-04T01:29:34Z",
+      "latest_at": "2026-12-04T01:29:34Z",
+      "primary_item": {
+        "id": "9af14a0315a96e3fbb52b04fc003156282015115",
+        "title": "GitHub Copilot 服务器到服务器身份验证现已普遍可用 / GitHub Copilot server-to-server authentication is now generally available",
+        "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_02f0d0d7bb93",
+      "title": "Instagram 重拳整治未标注 AI 内容：限制传播范围 屡犯者或将失去推荐资格",
+      "url": "https://www.aibase.com/news/32706",
+      "primary_url": "https://www.aibase.com/news/32706",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "e719613354ddac87bca6cd98b7284460a4d0e5f3",
+          "title": "Instagram 重拳整治未标注 AI 内容：限制传播范围 屡犯者或将失去推荐资格",
+          "url": "https://www.aibase.com/news/32706",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-04T03:45:44.038533Z"
         },
         {
-          "id": "67f3296b2d549a83d8c6dadc193bb359ca0014e1",
-          "title": "OpenAI 经济研究：企业对前沿推理模型的需求",
-          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "id": "8e1e09019e0a796aa58c405b5f5202ecf1910bf6",
+          "title": "Instagram 重拳整治未标注 AI 内容：限制传播范围，屡犯者或将失去推荐资格",
+          "url": "https://www.aibase.com/zh/news/32706",
           "source": "Readhub · AI",
           "source_name": "TopHub",
           "site_id": "tophub",
@@ -32,23 +154,23 @@
       ],
       "source_count": 2,
       "source_names": [
-        "OpenAI News",
+        "AIbase",
         "Readhub · AI"
       ],
       "items": [
         {
-          "id": "d3260a0246f891bcdf97571f32b79f7e8af1cd39",
-          "title": "OpenAI 经济研究：企业对前沿推理模型的需求 / The demand for frontier intelligence",
-          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-02T20:00:00Z"
+          "id": "e719613354ddac87bca6cd98b7284460a4d0e5f3",
+          "title": "Instagram 重拳整治未标注 AI 内容：限制传播范围 屡犯者或将失去推荐资格",
+          "url": "https://www.aibase.com/news/32706",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-04T03:45:44.038533Z"
         },
         {
-          "id": "67f3296b2d549a83d8c6dadc193bb359ca0014e1",
-          "title": "OpenAI 经济研究：企业对前沿推理模型的需求",
-          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "id": "8e1e09019e0a796aa58c405b5f5202ecf1910bf6",
+          "title": "Instagram 重拳整治未标注 AI 内容：限制传播范围，屡犯者或将失去推荐资格",
+          "url": "https://www.aibase.com/zh/news/32706",
           "source": "Readhub · AI",
           "source_name": "TopHub",
           "site_id": "tophub",
@@ -57,438 +179,1019 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.8411,
-      "importance": 0.8411,
-      "importance_score": 0.8411,
-      "importance_label": "官方更新",
+      "score": 0.837,
+      "importance": 0.837,
+      "importance_score": 0.837,
+      "importance_label": "行业动态",
       "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7155,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
         "story_heat": 0.25
       },
-      "category": "official",
+      "category": "industry",
       "reasons": [
-        "official_source",
         "multi_source",
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-02T20:00:00Z",
-      "latest_at": "2026-12-03T02:49:39.930469Z",
+      "earliest_at": "2026-12-04T03:45:44.038533Z",
+      "latest_at": "2026-12-04T03:45:44.038533Z",
       "primary_item": {
-        "id": "d3260a0246f891bcdf97571f32b79f7e8af1cd39",
-        "title": "OpenAI 经济研究：企业对前沿推理模型的需求 / The demand for frontier intelligence",
-        "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+        "id": "e719613354ddac87bca6cd98b7284460a4d0e5f3",
+        "title": "Instagram 重拳整治未标注 AI 内容：限制传播范围 屡犯者或将失去推荐资格",
+        "url": "https://www.aibase.com/news/32706",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_11e65e564633",
+      "title": "腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver",
+      "url": "https://aihot.news/items/m9d6jt4ft6bvmh6x21eopef12",
+      "primary_url": "https://aihot.news/items/m9d6jt4ft6bvmh6x21eopef12",
+      "source": "公众号：腾讯混元",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "2cb006e6895220e9cb4c38e6427b74f78ca46261",
+          "title": "腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver",
+          "url": "https://aihot.news/items/m9d6jt4ft6bvmh6x21eopef12",
+          "source": "公众号：腾讯混元",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-04T03:37:40Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "公众号：腾讯混元"
+      ],
+      "items": [
+        {
+          "id": "2cb006e6895220e9cb4c38e6427b74f78ca46261",
+          "title": "腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver",
+          "url": "https://aihot.news/items/m9d6jt4ft6bvmh6x21eopef12",
+          "source": "公众号：腾讯混元",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-04T03:37:40Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8109,
+      "importance": 0.8109,
+      "importance_score": 0.8109,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9944,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-04T03:37:40Z",
+      "latest_at": "2026-12-04T03:37:40Z",
+      "primary_item": {
+        "id": "2cb006e6895220e9cb4c38e6427b74f78ca46261",
+        "title": "腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver",
+        "url": "https://aihot.news/items/m9d6jt4ft6bvmh6x21eopef12",
+        "source": "公众号：腾讯混元",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_9c6b57554732",
+      "title": "Copilot 代码审查：依赖漏洞和许可证合规性扫描 / Copilot code review: Dependency vulnerability and license compliance scans",
+      "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans",
+      "primary_url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "07990037535a8ae42217b4bfed892149948ab422",
+          "title": "Copilot 代码审查：依赖漏洞和许可证合规性扫描 / Copilot code review: Dependency vulnerability and license compliance scans",
+          "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-03T23:47:58Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "07990037535a8ae42217b4bfed892149948ab422",
+          "title": "Copilot 代码审查：依赖漏洞和许可证合规性扫描 / Copilot code review: Dependency vulnerability and license compliance scans",
+          "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-03T23:47:58Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.84,
+      "importance": 0.84,
+      "importance_score": 0.84,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.8349,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-03T23:47:58Z",
+      "latest_at": "2026-12-03T23:47:58Z",
+      "primary_item": {
+        "id": "07990037535a8ae42217b4bfed892149948ab422",
+        "title": "Copilot 代码审查：依赖漏洞和许可证合规性扫描 / Copilot code review: Dependency vulnerability and license compliance scans",
+        "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_1f3ed879d735",
+      "title": "Artificial Analysis 评测：Qwen4-35B-A3B 成为 150B 参数以下最智能模型",
+      "url": "https://aihot.news/items/nd9c2jktrnbqzcybrwsp9wqhz",
+      "primary_url": "https://aihot.news/items/nd9c2jktrnbqzcybrwsp9wqhz",
+      "source": "通义千问 / Qwen",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "104a1c5f9a6621987c367234de0fe25cd153d26b",
+          "title": "Artificial Analysis 评测：Qwen4-35B-A3B 成为 150B 参数以下最智能模型",
+          "url": "https://aihot.news/items/nd9c2jktrnbqzcybrwsp9wqhz",
+          "source": "通义千问 / Qwen",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-04T03:13:04Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "通义千问 / Qwen"
+      ],
+      "items": [
+        {
+          "id": "104a1c5f9a6621987c367234de0fe25cd153d26b",
+          "title": "Artificial Analysis 评测：Qwen4-35B-A3B 成为 150B 参数以下最智能模型",
+          "url": "https://aihot.news/items/nd9c2jktrnbqzcybrwsp9wqhz",
+          "source": "通义千问 / Qwen",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-04T03:13:04Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8075,
+      "importance": 0.8075,
+      "importance_score": 0.8075,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9773,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-04T03:13:04Z",
+      "latest_at": "2026-12-04T03:13:04Z",
+      "primary_item": {
+        "id": "104a1c5f9a6621987c367234de0fe25cd153d26b",
+        "title": "Artificial Analysis 评测：Qwen4-35B-A3B 成为 150B 参数以下最智能模型",
+        "url": "https://aihot.news/items/nd9c2jktrnbqzcybrwsp9wqhz",
+        "source": "通义千问 / Qwen",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_85aa3f0ad8a0",
+      "title": "Meta拟围绕Muse AI重启智能手机及智能手表硬件布局",
+      "url": "https://www.aibase.com/news/32705",
+      "primary_url": "https://www.aibase.com/news/32705",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "494eccc0c966a89e9b357bc89fe3430485db3671",
+          "title": "Meta拟围绕Muse AI重启智能手机及智能手表硬件布局",
+          "url": "https://www.aibase.com/news/32705",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-04T03:45:44.038533Z"
+        },
+        {
+          "id": "a9e0847bdfdd733a1e9569be4f11606538ca24db",
+          "title": "Meta 拟围绕 Muse AI 重启智能手机及智能手表硬件布局",
+          "url": "https://www.aibase.com/zh/news/32705",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "AIbase",
+        "Readhub · AI"
+      ],
+      "items": [
+        {
+          "id": "494eccc0c966a89e9b357bc89fe3430485db3671",
+          "title": "Meta拟围绕Muse AI重启智能手机及智能手表硬件布局",
+          "url": "https://www.aibase.com/news/32705",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-04T03:45:44.038533Z"
+        },
+        {
+          "id": "a9e0847bdfdd733a1e9569be4f11606538ca24db",
+          "title": "Meta 拟围绕 Muse AI 重启智能手机及智能手表硬件布局",
+          "url": "https://www.aibase.com/zh/news/32705",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.837,
+      "importance": 0.837,
+      "importance_score": 0.837,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "industry",
+      "reasons": [
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-04T03:45:44.038533Z",
+      "latest_at": "2026-12-04T03:45:44.038533Z",
+      "primary_item": {
+        "id": "494eccc0c966a89e9b357bc89fe3430485db3671",
+        "title": "Meta拟围绕Muse AI重启智能手机及智能手表硬件布局",
+        "url": "https://www.aibase.com/news/32705",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_8cbae6e2663d",
+      "title": "Unsloth 发布 Qwen4-35B-A3B 动态 GGUF 量化，18GB 内存即可本地运行",
+      "url": "https://aihot.news/items/r5lkdmfkd21ij28hz1grhotyu",
+      "primary_url": "https://aihot.news/items/r5lkdmfkd21ij28hz1grhotyu",
+      "source": "Unsloth",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "35ea6597c62af5787b7149373658ef6bed1b0812",
+          "title": "Unsloth 发布 Qwen4-35B-A3B 动态 GGUF 量化，18GB 内存即可本地运行",
+          "url": "https://aihot.news/items/r5lkdmfkd21ij28hz1grhotyu",
+          "source": "Unsloth",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-04T02:09:11Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Unsloth"
+      ],
+      "items": [
+        {
+          "id": "35ea6597c62af5787b7149373658ef6bed1b0812",
+          "title": "Unsloth 发布 Qwen4-35B-A3B 动态 GGUF 量化，18GB 内存即可本地运行",
+          "url": "https://aihot.news/items/r5lkdmfkd21ij28hz1grhotyu",
+          "source": "Unsloth",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-04T02:09:11Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7986,
+      "importance": 0.7986,
+      "importance_score": 0.7986,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.933,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-04T02:09:11Z",
+      "latest_at": "2026-12-04T02:09:11Z",
+      "primary_item": {
+        "id": "35ea6597c62af5787b7149373658ef6bed1b0812",
+        "title": "Unsloth 发布 Qwen4-35B-A3B 动态 GGUF 量化，18GB 内存即可本地运行",
+        "url": "https://aihot.news/items/r5lkdmfkd21ij28hz1grhotyu",
+        "source": "Unsloth",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_7445dd64811b",
+      "title": "Nvidia CEO 黄仁勋在参议院听证会遭两党质询，信誉受挫",
+      "url": "https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh",
+      "primary_url": "https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh",
+      "source": "TechCrunch：AI",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "98543fbcdae496b8bee907577aa90c2ffaafa9c2",
+          "title": "Nvidia CEO 黄仁勋在参议院听证会遭两党质询，信誉受挫",
+          "url": "https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh",
+          "source": "TechCrunch：AI",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-04T00:35:52Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "TechCrunch：AI"
+      ],
+      "items": [
+        {
+          "id": "98543fbcdae496b8bee907577aa90c2ffaafa9c2",
+          "title": "Nvidia CEO 黄仁勋在参议院听证会遭两党质询，信誉受挫",
+          "url": "https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh",
+          "source": "TechCrunch：AI",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-04T00:35:52Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7856,
+      "importance": 0.7856,
+      "importance_score": 0.7856,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8681,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-04T00:35:52Z",
+      "latest_at": "2026-12-04T00:35:52Z",
+      "primary_item": {
+        "id": "98543fbcdae496b8bee907577aa90c2ffaafa9c2",
+        "title": "Nvidia CEO 黄仁勋在参议院听证会遭两党质询，信誉受挫",
+        "url": "https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh",
+        "source": "TechCrunch：AI",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_e709ceb11d3d",
+      "title": "OpenRouter 实测 4 种 Agent 跨会话记忆设计：摘要笔记以不到 1% 的 token 追平全量历史",
+      "url": "https://aihot.news/items/g7wvhko57mnad1e9ywaio0he8",
+      "primary_url": "https://aihot.news/items/g7wvhko57mnad1e9ywaio0he8",
+      "source": "OpenRouter：Announcements",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "ea9fa848991e8c92e6d3b24469909d05157d3d65",
+          "title": "OpenRouter 实测 4 种 Agent 跨会话记忆设计：摘要笔记以不到 1% 的 token 追平全量历史",
+          "url": "https://aihot.news/items/g7wvhko57mnad1e9ywaio0he8",
+          "source": "OpenRouter：Announcements",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-04T00:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenRouter：Announcements"
+      ],
+      "items": [
+        {
+          "id": "ea9fa848991e8c92e6d3b24469909d05157d3d65",
+          "title": "OpenRouter 实测 4 种 Agent 跨会话记忆设计：摘要笔记以不到 1% 的 token 追平全量历史",
+          "url": "https://aihot.news/items/g7wvhko57mnad1e9ywaio0he8",
+          "source": "OpenRouter：Announcements",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-04T00:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7806,
+      "importance": 0.7806,
+      "importance_score": 0.7806,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8432,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-04T00:00:00Z",
+      "latest_at": "2026-12-04T00:00:00Z",
+      "primary_item": {
+        "id": "ea9fa848991e8c92e6d3b24469909d05157d3d65",
+        "title": "OpenRouter 实测 4 种 Agent 跨会话记忆设计：摘要笔记以不到 1% 的 token 追平全量历史",
+        "url": "https://aihot.news/items/g7wvhko57mnad1e9ywaio0he8",
+        "source": "OpenRouter：Announcements",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_c78e0af1964d",
+      "title": "Qwen4-35B-A3B 发布，vLLM 实现 Day-0 支持",
+      "url": "https://aihot.news/items/bqy7fgy3szg6ibqtwh6df2eap",
+      "primary_url": "https://aihot.news/items/bqy7fgy3szg6ibqtwh6df2eap",
+      "source": "vLLM 官方博客",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "84fee26d6ba716585dae3b12745f25ec01d98109",
+          "title": "Qwen4-35B-A3B 发布，vLLM 实现 Day-0 支持",
+          "url": "https://aihot.news/items/bqy7fgy3szg6ibqtwh6df2eap",
+          "source": "vLLM 官方博客",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-04T00:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "vLLM 官方博客"
+      ],
+      "items": [
+        {
+          "id": "84fee26d6ba716585dae3b12745f25ec01d98109",
+          "title": "Qwen4-35B-A3B 发布，vLLM 实现 Day-0 支持",
+          "url": "https://aihot.news/items/bqy7fgy3szg6ibqtwh6df2eap",
+          "source": "vLLM 官方博客",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-04T00:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7806,
+      "importance": 0.7806,
+      "importance_score": 0.7806,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8432,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-04T00:00:00Z",
+      "latest_at": "2026-12-04T00:00:00Z",
+      "primary_item": {
+        "id": "84fee26d6ba716585dae3b12745f25ec01d98109",
+        "title": "Qwen4-35B-A3B 发布，vLLM 实现 Day-0 支持",
+        "url": "https://aihot.news/items/bqy7fgy3szg6ibqtwh6df2eap",
+        "source": "vLLM 官方博客",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_7738d0af735e",
+      "title": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
+      "url": "https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa",
+      "primary_url": "https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa",
+      "source": "Hugging Face 官方团队博客",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "52f4e8b3ca22abed04f6ed80bce265a771f750c6",
+          "title": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
+          "url": "https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa",
+          "source": "Hugging Face 官方团队博客",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-04T00:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face 官方团队博客"
+      ],
+      "items": [
+        {
+          "id": "52f4e8b3ca22abed04f6ed80bce265a771f750c6",
+          "title": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
+          "url": "https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa",
+          "source": "Hugging Face 官方团队博客",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-04T00:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7806,
+      "importance": 0.7806,
+      "importance_score": 0.7806,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8432,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-04T00:00:00Z",
+      "latest_at": "2026-12-04T00:00:00Z",
+      "primary_item": {
+        "id": "52f4e8b3ca22abed04f6ed80bce265a771f750c6",
+        "title": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
+        "url": "https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa",
+        "source": "Hugging Face 官方团队博客",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_c3306a386c02",
+      "title": "实测 MiniMax M4：2.74 万亿参数 MoE 模型在算力约束下的表现",
+      "url": "https://aihot.news/items/uepa6z2ds4czrd90eom9kg1c1",
+      "primary_url": "https://aihot.news/items/uepa6z2ds4czrd90eom9kg1c1",
+      "source": "公众号：数字生命卡兹克",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "eec52125ef3ee7382feb242efac3c9d910a69df0",
+          "title": "实测 MiniMax M4：2.74 万亿参数 MoE 模型在算力约束下的表现",
+          "url": "https://aihot.news/items/uepa6z2ds4czrd90eom9kg1c1",
+          "source": "公众号：数字生命卡兹克",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-03T23:54:13Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "公众号：数字生命卡兹克"
+      ],
+      "items": [
+        {
+          "id": "eec52125ef3ee7382feb242efac3c9d910a69df0",
+          "title": "实测 MiniMax M4：2.74 万亿参数 MoE 模型在算力约束下的表现",
+          "url": "https://aihot.news/items/uepa6z2ds4czrd90eom9kg1c1",
+          "source": "公众号：数字生命卡兹克",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-03T23:54:13Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7798,
+      "importance": 0.7798,
+      "importance_score": 0.7798,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8392,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-03T23:54:13Z",
+      "latest_at": "2026-12-03T23:54:13Z",
+      "primary_item": {
+        "id": "eec52125ef3ee7382feb242efac3c9d910a69df0",
+        "title": "实测 MiniMax M4：2.74 万亿参数 MoE 模型在算力约束下的表现",
+        "url": "https://aihot.news/items/uepa6z2ds4czrd90eom9kg1c1",
+        "source": "公众号：数字生命卡兹克",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_145c27ef0ca8",
+      "title": "MiniMax 发布 M4模型:2.74万亿参数、百万上下文，国内大模型再添猛将",
+      "url": "https://www.aibase.com/news/32702",
+      "primary_url": "https://www.aibase.com/news/32702",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "02a144ab95064d4fe5c8b77784d1333298f26f6f",
+          "title": "MiniMax 发布 M4模型:2.74万亿参数、百万上下文，国内大模型再添猛将",
+          "url": "https://www.aibase.com/news/32702",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-04T03:45:44.038533Z"
+        },
+        {
+          "id": "6269baeb7f922d50c24310e2a1772eb68c57ccc3",
+          "title": "MiniMax 发布 M4 模型：2.74 万亿参数、百万上下文，国内大模型再添猛将",
+          "url": "https://www.aibase.com/zh/news/32702",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "AIbase",
+        "Readhub · AI"
+      ],
+      "items": [
+        {
+          "id": "02a144ab95064d4fe5c8b77784d1333298f26f6f",
+          "title": "MiniMax 发布 M4模型:2.74万亿参数、百万上下文，国内大模型再添猛将",
+          "url": "https://www.aibase.com/news/32702",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-04T03:45:44.038533Z"
+        },
+        {
+          "id": "6269baeb7f922d50c24310e2a1772eb68c57ccc3",
+          "title": "MiniMax 发布 M4 模型：2.74 万亿参数、百万上下文，国内大模型再添猛将",
+          "url": "https://www.aibase.com/zh/news/32702",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.837,
+      "importance": 0.837,
+      "importance_score": 0.837,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "industry",
+      "reasons": [
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-04T03:45:44.038533Z",
+      "latest_at": "2026-12-04T03:45:44.038533Z",
+      "primary_item": {
+        "id": "02a144ab95064d4fe5c8b77784d1333298f26f6f",
+        "title": "MiniMax 发布 M4模型:2.74万亿参数、百万上下文，国内大模型再添猛将",
+        "url": "https://www.aibase.com/news/32702",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_652e5e6d82d2",
+      "title": "Qwen4-35B-A3B 支持 SGLang 本地运行，RTX 5090 解码速度达 512.1 tok/s",
+      "url": "https://aihot.news/items/kpfau9nz82dhl4016wab9t01u",
+      "primary_url": "https://aihot.news/items/kpfau9nz82dhl4016wab9t01u",
+      "source": "通义千问 / Qwen",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "6ed6d15dfecae46c574dbeacfc9f12ddae1b8ec2",
+          "title": "Qwen4-35B-A3B 支持 SGLang 本地运行，RTX 5090 解码速度达 512.1 tok/s",
+          "url": "https://aihot.news/items/kpfau9nz82dhl4016wab9t01u",
+          "source": "通义千问 / Qwen",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-04T02:53:54Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "通义千问 / Qwen"
+      ],
+      "items": [
+        {
+          "id": "6ed6d15dfecae46c574dbeacfc9f12ddae1b8ec2",
+          "title": "Qwen4-35B-A3B 支持 SGLang 本地运行，RTX 5090 解码速度达 512.1 tok/s",
+          "url": "https://aihot.news/items/kpfau9nz82dhl4016wab9t01u",
+          "source": "通义千问 / Qwen",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-04T02:53:54Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8048,
+      "importance": 0.8048,
+      "importance_score": 0.8048,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.964,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-04T02:53:54Z",
+      "latest_at": "2026-12-04T02:53:54Z",
+      "primary_item": {
+        "id": "6ed6d15dfecae46c574dbeacfc9f12ddae1b8ec2",
+        "title": "Qwen4-35B-A3B 支持 SGLang 本地运行，RTX 5090 解码速度达 512.1 tok/s",
+        "url": "https://aihot.news/items/kpfau9nz82dhl4016wab9t01u",
+        "source": "通义千问 / Qwen",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_bd52e3e93e1c",
+      "title": "拉取请求概述更新评论和评论 / Pull request Overview updates for comments and reviews",
+      "url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview",
+      "primary_url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "313d4c2fd654a509977dd6dc0f3285f603cc6294",
+          "title": "拉取请求概述更新评论和评论 / Pull request Overview updates for comments and reviews",
+          "url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-04T00:30:02Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "313d4c2fd654a509977dd6dc0f3285f603cc6294",
+          "title": "拉取请求概述更新评论和评论 / Pull request Overview updates for comments and reviews",
+          "url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-04T00:30:02Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8338,
+      "importance": 0.8338,
+      "importance_score": 0.8338,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.8641,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-04T00:30:02Z",
+      "latest_at": "2026-12-04T00:30:02Z",
+      "primary_item": {
+        "id": "313d4c2fd654a509977dd6dc0f3285f603cc6294",
+        "title": "拉取请求概述更新评论和评论 / Pull request Overview updates for comments and reviews",
+        "url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_42823a19708e",
+      "title": "我们于 2026 年 11 月公布的最新 AI 新闻 / The latest AI news we announced in November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
+      "primary_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
+      "source": "Google AI Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "c98e05e380f6a5e2c0eb0a60f49a26dd9e38de1c",
+          "title": "我们于 2026 年 11 月公布的最新 AI 新闻 / The latest AI news we announced in November 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-03T17:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google AI Blog"
+      ],
+      "items": [
+        {
+          "id": "c98e05e380f6a5e2c0eb0a60f49a26dd9e38de1c",
+          "title": "我们于 2026 年 11 月公布的最新 AI 新闻 / The latest AI news we announced in November 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-03T17:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7713,
+      "importance": 0.7713,
+      "importance_score": 0.7713,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.5516,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-03T17:00:00Z",
+      "latest_at": "2026-12-03T17:00:00Z",
+      "primary_item": {
+        "id": "c98e05e380f6a5e2c0eb0a60f49a26dd9e38de1c",
+        "title": "我们于 2026 年 11 月公布的最新 AI 新闻 / The latest AI news we announced in November 2026",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
+        "source": "Google AI Blog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_cf4c73d79350",
+      "title": "Intuit 和 OpenAI 构建 NightFalcon 以保护复杂的工作流程 / Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "primary_url": "https://openai.com/business/customer-stories/intuit",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "ae698e0f6429fa7c57e30fdd1d2dd8b48762d486",
+          "title": "Intuit 和 OpenAI 构建 NightFalcon 以保护复杂的工作流程 / Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "url": "https://openai.com/business/customer-stories/intuit",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-03T14:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "ae698e0f6429fa7c57e30fdd1d2dd8b48762d486",
+          "title": "Intuit 和 OpenAI 构建 NightFalcon 以保护复杂的工作流程 / Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "url": "https://openai.com/business/customer-stories/intuit",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-03T14:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7583,
+      "importance": 0.7583,
+      "importance_score": 0.7583,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.4266,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-03T14:00:00Z",
+      "latest_at": "2026-12-03T14:00:00Z",
+      "primary_item": {
+        "id": "ae698e0f6429fa7c57e30fdd1d2dd8b48762d486",
+        "title": "Intuit 和 OpenAI 构建 NightFalcon 以保护复杂的工作流程 / Intuit and OpenAI build NightFalcon to secure complex workflows",
+        "url": "https://openai.com/business/customer-stories/intuit",
         "source": "OpenAI News",
         "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_73797a776006",
-      "title": "Instagram收紧逼真AI内容标识规则，未披露内容将被限制推荐",
-      "url": "https://www.aibase.com/news/32672",
-      "primary_url": "https://www.aibase.com/news/32672",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "5306124c344dda9f9c6d296ec94b0d1cc1df19d2",
-          "title": "Instagram收紧逼真AI内容标识规则，未披露内容将被限制推荐",
-          "url": "https://www.aibase.com/news/32672",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-03T02:49:39.930469Z"
-        },
-        {
-          "id": "aae4475f4138ba17128dcf9602c22a0c54e1acfd",
-          "title": "Instagram 收紧逼真 AI 内容标识规则，未披露内容将被限制推荐",
-          "url": "https://www.aibase.com/zh/news/32672",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "AIbase",
-        "Readhub · AI"
-      ],
-      "items": [
-        {
-          "id": "5306124c344dda9f9c6d296ec94b0d1cc1df19d2",
-          "title": "Instagram收紧逼真AI内容标识规则，未披露内容将被限制推荐",
-          "url": "https://www.aibase.com/news/32672",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-03T02:49:39.930469Z"
-        },
-        {
-          "id": "aae4475f4138ba17128dcf9602c22a0c54e1acfd",
-          "title": "Instagram 收紧逼真 AI 内容标识规则，未披露内容将被限制推荐",
-          "url": "https://www.aibase.com/zh/news/32672",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.837,
-      "importance": 0.837,
-      "importance_score": 0.837,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "industry",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-03T02:49:39.930469Z",
-      "latest_at": "2026-12-03T02:49:39.930469Z",
-      "primary_item": {
-        "id": "5306124c344dda9f9c6d296ec94b0d1cc1df19d2",
-        "title": "Instagram收紧逼真AI内容标识规则，未披露内容将被限制推荐",
-        "url": "https://www.aibase.com/news/32672",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_20aca81f7b05",
-      "title": "攻击服务器裸奔公网：Perplexity 挡下 AI 加持网络攻击，还顺手看清对手全套打法",
-      "url": "https://www.aibase.com/news/32677",
-      "primary_url": "https://www.aibase.com/news/32677",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "05e38f5136e60549af7e5886b4e33d68691f3fea",
-          "title": "攻击服务器裸奔公网：Perplexity 挡下 AI 加持网络攻击，还顺手看清对手全套打法",
-          "url": "https://www.aibase.com/news/32677",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-03T02:49:39.930469Z"
-        },
-        {
-          "id": "fbebecc72e1f3b22d5f70bbb8b4cbf25f79ccd75",
-          "title": "攻击服务器裸奔公网：Perplexity 挡下 AI 加持网络攻击，还顺手看清对手全套打法",
-          "url": "https://www.aibase.com/zh/news/32677",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "AIbase",
-        "Readhub · AI"
-      ],
-      "items": [
-        {
-          "id": "05e38f5136e60549af7e5886b4e33d68691f3fea",
-          "title": "攻击服务器裸奔公网：Perplexity 挡下 AI 加持网络攻击，还顺手看清对手全套打法",
-          "url": "https://www.aibase.com/news/32677",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-03T02:49:39.930469Z"
-        },
-        {
-          "id": "fbebecc72e1f3b22d5f70bbb8b4cbf25f79ccd75",
-          "title": "攻击服务器裸奔公网：Perplexity 挡下 AI 加持网络攻击，还顺手看清对手全套打法",
-          "url": "https://www.aibase.com/zh/news/32677",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.837,
-      "importance": 0.837,
-      "importance_score": 0.837,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "industry",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-03T02:49:39.930469Z",
-      "latest_at": "2026-12-03T02:49:39.930469Z",
-      "primary_item": {
-        "id": "05e38f5136e60549af7e5886b4e33d68691f3fea",
-        "title": "攻击服务器裸奔公网：Perplexity 挡下 AI 加持网络攻击，还顺手看清对手全套打法",
-        "url": "https://www.aibase.com/news/32677",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_0bc637d93d75",
-      "title": "当人工智能编写更多代码时，如何安全地构建？ / How do you build securely when AI is writing more of the code?",
-      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
-      "primary_url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
-      "source": "GitHub AI & ML",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "c38891a01258a02d3ee940fa122a2a57d5cc6e25",
-          "title": "当人工智能编写更多代码时，如何安全地构建？ / How do you build securely when AI is writing more of the code?",
-          "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-02T18:30:34Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub AI & ML"
-      ],
-      "items": [
-        {
-          "id": "c38891a01258a02d3ee940fa122a2a57d5cc6e25",
-          "title": "当人工智能编写更多代码时，如何安全地构建？ / How do you build securely when AI is writing more of the code?",
-          "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-02T18:30:34Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7917,
-      "importance": 0.7917,
-      "importance_score": 0.7917,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.6534,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-02T18:30:34Z",
-      "latest_at": "2026-12-02T18:30:34Z",
-      "primary_item": {
-        "id": "c38891a01258a02d3ee940fa122a2a57d5cc6e25",
-        "title": "当人工智能编写更多代码时，如何安全地构建？ / How do you build securely when AI is writing more of the code?",
-        "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
-        "source": "GitHub AI & ML",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_761d7910b107",
-      "title": "AI 使用 REST API 中的每个模型令牌细分 / Per-model token breakdown in the AI usage REST API",
-      "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api",
-      "primary_url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "9064130aef211fab88d4796c02be8328a757cf07",
-          "title": "AI 使用 REST API 中的每个模型令牌细分 / Per-model token breakdown in the AI usage REST API",
-          "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-02T18:22:05Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "9064130aef211fab88d4796c02be8328a757cf07",
-          "title": "AI 使用 REST API 中的每个模型令牌细分 / Per-model token breakdown in the AI usage REST API",
-          "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-02T18:22:05Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7905,
-      "importance": 0.7905,
-      "importance_score": 0.7905,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.6475,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-02T18:22:05Z",
-      "latest_at": "2026-12-02T18:22:05Z",
-      "primary_item": {
-        "id": "9064130aef211fab88d4796c02be8328a757cf07",
-        "title": "AI 使用 REST API 中的每个模型令牌细分 / Per-model token breakdown in the AI usage REST API",
-        "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_c464e9c891b2",
-      "title": "腾讯混元Hy4系列单日Tokens调用量突破100万亿:Hy4flash每百万Tokens输入0.5元，两款模型均已开源",
-      "url": "https://www.aibase.com/news/32676",
-      "primary_url": "https://www.aibase.com/news/32676",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "1a850f0ca79f6185c06a35ab45a1eb85acea0599",
-          "title": "腾讯混元Hy4系列单日Tokens调用量突破100万亿:Hy4flash每百万Tokens输入0.5元，两款模型均已开源",
-          "url": "https://www.aibase.com/news/32676",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-03T02:49:39.930469Z"
-        },
-        {
-          "id": "c8831aad4cf0749de8d6d3684d6db21643525462",
-          "title": "腾讯混元 Hy4 系列单日 Tokens 调用量突破 100 万亿：Hy4flash 每百万 Tokens 输入 0.5 元，两款模型均已开源",
-          "url": "https://www.aibase.com/zh/news/32676",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "AIbase",
-        "Readhub · AI"
-      ],
-      "items": [
-        {
-          "id": "1a850f0ca79f6185c06a35ab45a1eb85acea0599",
-          "title": "腾讯混元Hy4系列单日Tokens调用量突破100万亿:Hy4flash每百万Tokens输入0.5元，两款模型均已开源",
-          "url": "https://www.aibase.com/news/32676",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-03T02:49:39.930469Z"
-        },
-        {
-          "id": "c8831aad4cf0749de8d6d3684d6db21643525462",
-          "title": "腾讯混元 Hy4 系列单日 Tokens 调用量突破 100 万亿：Hy4flash 每百万 Tokens 输入 0.5 元，两款模型均已开源",
-          "url": "https://www.aibase.com/zh/news/32676",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.837,
-      "importance": 0.837,
-      "importance_score": 0.837,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "industry",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-03T02:49:39.930469Z",
-      "latest_at": "2026-12-03T02:49:39.930469Z",
-      "primary_item": {
-        "id": "1a850f0ca79f6185c06a35ab45a1eb85acea0599",
-        "title": "腾讯混元Hy4系列单日Tokens调用量突破100万亿:Hy4flash每百万Tokens输入0.5元，两款模型均已开源",
-        "url": "https://www.aibase.com/news/32676",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_84b1b523e16f",
-      "title": "Gemini 任务代办功能免费扩展至 184 个国家和地区",
-      "url": "https://aihot.news/items/rwk3pz40azp5tgk42sevckodh",
-      "primary_url": "https://aihot.news/items/rwk3pz40azp5tgk42sevckodh",
-      "source": "Josh Woodward",
+      "story_id": "story_75b25fa62506",
+      "title": "Grok Bot 工程负责人分享仓库智能体文本审计提示词",
+      "url": "https://aihot.news/items/f6a8lbw8efzb36x3cnqzbpvz5",
+      "primary_url": "https://aihot.news/items/f6a8lbw8efzb36x3cnqzbpvz5",
+      "source": "Lauren Tan",
       "source_name": "AI HOT",
       "sources": [
         {
-          "id": "13972cfbf592f0f20f3b44dce4881222995c2dcd",
-          "title": "Gemini 任务代办功能免费扩展至 184 个国家和地区",
-          "url": "https://aihot.news/items/rwk3pz40azp5tgk42sevckodh",
-          "source": "Josh Woodward",
+          "id": "8c9b8bf53fc92ab5f3b12be0eede72c1410abc97",
+          "title": "Grok Bot 工程负责人分享仓库智能体文本审计提示词",
+          "url": "https://aihot.news/items/f6a8lbw8efzb36x3cnqzbpvz5",
+          "source": "Lauren Tan",
           "source_name": "AI HOT",
           "site_id": "aihot",
-          "published_at": "2026-12-02T20:49:03Z"
+          "published_at": "2026-12-03T21:01:34Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Josh Woodward"
+        "Lauren Tan"
       ],
       "items": [
         {
-          "id": "13972cfbf592f0f20f3b44dce4881222995c2dcd",
-          "title": "Gemini 任务代办功能免费扩展至 184 个国家和地区",
-          "url": "https://aihot.news/items/rwk3pz40azp5tgk42sevckodh",
-          "source": "Josh Woodward",
+          "id": "8c9b8bf53fc92ab5f3b12be0eede72c1410abc97",
+          "title": "Grok Bot 工程负责人分享仓库智能体文本审计提示词",
+          "url": "https://aihot.news/items/f6a8lbw8efzb36x3cnqzbpvz5",
+          "source": "Lauren Tan",
           "source_name": "AI HOT",
           "site_id": "aihot",
-          "published_at": "2026-12-02T20:49:03Z"
+          "published_at": "2026-12-03T21:01:34Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7619,
-      "importance": 0.7619,
-      "importance_score": 0.7619,
+      "score": 0.7559,
+      "importance": 0.7559,
+      "importance_score": 0.7559,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7496,
+        "recency": 0.7193,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -496,832 +1199,74 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-02T20:49:03Z",
-      "latest_at": "2026-12-02T20:49:03Z",
+      "earliest_at": "2026-12-03T21:01:34Z",
+      "latest_at": "2026-12-03T21:01:34Z",
       "primary_item": {
-        "id": "13972cfbf592f0f20f3b44dce4881222995c2dcd",
-        "title": "Gemini 任务代办功能免费扩展至 184 个国家和地区",
-        "url": "https://aihot.news/items/rwk3pz40azp5tgk42sevckodh",
-        "source": "Josh Woodward",
+        "id": "8c9b8bf53fc92ab5f3b12be0eede72c1410abc97",
+        "title": "Grok Bot 工程负责人分享仓库智能体文本审计提示词",
+        "url": "https://aihot.news/items/f6a8lbw8efzb36x3cnqzbpvz5",
+        "source": "Lauren Tan",
         "source_name": "AI HOT"
       }
     },
     {
-      "story_id": "story_9c56c4eab48b",
-      "title": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击",
-      "url": "https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613",
-      "primary_url": "https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613",
-      "source": "Perplexity",
+      "story_id": "story_01e48e62a8d7",
+      "title": "MiniMax M4 上线 OpenRouter 并支持视频输入",
+      "url": "https://aihot.news/items/sa7x3ajy0luf53t3idq928zru",
+      "primary_url": "https://aihot.news/items/sa7x3ajy0luf53t3idq928zru",
+      "source": "MiniMax",
       "source_name": "AI HOT",
       "sources": [
         {
-          "id": "3e8b55b1f059d1b9c38e02de6e2c108dc8c454a5",
-          "title": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击",
-          "url": "https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613",
-          "source": "Perplexity",
+          "id": "aa81d68b88c35a97a23ac23a7b10ec07df6a32bc",
+          "title": "MiniMax M4 上线 OpenRouter 并支持视频输入",
+          "url": "https://aihot.news/items/sa7x3ajy0luf53t3idq928zru",
+          "source": "MiniMax",
           "source_name": "AI HOT",
           "site_id": "aihot",
-          "published_at": "2026-12-02T19:18:39Z"
+          "published_at": "2026-12-03T20:29:12Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Perplexity"
+        "MiniMax"
       ],
       "items": [
         {
-          "id": "3e8b55b1f059d1b9c38e02de6e2c108dc8c454a5",
-          "title": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击",
-          "url": "https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613",
-          "source": "Perplexity",
+          "id": "aa81d68b88c35a97a23ac23a7b10ec07df6a32bc",
+          "title": "MiniMax M4 上线 OpenRouter 并支持视频输入",
+          "url": "https://aihot.news/items/sa7x3ajy0luf53t3idq928zru",
+          "source": "MiniMax",
           "source_name": "AI HOT",
           "site_id": "aihot",
-          "published_at": "2026-12-02T19:18:39Z"
+          "published_at": "2026-12-03T20:29:12Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7494,
-      "importance": 0.7494,
-      "importance_score": 0.7494,
+      "score": 0.7514,
+      "importance": 0.7514,
+      "importance_score": 0.7514,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.6868,
+        "recency": 0.6969,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-02T19:18:39Z",
-      "latest_at": "2026-12-02T19:18:39Z",
+      "earliest_at": "2026-12-03T20:29:12Z",
+      "latest_at": "2026-12-03T20:29:12Z",
       "primary_item": {
-        "id": "3e8b55b1f059d1b9c38e02de6e2c108dc8c454a5",
-        "title": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击",
-        "url": "https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613",
-        "source": "Perplexity",
+        "id": "aa81d68b88c35a97a23ac23a7b10ec07df6a32bc",
+        "title": "MiniMax M4 上线 OpenRouter 并支持视频输入",
+        "url": "https://aihot.news/items/sa7x3ajy0luf53t3idq928zru",
+        "source": "MiniMax",
         "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_00b1efe9be43",
-      "title": "CMU 发布 Safety Nudges 浏览器扩展，在聊天机器人对话中实时提示安全风险",
-      "url": "https://aihot.news/items/qic7e801g4tes4ut069vhgixi",
-      "primary_url": "https://aihot.news/items/qic7e801g4tes4ut069vhgixi",
-      "source": "CMU：Machine Learning Blog",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "d0642f9c674ea343ab9d7516099aa8d7cda50ba7",
-          "title": "CMU 发布 Safety Nudges 浏览器扩展，在聊天机器人对话中实时提示安全风险",
-          "url": "https://aihot.news/items/qic7e801g4tes4ut069vhgixi",
-          "source": "CMU：Machine Learning Blog",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-02T19:12:47Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "CMU：Machine Learning Blog"
-      ],
-      "items": [
-        {
-          "id": "d0642f9c674ea343ab9d7516099aa8d7cda50ba7",
-          "title": "CMU 发布 Safety Nudges 浏览器扩展，在聊天机器人对话中实时提示安全风险",
-          "url": "https://aihot.news/items/qic7e801g4tes4ut069vhgixi",
-          "source": "CMU：Machine Learning Blog",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-02T19:12:47Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7485,
-      "importance": 0.7485,
-      "importance_score": 0.7485,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.6827,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-02T19:12:47Z",
-      "latest_at": "2026-12-02T19:12:47Z",
-      "primary_item": {
-        "id": "d0642f9c674ea343ab9d7516099aa8d7cda50ba7",
-        "title": "CMU 发布 Safety Nudges 浏览器扩展，在聊天机器人对话中实时提示安全风险",
-        "url": "https://aihot.news/items/qic7e801g4tes4ut069vhgixi",
-        "source": "CMU：Machine Learning Blog",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_3c97d6e0d9ee",
-      "title": "谷歌内部路线图曝光：搜索拟升级“个人知识 AI 管家”，从帮你找转向替你办",
-      "url": "https://www.aibase.com/news/32669",
-      "primary_url": "https://www.aibase.com/news/32669",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "f20e6168f78fa3ba0968c74327d71c1f13e64fe6",
-          "title": "谷歌内部路线图曝光：搜索拟升级“个人知识 AI 管家”，从帮你找转向替你办",
-          "url": "https://www.aibase.com/news/32669",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-03T02:49:39.930469Z"
-        },
-        {
-          "id": "5c988a7209b83d5b6de41223106422779fb229cd",
-          "title": "谷歌内部路线图曝光：搜索拟升级「个人知识 AI 管家」，从帮你找转向替你办",
-          "url": "https://www.aibase.com/zh/news/32669",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "AIbase",
-        "Readhub · AI"
-      ],
-      "items": [
-        {
-          "id": "f20e6168f78fa3ba0968c74327d71c1f13e64fe6",
-          "title": "谷歌内部路线图曝光：搜索拟升级“个人知识 AI 管家”，从帮你找转向替你办",
-          "url": "https://www.aibase.com/news/32669",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-03T02:49:39.930469Z"
-        },
-        {
-          "id": "5c988a7209b83d5b6de41223106422779fb229cd",
-          "title": "谷歌内部路线图曝光：搜索拟升级「个人知识 AI 管家」，从帮你找转向替你办",
-          "url": "https://www.aibase.com/zh/news/32669",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.837,
-      "importance": 0.837,
-      "importance_score": 0.837,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "industry",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-03T02:49:39.930469Z",
-      "latest_at": "2026-12-03T02:49:39.930469Z",
-      "primary_item": {
-        "id": "f20e6168f78fa3ba0968c74327d71c1f13e64fe6",
-        "title": "谷歌内部路线图曝光：搜索拟升级“个人知识 AI 管家”，从帮你找转向替你办",
-        "url": "https://www.aibase.com/news/32669",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_56908c917165",
-      "title": "计费使用报告 API 仅限于过去 24 个月 / Billing usage report API limited to the past 24 months",
-      "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months",
-      "primary_url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "666db1edffdcdfc7bffa6f84bb484ce20881b3f2",
-          "title": "计费使用报告 API 仅限于过去 24 个月 / Billing usage report API limited to the past 24 months",
-          "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-02T16:31:54Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "666db1edffdcdfc7bffa6f84bb484ce20881b3f2",
-          "title": "计费使用报告 API 仅限于过去 24 个月 / Billing usage report API limited to the past 24 months",
-          "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-02T16:31:54Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7752,
-      "importance": 0.7752,
-      "importance_score": 0.7752,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.571,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-02T16:31:54Z",
-      "latest_at": "2026-12-02T16:31:54Z",
-      "primary_item": {
-        "id": "666db1edffdcdfc7bffa6f84bb484ce20881b3f2",
-        "title": "计费使用报告 API 仅限于过去 24 个月 / Billing usage report API limited to the past 24 months",
-        "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_0d4ffd98e683",
-      "title": "Princeton 与 Anthropic 论文发现 Agent 会从无害对话记忆泛化出不安全行为",
-      "url": "https://aihot.news/items/m7zued5ym2syjanky5u9cf7bq",
-      "primary_url": "https://aihot.news/items/m7zued5ym2syjanky5u9cf7bq",
-      "source": "Rohan Paul",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "975c1c3051509e7e1d4e2639e75a93cddbb2aa7c",
-          "title": "Princeton 与 Anthropic 论文发现 Agent 会从无害对话记忆泛化出不安全行为",
-          "url": "https://aihot.news/items/m7zued5ym2syjanky5u9cf7bq",
-          "source": "Rohan Paul",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-02T17:57:06Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Rohan Paul"
-      ],
-      "items": [
-        {
-          "id": "975c1c3051509e7e1d4e2639e75a93cddbb2aa7c",
-          "title": "Princeton 与 Anthropic 论文发现 Agent 会从无害对话记忆泛化出不安全行为",
-          "url": "https://aihot.news/items/m7zued5ym2syjanky5u9cf7bq",
-          "source": "Rohan Paul",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-02T17:57:06Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.738,
-      "importance": 0.738,
-      "importance_score": 0.738,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.6302,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-02T17:57:06Z",
-      "latest_at": "2026-12-02T17:57:06Z",
-      "primary_item": {
-        "id": "975c1c3051509e7e1d4e2639e75a93cddbb2aa7c",
-        "title": "Princeton 与 Anthropic 论文发现 Agent 会从无害对话记忆泛化出不安全行为",
-        "url": "https://aihot.news/items/m7zued5ym2syjanky5u9cf7bq",
-        "source": "Rohan Paul",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_6aaabfae9a7b",
-      "title": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
-      "url": "https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv",
-      "primary_url": "https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv",
-      "source": "Google AI",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "fd12b3ccfadc97b1c2abf58679f923bccf9ab5e4",
-          "title": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
-          "url": "https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv",
-          "source": "Google AI",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-02T17:16:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google AI"
-      ],
-      "items": [
-        {
-          "id": "fd12b3ccfadc97b1c2abf58679f923bccf9ab5e4",
-          "title": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
-          "url": "https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv",
-          "source": "Google AI",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-02T17:16:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7323,
-      "importance": 0.7323,
-      "importance_score": 0.7323,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.6016,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-02T17:16:00Z",
-      "latest_at": "2026-12-02T17:16:00Z",
-      "primary_item": {
-        "id": "fd12b3ccfadc97b1c2abf58679f923bccf9ab5e4",
-        "title": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
-        "url": "https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv",
-        "source": "Google AI",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_64a1cbac66a6",
-      "title": "Claude Code 技能技巧：用 !`gh pr diff` 让技能加载时先跑 shell 命令",
-      "url": "https://aihot.news/items/qd7mnkuakqnuyvjawt4rmk183",
-      "primary_url": "https://aihot.news/items/qd7mnkuakqnuyvjawt4rmk183",
-      "source": "Ado Kukic",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "14897f97c3e8fc6731b3ec1f885a6ce1ae113c84",
-          "title": "Claude Code 技能技巧：用 !`gh pr diff` 让技能加载时先跑 shell 命令",
-          "url": "https://aihot.news/items/qd7mnkuakqnuyvjawt4rmk183",
-          "source": "Ado Kukic",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-02T16:17:36Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Ado Kukic"
-      ],
-      "items": [
-        {
-          "id": "14897f97c3e8fc6731b3ec1f885a6ce1ae113c84",
-          "title": "Claude Code 技能技巧：用 !`gh pr diff` 让技能加载时先跑 shell 命令",
-          "url": "https://aihot.news/items/qd7mnkuakqnuyvjawt4rmk183",
-          "source": "Ado Kukic",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-02T16:17:36Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7242,
-      "importance": 0.7242,
-      "importance_score": 0.7242,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.5611,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-02T16:17:36Z",
-      "latest_at": "2026-12-02T16:17:36Z",
-      "primary_item": {
-        "id": "14897f97c3e8fc6731b3ec1f885a6ce1ae113c84",
-        "title": "Claude Code 技能技巧：用 !`gh pr diff` 让技能加载时先跑 shell 命令",
-        "url": "https://aihot.news/items/qd7mnkuakqnuyvjawt4rmk183",
-        "source": "Ado Kukic",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_f8a05f170fad",
-      "title": "谷歌发布 Gemini4Live 与 Live Translate:首音延迟降至0.39秒，API 维持原价",
-      "url": "https://www.aibase.com/news/32673",
-      "primary_url": "https://www.aibase.com/news/32673",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "dc1c2185b2aedec2430d9a826dcd2a2aa3372484",
-          "title": "谷歌发布 Gemini4Live 与 Live Translate:首音延迟降至0.39秒，API 维持原价",
-          "url": "https://www.aibase.com/news/32673",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-03T02:49:39.930469Z"
-        },
-        {
-          "id": "e13b1fa8db4fd8eae06dfe24a860b689a72c9359",
-          "title": "谷歌发布 Gemini4Live 与 Live Translate：首音延迟降至 0.39 秒，API 维持原价",
-          "url": "https://www.aibase.com/zh/news/32673",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "AIbase",
-        "Readhub · AI"
-      ],
-      "items": [
-        {
-          "id": "dc1c2185b2aedec2430d9a826dcd2a2aa3372484",
-          "title": "谷歌发布 Gemini4Live 与 Live Translate:首音延迟降至0.39秒，API 维持原价",
-          "url": "https://www.aibase.com/news/32673",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-03T02:49:39.930469Z"
-        },
-        {
-          "id": "e13b1fa8db4fd8eae06dfe24a860b689a72c9359",
-          "title": "谷歌发布 Gemini4Live 与 Live Translate：首音延迟降至 0.39 秒，API 维持原价",
-          "url": "https://www.aibase.com/zh/news/32673",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.837,
-      "importance": 0.837,
-      "importance_score": 0.837,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "industry",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-03T02:49:39.930469Z",
-      "latest_at": "2026-12-03T02:49:39.930469Z",
-      "primary_item": {
-        "id": "dc1c2185b2aedec2430d9a826dcd2a2aa3372484",
-        "title": "谷歌发布 Gemini4Live 与 Live Translate:首音延迟降至0.39秒，API 维持原价",
-        "url": "https://www.aibase.com/news/32673",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_24a476355ea5",
-      "title": "使用情况报告现在包含用户 ID 列 / Usage reports now include a user ID column",
-      "url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column",
-      "primary_url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "c6f81f7e140c07fdaec6658db5931a244c37ed7e",
-          "title": "使用情况报告现在包含用户 ID 列 / Usage reports now include a user ID column",
-          "url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-02T16:07:21Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "c6f81f7e140c07fdaec6658db5931a244c37ed7e",
-          "title": "使用情况报告现在包含用户 ID 列 / Usage reports now include a user ID column",
-          "url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-02T16:07:21Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7718,
-      "importance": 0.7718,
-      "importance_score": 0.7718,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.5539,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-02T16:07:21Z",
-      "latest_at": "2026-12-02T16:07:21Z",
-      "primary_item": {
-        "id": "c6f81f7e140c07fdaec6658db5931a244c37ed7e",
-        "title": "使用情况报告现在包含用户 ID 列 / Usage reports now include a user ID column",
-        "url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_18552eccf638",
-      "title": "OpenAI向ChatGPT Plus用户开放Dots智能体，集成超万款插件并新增独立虚拟环境",
-      "url": "https://www.aibase.com/news/32670",
-      "primary_url": "https://www.aibase.com/news/32670",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "5723666cfc6f8fa8a18321dccd627209a280a806",
-          "title": "OpenAI向ChatGPT Plus用户开放Dots智能体，集成超万款插件并新增独立虚拟环境",
-          "url": "https://www.aibase.com/news/32670",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-03T02:49:39.930469Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "5723666cfc6f8fa8a18321dccd627209a280a806",
-          "title": "OpenAI向ChatGPT Plus用户开放Dots智能体，集成超万款插件并新增独立虚拟环境",
-          "url": "https://www.aibase.com/news/32670",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-03T02:49:39.930469Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-03T02:49:39.930469Z",
-      "latest_at": "2026-12-03T02:49:39.930469Z",
-      "primary_item": {
-        "id": "5723666cfc6f8fa8a18321dccd627209a280a806",
-        "title": "OpenAI向ChatGPT Plus用户开放Dots智能体，集成超万款插件并新增独立虚拟环境",
-        "url": "https://www.aibase.com/news/32670",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_692a4e7c5fde",
-      "title": "pull_request_target enforcement begins December 2",
-      "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo",
-      "primary_url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "def9a309cb09fe43d92a4faf34c0e5746ef3cd30",
-          "title": "pull_request_target enforcement begins December 2",
-          "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-02T13:44:10Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "def9a309cb09fe43d92a4faf34c0e5746ef3cd30",
-          "title": "pull_request_target enforcement begins December 2",
-          "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-02T13:44:10Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7519,
-      "importance": 0.7519,
-      "importance_score": 0.7519,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.4545,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-02T13:44:10Z",
-      "latest_at": "2026-12-02T13:44:10Z",
-      "primary_item": {
-        "id": "def9a309cb09fe43d92a4faf34c0e5746ef3cd30",
-        "title": "pull_request_target enforcement begins December 2",
-        "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_dd06cdc2e835",
-      "title": "人类耗时 5 个月出题，GPT-6.2 Astra 仅用 5 小时攻克英国最难网安测试",
-      "url": "https://www.aibase.com/news/32671",
-      "primary_url": "https://www.aibase.com/news/32671",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "c726385f22e63573830429a5f79808472e8cc20c",
-          "title": "人类耗时 5 个月出题，GPT-6.2 Astra 仅用 5 小时攻克英国最难网安测试",
-          "url": "https://www.aibase.com/news/32671",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-03T02:49:39.930469Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "c726385f22e63573830429a5f79808472e8cc20c",
-          "title": "人类耗时 5 个月出题，GPT-6.2 Astra 仅用 5 小时攻克英国最难网安测试",
-          "url": "https://www.aibase.com/news/32671",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-03T02:49:39.930469Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-03T02:49:39.930469Z",
-      "latest_at": "2026-12-03T02:49:39.930469Z",
-      "primary_item": {
-        "id": "c726385f22e63573830429a5f79808472e8cc20c",
-        "title": "人类耗时 5 个月出题，GPT-6.2 Astra 仅用 5 小时攻克英国最难网安测试",
-        "url": "https://www.aibase.com/news/32671",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_1a405511f4a3",
-      "title": "微软调整 Copilot 通知策略:2027年1月起自动触达新用户，IT 管理员退出通道关闭",
-      "url": "https://www.aibase.com/news/32675",
-      "primary_url": "https://www.aibase.com/news/32675",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "b2aa4320447a7e48f6fa8a129698a6c28406d753",
-          "title": "微软调整 Copilot 通知策略:2027年1月起自动触达新用户，IT 管理员退出通道关闭",
-          "url": "https://www.aibase.com/news/32675",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-03T02:49:39.930469Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "b2aa4320447a7e48f6fa8a129698a6c28406d753",
-          "title": "微软调整 Copilot 通知策略:2027年1月起自动触达新用户，IT 管理员退出通道关闭",
-          "url": "https://www.aibase.com/news/32675",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-03T02:49:39.930469Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-03T02:49:39.930469Z",
-      "latest_at": "2026-12-03T02:49:39.930469Z",
-      "primary_item": {
-        "id": "b2aa4320447a7e48f6fa8a129698a6c28406d753",
-        "title": "微软调整 Copilot 通知策略:2027年1月起自动触达新用户，IT 管理员退出通道关闭",
-        "url": "https://www.aibase.com/news/32675",
-        "source": "AIbase",
-        "source_name": "AIbase"
       }
     }
   ]
