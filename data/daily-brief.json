@@ -1,189 +1,8 @@
 {
-  "generated_at": "2026-12-05T12:21:26.510328Z",
+  "generated_at": "2026-12-05T20:45:40.520829Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
-    {
-      "story_id": "story_f0140765b546",
-      "title": "Copilot 使用指标 API 添加了用户拉取请求活动 / Copilot usage metrics API adds user pull request activity",
-      "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
-      "primary_url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "c1ce61fb7e270a0dfa8706b5955e7be8ca02898a",
-          "title": "Copilot 使用指标 API 添加了用户拉取请求活动 / Copilot usage metrics API adds user pull request activity",
-          "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T22:38:42Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "c1ce61fb7e270a0dfa8706b5955e7be8ca02898a",
-          "title": "Copilot 使用指标 API 添加了用户拉取请求活动 / Copilot usage metrics API adds user pull request activity",
-          "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T22:38:42Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7587,
-      "importance": 0.7587,
-      "importance_score": 0.7587,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.4287,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-04T22:38:42Z",
-      "latest_at": "2026-12-04T22:38:42Z",
-      "primary_item": {
-        "id": "c1ce61fb7e270a0dfa8706b5955e7be8ca02898a",
-        "title": "Copilot 使用指标 API 添加了用户拉取请求活动 / Copilot usage metrics API adds user pull request activity",
-        "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_f86a50bd121f",
-      "title": "账单联系人电子邮件验证现已可用 / Billing contact email verification is now available",
-      "url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification",
-      "primary_url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "f7b5369b7f6709717044855a1dcec069c9be3401",
-          "title": "账单联系人电子邮件验证现已可用 / Billing contact email verification is now available",
-          "url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T23:13:59Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "f7b5369b7f6709717044855a1dcec069c9be3401",
-          "title": "账单联系人电子邮件验证现已可用 / Billing contact email verification is now available",
-          "url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T23:13:59Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7516,
-      "importance": 0.7516,
-      "importance_score": 0.7516,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.4532,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-04T23:13:59Z",
-      "latest_at": "2026-12-04T23:13:59Z",
-      "primary_item": {
-        "id": "f7b5369b7f6709717044855a1dcec069c9be3401",
-        "title": "账单联系人电子邮件验证现已可用 / Billing contact email verification is now available",
-        "url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_de7ba3e56829",
-      "title": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
-      "url": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej",
-      "primary_url": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej",
-      "source": "TechCrunch：AI",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "2ba68fb7fdba7aadc5eb55ed109f0be9cdb21a06",
-          "title": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
-          "url": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej",
-          "source": "TechCrunch：AI",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-05T01:29:08Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "TechCrunch：AI"
-      ],
-      "items": [
-        {
-          "id": "2ba68fb7fdba7aadc5eb55ed109f0be9cdb21a06",
-          "title": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
-          "url": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej",
-          "source": "TechCrunch：AI",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-05T01:29:08Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7214,
-      "importance": 0.7214,
-      "importance_score": 0.7214,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.547,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-05T01:29:08Z",
-      "latest_at": "2026-12-05T01:29:08Z",
-      "primary_item": {
-        "id": "2ba68fb7fdba7aadc5eb55ed109f0be9cdb21a06",
-        "title": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
-        "url": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej",
-        "source": "TechCrunch：AI",
-        "source_name": "AI HOT"
-      }
-    },
     {
       "story_id": "story_b459f955fab7",
       "title": "SemiAnalysis 分析美中芯片与 AI 政策升级：从 GPU 贸易数据到 RASA 与 MATCH",
@@ -237,17 +56,17 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.7201,
-      "importance": 0.7201,
-      "importance_score": 0.7201,
-      "importance_label": "行业动态",
+      "score": 0.65,
+      "importance": 0.65,
+      "importance_score": 0.65,
+      "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.4153,
+        "recency": 0.0652,
         "story_heat": 0.25
       },
-      "category": "industry",
+      "category": "watch",
       "reasons": [
         "multi_source",
         "high_ai_relevance"
@@ -263,281 +82,431 @@
       }
     },
     {
-      "story_id": "story_52b16148054e",
-      "title": "新的 GitHub 应用程序和 OAuth 应用程序需要过期的用户令牌 / New GitHub Apps and OAuth apps require expiring user tokens",
-      "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga",
-      "primary_url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
+      "story_id": "story_e60e38ec0b08",
+      "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明 / Anthropic and OpenAI joint statement on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "primary_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Readhub · AI",
+      "source_name": "TopHub",
       "sources": [
         {
-          "id": "7d4dade2aba02feb0772d1fdf69bdeb91aa91514",
-          "title": "新的 GitHub 应用程序和 OAuth 应用程序需要过期的用户令牌 / New GitHub Apps and OAuth apps require expiring user tokens",
-          "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T22:59:55Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "7d4dade2aba02feb0772d1fdf69bdeb91aa91514",
-          "title": "新的 GitHub 应用程序和 OAuth 应用程序需要过期的用户令牌 / New GitHub Apps and OAuth apps require expiring user tokens",
-          "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T22:59:55Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7497,
-      "importance": 0.7497,
-      "importance_score": 0.7497,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.4434,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-04T22:59:55Z",
-      "latest_at": "2026-12-04T22:59:55Z",
-      "primary_item": {
-        "id": "7d4dade2aba02feb0772d1fdf69bdeb91aa91514",
-        "title": "新的 GitHub 应用程序和 OAuth 应用程序需要过期的用户令牌 / New GitHub Apps and OAuth apps require expiring user tokens",
-        "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_9d249009f4cc",
-      "title": "VS Code 中的 GitHub Copilot，2026 年 11 月发布 / GitHub Copilot in VS Code, November 2026 releases",
-      "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
-      "primary_url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "c4625a59bba576f9b35e7c4e56e60fa32e333d26",
-          "title": "VS Code 中的 GitHub Copilot，2026 年 11 月发布 / GitHub Copilot in VS Code, November 2026 releases",
-          "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T20:53:47Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "c4625a59bba576f9b35e7c4e56e60fa32e333d26",
-          "title": "VS Code 中的 GitHub Copilot，2026 年 11 月发布 / GitHub Copilot in VS Code, November 2026 releases",
-          "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T20:53:47Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7442,
-      "importance": 0.7442,
-      "importance_score": 0.7442,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.3558,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-04T20:53:47Z",
-      "latest_at": "2026-12-04T20:53:47Z",
-      "primary_item": {
-        "id": "c4625a59bba576f9b35e7c4e56e60fa32e333d26",
-        "title": "VS Code 中的 GitHub Copilot，2026 年 11 月发布 / GitHub Copilot in VS Code, November 2026 releases",
-        "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_58767f83dbd6",
-      "title": "OpenAI年化营收约500亿美元，第四季度表现低于内部预期近20%",
-      "url": "https://www.aibase.com/news/32714",
-      "primary_url": "https://www.aibase.com/news/32714",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "7aed7f2616c02a70a7813b7121c9aef48a71dc06",
-          "title": "OpenAI年化营收约500亿美元，第四季度表现低于内部预期近20%",
-          "url": "https://www.aibase.com/news/32714",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T13:51:02.529197Z"
-        },
-        {
-          "id": "bdb9a5802c1a53626e885f1f282fd13e8777a745",
-          "title": "OpenAI 年化营收约 500 亿美元，第四季度表现低于内部预期近 20%",
-          "url": "https://www.aibase.com/zh/news/32714",
+          "id": "fd04bfc20c9de7350c8c9f52580bd787d510e9fc",
+          "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明 / Anthropic and OpenAI joint statement on recent advances in cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
           "source": "Readhub · AI",
           "source_name": "TopHub",
           "site_id": "tophub",
           "published_at": null
+        },
+        {
+          "id": "73537afbb7a0e07ce12be50b0f19df14a29f231a",
+          "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "source": "www.anthropic.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T18:21:43.224000Z"
+        },
+        {
+          "id": "5050a9c61ff566cb7daa5354279cddabf7bfa736",
+          "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T17:22:31Z"
+        },
+        {
+          "id": "8a3ff05874fed94538d132fb6afd8aeb4ebb6159",
+          "title": "Anthropic 和 OpenAI 关于密码学最新进展的联合声明 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://news.ycombinator.com/item?id=50775641",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T17:22:31Z"
+        }
+      ],
+      "source_count": 4,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "Readhub · AI",
+        "hackernews",
+        "www.anthropic.com"
+      ],
+      "items": [
+        {
+          "id": "fd04bfc20c9de7350c8c9f52580bd787d510e9fc",
+          "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明 / Anthropic and OpenAI joint statement on recent advances in cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        },
+        {
+          "id": "73537afbb7a0e07ce12be50b0f19df14a29f231a",
+          "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "source": "www.anthropic.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T18:21:43.224000Z"
+        },
+        {
+          "id": "5050a9c61ff566cb7daa5354279cddabf7bfa736",
+          "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T17:22:31Z"
+        },
+        {
+          "id": "8a3ff05874fed94538d132fb6afd8aeb4ebb6159",
+          "title": "Anthropic 和 OpenAI 关于密码学最新进展的联合声明 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://news.ycombinator.com/item?id=50775641",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T17:22:31Z"
+        }
+      ],
+      "item_count": 4,
+      "duplicate_count": 4,
+      "score": 0.598,
+      "importance": 0.598,
+      "importance_score": 0.598,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.75
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T17:22:31Z",
+      "latest_at": "2026-12-05T20:45:40.520829Z",
+      "primary_item": {
+        "id": "fd04bfc20c9de7350c8c9f52580bd787d510e9fc",
+        "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明 / Anthropic and OpenAI joint statement on recent advances in cryptography",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "source": "Readhub · AI",
+        "source_name": "TopHub"
+      }
+    },
+    {
+      "story_id": "story_5e0b8e738453",
+      "title": "Mistral Vibe：面向庞大代码库的编程智能体",
+      "url": "https://mistral.ai/products/vibe",
+      "primary_url": "https://mistral.ai/products/vibe",
+      "source": "mistral.ai",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "13f7a4cdf4ca92bf3e49658a177319a88a6b1c1f",
+          "title": "Mistral Vibe：面向庞大代码库的编程智能体",
+          "url": "https://mistral.ai/products/vibe",
+          "source": "mistral.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T18:21:43.220000Z"
+        },
+        {
+          "id": "78a7d259d0395ec8ece4d7dc6f373b6c30cdf7e6",
+          "title": "Mistral Vibe：面向庞大代码库的编程智能体 / Mistral Vibe: The coding agent for chonky codebases",
+          "url": "https://mistral.ai/products/vibe",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T15:38:36Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "AIbase",
-        "Readhub · AI"
+        "Hacker News · 24h最热",
+        "mistral.ai"
       ],
       "items": [
         {
-          "id": "7aed7f2616c02a70a7813b7121c9aef48a71dc06",
-          "title": "OpenAI年化营收约500亿美元，第四季度表现低于内部预期近20%",
-          "url": "https://www.aibase.com/news/32714",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T13:51:02.529197Z"
+          "id": "13f7a4cdf4ca92bf3e49658a177319a88a6b1c1f",
+          "title": "Mistral Vibe：面向庞大代码库的编程智能体",
+          "url": "https://mistral.ai/products/vibe",
+          "source": "mistral.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T18:21:43.220000Z"
         },
         {
-          "id": "bdb9a5802c1a53626e885f1f282fd13e8777a745",
-          "title": "OpenAI 年化营收约 500 亿美元，第四季度表现低于内部预期近 20%",
-          "url": "https://www.aibase.com/zh/news/32714",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
+          "id": "78a7d259d0395ec8ece4d7dc6f373b6c30cdf7e6",
+          "title": "Mistral Vibe：面向庞大代码库的编程智能体 / Mistral Vibe: The coding agent for chonky codebases",
+          "url": "https://mistral.ai/products/vibe",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T15:38:36Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6494,
-      "importance": 0.6494,
-      "importance_score": 0.6494,
+      "score": 0.528,
+      "importance": 0.528,
+      "importance_score": 0.528,
       "importance_label": "值得关注",
       "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.0622,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
-        "multi_source",
-        "high_ai_relevance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-04T13:51:02.529197Z",
-      "latest_at": "2026-12-04T13:51:02.529197Z",
+      "earliest_at": "2026-12-05T15:38:36Z",
+      "latest_at": "2026-12-05T18:21:43.220000Z",
       "primary_item": {
-        "id": "7aed7f2616c02a70a7813b7121c9aef48a71dc06",
-        "title": "OpenAI年化营收约500亿美元，第四季度表现低于内部预期近20%",
-        "url": "https://www.aibase.com/news/32714",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "id": "13f7a4cdf4ca92bf3e49658a177319a88a6b1c1f",
+        "title": "Mistral Vibe：面向庞大代码库的编程智能体",
+        "url": "https://mistral.ai/products/vibe",
+        "source": "mistral.ai",
+        "source_name": "Buzzing"
       }
     },
     {
-      "story_id": "story_eee0d63686ed",
-      "title": "微软新一代语音识别模型MAI-Transcribe-2.5正式上线",
-      "url": "https://www.aibase.com/news/32719",
-      "primary_url": "https://www.aibase.com/news/32719",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_b18daacf4627",
+      "title": "Claude拒绝透露Dario Amodei妻子的信息",
+      "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
+      "primary_url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
+      "source": "www.reddit.com",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "5808cb40806d90f0a6485c26a8ecf3df7c09ad22",
-          "title": "微软新一代语音识别模型MAI-Transcribe-2.5正式上线",
-          "url": "https://www.aibase.com/news/32719",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T13:51:02.529197Z"
+          "id": "aa7c573148567ee8b96b881f5eb2295d7d842a74",
+          "title": "Claude拒绝透露Dario Amodei妻子的信息",
+          "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
+          "source": "www.reddit.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T16:45:57.438000Z"
         },
         {
-          "id": "ffcfc04a41b14df9e7afb1e12c892347bfdb4aef",
-          "title": "微软新一代语音识别模型 MAI-Transcribe-2.5 正式上线",
-          "url": "https://www.aibase.com/zh/news/32719",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
+          "id": "ff64d7ff24e092dc003bf488289dffa8b34729cd",
+          "title": "Claude拒绝透露Dario Amodei妻子的信息 / Claude refuses to share information on Dario Amodei's wife",
+          "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T14:04:26Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "AIbase",
-        "Readhub · AI"
+        "Hacker News",
+        "www.reddit.com"
       ],
       "items": [
         {
-          "id": "5808cb40806d90f0a6485c26a8ecf3df7c09ad22",
-          "title": "微软新一代语音识别模型MAI-Transcribe-2.5正式上线",
-          "url": "https://www.aibase.com/news/32719",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T13:51:02.529197Z"
+          "id": "aa7c573148567ee8b96b881f5eb2295d7d842a74",
+          "title": "Claude拒绝透露Dario Amodei妻子的信息",
+          "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
+          "source": "www.reddit.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T16:45:57.438000Z"
         },
         {
-          "id": "ffcfc04a41b14df9e7afb1e12c892347bfdb4aef",
-          "title": "微软新一代语音识别模型 MAI-Transcribe-2.5 正式上线",
-          "url": "https://www.aibase.com/zh/news/32719",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
+          "id": "ff64d7ff24e092dc003bf488289dffa8b34729cd",
+          "title": "Claude拒绝透露Dario Amodei妻子的信息 / Claude refuses to share information on Dario Amodei's wife",
+          "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T14:04:26Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6494,
-      "importance": 0.6494,
-      "importance_score": 0.6494,
+      "score": 0.5147,
+      "importance": 0.5147,
+      "importance_score": 0.5147,
       "importance_label": "值得关注",
       "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.0622,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8335,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
-        "multi_source",
-        "high_ai_relevance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-04T13:51:02.529197Z",
-      "latest_at": "2026-12-04T13:51:02.529197Z",
+      "earliest_at": "2026-12-05T14:04:26Z",
+      "latest_at": "2026-12-05T16:45:57.438000Z",
       "primary_item": {
-        "id": "5808cb40806d90f0a6485c26a8ecf3df7c09ad22",
-        "title": "微软新一代语音识别模型MAI-Transcribe-2.5正式上线",
-        "url": "https://www.aibase.com/news/32719",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "id": "aa7c573148567ee8b96b881f5eb2295d7d842a74",
+        "title": "Claude拒绝透露Dario Amodei妻子的信息",
+        "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
+        "source": "www.reddit.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_efc461748eb8",
+      "title": "人工智能驱动的诈骗经济：说服知识、消费者脆弱性赋能 / AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "primary_url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "6e7adfce93959d8f9d5f772ffd270bb175a7abfb",
+          "title": "人工智能驱动的诈骗经济：说服知识、消费者脆弱性赋能 / AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+          "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T14:23:49Z"
+        },
+        {
+          "id": "35234ac394b2c9db7671b6e52dd1aa56f7b8487d",
+          "title": "人工智能驱动的诈骗经济：说服知识、消费者脆弱性赋能 / AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+          "url": "https://news.ycombinator.com/item?id=50773867",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T14:23:49Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "6e7adfce93959d8f9d5f772ffd270bb175a7abfb",
+          "title": "人工智能驱动的诈骗经济：说服知识、消费者脆弱性赋能 / AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+          "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T14:23:49Z"
+        },
+        {
+          "id": "35234ac394b2c9db7671b6e52dd1aa56f7b8487d",
+          "title": "人工智能驱动的诈骗经济：说服知识、消费者脆弱性赋能 / AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+          "url": "https://news.ycombinator.com/item?id=50773867",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T14:23:49Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.495,
+      "importance": 0.495,
+      "importance_score": 0.495,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7348,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T14:23:49Z",
+      "latest_at": "2026-12-05T14:23:49Z",
+      "primary_item": {
+        "id": "6e7adfce93959d8f9d5f772ffd270bb175a7abfb",
+        "title": "人工智能驱动的诈骗经济：说服知识、消费者脆弱性赋能 / AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+        "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
+      }
+    },
+    {
+      "story_id": "story_577b2de09593",
+      "title": "一位 GitHub 前 CEO 雇用了一名 14 岁少年。AI 能帮助青少年跟上资深程序员的步伐吗？",
+      "url": "https://www.businessinsider.com/thomas-dohmke-entire-14-year-old-ai-intern-github-coding-2026-12",
+      "primary_url": "https://www.businessinsider.com/thomas-dohmke-entire-14-year-old-ai-intern-github-coding-2026-12",
+      "source": "www.businessinsider.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "a8908c007aea4bcb01785bc6753006d02f1e6be2",
+          "title": "一位 GitHub 前 CEO 雇用了一名 14 岁少年。AI 能帮助青少年跟上资深程序员的步伐吗？",
+          "url": "https://www.businessinsider.com/thomas-dohmke-entire-14-year-old-ai-intern-github-coding-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T13:02:08.735000Z"
+        },
+        {
+          "id": "62c24226cc9332a90e57c179b470de68d65d7620",
+          "title": "一位 GitHub 前 CEO 雇用了一名 14 岁少年。AI 能帮助青少年跟上资深程序员的步伐吗？ / GitHub's former CEO hired a 14-year-old for his new startup. It made me rethink who has the edge in AI coding.",
+          "url": "https://www.businessinsider.com/thomas-dohmke-entire-14-year-old-ai-intern-github-coding-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T12:00:01Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Business Insider",
+        "www.businessinsider.com"
+      ],
+      "items": [
+        {
+          "id": "a8908c007aea4bcb01785bc6753006d02f1e6be2",
+          "title": "一位 GitHub 前 CEO 雇用了一名 14 岁少年。AI 能帮助青少年跟上资深程序员的步伐吗？",
+          "url": "https://www.businessinsider.com/thomas-dohmke-entire-14-year-old-ai-intern-github-coding-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T13:02:08.735000Z"
+        },
+        {
+          "id": "62c24226cc9332a90e57c179b470de68d65d7620",
+          "title": "一位 GitHub 前 CEO 雇用了一名 14 岁少年。AI 能帮助青少年跟上资深程序员的步伐吗？ / GitHub's former CEO hired a 14-year-old for his new startup. It made me rethink who has the edge in AI coding.",
+          "url": "https://www.businessinsider.com/thomas-dohmke-entire-14-year-old-ai-intern-github-coding-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T12:00:01Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.4836,
+      "importance": 0.4836,
+      "importance_score": 0.4836,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.6781,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T12:00:01Z",
+      "latest_at": "2026-12-05T13:02:08.735000Z",
+      "primary_item": {
+        "id": "a8908c007aea4bcb01785bc6753006d02f1e6be2",
+        "title": "一位 GitHub 前 CEO 雇用了一名 14 岁少年。AI 能帮助青少年跟上资深程序员的步伐吗？",
+        "url": "https://www.businessinsider.com/thomas-dohmke-entire-14-year-old-ai-intern-github-coding-2026-12",
+        "source": "www.businessinsider.com",
+        "source_name": "Buzzing"
       }
     },
     {
@@ -594,14 +563,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.548,
-      "importance": 0.548,
-      "importance_score": 0.548,
+      "score": 0.4784,
+      "importance": 0.4784,
+      "importance_score": 0.4784,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.6521,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -671,14 +640,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5336,
-      "importance": 0.5336,
-      "importance_score": 0.5336,
+      "score": 0.4635,
+      "importance": 0.4635,
+      "importance_score": 0.4635,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9279,
+        "recency": 0.5777,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -696,99 +665,81 @@
       }
     },
     {
-      "story_id": "story_8da69b1bc103",
-      "title": "Scale AI表示，在裁撤一个关键团队之际，公司做出了“艰难的决定” - Business Insider",
-      "url": "https://www.businessinsider.com/scale-ai-layoffs-frontier-data-jobs-reshapes-training-business-2026-12",
-      "primary_url": "https://www.businessinsider.com/scale-ai-layoffs-frontier-data-jobs-reshapes-training-business-2026-12",
-      "source": "www.businessinsider.com",
-      "source_name": "Buzzing",
+      "story_id": "story_7c08f69e9a61",
+      "title": "只要知道一些东西，或者如何在机器学习博士学位中取得成功（2023） / Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+      "url": "https://kidger.site/thoughts/just-know-stuff",
+      "primary_url": "https://kidger.site/thoughts/just-know-stuff",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
       "sources": [
         {
-          "id": "eb2956c6d027f1114db40871fb10b483e46d2424",
-          "title": "Scale AI表示，在裁撤一个关键团队之际，公司做出了“艰难的决定” - Business Insider",
-          "url": "https://www.businessinsider.com/scale-ai-layoffs-frontier-data-jobs-reshapes-training-business-2026-12",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T07:25:37.035000Z"
+          "id": "6a19a688e9d07dffeae9a8a79bd15f54ab6a9b1b",
+          "title": "只要知道一些东西，或者如何在机器学习博士学位中取得成功（2023） / Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+          "url": "https://kidger.site/thoughts/just-know-stuff",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T13:36:57Z"
         },
         {
-          "id": "eda64eda2f171630f890a83675caf7d360f0362a",
-          "title": "Scale AI表示，在裁减一个核心团队时，它做出了一个“艰难的决定”",
-          "url": "https://www.businessinsider.com/scale-ai-layoffs-frontier-data-jobs-reshapes-training-business-2026-12",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-04T21:33:44.319000Z"
-        },
-        {
-          "id": "81e29fa450f6e8b8e13550f11efd411e2770738e",
-          "title": "Scale AI表示，在裁减一个核心团队时，它做出了一个“艰难的决定” / Scale AI is laying off dozens of employees on its frontier data team",
-          "url": "https://www.businessinsider.com/scale-ai-layoffs-frontier-data-jobs-reshapes-training-business-2026-12",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-04T21:18:10Z"
+          "id": "08e0b356134332b93ac0108bb04fe75d4ddee1a0",
+          "title": "只要知道一些东西，或者如何在机器学习博士学位中取得成功（2023） / Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+          "url": "https://news.ycombinator.com/item?id=50773386",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T13:36:57Z"
         }
       ],
-      "source_count": 3,
+      "source_count": 2,
       "source_names": [
-        "Business Insider",
-        "www.businessinsider.com"
+        "Hacker News · 24h最热",
+        "hackernews"
       ],
       "items": [
         {
-          "id": "eb2956c6d027f1114db40871fb10b483e46d2424",
-          "title": "Scale AI表示，在裁撤一个关键团队之际，公司做出了“艰难的决定” - Business Insider",
-          "url": "https://www.businessinsider.com/scale-ai-layoffs-frontier-data-jobs-reshapes-training-business-2026-12",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T07:25:37.035000Z"
+          "id": "6a19a688e9d07dffeae9a8a79bd15f54ab6a9b1b",
+          "title": "只要知道一些东西，或者如何在机器学习博士学位中取得成功（2023） / Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+          "url": "https://kidger.site/thoughts/just-know-stuff",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T13:36:57Z"
         },
         {
-          "id": "eda64eda2f171630f890a83675caf7d360f0362a",
-          "title": "Scale AI表示，在裁减一个核心团队时，它做出了一个“艰难的决定”",
-          "url": "https://www.businessinsider.com/scale-ai-layoffs-frontier-data-jobs-reshapes-training-business-2026-12",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-04T21:33:44.319000Z"
-        },
-        {
-          "id": "81e29fa450f6e8b8e13550f11efd411e2770738e",
-          "title": "Scale AI表示，在裁减一个核心团队时，它做出了一个“艰难的决定” / Scale AI is laying off dozens of employees on its frontier data team",
-          "url": "https://www.businessinsider.com/scale-ai-layoffs-frontier-data-jobs-reshapes-training-business-2026-12",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-04T21:18:10Z"
+          "id": "08e0b356134332b93ac0108bb04fe75d4ddee1a0",
+          "title": "只要知道一些东西，或者如何在机器学习博士学位中取得成功（2023） / Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+          "url": "https://news.ycombinator.com/item?id=50773386",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T13:36:57Z"
         }
       ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5319,
-      "importance": 0.5319,
-      "importance_score": 0.5319,
-      "importance_label": "多源热议",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.4885,
+      "importance": 0.4885,
+      "importance_score": 0.4885,
+      "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7946,
-        "story_heat": 0.5
+        "recency": 0.7023,
+        "story_heat": 0.25
       },
-      "category": "multi_source",
+      "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-04T21:18:10Z",
-      "latest_at": "2026-12-05T07:25:37.035000Z",
+      "earliest_at": "2026-12-05T13:36:57Z",
+      "latest_at": "2026-12-05T13:36:57Z",
       "primary_item": {
-        "id": "eb2956c6d027f1114db40871fb10b483e46d2424",
-        "title": "Scale AI表示，在裁撤一个关键团队之际，公司做出了“艰难的决定” - Business Insider",
-        "url": "https://www.businessinsider.com/scale-ai-layoffs-frontier-data-jobs-reshapes-training-business-2026-12",
-        "source": "www.businessinsider.com",
-        "source_name": "Buzzing"
+        "id": "6a19a688e9d07dffeae9a8a79bd15f54ab6a9b1b",
+        "title": "只要知道一些东西，或者如何在机器学习博士学位中取得成功（2023） / Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+        "url": "https://kidger.site/thoughts/just-know-stuff",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
       }
     },
     {
@@ -844,14 +795,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5269,
-      "importance": 0.5269,
-      "importance_score": 0.5269,
+      "score": 0.4569,
+      "importance": 0.4569,
+      "importance_score": 0.4569,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8946,
+        "recency": 0.5444,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -922,14 +873,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5225,
-      "importance": 0.5225,
-      "importance_score": 0.5225,
+      "score": 0.4524,
+      "importance": 0.4524,
+      "importance_score": 0.4524,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8723,
+        "recency": 0.5221,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -943,6 +894,84 @@
         "title": "Make Me a Million-Bench：一个让 AI 在现实世界中创办公司的基准测试",
         "url": "https://andonlabs.com/evals/mmm-bench",
         "source": "andonlabs.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_d0e82f4f66a3",
+      "title": "Claude 助力破解黎曼猜想。现在，百万美元的问题来了。",
+      "url": "https://www.businessinsider.com/ai-math-millennium-prize-money-riemann-hypothesis-claude-2026-12",
+      "primary_url": "https://www.businessinsider.com/ai-math-millennium-prize-money-riemann-hypothesis-claude-2026-12",
+      "source": "www.businessinsider.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "f3696dfc50f4e6f16e9295ee2359963c8cae667f",
+          "title": "Claude 助力破解黎曼猜想。现在，百万美元的问题来了。",
+          "url": "https://www.businessinsider.com/ai-math-millennium-prize-money-riemann-hypothesis-claude-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T12:29:36.570000Z"
+        },
+        {
+          "id": "17f971a81e0c7fbd9af38a8c414e0701ad023bd1",
+          "title": "Claude 助力破解黎曼猜想。现在，百万美元的问题来了。 / When AI helps solve a $1 million math problem, who gets the prize?",
+          "url": "https://www.businessinsider.com/ai-math-millennium-prize-money-riemann-hypothesis-claude-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T10:03:01Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Business Insider",
+        "www.businessinsider.com"
+      ],
+      "items": [
+        {
+          "id": "f3696dfc50f4e6f16e9295ee2359963c8cae667f",
+          "title": "Claude 助力破解黎曼猜想。现在，百万美元的问题来了。",
+          "url": "https://www.businessinsider.com/ai-math-millennium-prize-money-riemann-hypothesis-claude-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T12:29:36.570000Z"
+        },
+        {
+          "id": "17f971a81e0c7fbd9af38a8c414e0701ad023bd1",
+          "title": "Claude 助力破解黎曼猜想。现在，百万美元的问题来了。 / When AI helps solve a $1 million math problem, who gets the prize?",
+          "url": "https://www.businessinsider.com/ai-math-millennium-prize-money-riemann-hypothesis-claude-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T10:03:01Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.4791,
+      "importance": 0.4791,
+      "importance_score": 0.4791,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.6555,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T10:03:01Z",
+      "latest_at": "2026-12-05T12:29:36.570000Z",
+      "primary_item": {
+        "id": "f3696dfc50f4e6f16e9295ee2359963c8cae667f",
+        "title": "Claude 助力破解黎曼猜想。现在，百万美元的问题来了。",
+        "url": "https://www.businessinsider.com/ai-math-millennium-prize-money-riemann-hypothesis-claude-2026-12",
+        "source": "www.businessinsider.com",
         "source_name": "Buzzing"
       }
     },
@@ -1000,14 +1029,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.548,
-      "importance": 0.548,
-      "importance_score": 0.548,
+      "score": 0.4784,
+      "importance": 0.4784,
+      "importance_score": 0.4784,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.6521,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1097,14 +1126,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5052,
-      "importance": 0.5052,
-      "importance_score": 0.5052,
+      "score": 0.4352,
+      "importance": 0.4352,
+      "importance_score": 0.4352,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.6612,
+        "recency": 0.3111,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1175,14 +1204,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5024,
-      "importance": 0.5024,
-      "importance_score": 0.5024,
+      "score": 0.4324,
+      "importance": 0.4324,
+      "importance_score": 0.4324,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7722,
+        "recency": 0.4221,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1272,14 +1301,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5008,
-      "importance": 0.5008,
-      "importance_score": 0.5008,
+      "score": 0.4308,
+      "importance": 0.4308,
+      "importance_score": 0.4308,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.639,
+        "recency": 0.2888,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1297,81 +1326,81 @@
       }
     },
     {
-      "story_id": "story_a63a04832944",
-      "title": "我在工作中如此依赖 AI，以至于技能退化了。以下是我正在尝试如何提升技能。",
-      "url": "https://www.businessinsider.com/ai-deskilling-workplace-dependence-how-im-reskilling-2026-11",
-      "primary_url": "https://www.businessinsider.com/ai-deskilling-workplace-dependence-how-im-reskilling-2026-11",
-      "source": "www.businessinsider.com",
-      "source_name": "Buzzing",
+      "story_id": "story_fde640dfb22c",
+      "title": "OpenAI mcpfs：MCP 文件系统工具 / OpenAI mcpfs: MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "primary_url": "https://github.com/openai/mcpfs",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
       "sources": [
         {
-          "id": "2925faeafa8813df5082df1aa83ada3e6f1d3a9b",
-          "title": "我在工作中如此依赖 AI，以至于技能退化了。以下是我正在尝试如何提升技能。",
-          "url": "https://www.businessinsider.com/ai-deskilling-workplace-dependence-how-im-reskilling-2026-11",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T10:05:52.178000Z"
+          "id": "c05b44151b37ea1230feb5926d2ae70f32152a88",
+          "title": "OpenAI mcpfs：MCP 文件系统工具 / OpenAI mcpfs: MCP Filesystem Tools",
+          "url": "https://github.com/openai/mcpfs",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T13:06:08Z"
         },
         {
-          "id": "053f104bcfa4f7ea1b5384fde2edb6a80924d015",
-          "title": "我在工作中如此依赖 AI，以至于技能退化了。以下是我正在尝试如何提升技能。 / I leaned on AI so heavily at work that I became deskilled. Here’s how I'm trying to reskill.",
-          "url": "https://www.businessinsider.com/ai-deskilling-workplace-dependence-how-im-reskilling-2026-11",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-05T09:07:01Z"
+          "id": "1ee398482516fc0e5cd7018b09397bb134554ee8",
+          "title": "OpenAI mcpfs：MCP 文件系统工具 / OpenAI mcpfs: MCP Filesystem Tools",
+          "url": "https://news.ycombinator.com/item?id=50773105",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T13:06:08Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Business Insider",
-        "www.businessinsider.com"
+        "Hacker News · 24h最热",
+        "hackernews"
       ],
       "items": [
         {
-          "id": "2925faeafa8813df5082df1aa83ada3e6f1d3a9b",
-          "title": "我在工作中如此依赖 AI，以至于技能退化了。以下是我正在尝试如何提升技能。",
-          "url": "https://www.businessinsider.com/ai-deskilling-workplace-dependence-how-im-reskilling-2026-11",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T10:05:52.178000Z"
+          "id": "c05b44151b37ea1230feb5926d2ae70f32152a88",
+          "title": "OpenAI mcpfs：MCP 文件系统工具 / OpenAI mcpfs: MCP Filesystem Tools",
+          "url": "https://github.com/openai/mcpfs",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T13:06:08Z"
         },
         {
-          "id": "053f104bcfa4f7ea1b5384fde2edb6a80924d015",
-          "title": "我在工作中如此依赖 AI，以至于技能退化了。以下是我正在尝试如何提升技能。 / I leaned on AI so heavily at work that I became deskilled. Here’s how I'm trying to reskill.",
-          "url": "https://www.businessinsider.com/ai-deskilling-workplace-dependence-how-im-reskilling-2026-11",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-05T09:07:01Z"
+          "id": "1ee398482516fc0e5cd7018b09397bb134554ee8",
+          "title": "OpenAI mcpfs：MCP 文件系统工具 / OpenAI mcpfs: MCP Filesystem Tools",
+          "url": "https://news.ycombinator.com/item?id=50773105",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T13:06:08Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5292,
-      "importance": 0.5292,
-      "importance_score": 0.5292,
+      "score": 0.4842,
+      "importance": 0.4842,
+      "importance_score": 0.4842,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9059,
+        "recency": 0.6809,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-05T09:07:01Z",
-      "latest_at": "2026-12-05T10:05:52.178000Z",
+      "earliest_at": "2026-12-05T13:06:08Z",
+      "latest_at": "2026-12-05T13:06:08Z",
       "primary_item": {
-        "id": "2925faeafa8813df5082df1aa83ada3e6f1d3a9b",
-        "title": "我在工作中如此依赖 AI，以至于技能退化了。以下是我正在尝试如何提升技能。",
-        "url": "https://www.businessinsider.com/ai-deskilling-workplace-dependence-how-im-reskilling-2026-11",
-        "source": "www.businessinsider.com",
-        "source_name": "Buzzing"
+        "id": "c05b44151b37ea1230feb5926d2ae70f32152a88",
+        "title": "OpenAI mcpfs：MCP 文件系统工具 / OpenAI mcpfs: MCP Filesystem Tools",
+        "url": "https://github.com/openai/mcpfs",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
       }
     },
     {
@@ -1447,14 +1476,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.4875,
-      "importance": 0.4875,
-      "importance_score": 0.4875,
+      "score": 0.4174,
+      "importance": 0.4174,
+      "importance_score": 0.4174,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.5723,
+        "recency": 0.2222,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1525,14 +1554,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4868,
-      "importance": 0.4868,
-      "importance_score": 0.4868,
+      "score": 0.4168,
+      "importance": 0.4168,
+      "importance_score": 0.4168,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.6942,
+        "recency": 0.3441,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1547,6 +1576,84 @@
         "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
         "source": "New York Times",
         "source_name": "TechURLs"
+      }
+    },
+    {
+      "story_id": "story_34b712404ebe",
+      "title": "徒步旅行者正从 AI 那里得到错误建议。一支搜救队建议使用这个提示词。",
+      "url": "https://www.businessinsider.com/search-and-rescue-ai-prompt-planning-hikes-outdoor-safety-2026-12",
+      "primary_url": "https://www.businessinsider.com/search-and-rescue-ai-prompt-planning-hikes-outdoor-safety-2026-12",
+      "source": "www.businessinsider.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "8119ca547f204b11f9d7a3d89e9ac75333cb0ddc",
+          "title": "徒步旅行者正从 AI 那里得到错误建议。一支搜救队建议使用这个提示词。",
+          "url": "https://www.businessinsider.com/search-and-rescue-ai-prompt-planning-hikes-outdoor-safety-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T11:09:35.658000Z"
+        },
+        {
+          "id": "b94ab27df6c4198b75fa79521886f475022df8b3",
+          "title": "徒步旅行者正从 AI 那里得到错误建议。一支搜救队建议使用这个提示词。 / Hikers are getting bad advice from AI. A search and rescue team recommends this prompt for planning a safer trip.",
+          "url": "https://www.businessinsider.com/search-and-rescue-ai-prompt-planning-hikes-outdoor-safety-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T11:03:01Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Business Insider",
+        "www.businessinsider.com"
+      ],
+      "items": [
+        {
+          "id": "8119ca547f204b11f9d7a3d89e9ac75333cb0ddc",
+          "title": "徒步旅行者正从 AI 那里得到错误建议。一支搜救队建议使用这个提示词。",
+          "url": "https://www.businessinsider.com/search-and-rescue-ai-prompt-planning-hikes-outdoor-safety-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T11:09:35.658000Z"
+        },
+        {
+          "id": "b94ab27df6c4198b75fa79521886f475022df8b3",
+          "title": "徒步旅行者正从 AI 那里得到错误建议。一支搜救队建议使用这个提示词。 / Hikers are getting bad advice from AI. A search and rescue team recommends this prompt for planning a safer trip.",
+          "url": "https://www.businessinsider.com/search-and-rescue-ai-prompt-planning-hikes-outdoor-safety-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T11:03:01Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.468,
+      "importance": 0.468,
+      "importance_score": 0.468,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.5999,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T11:03:01Z",
+      "latest_at": "2026-12-05T11:09:35.658000Z",
+      "primary_item": {
+        "id": "8119ca547f204b11f9d7a3d89e9ac75333cb0ddc",
+        "title": "徒步旅行者正从 AI 那里得到错误建议。一支搜救队建议使用这个提示词。",
+        "url": "https://www.businessinsider.com/search-and-rescue-ai-prompt-planning-hikes-outdoor-safety-2026-12",
+        "source": "www.businessinsider.com",
+        "source_name": "Buzzing"
       }
     }
   ]
