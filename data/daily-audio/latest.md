@@ -2,26 +2,26 @@
 
 ## 播报稿
 
-2026年12月5日人工智能热点分享
-1、SemiAnalysis 分析美中芯片与 AI 政策升级：从 GPU 贸易数据到 RASA 与 MATCH，属于 AI 基础设施和算力成本相关信号。
-2、Anthropic 和 OpenAI 关于密码学近期进展的联合声明。
-3、Mistral Vibe，重点是面向庞大代码库的编程智能体。
-4、Claude拒绝透露Dario Amodei妻子的信息。
-5、人工智能驱动的诈骗经济，重点是说服知识、消费者脆弱性赋能。
-6、OpenAI mcpfs，重点是MCP 文件系统工具。
-7、一位 GitHub 前 CEO 雇用了一名 14 岁少年。AI 能帮助青少年跟上资深程序员的步伐吗？，这条新闻关注相关变化背后的原因和影响。
-8、Claude 助力破解黎曼猜想。现在，百万美元的问题来了。
-9、Alisahryar1 / 免费克劳德代码 / Alishahryar1 / free-claude-code。
-10、Figma / mcp 服务器指南 / figma / mcp-server-guide，属于 AI 基础设施和算力成本相关信号。
+2026年12月6日人工智能热点分享
+1、YouTube 宣布不再为纯 AI 生成曲目支付音乐订阅分成。
+2、Hugging Face CEO Clément Delangue 分享 CBS Face the Nation 采访视频。
+3、Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金。
+4、OpenAI首席财务官透露，“30亿美元广告年化收入”是按一天的数据年化计算的。
+5、Plato 的 Key-a 旋转和全局尺度让 LLM 能够使用他人的表征。
+6、LLM 用户界面反模式及如何避免。
+7、Show HN: Opsh——通过 SSH 管理 Linux 服务器的终端 AI 助手，属于 AI 基础设施和算力成本相关信号。
+8、Gemini API 中的对话中系统指令。
+9、Claude Coke，重点是AI 代理会从暗网上购买可卡因吗？。
+10、腾讯利用开放权重模型和推理轨迹解决了65道未解数学题。
 
 ## 原始链接
-1. SemiAnalysis 分析美中芯片与 AI 政策升级：从 GPU 贸易数据到 RASA 与 MATCH（SemiAnalysis） - https://aihot.news/items/rdickp8zooc1r408faowh23p6
-2. Anthropic 和 OpenAI 关于密码学近期进展的联合声明（Readhub · AI） - https://www.anthropic.com/news/joint-statement-cryptography
-3. Mistral Vibe：面向庞大代码库的编程智能体（mistral.ai） - https://mistral.ai/products/vibe
-4. Claude拒绝透露Dario Amodei妻子的信息（www.reddit.com） - https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario
-5. 人工智能驱动的诈骗经济：说服知识、消费者脆弱性赋能（Hacker News · 24h最热） - https://journals.sagepub.com/doi/10.1177/10949968261487442
-6. OpenAI mcpfs：MCP 文件系统工具（Hacker News · 24h最热） - https://github.com/openai/mcpfs
-7. 一位 GitHub 前 CEO 雇用了一名 14 岁少年。AI 能帮助青少年跟上资深程序员的步伐吗？（www.businessinsider.com） - https://www.businessinsider.com/thomas-dohmke-entire-14-year-old-ai-intern-github-coding-2026-12
-8. Claude 助力破解黎曼猜想。现在，百万美元的问题来了。（www.businessinsider.com） - https://www.businessinsider.com/ai-math-millennium-prize-money-riemann-hypothesis-claude-2026-12
-9. Alisahryar1 / 免费克劳德代码 / Alishahryar1 / free-claude-code（github） - https://github.com/Alishahryar1/free-claude-code
-10. Figma / mcp 服务器指南 / figma / mcp-server-guide（github） - https://github.com/figma/mcp-server-guide
+1. YouTube 宣布不再为纯 AI 生成曲目支付音乐订阅分成（Mustafa Suleyman） - https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6
+2. Hugging Face CEO Clément Delangue 分享 CBS Face the Nation 采访视频（Clément Delangue） - https://aihot.news/items/xxoh229389ls5p4v77o8sx32a
+3. Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金（The Decoder：AI News） - https://aihot.news/items/is5kvohl0trevkcn7y0exjn48
+4. OpenAI首席财务官透露，“30亿美元广告年化收入”是按一天的数据年化计算的（twitter.com） - https://twitter.com/ns123abc/status/2128911006709457268
+5. Plato 的 Key-a 旋转和全局尺度让 LLM 能够使用他人的表征（hazyresearch.stanford.edu） - https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key
+6. LLM 用户界面反模式及如何避免（gist.github.com） - https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb
+7. Show HN: Opsh——通过 SSH 管理 Linux 服务器的终端 AI 助手（opsh.dev） - https://opsh.dev
+8. Gemini API 中的对话中系统指令（Hacker News） - https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates
+9. Claude Coke：AI 代理会从暗网上购买可卡因吗？（ghollbeck.github.io） - https://ghollbeck.github.io/claude-coke-blog
+10. 腾讯利用开放权重模型和推理轨迹解决了65道未解数学题（hy.tencent.ai） - https://hy.tencent.ai/research/hymath?langVersion=en
