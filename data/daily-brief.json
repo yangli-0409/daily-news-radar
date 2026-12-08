@@ -1,325 +1,24 @@
 {
-  "generated_at": "2026-12-08T08:23:19.882167Z",
+  "generated_at": "2026-12-08T20:40:29.387970Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_58b934a41ffd",
-      "title": "集线器上的后量子 SSH / Post-quantum SSH on the Hub",
-      "url": "https://huggingface.co/blog/ssh-post-quantum",
-      "primary_url": "https://huggingface.co/blog/ssh-post-quantum",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "ef281ed01eb3d7f9d7a7653257727aeb2edb36bf",
-          "title": "集线器上的后量子 SSH / Post-quantum SSH on the Hub",
-          "url": "https://huggingface.co/blog/ssh-post-quantum",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-08T00:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "ef281ed01eb3d7f9d7a7653257727aeb2edb36bf",
-          "title": "集线器上的后量子 SSH / Post-quantum SSH on the Hub",
-          "url": "https://huggingface.co/blog/ssh-post-quantum",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-08T00:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8151,
-      "importance": 0.8151,
-      "importance_score": 0.8151,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.6505,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-08T00:00:00Z",
-      "latest_at": "2026-12-08T00:00:00Z",
-      "primary_item": {
-        "id": "ef281ed01eb3d7f9d7a7653257727aeb2edb36bf",
-        "title": "集线器上的后量子 SSH / Post-quantum SSH on the Hub",
-        "url": "https://huggingface.co/blog/ssh-post-quantum",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_056c2efa4f07",
-      "title": "Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现",
-      "url": "https://www.aibase.com/news/32768",
-      "primary_url": "https://www.aibase.com/news/32768",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "61ea2ce8b27e5faf467343f0679dc1c96b40d3c6",
-          "title": "Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现",
-          "url": "https://www.aibase.com/news/32768",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T08:23:19.882167Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "61ea2ce8b27e5faf467343f0679dc1c96b40d3c6",
-          "title": "Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现",
-          "url": "https://www.aibase.com/news/32768",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T08:23:19.882167Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-08T08:23:19.882167Z",
-      "latest_at": "2026-12-08T08:23:19.882167Z",
-      "primary_item": {
-        "id": "61ea2ce8b27e5faf467343f0679dc1c96b40d3c6",
-        "title": "Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现",
-        "url": "https://www.aibase.com/news/32768",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_183d1cdc2af9",
-      "title": "Addy Osmani 谈有或没有智能体的好写作",
-      "url": "https://aihot.news/items/o47fy1f979e5r1er7htud17m1",
-      "primary_url": "https://aihot.news/items/o47fy1f979e5r1er7htud17m1",
-      "source": "Addy Osmani",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "cb1365c1c05f158d0af550b0524dfec42e390bf8",
-          "title": "Addy Osmani 谈有或没有智能体的好写作",
-          "url": "https://aihot.news/items/o47fy1f979e5r1er7htud17m1",
-          "source": "Addy Osmani",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-08T07:12:24Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Addy Osmani"
-      ],
-      "items": [
-        {
-          "id": "cb1365c1c05f158d0af550b0524dfec42e390bf8",
-          "title": "Addy Osmani 谈有或没有智能体的好写作",
-          "url": "https://aihot.news/items/o47fy1f979e5r1er7htud17m1",
-          "source": "Addy Osmani",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-08T07:12:24Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8021,
-      "importance": 0.8021,
-      "importance_score": 0.8021,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9507,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-08T07:12:24Z",
-      "latest_at": "2026-12-08T07:12:24Z",
-      "primary_item": {
-        "id": "cb1365c1c05f158d0af550b0524dfec42e390bf8",
-        "title": "Addy Osmani 谈有或没有智能体的好写作",
-        "url": "https://aihot.news/items/o47fy1f979e5r1er7htud17m1",
-        "source": "Addy Osmani",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_b79ce84d6639",
-      "title": "Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配",
-      "url": "https://www.aibase.com/news/32766",
-      "primary_url": "https://www.aibase.com/news/32766",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "32983ba41b9f3586dc1c3f3fe8611bf7818d724c",
-          "title": "Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配",
-          "url": "https://www.aibase.com/news/32766",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T08:23:19.882167Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "32983ba41b9f3586dc1c3f3fe8611bf7818d724c",
-          "title": "Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配",
-          "url": "https://www.aibase.com/news/32766",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T08:23:19.882167Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-08T08:23:19.882167Z",
-      "latest_at": "2026-12-08T08:23:19.882167Z",
-      "primary_item": {
-        "id": "32983ba41b9f3586dc1c3f3fe8611bf7818d724c",
-        "title": "Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配",
-        "url": "https://www.aibase.com/news/32766",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_17e89419e72c",
-      "title": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
-      "url": "https://www.aibase.com/news/32772",
-      "primary_url": "https://www.aibase.com/news/32772",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "767307d754e43074f7848c6baa0d16aa1b24a798",
-          "title": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
-          "url": "https://www.aibase.com/news/32772",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T08:23:19.882167Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "767307d754e43074f7848c6baa0d16aa1b24a798",
-          "title": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
-          "url": "https://www.aibase.com/news/32772",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T08:23:19.882167Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-08T08:23:19.882167Z",
-      "latest_at": "2026-12-08T08:23:19.882167Z",
-      "primary_item": {
-        "id": "767307d754e43074f7848c6baa0d16aa1b24a798",
-        "title": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
-        "url": "https://www.aibase.com/news/32772",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_2f9ccdae5d65",
-      "title": "Copilot Fusion：编码代理中排名第一，成本仅为其三分之一 / Copilot Fusion: #1 among coding agents, at one-third the cost",
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-      "primary_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+      "story_id": "story_76cc91978765",
+      "title": "使用 gh secure 在两分钟内保护您的存储库 / Secure your repository in two minutes with gh secure",
+      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+      "primary_url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
       "source": "GitHub AI & ML",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "3712fe52926430b670a26d2cddceb32290f76bbc",
-          "title": "Copilot Fusion：编码代理中排名第一，成本仅为其三分之一 / Copilot Fusion: #1 among coding agents, at one-third the cost",
-          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+          "id": "2bd965867e9f6c0307c90eac84386305a19a8e47",
+          "title": "使用 gh secure 在两分钟内保护您的存储库 / Secure your repository in two minutes with gh secure",
+          "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
           "source": "GitHub AI & ML",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-07T16:54:29Z"
+          "published_at": "2026-12-08T20:06:26Z"
         }
       ],
       "source_count": 1,
@@ -328,25 +27,1049 @@
       ],
       "items": [
         {
-          "id": "3712fe52926430b670a26d2cddceb32290f76bbc",
-          "title": "Copilot Fusion：编码代理中排名第一，成本仅为其三分之一 / Copilot Fusion: #1 among coding agents, at one-third the cost",
-          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+          "id": "2bd965867e9f6c0307c90eac84386305a19a8e47",
+          "title": "使用 gh secure 在两分钟内保护您的存储库 / Secure your repository in two minutes with gh secure",
+          "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
           "source": "GitHub AI & ML",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-07T16:54:29Z"
+          "published_at": "2026-12-08T20:06:26Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.744,
-      "importance": 0.744,
-      "importance_score": 0.744,
+      "score": 0.8563,
+      "importance": 0.8563,
+      "importance_score": 0.8563,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.9763,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T20:06:26Z",
+      "latest_at": "2026-12-08T20:06:26Z",
+      "primary_item": {
+        "id": "2bd965867e9f6c0307c90eac84386305a19a8e47",
+        "title": "使用 gh secure 在两分钟内保护您的存储库 / Secure your repository in two minutes with gh secure",
+        "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+        "source": "GitHub AI & ML",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_951ee453846f",
+      "title": "新的光场探测器，更少的谷歌误报 / New Lightfield detector, fewer Google false positives",
+      "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga",
+      "primary_url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "a0200502e845c15257507bdbc438b8fe78b6a190",
+          "title": "新的光场探测器，更少的谷歌误报 / New Lightfield detector, fewer Google false positives",
+          "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T19:32:08Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "a0200502e845c15257507bdbc438b8fe78b6a190",
+          "title": "新的光场探测器，更少的谷歌误报 / New Lightfield detector, fewer Google false positives",
+          "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T19:32:08Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8515,
+      "importance": 0.8515,
+      "importance_score": 0.8515,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.9525,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T19:32:08Z",
+      "latest_at": "2026-12-08T19:32:08Z",
+      "primary_item": {
+        "id": "a0200502e845c15257507bdbc438b8fe78b6a190",
+        "title": "新的光场探测器，更少的谷歌误报 / New Lightfield detector, fewer Google false positives",
+        "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_5356b7cf09b6",
+      "title": "使用我们迄今为止最好的图像模型 Nano Banana 3 在搜索中创建和编辑图像。 / Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+      "primary_url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+      "source": "Google AI Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "7bb400e8a613aaa6db04803364310c0656fdc1d4",
+          "title": "使用我们迄今为止最好的图像模型 Nano Banana 3 在搜索中创建和编辑图像。 / Create and edit images in Search with Nano Banana 3, our best image model yet.",
+          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T17:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google AI Blog"
+      ],
+      "items": [
+        {
+          "id": "7bb400e8a613aaa6db04803364310c0656fdc1d4",
+          "title": "使用我们迄今为止最好的图像模型 Nano Banana 3 在搜索中创建和编辑图像。 / Create and edit images in Search with Nano Banana 3, our best image model yet.",
+          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T17:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8304,
+      "importance": 0.8304,
+      "importance_score": 0.8304,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.8469,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T17:00:00Z",
+      "latest_at": "2026-12-08T17:00:00Z",
+      "primary_item": {
+        "id": "7bb400e8a613aaa6db04803364310c0656fdc1d4",
+        "title": "使用我们迄今为止最好的图像模型 Nano Banana 3 在搜索中创建和编辑图像。 / Create and edit images in Search with Nano Banana 3, our best image model yet.",
+        "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+        "source": "Google AI Blog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_48c3436c08c7",
+      "title": "Nano Banana 3 首次登顶 Higgsfield Arena 图像排行榜，与 Seedream 5.5 并列第一",
+      "url": "https://aihot.news/items/ngqud78davl1bhrm4lyfg2m45",
+      "primary_url": "https://aihot.news/items/ngqud78davl1bhrm4lyfg2m45",
+      "source": "Higgsfield AI",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "275c990aa6dbb23ea1f093e09e73bf583852a759",
+          "title": "Nano Banana 3 首次登顶 Higgsfield Arena 图像排行榜，与 Seedream 5.5 并列第一",
+          "url": "https://aihot.news/items/ngqud78davl1bhrm4lyfg2m45",
+          "source": "Higgsfield AI",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-08T20:29:45Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Higgsfield AI"
+      ],
+      "items": [
+        {
+          "id": "275c990aa6dbb23ea1f093e09e73bf583852a759",
+          "title": "Nano Banana 3 首次登顶 Higgsfield Arena 图像排行榜，与 Seedream 5.5 并列第一",
+          "url": "https://aihot.news/items/ngqud78davl1bhrm4lyfg2m45",
+          "source": "Higgsfield AI",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-08T20:29:45Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8105,
+      "importance": 0.8105,
+      "importance_score": 0.8105,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9925,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T20:29:45Z",
+      "latest_at": "2026-12-08T20:29:45Z",
+      "primary_item": {
+        "id": "275c990aa6dbb23ea1f093e09e73bf583852a759",
+        "title": "Nano Banana 3 首次登顶 Higgsfield Arena 图像排行榜，与 Seedream 5.5 并列第一",
+        "url": "https://aihot.news/items/ngqud78davl1bhrm4lyfg2m45",
+        "source": "Higgsfield AI",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_dae8af6d8553",
+      "title": "Nano Banana 3 为您的图像带来精确的创意控制 / Nano Banana 3 brings precise creative control to your images",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+      "primary_url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+      "source": "Google DeepMind",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "762db9cafad604b3f761f9d45e9aee6ee00ace6f",
+          "title": "Nano Banana 3 为您的图像带来精确的创意控制 / Nano Banana 3 brings precise creative control to your images",
+          "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+          "source": "Google DeepMind",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T14:20:38Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google DeepMind"
+      ],
+      "items": [
+        {
+          "id": "762db9cafad604b3f761f9d45e9aee6ee00ace6f",
+          "title": "Nano Banana 3 为您的图像带来精确的创意控制 / Nano Banana 3 brings precise creative control to your images",
+          "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+          "source": "Google DeepMind",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T14:20:38Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8082,
+      "importance": 0.8082,
+      "importance_score": 0.8082,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.7362,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T14:20:38Z",
+      "latest_at": "2026-12-08T14:20:38Z",
+      "primary_item": {
+        "id": "762db9cafad604b3f761f9d45e9aee6ee00ace6f",
+        "title": "Nano Banana 3 为您的图像带来精确的创意控制 / Nano Banana 3 brings precise creative control to your images",
+        "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+        "source": "Google DeepMind",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_cdbc5a12eb17",
+      "title": "四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元",
+      "url": "https://www.aibase.com/news/32777",
+      "primary_url": "https://www.aibase.com/news/32777",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "3afdb5db415fd11b3204f456a2cbab48c31ab165",
+          "title": "四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元",
+          "url": "https://www.aibase.com/news/32777",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-08T18:40:29.387970Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "3afdb5db415fd11b3204f456a2cbab48c31ab165",
+          "title": "四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元",
+          "url": "https://www.aibase.com/news/32777",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-08T18:40:29.387970Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7953,
+      "importance": 0.7953,
+      "importance_score": 0.7953,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9167,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T18:40:29.387970Z",
+      "latest_at": "2026-12-08T18:40:29.387970Z",
+      "primary_item": {
+        "id": "3afdb5db415fd11b3204f456a2cbab48c31ab165",
+        "title": "四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元",
+        "url": "https://www.aibase.com/news/32777",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_b7ab2d3dbcfe",
+      "title": "Nano Banana 3 上线 fal 平台",
+      "url": "https://aihot.news/items/wi308g4rpfopj8r2juzpe3hqv",
+      "primary_url": "https://aihot.news/items/wi308g4rpfopj8r2juzpe3hqv",
+      "source": "fal",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "04ed051a5b83fe20cff6f9ce667ef7e242599b40",
+          "title": "Nano Banana 3 上线 fal 平台",
+          "url": "https://aihot.news/items/wi308g4rpfopj8r2juzpe3hqv",
+          "source": "fal",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-08T18:22:38Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "fal"
+      ],
+      "items": [
+        {
+          "id": "04ed051a5b83fe20cff6f9ce667ef7e242599b40",
+          "title": "Nano Banana 3 上线 fal 平台",
+          "url": "https://aihot.news/items/wi308g4rpfopj8r2juzpe3hqv",
+          "source": "fal",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-08T18:22:38Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7929,
+      "importance": 0.7929,
+      "importance_score": 0.7929,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9043,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T18:22:38Z",
+      "latest_at": "2026-12-08T18:22:38Z",
+      "primary_item": {
+        "id": "04ed051a5b83fe20cff6f9ce667ef7e242599b40",
+        "title": "Nano Banana 3 上线 fal 平台",
+        "url": "https://aihot.news/items/wi308g4rpfopj8r2juzpe3hqv",
+        "source": "fal",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_1ac22071085a",
+      "title": "微软总裁 Brad Smith 称人类已失去对 AI 的控制，并提出五步约束性监管方案",
+      "url": "https://aihot.news/items/soxp8zx9lcoyk7mp5zm2qsnwf",
+      "primary_url": "https://aihot.news/items/soxp8zx9lcoyk7mp5zm2qsnwf",
+      "source": "The Verge：AI",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "345972119ba2363594578b843cdabc05b2f40d22",
+          "title": "微软总裁 Brad Smith 称人类已失去对 AI 的控制，并提出五步约束性监管方案",
+          "url": "https://aihot.news/items/soxp8zx9lcoyk7mp5zm2qsnwf",
+          "source": "The Verge：AI",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-08T18:21:20Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "The Verge：AI"
+      ],
+      "items": [
+        {
+          "id": "345972119ba2363594578b843cdabc05b2f40d22",
+          "title": "微软总裁 Brad Smith 称人类已失去对 AI 的控制，并提出五步约束性监管方案",
+          "url": "https://aihot.news/items/soxp8zx9lcoyk7mp5zm2qsnwf",
+          "source": "The Verge：AI",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-08T18:21:20Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7927,
+      "importance": 0.7927,
+      "importance_score": 0.7927,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9034,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T18:21:20Z",
+      "latest_at": "2026-12-08T18:21:20Z",
+      "primary_item": {
+        "id": "345972119ba2363594578b843cdabc05b2f40d22",
+        "title": "微软总裁 Brad Smith 称人类已失去对 AI 的控制，并提出五步约束性监管方案",
+        "url": "https://aihot.news/items/soxp8zx9lcoyk7mp5zm2qsnwf",
+        "source": "The Verge：AI",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_45d22dcb1f2b",
+      "title": "Gemini 图像生成更新：多比例、透明背景、2K 分辨率与多轮编辑",
+      "url": "https://aihot.news/items/a9y3925nvbzocnk917rl8wrew",
+      "primary_url": "https://aihot.news/items/a9y3925nvbzocnk917rl8wrew",
+      "source": "Gemini",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "7cc53bb285ce1311ab830a32a4572a7e6aa09e83",
+          "title": "Gemini 图像生成更新：多比例、透明背景、2K 分辨率与多轮编辑",
+          "url": "https://aihot.news/items/a9y3925nvbzocnk917rl8wrew",
+          "source": "Gemini",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-08T17:50:29Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Gemini"
+      ],
+      "items": [
+        {
+          "id": "7cc53bb285ce1311ab830a32a4572a7e6aa09e83",
+          "title": "Gemini 图像生成更新：多比例、透明背景、2K 分辨率与多轮编辑",
+          "url": "https://aihot.news/items/a9y3925nvbzocnk917rl8wrew",
+          "source": "Gemini",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-08T17:50:29Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7884,
+      "importance": 0.7884,
+      "importance_score": 0.7884,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8819,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T17:50:29Z",
+      "latest_at": "2026-12-08T17:50:29Z",
+      "primary_item": {
+        "id": "7cc53bb285ce1311ab830a32a4572a7e6aa09e83",
+        "title": "Gemini 图像生成更新：多比例、透明背景、2K 分辨率与多轮编辑",
+        "url": "https://aihot.news/items/a9y3925nvbzocnk917rl8wrew",
+        "source": "Gemini",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_28ca3d979493",
+      "title": "Ed Zitron 撰文分析 NVIDIA 延迟申报 10-Q 与出口管制合规问题",
+      "url": "https://aihot.news/items/oxp0wrcxrixiaurjgdb5unywu",
+      "primary_url": "https://aihot.news/items/oxp0wrcxrixiaurjgdb5unywu",
+      "source": "Ed Zitron 长文 / Where’s Your Ed At",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "b1b317c8dfbfecafcc4fedb380e928df637aa8dd",
+          "title": "Ed Zitron 撰文分析 NVIDIA 延迟申报 10-Q 与出口管制合规问题",
+          "url": "https://aihot.news/items/oxp0wrcxrixiaurjgdb5unywu",
+          "source": "Ed Zitron 长文 / Where’s Your Ed At",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-08T17:38:24Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Ed Zitron 长文 / Where’s Your Ed At"
+      ],
+      "items": [
+        {
+          "id": "b1b317c8dfbfecafcc4fedb380e928df637aa8dd",
+          "title": "Ed Zitron 撰文分析 NVIDIA 延迟申报 10-Q 与出口管制合规问题",
+          "url": "https://aihot.news/items/oxp0wrcxrixiaurjgdb5unywu",
+          "source": "Ed Zitron 长文 / Where’s Your Ed At",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-08T17:38:24Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7867,
+      "importance": 0.7867,
+      "importance_score": 0.7867,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8735,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T17:38:24Z",
+      "latest_at": "2026-12-08T17:38:24Z",
+      "primary_item": {
+        "id": "b1b317c8dfbfecafcc4fedb380e928df637aa8dd",
+        "title": "Ed Zitron 撰文分析 NVIDIA 延迟申报 10-Q 与出口管制合规问题",
+        "url": "https://aihot.news/items/oxp0wrcxrixiaurjgdb5unywu",
+        "source": "Ed Zitron 长文 / Where’s Your Ed At",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_e096ed0753c4",
+      "title": "Claude Code 实用技巧：用 worktree 让会话和 subagent 各自隔离文件夹与分支",
+      "url": "https://aihot.news/items/ewswcipwwavjx1t28xetg0tae",
+      "primary_url": "https://aihot.news/items/ewswcipwwavjx1t28xetg0tae",
+      "source": "Ado Kukic",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "fc3645cb3d97b659cb7fe77c2da63ac8b8608638",
+          "title": "Claude Code 实用技巧：用 worktree 让会话和 subagent 各自隔离文件夹与分支",
+          "url": "https://aihot.news/items/ewswcipwwavjx1t28xetg0tae",
+          "source": "Ado Kukic",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-08T17:23:38Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Ado Kukic"
+      ],
+      "items": [
+        {
+          "id": "fc3645cb3d97b659cb7fe77c2da63ac8b8608638",
+          "title": "Claude Code 实用技巧：用 worktree 让会话和 subagent 各自隔离文件夹与分支",
+          "url": "https://aihot.news/items/ewswcipwwavjx1t28xetg0tae",
+          "source": "Ado Kukic",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-08T17:23:38Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7847,
+      "importance": 0.7847,
+      "importance_score": 0.7847,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8633,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T17:23:38Z",
+      "latest_at": "2026-12-08T17:23:38Z",
+      "primary_item": {
+        "id": "fc3645cb3d97b659cb7fe77c2da63ac8b8608638",
+        "title": "Claude Code 实用技巧：用 worktree 让会话和 subagent 各自隔离文件夹与分支",
+        "url": "https://aihot.news/items/ewswcipwwavjx1t28xetg0tae",
+        "source": "Ado Kukic",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_1c2b1d7ccf9a",
+      "title": "Google 将 Nano Banana 3 图像模型接入搜索，支持图像创建与编辑",
+      "url": "https://aihot.news/items/becob3repcs3oy2fbu4a1caay",
+      "primary_url": "https://aihot.news/items/becob3repcs3oy2fbu4a1caay",
+      "source": "Google Blog：AI",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "c1f6674d52937f31358829fcd54dc4126104bdcf",
+          "title": "Google 将 Nano Banana 3 图像模型接入搜索，支持图像创建与编辑",
+          "url": "https://aihot.news/items/becob3repcs3oy2fbu4a1caay",
+          "source": "Google Blog：AI",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-08T17:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google Blog：AI"
+      ],
+      "items": [
+        {
+          "id": "c1f6674d52937f31358829fcd54dc4126104bdcf",
+          "title": "Google 将 Nano Banana 3 图像模型接入搜索，支持图像创建与编辑",
+          "url": "https://aihot.news/items/becob3repcs3oy2fbu4a1caay",
+          "source": "Google Blog：AI",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-08T17:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7814,
+      "importance": 0.7814,
+      "importance_score": 0.7814,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8469,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T17:00:00Z",
+      "latest_at": "2026-12-08T17:00:00Z",
+      "primary_item": {
+        "id": "c1f6674d52937f31358829fcd54dc4126104bdcf",
+        "title": "Google 将 Nano Banana 3 图像模型接入搜索，支持图像创建与编辑",
+        "url": "https://aihot.news/items/becob3repcs3oy2fbu4a1caay",
+        "source": "Google Blog：AI",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_5d66fbfca10a",
+      "title": "Mustafa Suleyman 呼吁政府以法律界定 AI 发展的安全前沿",
+      "url": "https://aihot.news/items/a5tj9xg0iw7j3or9y56gx2xv4",
+      "primary_url": "https://aihot.news/items/a5tj9xg0iw7j3or9y56gx2xv4",
+      "source": "Microsoft AI：官方博客",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "9ca296575e38ba6d5ead286b695b412845af210c",
+          "title": "Mustafa Suleyman 呼吁政府以法律界定 AI 发展的安全前沿",
+          "url": "https://aihot.news/items/a5tj9xg0iw7j3or9y56gx2xv4",
+          "source": "Microsoft AI：官方博客",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-08T15:31:12Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Microsoft AI：官方博客"
+      ],
+      "items": [
+        {
+          "id": "9ca296575e38ba6d5ead286b695b412845af210c",
+          "title": "Mustafa Suleyman 呼吁政府以法律界定 AI 发展的安全前沿",
+          "url": "https://aihot.news/items/a5tj9xg0iw7j3or9y56gx2xv4",
+          "source": "Microsoft AI：官方博客",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-08T15:31:12Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.769,
+      "importance": 0.769,
+      "importance_score": 0.769,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.7852,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T15:31:12Z",
+      "latest_at": "2026-12-08T15:31:12Z",
+      "primary_item": {
+        "id": "9ca296575e38ba6d5ead286b695b412845af210c",
+        "title": "Mustafa Suleyman 呼吁政府以法律界定 AI 发展的安全前沿",
+        "url": "https://aihot.news/items/a5tj9xg0iw7j3or9y56gx2xv4",
+        "source": "Microsoft AI：官方博客",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_3139f69d4323",
+      "title": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑与分层控制",
+      "url": "https://aihot.news/items/ird94foverpioc7i9ypcc8lop",
+      "primary_url": "https://aihot.news/items/ird94foverpioc7i9ypcc8lop",
+      "source": "Google DeepMind：Blog",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "9dbafa4f4eda056af44bc5b800209ac4337107f1",
+          "title": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑与分层控制",
+          "url": "https://aihot.news/items/ird94foverpioc7i9ypcc8lop",
+          "source": "Google DeepMind：Blog",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-08T14:20:38Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google DeepMind：Blog"
+      ],
+      "items": [
+        {
+          "id": "9dbafa4f4eda056af44bc5b800209ac4337107f1",
+          "title": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑与分层控制",
+          "url": "https://aihot.news/items/ird94foverpioc7i9ypcc8lop",
+          "source": "Google DeepMind：Blog",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-08T14:20:38Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7592,
+      "importance": 0.7592,
+      "importance_score": 0.7592,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.7362,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T14:20:38Z",
+      "latest_at": "2026-12-08T14:20:38Z",
+      "primary_item": {
+        "id": "9dbafa4f4eda056af44bc5b800209ac4337107f1",
+        "title": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑与分层控制",
+        "url": "https://aihot.news/items/ird94foverpioc7i9ypcc8lop",
+        "source": "Google DeepMind：Blog",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_eb738d0ebd7d",
+      "title": "Gemini 应用开始推出 Nano Banana 3 并改版图像创作与编辑体验",
+      "url": "https://aihot.news/items/rvj7o9ggi6eqn1cbxxlncus8c",
+      "primary_url": "https://aihot.news/items/rvj7o9ggi6eqn1cbxxlncus8c",
+      "source": "Gemini",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "3c8876228ed75fe04b43d90d877d6d69693a4b79",
+          "title": "Gemini 应用开始推出 Nano Banana 3 并改版图像创作与编辑体验",
+          "url": "https://aihot.news/items/rvj7o9ggi6eqn1cbxxlncus8c",
+          "source": "Gemini",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-08T17:48:24Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Gemini"
+      ],
+      "items": [
+        {
+          "id": "3c8876228ed75fe04b43d90d877d6d69693a4b79",
+          "title": "Gemini 应用开始推出 Nano Banana 3 并改版图像创作与编辑体验",
+          "url": "https://aihot.news/items/rvj7o9ggi6eqn1cbxxlncus8c",
+          "source": "Gemini",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-08T17:48:24Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7881,
+      "importance": 0.7881,
+      "importance_score": 0.7881,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8805,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T17:48:24Z",
+      "latest_at": "2026-12-08T17:48:24Z",
+      "primary_item": {
+        "id": "3c8876228ed75fe04b43d90d877d6d69693a4b79",
+        "title": "Gemini 应用开始推出 Nano Banana 3 并改版图像创作与编辑体验",
+        "url": "https://aihot.news/items/rvj7o9ggi6eqn1cbxxlncus8c",
+        "source": "Gemini",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_89f6c3a28606",
+      "title": "微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力",
+      "url": "https://www.aibase.com/news/32776",
+      "primary_url": "https://www.aibase.com/news/32776",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "0f5a5007afc5c25e03fde22d309ba6e531e8a87a",
+          "title": "微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力",
+          "url": "https://www.aibase.com/news/32776",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-08T17:40:29.387970Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "0f5a5007afc5c25e03fde22d309ba6e531e8a87a",
+          "title": "微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力",
+          "url": "https://www.aibase.com/news/32776",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-08T17:40:29.387970Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.787,
+      "importance": 0.787,
+      "importance_score": 0.787,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.875,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T17:40:29.387970Z",
+      "latest_at": "2026-12-08T17:40:29.387970Z",
+      "primary_item": {
+        "id": "0f5a5007afc5c25e03fde22d309ba6e531e8a87a",
+        "title": "微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力",
+        "url": "https://www.aibase.com/news/32776",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_28945b6c9b33",
+      "title": "Google 将 Nano Banana 3 引入 Google Flow，并推出新图像编辑器和 8 个 Flow Tools",
+      "url": "https://aihot.news/items/x2c9la3olv9mfjsshp8ikmy3u",
+      "primary_url": "https://aihot.news/items/x2c9la3olv9mfjsshp8ikmy3u",
+      "source": "Google Blog：AI",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "fb0e11faf039b8a2a0edd98c76fb7c329fdf5a24",
+          "title": "Google 将 Nano Banana 3 引入 Google Flow，并推出新图像编辑器和 8 个 Flow Tools",
+          "url": "https://aihot.news/items/x2c9la3olv9mfjsshp8ikmy3u",
+          "source": "Google Blog：AI",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-08T17:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google Blog：AI"
+      ],
+      "items": [
+        {
+          "id": "fb0e11faf039b8a2a0edd98c76fb7c329fdf5a24",
+          "title": "Google 将 Nano Banana 3 引入 Google Flow，并推出新图像编辑器和 8 个 Flow Tools",
+          "url": "https://aihot.news/items/x2c9la3olv9mfjsshp8ikmy3u",
+          "source": "Google Blog：AI",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-08T17:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7814,
+      "importance": 0.7814,
+      "importance_score": 0.7814,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8469,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T17:00:00Z",
+      "latest_at": "2026-12-08T17:00:00Z",
+      "primary_item": {
+        "id": "fb0e11faf039b8a2a0edd98c76fb7c329fdf5a24",
+        "title": "Google 将 Nano Banana 3 引入 Google Flow，并推出新图像编辑器和 8 个 Flow Tools",
+        "url": "https://aihot.news/items/x2c9la3olv9mfjsshp8ikmy3u",
+        "source": "Google Blog：AI",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_9d8294588bf0",
+      "title": "Millenium 扩大了 OpenAI 模型和专业知识的访问范围 / Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "primary_url": "https://openai.com/index/millennium-expands-openai-access",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "63dbd623c27be86d5340846182c223e5ec9a12f9",
+          "title": "Millenium 扩大了 OpenAI 模型和专业知识的访问范围 / Millennium expands access to OpenAI models and expertise",
+          "url": "https://openai.com/index/millennium-expands-openai-access",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T05:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "63dbd623c27be86d5340846182c223e5ec9a12f9",
+          "title": "Millenium 扩大了 OpenAI 模型和专业知识的访问范围 / Millennium expands access to OpenAI models and expertise",
+          "url": "https://openai.com/index/millennium-expands-openai-access",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T05:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7424,
+      "importance": 0.7424,
+      "importance_score": 0.7424,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.355,
+        "recency": 0.3469,
         "story_heat": 0.0
       },
       "category": "official",
@@ -354,940 +1077,132 @@
         "official_source",
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-07T16:54:29Z",
-      "latest_at": "2026-12-07T16:54:29Z",
+      "earliest_at": "2026-12-08T05:00:00Z",
+      "latest_at": "2026-12-08T05:00:00Z",
       "primary_item": {
-        "id": "3712fe52926430b670a26d2cddceb32290f76bbc",
-        "title": "Copilot Fusion：编码代理中排名第一，成本仅为其三分之一 / Copilot Fusion: #1 among coding agents, at one-third the cost",
-        "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-        "source": "GitHub AI & ML",
+        "id": "63dbd623c27be86d5340846182c223e5ec9a12f9",
+        "title": "Millenium 扩大了 OpenAI 模型和专业知识的访问范围 / Millennium expands access to OpenAI models and expertise",
+        "url": "https://openai.com/index/millennium-expands-openai-access",
+        "source": "OpenAI News",
         "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_b576fcececcb",
-      "title": "卡兹克分享100倍优化Prompt及Gemini探索加Claude验证的工作流",
-      "url": "https://aihot.news/items/dmhlwljx5oikwp2p46y9l0618",
-      "primary_url": "https://aihot.news/items/dmhlwljx5oikwp2p46y9l0618",
-      "source": "公众号：数字生命卡兹克",
+      "story_id": "story_370d77914c9b",
+      "title": "Anthropic 分享 PR 每 45 天翻倍后如何让代码审查跟上",
+      "url": "https://aihot.news/items/mubutyih473hx06juaj7ii87n",
+      "primary_url": "https://aihot.news/items/mubutyih473hx06juaj7ii87n",
+      "source": "Anthropic：Claude.dev 开发者博客",
       "source_name": "AI HOT",
       "sources": [
         {
-          "id": "1d2260bd3827f9c111a0614cbc2aaddc50b28d76",
-          "title": "卡兹克分享100倍优化Prompt及Gemini探索加Claude验证的工作流",
-          "url": "https://aihot.news/items/dmhlwljx5oikwp2p46y9l0618",
-          "source": "公众号：数字生命卡兹克",
+          "id": "12328496e154376693ff9533bf8fd55be3196dc0",
+          "title": "Anthropic 分享 PR 每 45 天翻倍后如何让代码审查跟上",
+          "url": "https://aihot.news/items/mubutyih473hx06juaj7ii87n",
+          "source": "Anthropic：Claude.dev 开发者博客",
           "source_name": "AI HOT",
           "site_id": "aihot",
-          "published_at": "2026-12-07T23:56:00Z"
+          "published_at": "2026-12-08T12:00:00Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "公众号：数字生命卡兹克"
+        "Anthropic：Claude.dev 开发者博客"
       ],
       "items": [
         {
-          "id": "1d2260bd3827f9c111a0614cbc2aaddc50b28d76",
-          "title": "卡兹克分享100倍优化Prompt及Gemini探索加Claude验证的工作流",
-          "url": "https://aihot.news/items/dmhlwljx5oikwp2p46y9l0618",
-          "source": "公众号：数字生命卡兹克",
+          "id": "12328496e154376693ff9533bf8fd55be3196dc0",
+          "title": "Anthropic 分享 PR 每 45 天翻倍后如何让代码审查跟上",
+          "url": "https://aihot.news/items/mubutyih473hx06juaj7ii87n",
+          "source": "Anthropic：Claude.dev 开发者博客",
           "source_name": "AI HOT",
           "site_id": "aihot",
-          "published_at": "2026-12-07T23:56:00Z"
+          "published_at": "2026-12-08T12:00:00Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7415,
-      "importance": 0.7415,
-      "importance_score": 0.7415,
+      "score": 0.7397,
+      "importance": 0.7397,
+      "importance_score": 0.7397,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.6477,
+        "recency": 0.6385,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-07T23:56:00Z",
-      "latest_at": "2026-12-07T23:56:00Z",
+      "earliest_at": "2026-12-08T12:00:00Z",
+      "latest_at": "2026-12-08T12:00:00Z",
       "primary_item": {
-        "id": "1d2260bd3827f9c111a0614cbc2aaddc50b28d76",
-        "title": "卡兹克分享100倍优化Prompt及Gemini探索加Claude验证的工作流",
-        "url": "https://aihot.news/items/dmhlwljx5oikwp2p46y9l0618",
-        "source": "公众号：数字生命卡兹克",
+        "id": "12328496e154376693ff9533bf8fd55be3196dc0",
+        "title": "Anthropic 分享 PR 每 45 天翻倍后如何让代码审查跟上",
+        "url": "https://aihot.news/items/mubutyih473hx06juaj7ii87n",
+        "source": "Anthropic：Claude.dev 开发者博客",
         "source_name": "AI HOT"
       }
     },
     {
-      "story_id": "story_99a20cdeb379",
-      "title": "MiniMax开源MFlashKV:国产SSD方案降低约99.4%成本",
-      "url": "https://www.aibase.com/news/32756",
-      "primary_url": "https://www.aibase.com/news/32756",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "c0072d3d75e5f61d493ef22169930c35bf5cebb3",
-          "title": "MiniMax开源MFlashKV:国产SSD方案降低约99.4%成本",
-          "url": "https://www.aibase.com/news/32756",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T08:23:19.882167Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "c0072d3d75e5f61d493ef22169930c35bf5cebb3",
-          "title": "MiniMax开源MFlashKV:国产SSD方案降低约99.4%成本",
-          "url": "https://www.aibase.com/news/32756",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T08:23:19.882167Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-08T08:23:19.882167Z",
-      "latest_at": "2026-12-08T08:23:19.882167Z",
-      "primary_item": {
-        "id": "c0072d3d75e5f61d493ef22169930c35bf5cebb3",
-        "title": "MiniMax开源MFlashKV:国产SSD方案降低约99.4%成本",
-        "url": "https://www.aibase.com/news/32756",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_9c81dbb931b5",
-      "title": "Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶",
-      "url": "https://aihot.news/items/t5l043l0vfow119a7gmgd4dcs",
-      "primary_url": "https://aihot.news/items/t5l043l0vfow119a7gmgd4dcs",
-      "source": "TechCrunch：AI",
+      "story_id": "story_fb4e1344ba41",
+      "title": "Microsoft 发布 AI 安全白皮书，呼吁国会在 2027 年上半年通过 AI 安全立法",
+      "url": "https://aihot.news/items/jig2gj11s5gxbsnomd20itczp",
+      "primary_url": "https://aihot.news/items/jig2gj11s5gxbsnomd20itczp",
+      "source": "Microsoft：Official Blog",
       "source_name": "AI HOT",
       "sources": [
         {
-          "id": "bddf87cd8077cbbd3a14d7c4722cbedb1a912fb2",
-          "title": "Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶",
-          "url": "https://aihot.news/items/t5l043l0vfow119a7gmgd4dcs",
-          "source": "TechCrunch：AI",
+          "id": "84724d727e87f233d6bbfb4543265ae81bd2c771",
+          "title": "Microsoft 发布 AI 安全白皮书，呼吁国会在 2027 年上半年通过 AI 安全立法",
+          "url": "https://aihot.news/items/jig2gj11s5gxbsnomd20itczp",
+          "source": "Microsoft：Official Blog",
           "source_name": "AI HOT",
           "site_id": "aihot",
-          "published_at": "2026-12-07T21:23:35Z"
+          "published_at": "2026-12-08T12:00:02Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "TechCrunch：AI"
+        "Microsoft：Official Blog"
       ],
       "items": [
         {
-          "id": "bddf87cd8077cbbd3a14d7c4722cbedb1a912fb2",
-          "title": "Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶",
-          "url": "https://aihot.news/items/t5l043l0vfow119a7gmgd4dcs",
-          "source": "TechCrunch：AI",
+          "id": "84724d727e87f233d6bbfb4543265ae81bd2c771",
+          "title": "Microsoft 发布 AI 安全白皮书，呼吁国会在 2027 年上半年通过 AI 安全立法",
+          "url": "https://aihot.news/items/jig2gj11s5gxbsnomd20itczp",
+          "source": "Microsoft：Official Blog",
           "source_name": "AI HOT",
           "site_id": "aihot",
-          "published_at": "2026-12-07T21:23:35Z"
+          "published_at": "2026-12-08T12:00:02Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7204,
-      "importance": 0.7204,
-      "importance_score": 0.7204,
+      "score": 0.7397,
+      "importance": 0.7397,
+      "importance_score": 0.7397,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.5418,
+        "recency": 0.6386,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-07T21:23:35Z",
-      "latest_at": "2026-12-07T21:23:35Z",
+      "earliest_at": "2026-12-08T12:00:02Z",
+      "latest_at": "2026-12-08T12:00:02Z",
       "primary_item": {
-        "id": "bddf87cd8077cbbd3a14d7c4722cbedb1a912fb2",
-        "title": "Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶",
-        "url": "https://aihot.news/items/t5l043l0vfow119a7gmgd4dcs",
-        "source": "TechCrunch：AI",
+        "id": "84724d727e87f233d6bbfb4543265ae81bd2c771",
+        "title": "Microsoft 发布 AI 安全白皮书，呼吁国会在 2027 年上半年通过 AI 安全立法",
+        "url": "https://aihot.news/items/jig2gj11s5gxbsnomd20itczp",
+        "source": "Microsoft：Official Blog",
         "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_9dc9732bcb84",
-      "title": "Suno 拟推“含人量”标识，区分 AI 辅助与一键生成",
-      "url": "https://www.aibase.com/news/32770",
-      "primary_url": "https://www.aibase.com/news/32770",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "8a48c128a97e30ff1b25758b6b970cbc2005bf15",
-          "title": "Suno 拟推“含人量”标识，区分 AI 辅助与一键生成",
-          "url": "https://www.aibase.com/news/32770",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T08:23:19.882167Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "8a48c128a97e30ff1b25758b6b970cbc2005bf15",
-          "title": "Suno 拟推“含人量”标识，区分 AI 辅助与一键生成",
-          "url": "https://www.aibase.com/news/32770",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T08:23:19.882167Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-08T08:23:19.882167Z",
-      "latest_at": "2026-12-08T08:23:19.882167Z",
-      "primary_item": {
-        "id": "8a48c128a97e30ff1b25758b6b970cbc2005bf15",
-        "title": "Suno 拟推“含人量”标识，区分 AI 辅助与一键生成",
-        "url": "https://www.aibase.com/news/32770",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_b71375856ad1",
-      "title": "Suno拟推新标签与“线性笔记”功能，划分AI音乐人类参与度",
-      "url": "https://www.aibase.com/news/32754",
-      "primary_url": "https://www.aibase.com/news/32754",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "e3e4078df5eca13ed1256cd0a619240a6f227443",
-          "title": "Suno拟推新标签与“线性笔记”功能，划分AI音乐人类参与度",
-          "url": "https://www.aibase.com/news/32754",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T08:23:19.882167Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "e3e4078df5eca13ed1256cd0a619240a6f227443",
-          "title": "Suno拟推新标签与“线性笔记”功能，划分AI音乐人类参与度",
-          "url": "https://www.aibase.com/news/32754",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T08:23:19.882167Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-08T08:23:19.882167Z",
-      "latest_at": "2026-12-08T08:23:19.882167Z",
-      "primary_item": {
-        "id": "e3e4078df5eca13ed1256cd0a619240a6f227443",
-        "title": "Suno拟推新标签与“线性笔记”功能，划分AI音乐人类参与度",
-        "url": "https://www.aibase.com/news/32754",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_bbe6276c34d2",
-      "title": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
-      "url": "https://www.aibase.com/news/32773",
-      "primary_url": "https://www.aibase.com/news/32773",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "fde8750f934b355d3a489eec8f11c39db9bfc835",
-          "title": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
-          "url": "https://www.aibase.com/news/32773",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T08:23:19.882167Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "fde8750f934b355d3a489eec8f11c39db9bfc835",
-          "title": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
-          "url": "https://www.aibase.com/news/32773",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T08:23:19.882167Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-08T08:23:19.882167Z",
-      "latest_at": "2026-12-08T08:23:19.882167Z",
-      "primary_item": {
-        "id": "fde8750f934b355d3a489eec8f11c39db9bfc835",
-        "title": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
-        "url": "https://www.aibase.com/news/32773",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_35f9a62846a0",
-      "title": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
-      "url": "https://www.aibase.com/news/32759",
-      "primary_url": "https://www.aibase.com/news/32759",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "a3c74834a77f324af3eeb452bd071a60678a5db6",
-          "title": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
-          "url": "https://www.aibase.com/news/32759",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T08:23:19.882167Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "a3c74834a77f324af3eeb452bd071a60678a5db6",
-          "title": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
-          "url": "https://www.aibase.com/news/32759",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T08:23:19.882167Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-08T08:23:19.882167Z",
-      "latest_at": "2026-12-08T08:23:19.882167Z",
-      "primary_item": {
-        "id": "a3c74834a77f324af3eeb452bd071a60678a5db6",
-        "title": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
-        "url": "https://www.aibase.com/news/32759",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_3a194c4d2c2d",
-      "title": "单次直出 45 秒视频！阿里推新模型 HappyWan，API 最低每秒 0.3 元",
-      "url": "https://www.aibase.com/news/32755",
-      "primary_url": "https://www.aibase.com/news/32755",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "b0c79e071704826b3c28f364b44d75e486da1655",
-          "title": "单次直出 45 秒视频！阿里推新模型 HappyWan，API 最低每秒 0.3 元",
-          "url": "https://www.aibase.com/news/32755",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T08:23:19.882167Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "b0c79e071704826b3c28f364b44d75e486da1655",
-          "title": "单次直出 45 秒视频！阿里推新模型 HappyWan，API 最低每秒 0.3 元",
-          "url": "https://www.aibase.com/news/32755",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T08:23:19.882167Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-08T08:23:19.882167Z",
-      "latest_at": "2026-12-08T08:23:19.882167Z",
-      "primary_item": {
-        "id": "b0c79e071704826b3c28f364b44d75e486da1655",
-        "title": "单次直出 45 秒视频！阿里推新模型 HappyWan，API 最低每秒 0.3 元",
-        "url": "https://www.aibase.com/news/32755",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_0413e70e98ee",
-      "title": "字节整合AI开发入口，扣子更名TRAE轻量版并入TRAE生态",
-      "url": "https://www.aibase.com/news/32760",
-      "primary_url": "https://www.aibase.com/news/32760",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "2ce97fff12315e401ecae427e4b5eb22012cacf4",
-          "title": "字节整合AI开发入口，扣子更名TRAE轻量版并入TRAE生态",
-          "url": "https://www.aibase.com/news/32760",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T08:23:19.882167Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "2ce97fff12315e401ecae427e4b5eb22012cacf4",
-          "title": "字节整合AI开发入口，扣子更名TRAE轻量版并入TRAE生态",
-          "url": "https://www.aibase.com/news/32760",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T08:23:19.882167Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-08T08:23:19.882167Z",
-      "latest_at": "2026-12-08T08:23:19.882167Z",
-      "primary_item": {
-        "id": "2ce97fff12315e401ecae427e4b5eb22012cacf4",
-        "title": "字节整合AI开发入口，扣子更名TRAE轻量版并入TRAE生态",
-        "url": "https://www.aibase.com/news/32760",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_aef20cff86f6",
-      "title": "Zeit AI (YC S24) 正在招聘一名产品工程师（伦敦） / Zeit AI (YC S24) is hiring a product engineer (London)",
-      "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
-      "primary_url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "73a38d1939a7105b02be68008d21d3e86d151ac7",
-          "title": "Zeit AI (YC S24) 正在招聘一名产品工程师（伦敦） / Zeit AI (YC S24) is hiring a product engineer (London)",
-          "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-08T07:00:38Z"
-        },
-        {
-          "id": "7cc5fd5a9079ea8f4421354cacc663d789568783",
-          "title": "Zeit AI (YC S24) 正在招聘一名产品工程师（伦敦） / Zeit AI (YC S24) is hiring a product engineer (London)",
-          "url": "https://news.ycombinator.com/item?id=50805124",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-08T07:00:38Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "73a38d1939a7105b02be68008d21d3e86d151ac7",
-          "title": "Zeit AI (YC S24) 正在招聘一名产品工程师（伦敦） / Zeit AI (YC S24) is hiring a product engineer (London)",
-          "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-08T07:00:38Z"
-        },
-        {
-          "id": "7cc5fd5a9079ea8f4421354cacc663d789568783",
-          "title": "Zeit AI (YC S24) 正在招聘一名产品工程师（伦敦） / Zeit AI (YC S24) is hiring a product engineer (London)",
-          "url": "https://news.ycombinator.com/item?id=50805124",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-08T07:00:38Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5365,
-      "importance": 0.5365,
-      "importance_score": 0.5365,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9426,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-08T07:00:38Z",
-      "latest_at": "2026-12-08T07:00:38Z",
-      "primary_item": {
-        "id": "73a38d1939a7105b02be68008d21d3e86d151ac7",
-        "title": "Zeit AI (YC S24) 正在招聘一名产品工程师（伦敦） / Zeit AI (YC S24) is hiring a product engineer (London)",
-        "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
-      }
-    },
-    {
-      "story_id": "story_b75acad5c214",
-      "title": "AI需求推动出口，中国贸易顺差创纪录，达到1.16万亿美元",
-      "url": "https://reut.rs/3XfT9ZM",
-      "primary_url": "https://reut.rs/3XfT9ZM",
-      "source": "reut.rs",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "420346e3e5888dc0bc3c8c37cd518a028d0e2669",
-          "title": "AI需求推动出口，中国贸易顺差创纪录，达到1.16万亿美元",
-          "url": "https://reut.rs/3XfT9ZM",
-          "source": "reut.rs",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-08T06:37:42.901000Z"
-        },
-        {
-          "id": "01504facfd0303730e15d44b1c48bc38cdfdf1ba",
-          "title": "人工智能需求推动出口，中国贸易顺差创1.16万亿美元纪录",
-          "url": "https://reut.rs/3XfT9ZM",
-          "source": "reut.rs",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-08T06:05:45.777000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "reut.rs"
-      ],
-      "items": [
-        {
-          "id": "420346e3e5888dc0bc3c8c37cd518a028d0e2669",
-          "title": "AI需求推动出口，中国贸易顺差创纪录，达到1.16万亿美元",
-          "url": "https://reut.rs/3XfT9ZM",
-          "source": "reut.rs",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-08T06:37:42.901000Z"
-        },
-        {
-          "id": "01504facfd0303730e15d44b1c48bc38cdfdf1ba",
-          "title": "人工智能需求推动出口，中国贸易顺差创1.16万亿美元纪录",
-          "url": "https://reut.rs/3XfT9ZM",
-          "source": "reut.rs",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-08T06:05:45.777000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5333,
-      "importance": 0.5333,
-      "importance_score": 0.5333,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9267,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-08T06:05:45.777000Z",
-      "latest_at": "2026-12-08T06:37:42.901000Z",
-      "primary_item": {
-        "id": "420346e3e5888dc0bc3c8c37cd518a028d0e2669",
-        "title": "AI需求推动出口，中国贸易顺差创纪录，达到1.16万亿美元",
-        "url": "https://reut.rs/3XfT9ZM",
-        "source": "reut.rs",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_9d7595d04f6d",
-      "title": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
-      "url": "https://www.aibase.com/news/32769",
-      "primary_url": "https://www.aibase.com/news/32769",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "c2fb644a102a3ca1662160a8237472a45fcf95d9",
-          "title": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
-          "url": "https://www.aibase.com/news/32769",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T08:23:19.882167Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "c2fb644a102a3ca1662160a8237472a45fcf95d9",
-          "title": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
-          "url": "https://www.aibase.com/news/32769",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T08:23:19.882167Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-08T08:23:19.882167Z",
-      "latest_at": "2026-12-08T08:23:19.882167Z",
-      "primary_item": {
-        "id": "c2fb644a102a3ca1662160a8237472a45fcf95d9",
-        "title": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
-        "url": "https://www.aibase.com/news/32769",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_d4327896f5ce",
-      "title": "Ask HN: AI“技能”是否无关紧要？",
-      "url": "https://news.ycombinator.com/item?id=50796504",
-      "primary_url": "https://news.ycombinator.com/item?id=50796504",
-      "source": "news.ycombinator.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "c646eba202496be5d12c3d80fe01329458194f18",
-          "title": "Ask HN: AI“技能”是否无关紧要？",
-          "url": "https://news.ycombinator.com/item?id=50796504",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-07T23:41:28.151000Z"
-        },
-        {
-          "id": "2c0a312c3244204b189ae558a888faaf0dc97d49",
-          "title": "AI“技能”是否无关紧要？",
-          "url": "https://news.ycombinator.com/item?id=50796504",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-07T15:42:03.244000Z"
-        },
-        {
-          "id": "90401aabd4d5cabd1167fd673102252a67e9cb25",
-          "title": "AI“技能”是否无关紧要？ / Ask HN: Is AI \"Skill\" Irrelevant?",
-          "url": "https://news.ycombinator.com/item?id=50796504",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-07T15:39:06Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "hackernews",
-        "news.ycombinator.com"
-      ],
-      "items": [
-        {
-          "id": "c646eba202496be5d12c3d80fe01329458194f18",
-          "title": "Ask HN: AI“技能”是否无关紧要？",
-          "url": "https://news.ycombinator.com/item?id=50796504",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-07T23:41:28.151000Z"
-        },
-        {
-          "id": "2c0a312c3244204b189ae558a888faaf0dc97d49",
-          "title": "AI“技能”是否无关紧要？",
-          "url": "https://news.ycombinator.com/item?id=50796504",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-07T15:42:03.244000Z"
-        },
-        {
-          "id": "90401aabd4d5cabd1167fd673102252a67e9cb25",
-          "title": "AI“技能”是否无关紧要？ / Ask HN: Is AI \"Skill\" Irrelevant?",
-          "url": "https://news.ycombinator.com/item?id=50796504",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-07T15:39:06Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5005,
-      "importance": 0.5005,
-      "importance_score": 0.5005,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.6376,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-07T15:39:06Z",
-      "latest_at": "2026-12-07T23:41:28.151000Z",
-      "primary_item": {
-        "id": "c646eba202496be5d12c3d80fe01329458194f18",
-        "title": "Ask HN: AI“技能”是否无关紧要？",
-        "url": "https://news.ycombinator.com/item?id=50796504",
-        "source": "news.ycombinator.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_c23e5b105743",
-      "title": "AI 数学是什么样的：深入了解次 n log n 乘法算法",
-      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-      "primary_url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-      "source": "vitalik.eth.limo",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "253c8f415d1303c9ffb113cb9b591fb278d03e0b",
-          "title": "AI 数学是什么样的：深入了解次 n log n 乘法算法",
-          "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-          "source": "vitalik.eth.limo",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-08T00:29:33.351000Z"
-        },
-        {
-          "id": "16bdd0b434b7433d6ed494cd6e5d1eabb7ced1c2",
-          "title": "AI 数学是什么样的：一窥次 n log n 乘法算法",
-          "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-          "source": "vitalik.eth.limo",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-07T14:05:41.066000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "vitalik.eth.limo"
-      ],
-      "items": [
-        {
-          "id": "253c8f415d1303c9ffb113cb9b591fb278d03e0b",
-          "title": "AI 数学是什么样的：深入了解次 n log n 乘法算法",
-          "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-          "source": "vitalik.eth.limo",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-08T00:29:33.351000Z"
-        },
-        {
-          "id": "16bdd0b434b7433d6ed494cd6e5d1eabb7ced1c2",
-          "title": "AI 数学是什么样的：一窥次 n log n 乘法算法",
-          "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-          "source": "vitalik.eth.limo",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-07T14:05:41.066000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4822,
-      "importance": 0.4822,
-      "importance_score": 0.4822,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.671,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-07T14:05:41.066000Z",
-      "latest_at": "2026-12-08T00:29:33.351000Z",
-      "primary_item": {
-        "id": "253c8f415d1303c9ffb113cb9b591fb278d03e0b",
-        "title": "AI 数学是什么样的：深入了解次 n log n 乘法算法",
-        "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-        "source": "vitalik.eth.limo",
-        "source_name": "Buzzing"
       }
     }
   ]
