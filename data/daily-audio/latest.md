@@ -2,26 +2,26 @@
 
 ## 播报稿
 
-2026年12月7日人工智能热点分享
-1、Copilot Fusion，重点是编码代理中排名第一，成本仅为其三分之一。
-2、Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶。
-3、Grok Bot 工程负责人批驳 software factory 一词，给出用 Agent 改进代码库的七大类技术清单。
-4、李开复谈中美 AI，重点是美国走高利润 iPhone 路线。
-5、Claude Code 推出 advisor 功能，可在关键节点引入另一个模型提供建议。
-6、蚂蚁开源百灵 Ling-3.2-flash 多模态 MoE 模型。
-7、GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一，说明 AI 编码能力正在嵌入协作和生产力工具。
-8、OpenAI 申请驳回 Tumbler Ridge 校园枪击案相关诉讼，法官拒绝封存 ChatGPT 对话记录。
-9、穆斯塔法·苏莱曼称，微软的 AI 野心让其“有意”落后于 OpenAI 和 Anthropic。
-10、英伟达与北京监管机构的秘密协议帮助中国人工智能实验室迎头赶上 - TechCrunch。
+2026年12月8日人工智能热点分享
+1、使用 gh secure 在两分钟内保护您的存储库。
+2、使用我们迄今为止最好的图像模型 Nano Banana 3 在搜索中创建和编辑图像。
+3、Nano Banana 3 首次登顶 Higgsfield Arena 图像排行榜，与 Seedream 5.5 并列第一。
+4、Nano Banana 3 为您的图像带来精确的创意控制。
+5、四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元。
+6、微软总裁 Brad Smith 称人类已失去对 AI 的控制，并提出五步约束性监管方案。
+7、Gemini 图像生成更新，重点是多比例、透明背景、2K 分辨率与多轮编辑。
+8、Gemini 应用开始推出 Nano Banana 3 并改版图像创作与编辑体验。
+9、微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力，属于 AI 基础设施和算力成本相关信号。
+10、Ed Zitron 撰文分析 NVIDIA 延迟申报 10-Q 与出口管制合规问题。
 
 ## 原始链接
-1. Copilot Fusion：编码代理中排名第一，成本仅为其三分之一（GitHub AI & ML） - https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost
-2. Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶（TechCrunch：AI） - https://aihot.news/items/t5l043l0vfow119a7gmgd4dcs
-3. Grok Bot 工程负责人批驳 software factory 一词，给出用 Agent 改进代码库的七大类技术清单（Lauren Tan） - https://aihot.news/items/vvv37dul17gqokz1zmxrrymkl
-4. 李开复谈中美 AI：美国走高利润 iPhone 路线（AIbase） - https://www.aibase.com/news/32747
-5. Claude Code 推出 advisor 功能，可在关键节点引入另一个模型提供建议（Ado Kukic） - https://aihot.news/items/kxef0jx6pfcpc567rswg6ftfh
-6. 蚂蚁开源百灵 Ling-3.2-flash 多模态 MoE 模型（蚂蚁百灵） - https://aihot.news/items/z2t73byvtylpl830uom6uk14p
-7. GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一（GitHub Blog） - https://aihot.news/items/hn1zhutmbcpt8d4me3s1155nh
-8. OpenAI 申请驳回 Tumbler Ridge 校园枪击案相关诉讼，法官拒绝封存 ChatGPT 对话记录（TechCrunch：AI） - https://aihot.news/items/q9azxqxg4bpkm5w589ez7ow13
-9. 穆斯塔法·苏莱曼称，微软的 AI 野心让其“有意”落后于 OpenAI 和 Anthropic（www.businessinsider.com） - https://www.businessinsider.com/microsoft-ai-ceo-says-it-lags-openai-anthropic-deliberately-2026-12
-10. 英伟达与北京监管机构的秘密协议帮助中国人工智能实验室迎头赶上 - TechCrunch（techcrunch.com） - https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up
+1. 使用 gh secure 在两分钟内保护您的存储库（GitHub AI & ML） - https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure
+2. 使用我们迄今为止最好的图像模型 Nano Banana 3 在搜索中创建和编辑图像。（Google AI Blog） - https://blog.google/products-and-platforms/products/search/nano-banana-3-search
+3. Nano Banana 3 首次登顶 Higgsfield Arena 图像排行榜，与 Seedream 5.5 并列第一（Higgsfield AI） - https://aihot.news/items/ngqud78davl1bhrm4lyfg2m45
+4. Nano Banana 3 为您的图像带来精确的创意控制（谷歌 DeepMind） - https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images
+5. 四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元（AIbase） - https://www.aibase.com/news/32777
+6. 微软总裁 Brad Smith 称人类已失去对 AI 的控制，并提出五步约束性监管方案（The Verge：AI） - https://aihot.news/items/soxp8zx9lcoyk7mp5zm2qsnwf
+7. Gemini 图像生成更新：多比例、透明背景、2K 分辨率与多轮编辑（Gemini） - https://aihot.news/items/a9y3925nvbzocnk917rl8wrew
+8. Gemini 应用开始推出 Nano Banana 3 并改版图像创作与编辑体验（Gemini） - https://aihot.news/items/rvj7o9ggi6eqn1cbxxlncus8c
+9. 微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力（AIbase） - https://www.aibase.com/news/32776
+10. Ed Zitron 撰文分析 NVIDIA 延迟申报 10-Q 与出口管制合规问题（Ed Zitron 长文 / Where’s Your Ed At） - https://aihot.news/items/oxp0wrcxrixiaurjgdb5unywu
