@@ -1,188 +1,13 @@
 {
-  "generated_at": "2026-12-09T05:13:53.859838Z",
+  "generated_at": "2026-12-09T19:12:51.949009Z",
   "merge_strategy": "url_or_title_similarity_v0_6",
-  "total_events": 42,
+  "total_events": 25,
   "events": [
-    {
-      "story_id": "story_b75acad5c214",
-      "item_id": "420346e3e5888dc0bc3c8c37cd518a028d0e2669",
-      "merged_into": "story_b75acad5c214",
-      "reason": "canonical_url",
-      "similarity": 1.0
-    },
-    {
-      "story_id": "story_aef20cff86f6",
-      "item_id": "7cc5fd5a9079ea8f4421354cacc663d789568783",
-      "merged_into": "story_aef20cff86f6",
-      "reason": "title_similarity",
-      "similarity": 1.0
-    },
-    {
-      "story_id": "story_1df66038322e",
-      "item_id": "40516ced83f89f26e696581f9c849b58d9c6e9da",
-      "merged_into": "story_1df66038322e",
-      "reason": "title_similarity",
-      "similarity": 1.0
-    },
-    {
-      "story_id": "story_5f2a21e9819a",
-      "item_id": "426276df67c1488bb23990267242d64941b9b449",
-      "merged_into": "story_5f2a21e9819a",
-      "reason": "title_similarity",
-      "similarity": 1.0
-    },
-    {
-      "story_id": "story_efa336573197",
-      "item_id": "8b1f9916844c0fd97593e2b40cc9fc5b02032f6c",
-      "merged_into": "story_efa336573197",
-      "reason": "canonical_url",
-      "similarity": 1.0
-    },
-    {
-      "story_id": "story_86c668a36500",
-      "item_id": "6d749ab46e0b6bf01be362ed3ec4eb7809b31f2e",
-      "merged_into": "story_86c668a36500",
-      "reason": "canonical_url",
-      "similarity": 1.0
-    },
-    {
-      "story_id": "story_88d5387b9160",
-      "item_id": "5fd4619292a60a0b06bb8b273324345bc54dec49",
-      "merged_into": "story_88d5387b9160",
-      "reason": "title_similarity",
-      "similarity": 1.0
-    },
-    {
-      "story_id": "story_c35d5278e12b",
-      "item_id": "a914e4a8922e801a83ea1dd93f5481042c50b747",
-      "merged_into": "story_c35d5278e12b",
-      "reason": "canonical_url",
-      "similarity": 1.0
-    },
-    {
-      "story_id": "story_bb3d53942d34",
-      "item_id": "1cb512451ce475b6686f859dacfcf09646b35ea1",
-      "merged_into": "story_bb3d53942d34",
-      "reason": "canonical_url",
-      "similarity": 1.0
-    },
-    {
-      "story_id": "story_bb3d53942d34",
-      "item_id": "33c834b1e47062f598365afeebba1c36391154f0",
-      "merged_into": "story_bb3d53942d34",
-      "reason": "title_similarity",
-      "similarity": 1.0
-    },
-    {
-      "story_id": "story_bb3d53942d34",
-      "item_id": "d03d67a4f8aa05782fb665f52ce4e310f392a0a6",
-      "merged_into": "story_bb3d53942d34",
-      "reason": "canonical_url",
-      "similarity": 1.0
-    },
-    {
-      "story_id": "story_5074b5c36e31",
-      "item_id": "369a4079bea9d524f366deadf72fcc158e939806",
-      "merged_into": "story_5074b5c36e31",
-      "reason": "canonical_url",
-      "similarity": 1.0
-    },
-    {
-      "story_id": "story_f914bf3918cd",
-      "item_id": "8b15d595551531e7c1b00c34f38d59230dcdb8af",
-      "merged_into": "story_f914bf3918cd",
-      "reason": "canonical_url",
-      "similarity": 1.0
-    },
-    {
-      "story_id": "story_2f9ccdae5d65",
-      "item_id": "7cab3e724d555e152e3daa372283fce0864fa15d",
-      "merged_into": "story_2f9ccdae5d65",
-      "reason": "title_similarity",
-      "similarity": 1.0
-    },
-    {
-      "story_id": "story_2f9ccdae5d65",
-      "item_id": "393932c6babca082cd3fdf4c3788d755c46f4ee2",
-      "merged_into": "story_2f9ccdae5d65",
-      "reason": "canonical_url",
-      "similarity": 1.0
-    },
-    {
-      "story_id": "story_c1dac8410497",
-      "item_id": "27df3ed7b1d74ce0285d94c43803ca32ba892d9c",
-      "merged_into": "story_c1dac8410497",
-      "reason": "canonical_url",
-      "similarity": 1.0
-    },
-    {
-      "story_id": "story_148b03902e4a",
-      "item_id": "4f8ccfa2a64e3a473724f888a33495e59c9d299e",
-      "merged_into": "story_148b03902e4a",
-      "reason": "title_similarity",
-      "similarity": 1.0
-    },
-    {
-      "story_id": "story_9f0e2e949d73",
-      "item_id": "1661264913cbf209aac6667c3aed391236ecd8c9",
-      "merged_into": "story_9f0e2e949d73",
-      "reason": "canonical_url",
-      "similarity": 1.0
-    },
-    {
-      "story_id": "story_6130e30c0c4d",
-      "item_id": "e1312349ccd538c3e9efad440ab9ae9d05a5e85f",
-      "merged_into": "story_6130e30c0c4d",
-      "reason": "title_similarity",
-      "similarity": 1.0
-    },
-    {
-      "story_id": "story_d96c261218c3",
-      "item_id": "83d23ea4d2b493606bb3df3651ddc611bd209716",
-      "merged_into": "story_d96c261218c3",
-      "reason": "canonical_url",
-      "similarity": 1.0
-    },
-    {
-      "story_id": "story_148b03902e4a",
-      "item_id": "d26987e9eae9ad39abe1f5f48091b4e9e619aa0c",
-      "merged_into": "story_148b03902e4a",
-      "reason": "canonical_url",
-      "similarity": 1.0
-    },
-    {
-      "story_id": "story_f94cbfed6c0f",
-      "item_id": "f79dddf5fcb3be3181932845c24b2775639b0163",
-      "merged_into": "story_f94cbfed6c0f",
-      "reason": "title_similarity",
-      "similarity": 1.0
-    },
-    {
-      "story_id": "story_1df66038322e",
-      "item_id": "7cb687246ee7282ba2308d214b0b74c4e23023a2",
-      "merged_into": "story_1df66038322e",
-      "reason": "canonical_url",
-      "similarity": 1.0
-    },
-    {
-      "story_id": "story_c89bc85d4785",
-      "item_id": "d3e6a3ad180e342bd2bb7068475ada635dd36b86",
-      "merged_into": "story_c89bc85d4785",
-      "reason": "canonical_url",
-      "similarity": 1.0
-    },
     {
       "story_id": "story_a12e08a19c6f",
       "item_id": "c6f21df70eefd80e10a5e5c5e33982465dd436c2",
       "merged_into": "story_a12e08a19c6f",
       "reason": "title_similarity",
-      "similarity": 1.0
-    },
-    {
-      "story_id": "story_bb3d53942d34",
-      "item_id": "97f05cc7ee0efe557183697ecd4fa6ccb48f232e",
-      "merged_into": "story_bb3d53942d34",
-      "reason": "canonical_url",
       "similarity": 1.0
     },
     {
@@ -228,13 +53,6 @@
       "similarity": 1.0
     },
     {
-      "story_id": "story_2f9ccdae5d65",
-      "item_id": "eabf842cf17bf9eb9de1a691b9b36446ae0e2079",
-      "merged_into": "story_2f9ccdae5d65",
-      "reason": "canonical_url",
-      "similarity": 1.0
-    },
-    {
       "story_id": "story_f07aff5edcfd",
       "item_id": "3cc5c3a0f2ddab20cc22554df9b0b562f17b17a7",
       "merged_into": "story_f07aff5edcfd",
@@ -252,13 +70,6 @@
       "story_id": "story_79ac1566422e",
       "item_id": "acd24dbc2fbba4ead448fa4bdc4e04cf8bce4d1e",
       "merged_into": "story_79ac1566422e",
-      "reason": "canonical_url",
-      "similarity": 1.0
-    },
-    {
-      "story_id": "story_9e5d683e023b",
-      "item_id": "bfe01ab335947baa46a9e9fa181b55f32e035de4",
-      "merged_into": "story_9e5d683e023b",
       "reason": "canonical_url",
       "similarity": 1.0
     },
@@ -284,16 +95,86 @@
       "similarity": 1.0
     },
     {
-      "story_id": "story_32a73805d662",
-      "item_id": "e4774c85fe36f9b7c809007f91af1e62459652a4",
-      "merged_into": "story_32a73805d662",
+      "story_id": "story_6cbde97d8260",
+      "item_id": "e710fd6317cfd6d6e7b902ac1b7e1cd253e1d23e",
+      "merged_into": "story_6cbde97d8260",
       "reason": "canonical_url",
       "similarity": 1.0
     },
     {
-      "story_id": "story_6cbde97d8260",
-      "item_id": "e710fd6317cfd6d6e7b902ac1b7e1cd253e1d23e",
-      "merged_into": "story_6cbde97d8260",
+      "story_id": "story_065383748996",
+      "item_id": "56a80f6c5880bb56c2bea063b6daa18da960d5aa",
+      "merged_into": "story_065383748996",
+      "reason": "canonical_url",
+      "similarity": 1.0
+    },
+    {
+      "story_id": "story_e52107b51d3f",
+      "item_id": "3c7f9ef51648166b59ac0bf0b23617f4391d4e71",
+      "merged_into": "story_e52107b51d3f",
+      "reason": "canonical_url",
+      "similarity": 1.0
+    },
+    {
+      "story_id": "story_ca703b2957d0",
+      "item_id": "1714329c105eb6f1ac845221999c6969266b2475",
+      "merged_into": "story_ca703b2957d0",
+      "reason": "canonical_url",
+      "similarity": 1.0
+    },
+    {
+      "story_id": "story_d724972858ae",
+      "item_id": "740acaf96a11b86982aced92011db3fda1f964da",
+      "merged_into": "story_d724972858ae",
+      "reason": "canonical_url",
+      "similarity": 1.0
+    },
+    {
+      "story_id": "story_ca703b2957d0",
+      "item_id": "c69b542afcc551b40778d97cbd6c24389d9883a0",
+      "merged_into": "story_ca703b2957d0",
+      "reason": "canonical_url",
+      "similarity": 1.0
+    },
+    {
+      "story_id": "story_12e56b4a8e5c",
+      "item_id": "569063d6f7b9690f7a9246174ef2b784b87f92ae",
+      "merged_into": "story_12e56b4a8e5c",
+      "reason": "title_similarity",
+      "similarity": 0.8788
+    },
+    {
+      "story_id": "story_7f8934d3c929",
+      "item_id": "d62a9e7648561120db951465bfff555009867387",
+      "merged_into": "story_7f8934d3c929",
+      "reason": "canonical_url",
+      "similarity": 1.0
+    },
+    {
+      "story_id": "story_3c2921f4ee40",
+      "item_id": "0dbef669ca9a8531102b4b25abf06bbcc49bd187",
+      "merged_into": "story_3c2921f4ee40",
+      "reason": "canonical_url",
+      "similarity": 1.0
+    },
+    {
+      "story_id": "story_dc4017edbf19",
+      "item_id": "64bb5cfa1fef28c93c802803ada206b4913d9c8c",
+      "merged_into": "story_dc4017edbf19",
+      "reason": "canonical_url",
+      "similarity": 1.0
+    },
+    {
+      "story_id": "story_4881ca19300f",
+      "item_id": "e07ff87add6f1f63f252ee2eb87a857a54f863dd",
+      "merged_into": "story_4881ca19300f",
+      "reason": "canonical_url",
+      "similarity": 1.0
+    },
+    {
+      "story_id": "story_355f527f248d",
+      "item_id": "e23c64c3b3d12ffbeaa3a0da14a99a1ccc7428bc",
+      "merged_into": "story_355f527f248d",
       "reason": "canonical_url",
       "similarity": 1.0
     }
