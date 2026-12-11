@@ -1,408 +1,24 @@
 {
-  "generated_at": "2026-12-11T01:47:47.592152Z",
+  "generated_at": "2026-12-11T17:24:53.474186Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_8c1be17c4ba0",
-      "title": "2026年5月GitHub安全事件更新 / Update on the May 2026 GitHub security incident",
-      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
-      "primary_url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
-      "source": "GitHub AI & ML",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "798fdeec07cb8df2b64f5ff0de986eefec975dac",
-          "title": "2026年5月GitHub安全事件更新 / Update on the May 2026 GitHub security incident",
-          "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T22:01:44Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub AI & ML"
-      ],
-      "items": [
-        {
-          "id": "798fdeec07cb8df2b64f5ff0de986eefec975dac",
-          "title": "2026年5月GitHub安全事件更新 / Update on the May 2026 GitHub security incident",
-          "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T22:01:44Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8296,
-      "importance": 0.8296,
-      "importance_score": 0.8296,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.843,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T22:01:44Z",
-      "latest_at": "2026-12-10T22:01:44Z",
-      "primary_item": {
-        "id": "798fdeec07cb8df2b64f5ff0de986eefec975dac",
-        "title": "2026年5月GitHub安全事件更新 / Update on the May 2026 GitHub security incident",
-        "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
-        "source": "GitHub AI & ML",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_559affab3ac8",
-      "title": "GitHub Copilot 中的编程工具调用 / Programmatic tool calling in GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot",
-      "primary_url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "4b7bd2693dc514d433fcd0010ab7d5aa0f16bd8c",
-          "title": "GitHub Copilot 中的编程工具调用 / Programmatic tool calling in GitHub Copilot",
-          "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T19:34:24Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "4b7bd2693dc514d433fcd0010ab7d5aa0f16bd8c",
-          "title": "GitHub Copilot 中的编程工具调用 / Programmatic tool calling in GitHub Copilot",
-          "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T19:34:24Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8211,
-      "importance": 0.8211,
-      "importance_score": 0.8211,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7407,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T19:34:24Z",
-      "latest_at": "2026-12-10T19:34:24Z",
-      "primary_item": {
-        "id": "4b7bd2693dc514d433fcd0010ab7d5aa0f16bd8c",
-        "title": "GitHub Copilot 中的编程工具调用 / Programmatic tool calling in GitHub Copilot",
-        "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_b60d63c1d5d6",
-      "title": "14 年谷歌老兵辞职：AI 竞赛太疯狂，难阻失控风险",
-      "url": "https://www.aibase.com/news/32837",
-      "primary_url": "https://www.aibase.com/news/32837",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "bfdd1f3db0a3a71f0f124ad90bc4a9e9806707b5",
-          "title": "14 年谷歌老兵辞职：AI 竞赛太疯狂，难阻失控风险",
-          "url": "https://www.aibase.com/news/32837",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T01:47:47.592152Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "bfdd1f3db0a3a71f0f124ad90bc4a9e9806707b5",
-          "title": "14 年谷歌老兵辞职：AI 竞赛太疯狂，难阻失控风险",
-          "url": "https://www.aibase.com/news/32837",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T01:47:47.592152Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-11T01:47:47.592152Z",
-      "latest_at": "2026-12-11T01:47:47.592152Z",
-      "primary_item": {
-        "id": "bfdd1f3db0a3a71f0f124ad90bc4a9e9806707b5",
-        "title": "14 年谷歌老兵辞职：AI 竞赛太疯狂，难阻失控风险",
-        "url": "https://www.aibase.com/news/32837",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_6038bf24f14a",
-      "title": "OpenAI 承诺向旧金山住房加速基金提供最高 1 亿美元贷款 / Investing in San Francisco",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "primary_url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "e4100296cf76b9a09940d1c6c3447c6e8ec18b00",
-          "title": "OpenAI 承诺向旧金山住房加速基金提供最高 1 亿美元贷款 / Investing in San Francisco",
-          "url": "https://openai.com/index/investing-in-san-francisco-housing",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T15:00:00Z"
-        },
-        {
-          "id": "35d046c94f77d526e61f58e8a366c8526f0cc41d",
-          "title": "OpenAI 承诺向旧金山住房加速基金提供最高 1 亿美元贷款",
-          "url": "https://openai.com/index/investing-in-san-francisco-housing",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "OpenAI News",
-        "Readhub · AI"
-      ],
-      "items": [
-        {
-          "id": "e4100296cf76b9a09940d1c6c3447c6e8ec18b00",
-          "title": "OpenAI 承诺向旧金山住房加速基金提供最高 1 亿美元贷款 / Investing in San Francisco",
-          "url": "https://openai.com/index/investing-in-san-francisco-housing",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T15:00:00Z"
-        },
-        {
-          "id": "35d046c94f77d526e61f58e8a366c8526f0cc41d",
-          "title": "OpenAI 承诺向旧金山住房加速基金提供最高 1 亿美元贷款",
-          "url": "https://openai.com/index/investing-in-san-francisco-housing",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.808,
-      "importance": 0.808,
-      "importance_score": 0.808,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.5501,
-        "story_heat": 0.25
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "multi_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T15:00:00Z",
-      "latest_at": "2026-12-11T01:47:47.592152Z",
-      "primary_item": {
-        "id": "e4100296cf76b9a09940d1c6c3447c6e8ec18b00",
-        "title": "OpenAI 承诺向旧金山住房加速基金提供最高 1 亿美元贷款 / Investing in San Francisco",
-        "url": "https://openai.com/index/investing-in-san-francisco-housing",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_cf110853a2fa",
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "primary_url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "ba98fb80e1824e9db50ebc91f45cff4eb65b73fd",
-          "title": "Training the next Olmo with Google Cloud TPUs",
-          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T15:05:52Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "ba98fb80e1824e9db50ebc91f45cff4eb65b73fd",
-          "title": "Training the next Olmo with Google Cloud TPUs",
-          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T15:05:52Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8048,
-      "importance": 0.8048,
-      "importance_score": 0.8048,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.98,
-        "recency": 0.5542,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T15:05:52Z",
-      "latest_at": "2026-12-10T15:05:52Z",
-      "primary_item": {
-        "id": "ba98fb80e1824e9db50ebc91f45cff4eb65b73fd",
-        "title": "Training the next Olmo with Google Cloud TPUs",
-        "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_759ac6dea00c",
-      "title": "从0到1速通 Google Antigravity：安装设置与 /swarm、/run-workflow 等进阶玩法攻略",
-      "url": "https://aihot.news/items/xbkt87tgnsc7nky0oerty2rxs",
-      "primary_url": "https://aihot.news/items/xbkt87tgnsc7nky0oerty2rxs",
-      "source": "公众号：数字生命卡兹克",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "7fd28c0fd56acfe60c599bbffcc8ca0197eba5c6",
-          "title": "从0到1速通 Google Antigravity：安装设置与 /swarm、/run-workflow 等进阶玩法攻略",
-          "url": "https://aihot.news/items/xbkt87tgnsc7nky0oerty2rxs",
-          "source": "公众号：数字生命卡兹克",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-10T23:56:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "公众号：数字生命卡兹克"
-      ],
-      "items": [
-        {
-          "id": "7fd28c0fd56acfe60c599bbffcc8ca0197eba5c6",
-          "title": "从0到1速通 Google Antigravity：安装设置与 /swarm、/run-workflow 等进阶玩法攻略",
-          "url": "https://aihot.news/items/xbkt87tgnsc7nky0oerty2rxs",
-          "source": "公众号：数字生命卡兹克",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-10T23:56:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7965,
-      "importance": 0.7965,
-      "importance_score": 0.7965,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9224,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T23:56:00Z",
-      "latest_at": "2026-12-10T23:56:00Z",
-      "primary_item": {
-        "id": "7fd28c0fd56acfe60c599bbffcc8ca0197eba5c6",
-        "title": "从0到1速通 Google Antigravity：安装设置与 /swarm、/run-workflow 等进阶玩法攻略",
-        "url": "https://aihot.news/items/xbkt87tgnsc7nky0oerty2rxs",
-        "source": "公众号：数字生命卡兹克",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_2ec9060bd953",
-      "title": "准确、可靠的真实世界音频转录 / Accurate, robust transcription for real-world audio",
-      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
-      "primary_url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+      "story_id": "story_dd771960aa9c",
+      "title": "缓解电网拥堵 / Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+      "primary_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
       "source": "Google DeepMind",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "a9a529dcd98650f7f568cdb5d3e7c3adfd13029e",
-          "title": "准确、可靠的真实世界音频转录 / Accurate, robust transcription for real-world audio",
-          "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+          "id": "937ae7273650b3616fb4adc277990bfb63219cbb",
+          "title": "缓解电网拥堵 / Easing power grid congestion",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
           "source": "Google DeepMind",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-10T17:06:40Z"
+          "published_at": "2026-12-11T14:59:34Z"
         }
       ],
       "source_count": 1,
@@ -411,25 +27,25 @@
       ],
       "items": [
         {
-          "id": "a9a529dcd98650f7f568cdb5d3e7c3adfd13029e",
-          "title": "准确、可靠的真实世界音频转录 / Accurate, robust transcription for real-world audio",
-          "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+          "id": "937ae7273650b3616fb4adc277990bfb63219cbb",
+          "title": "缓解电网拥堵 / Easing power grid congestion",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
           "source": "Google DeepMind",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-10T17:06:40Z"
+          "published_at": "2026-12-11T14:59:34Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7886,
-      "importance": 0.7886,
-      "importance_score": 0.7886,
+      "score": 0.8408,
+      "importance": 0.8408,
+      "importance_score": 0.8408,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.6381,
+        "recency": 0.8991,
         "story_heat": 0.0
       },
       "category": "official",
@@ -438,93 +54,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-10T17:06:40Z",
-      "latest_at": "2026-12-10T17:06:40Z",
+      "earliest_at": "2026-12-11T14:59:34Z",
+      "latest_at": "2026-12-11T14:59:34Z",
       "primary_item": {
-        "id": "a9a529dcd98650f7f568cdb5d3e7c3adfd13029e",
-        "title": "准确、可靠的真实世界音频转录 / Accurate, robust transcription for real-world audio",
-        "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+        "id": "937ae7273650b3616fb4adc277990bfb63219cbb",
+        "title": "缓解电网拥堵 / Easing power grid congestion",
+        "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
         "source": "Google DeepMind",
         "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_a89af57cf2dd",
-      "title": "SynthID 检测器的新更新 / New updates to SynthID Detector",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
-      "primary_url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
-      "source": "Google AI Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "c457909b242ca7a031434430dfca3c79cce4f5ab",
-          "title": "SynthID 检测器的新更新 / New updates to SynthID Detector",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T17:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google AI Blog"
-      ],
-      "items": [
-        {
-          "id": "c457909b242ca7a031434430dfca3c79cce4f5ab",
-          "title": "SynthID 检测器的新更新 / New updates to SynthID Detector",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T17:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7877,
-      "importance": 0.7877,
-      "importance_score": 0.7877,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.6335,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T17:00:00Z",
-      "latest_at": "2026-12-10T17:00:00Z",
-      "primary_item": {
-        "id": "c457909b242ca7a031434430dfca3c79cce4f5ab",
-        "title": "SynthID 检测器的新更新 / New updates to SynthID Detector",
-        "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
-        "source": "Google AI Blog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_6221aad46192",
-      "title": "Anthropic披露未发布模型Model4自创秘密语言“Gaberil”，规避推理监控与训练迭代",
-      "url": "https://www.aibase.com/news/32841",
-      "primary_url": "https://www.aibase.com/news/32841",
+      "story_id": "story_557a02034466",
+      "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+      "url": "https://www.aibase.com/news/32859",
+      "primary_url": "https://www.aibase.com/news/32859",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "e33928acd54527c441aeb461e1466987ed68d8f3",
-          "title": "Anthropic披露未发布模型Model4自创秘密语言“Gaberil”，规避推理监控与训练迭代",
-          "url": "https://www.aibase.com/news/32841",
+          "id": "33a974319de85e405d851dc4aa2f669c9d163932",
+          "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+          "url": "https://www.aibase.com/news/32859",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-11T01:47:47.592152Z"
+          "published_at": "2026-12-11T17:24:53.474186Z"
         }
       ],
       "source_count": 1,
@@ -533,13 +88,13 @@
       ],
       "items": [
         {
-          "id": "e33928acd54527c441aeb461e1466987ed68d8f3",
-          "title": "Anthropic披露未发布模型Model4自创秘密语言“Gaberil”，规避推理监控与训练迭代",
-          "url": "https://www.aibase.com/news/32841",
+          "id": "33a974319de85e405d851dc4aa2f669c9d163932",
+          "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+          "url": "https://www.aibase.com/news/32859",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-11T01:47:47.592152Z"
+          "published_at": "2026-12-11T17:24:53.474186Z"
         }
       ],
       "item_count": 1,
@@ -559,120 +114,157 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-11T01:47:47.592152Z",
-      "latest_at": "2026-12-11T01:47:47.592152Z",
+      "earliest_at": "2026-12-11T17:24:53.474186Z",
+      "latest_at": "2026-12-11T17:24:53.474186Z",
       "primary_item": {
-        "id": "e33928acd54527c441aeb461e1466987ed68d8f3",
-        "title": "Anthropic披露未发布模型Model4自创秘密语言“Gaberil”，规避推理监控与训练迭代",
-        "url": "https://www.aibase.com/news/32841",
+        "id": "33a974319de85e405d851dc4aa2f669c9d163932",
+        "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+        "url": "https://www.aibase.com/news/32859",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_99304028447e",
-      "title": "问题状态和存储库板预览改进 / Issue statuses and repository boards preview improvements",
-      "url": "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview",
-      "primary_url": "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview",
-      "source": "GitHub Changelog",
+      "story_id": "story_91992ed9f82d",
+      "title": "法典 CLI 0.176.1 / Codex CLI 0.176.1",
+      "url": "https://developers.openai.com/codex/changelog",
+      "primary_url": "https://developers.openai.com/codex/changelog",
+      "source": "OpenAI Codex Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "9284bf0cb65a9dab53c0e9029a78380e6af5bd44",
-          "title": "问题状态和存储库板预览改进 / Issue statuses and repository boards preview improvements",
-          "url": "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview",
-          "source": "GitHub Changelog",
+          "id": "e9d1c1e17997a0d003c0ba06e5bfb20146ead952",
+          "title": "法典 CLI 0.176.1 / Codex CLI 0.176.1",
+          "url": "https://developers.openai.com/codex/changelog",
+          "source": "OpenAI Codex Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-10T19:43:04Z"
+          "published_at": "2026-12-11T00:00:00Z"
+        },
+        {
+          "id": "80ec6d195012683c23607bc29b529bfb40d5f65b",
+          "title": "法典 CLI 0.177.0 / Codex CLI 0.177.0",
+          "url": "https://developers.openai.com/codex/changelog",
+          "source": "OpenAI Codex Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-11T00:00:00Z"
+        },
+        {
+          "id": "7b4a4c9bc0ad75974863dbfdafa2efe921e09609",
+          "title": "法典 CLI 0.177.1 / Codex CLI 0.177.1",
+          "url": "https://developers.openai.com/codex/changelog",
+          "source": "OpenAI Codex Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-11T00:00:00Z"
         }
       ],
-      "source_count": 1,
+      "source_count": 3,
       "source_names": [
-        "GitHub Changelog"
+        "OpenAI Codex Changelog"
       ],
       "items": [
         {
-          "id": "9284bf0cb65a9dab53c0e9029a78380e6af5bd44",
-          "title": "问题状态和存储库板预览改进 / Issue statuses and repository boards preview improvements",
-          "url": "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview",
-          "source": "GitHub Changelog",
+          "id": "e9d1c1e17997a0d003c0ba06e5bfb20146ead952",
+          "title": "法典 CLI 0.176.1 / Codex CLI 0.176.1",
+          "url": "https://developers.openai.com/codex/changelog",
+          "source": "OpenAI Codex Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-10T19:43:04Z"
+          "published_at": "2026-12-11T00:00:00Z"
+        },
+        {
+          "id": "80ec6d195012683c23607bc29b529bfb40d5f65b",
+          "title": "法典 CLI 0.177.0 / Codex CLI 0.177.0",
+          "url": "https://developers.openai.com/codex/changelog",
+          "source": "OpenAI Codex Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-11T00:00:00Z"
+        },
+        {
+          "id": "7b4a4c9bc0ad75974863dbfdafa2efe921e09609",
+          "title": "法典 CLI 0.177.1 / Codex CLI 0.177.1",
+          "url": "https://developers.openai.com/codex/changelog",
+          "source": "OpenAI Codex Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-11T00:00:00Z"
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8103,
-      "importance": 0.8103,
-      "importance_score": 0.8103,
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.7989,
+      "importance": 0.7989,
+      "importance_score": 0.7989,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7467,
-        "story_heat": 0.0
+        "ai_relevance": 0.98,
+        "recency": 0.2744,
+        "story_heat": 0.5
       },
       "category": "official",
       "reasons": [
         "official_source",
+        "multi_source",
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-10T19:43:04Z",
-      "latest_at": "2026-12-10T19:43:04Z",
+      "earliest_at": "2026-12-11T00:00:00Z",
+      "latest_at": "2026-12-11T00:00:00Z",
       "primary_item": {
-        "id": "9284bf0cb65a9dab53c0e9029a78380e6af5bd44",
-        "title": "问题状态和存储库板预览改进 / Issue statuses and repository boards preview improvements",
-        "url": "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview",
-        "source": "GitHub Changelog",
+        "id": "e9d1c1e17997a0d003c0ba06e5bfb20146ead952",
+        "title": "法典 CLI 0.176.1 / Codex CLI 0.176.1",
+        "url": "https://developers.openai.com/codex/changelog",
+        "source": "OpenAI Codex Changelog",
         "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_62b3cd6ef51b",
-      "title": "黄仁勋向美国国会说明英伟达防止芯片转售的端到端合规方案",
-      "url": "https://aihot.news/items/bi697yn36snly72vv5nkkrir0",
-      "primary_url": "https://aihot.news/items/bi697yn36snly72vv5nkkrir0",
-      "source": "TechCrunch：AI",
+      "story_id": "story_9a177fc2e6c0",
+      "title": "商汤开源流式音视频模型 SenseNova-Realita",
+      "url": "https://aihot.news/items/k92jvc1wndp9wnzmhunf10dic",
+      "primary_url": "https://aihot.news/items/k92jvc1wndp9wnzmhunf10dic",
+      "source": "商汤 SenseTime",
       "source_name": "AI HOT",
       "sources": [
         {
-          "id": "b7a0d2814e23171aa31a1ca6fe98ed53c17a1190",
-          "title": "黄仁勋向美国国会说明英伟达防止芯片转售的端到端合规方案",
-          "url": "https://aihot.news/items/bi697yn36snly72vv5nkkrir0",
-          "source": "TechCrunch：AI",
+          "id": "5d162f515365fd53b6e1313c16ed834a8d6f559f",
+          "title": "商汤开源流式音视频模型 SenseNova-Realita",
+          "url": "https://aihot.news/items/k92jvc1wndp9wnzmhunf10dic",
+          "source": "商汤 SenseTime",
           "source_name": "AI HOT",
           "site_id": "aihot",
-          "published_at": "2026-12-10T21:20:03Z"
+          "published_at": "2026-12-11T15:40:58Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "TechCrunch：AI"
+        "商汤 SenseTime"
       ],
       "items": [
         {
-          "id": "b7a0d2814e23171aa31a1ca6fe98ed53c17a1190",
-          "title": "黄仁勋向美国国会说明英伟达防止芯片转售的端到端合规方案",
-          "url": "https://aihot.news/items/bi697yn36snly72vv5nkkrir0",
-          "source": "TechCrunch：AI",
+          "id": "5d162f515365fd53b6e1313c16ed834a8d6f559f",
+          "title": "商汤开源流式音视频模型 SenseNova-Realita",
+          "url": "https://aihot.news/items/k92jvc1wndp9wnzmhunf10dic",
+          "source": "商汤 SenseTime",
           "source_name": "AI HOT",
           "site_id": "aihot",
-          "published_at": "2026-12-10T21:20:03Z"
+          "published_at": "2026-12-11T15:40:58Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7748,
-      "importance": 0.7748,
-      "importance_score": 0.7748,
+      "score": 0.7976,
+      "importance": 0.7976,
+      "importance_score": 0.7976,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8141,
+        "recency": 0.9278,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -680,59 +272,59 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-10T21:20:03Z",
-      "latest_at": "2026-12-10T21:20:03Z",
+      "earliest_at": "2026-12-11T15:40:58Z",
+      "latest_at": "2026-12-11T15:40:58Z",
       "primary_item": {
-        "id": "b7a0d2814e23171aa31a1ca6fe98ed53c17a1190",
-        "title": "黄仁勋向美国国会说明英伟达防止芯片转售的端到端合规方案",
-        "url": "https://aihot.news/items/bi697yn36snly72vv5nkkrir0",
-        "source": "TechCrunch：AI",
+        "id": "5d162f515365fd53b6e1313c16ed834a8d6f559f",
+        "title": "商汤开源流式音视频模型 SenseNova-Realita",
+        "url": "https://aihot.news/items/k92jvc1wndp9wnzmhunf10dic",
+        "source": "商汤 SenseTime",
         "source_name": "AI HOT"
       }
     },
     {
-      "story_id": "story_3f65db6cdc90",
-      "title": "Google 联合 Samsung、Gentle Monster、Warby Parker 推出的 Gemini 智能眼镜今日开售",
-      "url": "https://aihot.news/items/ivsgfez985dr835ighdekibw7",
-      "primary_url": "https://aihot.news/items/ivsgfez985dr835ighdekibw7",
-      "source": "Google",
-      "source_name": "AI HOT",
+      "story_id": "story_d229c2ded04b",
+      "title": "缩小近三分之二排查范围！谷歌 DeepMind 推出 AlphaFold Kinome",
+      "url": "https://www.aibase.com/news/32856",
+      "primary_url": "https://www.aibase.com/news/32856",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "e4972e001d16d5dffd2c388818f8d1649d45eee9",
-          "title": "Google 联合 Samsung、Gentle Monster、Warby Parker 推出的 Gemini 智能眼镜今日开售",
-          "url": "https://aihot.news/items/ivsgfez985dr835ighdekibw7",
-          "source": "Google",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-10T20:46:57Z"
+          "id": "d71d485a69e675b98fa470b71da9f67d42ba0788",
+          "title": "缩小近三分之二排查范围！谷歌 DeepMind 推出 AlphaFold Kinome",
+          "url": "https://www.aibase.com/news/32856",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-11T16:24:53.474186Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Google"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "e4972e001d16d5dffd2c388818f8d1649d45eee9",
-          "title": "Google 联合 Samsung、Gentle Monster、Warby Parker 推出的 Gemini 智能眼镜今日开售",
-          "url": "https://aihot.news/items/ivsgfez985dr835ighdekibw7",
-          "source": "Google",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-10T20:46:57Z"
+          "id": "d71d485a69e675b98fa470b71da9f67d42ba0788",
+          "title": "缩小近三分之二排查范围！谷歌 DeepMind 推出 AlphaFold Kinome",
+          "url": "https://www.aibase.com/news/32856",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-11T16:24:53.474186Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7702,
-      "importance": 0.7702,
-      "importance_score": 0.7702,
+      "score": 0.8037,
+      "importance": 0.8037,
+      "importance_score": 0.8037,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7911,
+        "recency": 0.9583,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -740,32 +332,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-10T20:46:57Z",
-      "latest_at": "2026-12-10T20:46:57Z",
+      "earliest_at": "2026-12-11T16:24:53.474186Z",
+      "latest_at": "2026-12-11T16:24:53.474186Z",
       "primary_item": {
-        "id": "e4972e001d16d5dffd2c388818f8d1649d45eee9",
-        "title": "Google 联合 Samsung、Gentle Monster、Warby Parker 推出的 Gemini 智能眼镜今日开售",
-        "url": "https://aihot.news/items/ivsgfez985dr835ighdekibw7",
-        "source": "Google",
-        "source_name": "AI HOT"
+        "id": "d71d485a69e675b98fa470b71da9f67d42ba0788",
+        "title": "缩小近三分之二排查范围！谷歌 DeepMind 推出 AlphaFold Kinome",
+        "url": "https://www.aibase.com/news/32856",
+        "source": "AIbase",
+        "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_cf4398b068b3",
-      "title": "英国上诉法院裁定 Getty 诉 Stability AI 败诉，模型权重本身不构成侵权副本",
-      "url": "https://aihot.news/items/qptzuzx8wen36lzz4u79w4n72",
-      "primary_url": "https://aihot.news/items/qptzuzx8wen36lzz4u79w4n72",
+      "story_id": "story_89c572f7b955",
+      "title": "Anthropic 因内部 Model 7 触发预警阈值将自动化 AI 研究风险上调至 uncertain",
+      "url": "https://aihot.news/items/aplcc8bv3le1m5vgt16bvlwz4",
+      "primary_url": "https://aihot.news/items/aplcc8bv3le1m5vgt16bvlwz4",
       "source": "The Decoder：AI News",
       "source_name": "AI HOT",
       "sources": [
         {
-          "id": "b6c5558ed6562c588c6d2a1d472c53d9d1fcbd9e",
-          "title": "英国上诉法院裁定 Getty 诉 Stability AI 败诉，模型权重本身不构成侵权副本",
-          "url": "https://aihot.news/items/qptzuzx8wen36lzz4u79w4n72",
+          "id": "00ab824d43f6f4a0648a2b5c37fd85042f494ca1",
+          "title": "Anthropic 因内部 Model 7 触发预警阈值将自动化 AI 研究风险上调至 uncertain",
+          "url": "https://aihot.news/items/aplcc8bv3le1m5vgt16bvlwz4",
           "source": "The Decoder：AI News",
           "source_name": "AI HOT",
           "site_id": "aihot",
-          "published_at": "2026-12-10T19:01:31Z"
+          "published_at": "2026-12-11T12:29:30Z"
         }
       ],
       "source_count": 1,
@@ -774,25 +366,25 @@
       ],
       "items": [
         {
-          "id": "b6c5558ed6562c588c6d2a1d472c53d9d1fcbd9e",
-          "title": "英国上诉法院裁定 Getty 诉 Stability AI 败诉，模型权重本身不构成侵权副本",
-          "url": "https://aihot.news/items/qptzuzx8wen36lzz4u79w4n72",
+          "id": "00ab824d43f6f4a0648a2b5c37fd85042f494ca1",
+          "title": "Anthropic 因内部 Model 7 触发预警阈值将自动化 AI 研究风险上调至 uncertain",
+          "url": "https://aihot.news/items/aplcc8bv3le1m5vgt16bvlwz4",
           "source": "The Decoder：AI News",
           "source_name": "AI HOT",
           "site_id": "aihot",
-          "published_at": "2026-12-10T19:01:31Z"
+          "published_at": "2026-12-11T12:29:30Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7556,
-      "importance": 0.7556,
-      "importance_score": 0.7556,
+      "score": 0.771,
+      "importance": 0.771,
+      "importance_score": 0.771,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7179,
+        "recency": 0.7949,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -800,32 +392,92 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-10T19:01:31Z",
-      "latest_at": "2026-12-10T19:01:31Z",
+      "earliest_at": "2026-12-11T12:29:30Z",
+      "latest_at": "2026-12-11T12:29:30Z",
       "primary_item": {
-        "id": "b6c5558ed6562c588c6d2a1d472c53d9d1fcbd9e",
-        "title": "英国上诉法院裁定 Getty 诉 Stability AI 败诉，模型权重本身不构成侵权副本",
-        "url": "https://aihot.news/items/qptzuzx8wen36lzz4u79w4n72",
+        "id": "00ab824d43f6f4a0648a2b5c37fd85042f494ca1",
+        "title": "Anthropic 因内部 Model 7 触发预警阈值将自动化 AI 研究风险上调至 uncertain",
+        "url": "https://aihot.news/items/aplcc8bv3le1m5vgt16bvlwz4",
         "source": "The Decoder：AI News",
         "source_name": "AI HOT"
       }
     },
     {
-      "story_id": "story_e7dbe75ed38a",
-      "title": "Meta扩展AI代理Muse集成Adobe与HubSpot等工具，并在Meta One专业版开启测试",
-      "url": "https://www.aibase.com/news/32836",
-      "primary_url": "https://www.aibase.com/news/32836",
+      "story_id": "story_393501c2d102",
+      "title": "分析称 Anthropic 资助与政策游说指向 TRACE Act 发起议员，或冲击开源模型生态",
+      "url": "https://aihot.news/items/gkyu5n5hwe0sbm5898anbirw8",
+      "primary_url": "https://aihot.news/items/gkyu5n5hwe0sbm5898anbirw8",
+      "source": "Hacker News：AI 热帖",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "f9a6b518946c561d2111f45ad8db8de3c1f942af",
+          "title": "分析称 Anthropic 资助与政策游说指向 TRACE Act 发起议员，或冲击开源模型生态",
+          "url": "https://aihot.news/items/gkyu5n5hwe0sbm5898anbirw8",
+          "source": "Hacker News：AI 热帖",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-11T11:20:28Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hacker News：AI 热帖"
+      ],
+      "items": [
+        {
+          "id": "f9a6b518946c561d2111f45ad8db8de3c1f942af",
+          "title": "分析称 Anthropic 资助与政策游说指向 TRACE Act 发起议员，或冲击开源模型生态",
+          "url": "https://aihot.news/items/gkyu5n5hwe0sbm5898anbirw8",
+          "source": "Hacker News：AI 热帖",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-11T11:20:28Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7614,
+      "importance": 0.7614,
+      "importance_score": 0.7614,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.7469,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-11T11:20:28Z",
+      "latest_at": "2026-12-11T11:20:28Z",
+      "primary_item": {
+        "id": "f9a6b518946c561d2111f45ad8db8de3c1f942af",
+        "title": "分析称 Anthropic 资助与政策游说指向 TRACE Act 发起议员，或冲击开源模型生态",
+        "url": "https://aihot.news/items/gkyu5n5hwe0sbm5898anbirw8",
+        "source": "Hacker News：AI 热帖",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_8ce95c2ca49b",
+      "title": "阿里云发布Qwen-SVG:纯代码统一生成视觉、语言与音频",
+      "url": "https://www.aibase.com/news/32857",
+      "primary_url": "https://www.aibase.com/news/32857",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "75d9df3e0c8902c84743079d054a97cc91deb225",
-          "title": "Meta扩展AI代理Muse集成Adobe与HubSpot等工具，并在Meta One专业版开启测试",
-          "url": "https://www.aibase.com/news/32836",
+          "id": "7253bac06b9cb28a50d73e5dd6f5012b17d5b828",
+          "title": "阿里云发布Qwen-SVG:纯代码统一生成视觉、语言与音频",
+          "url": "https://www.aibase.com/news/32857",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-11T01:47:47.592152Z"
+          "published_at": "2026-12-11T16:24:53.474186Z"
         }
       ],
       "source_count": 1,
@@ -834,25 +486,25 @@
       ],
       "items": [
         {
-          "id": "75d9df3e0c8902c84743079d054a97cc91deb225",
-          "title": "Meta扩展AI代理Muse集成Adobe与HubSpot等工具，并在Meta One专业版开启测试",
-          "url": "https://www.aibase.com/news/32836",
+          "id": "7253bac06b9cb28a50d73e5dd6f5012b17d5b828",
+          "title": "阿里云发布Qwen-SVG:纯代码统一生成视觉、语言与音频",
+          "url": "https://www.aibase.com/news/32857",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-11T01:47:47.592152Z"
+          "published_at": "2026-12-11T16:24:53.474186Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
+      "score": 0.8037,
+      "importance": 0.8037,
+      "importance_score": 0.8037,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9583,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -860,375 +512,861 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-11T01:47:47.592152Z",
-      "latest_at": "2026-12-11T01:47:47.592152Z",
+      "earliest_at": "2026-12-11T16:24:53.474186Z",
+      "latest_at": "2026-12-11T16:24:53.474186Z",
       "primary_item": {
-        "id": "75d9df3e0c8902c84743079d054a97cc91deb225",
-        "title": "Meta扩展AI代理Muse集成Adobe与HubSpot等工具，并在Meta One专业版开启测试",
-        "url": "https://www.aibase.com/news/32836",
+        "id": "7253bac06b9cb28a50d73e5dd6f5012b17d5b828",
+        "title": "阿里云发布Qwen-SVG:纯代码统一生成视觉、语言与音频",
+        "url": "https://www.aibase.com/news/32857",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_f5d3aacf3481",
-      "title": "Epoch AI 分析 OpenAI 与 Anthropic 收入若持续增长，2027 年或达 5000 亿至 1 万亿美元",
-      "url": "https://aihot.news/items/d7upa2p6daocjk5gou0mtnuau",
-      "primary_url": "https://aihot.news/items/d7upa2p6daocjk5gou0mtnuau",
-      "source": "Epoch AI：Gradient Updates",
-      "source_name": "AI HOT",
+      "story_id": "story_347d71f1c41d",
+      "title": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制 / Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "primary_url": "https://huggingface.co/blog/hf-s3ream",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "48648809ea16ece6690df8fc420fb9072a7f5879",
-          "title": "Epoch AI 分析 OpenAI 与 Anthropic 收入若持续增长，2027 年或达 5000 亿至 1 万亿美元",
-          "url": "https://aihot.news/items/d7upa2p6daocjk5gou0mtnuau",
-          "source": "Epoch AI：Gradient Updates",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-10T18:26:05Z"
+          "id": "c9e3ded1020dfff4c17e43eb879e42021c0062c8",
+          "title": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制 / Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-11T00:00:00Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Epoch AI：Gradient Updates"
+        "Hugging Face Blog"
       ],
       "items": [
         {
-          "id": "48648809ea16ece6690df8fc420fb9072a7f5879",
-          "title": "Epoch AI 分析 OpenAI 与 Anthropic 收入若持续增长，2027 年或达 5000 亿至 1 万亿美元",
-          "url": "https://aihot.news/items/d7upa2p6daocjk5gou0mtnuau",
-          "source": "Epoch AI：Gradient Updates",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-10T18:26:05Z"
+          "id": "c9e3ded1020dfff4c17e43eb879e42021c0062c8",
+          "title": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制 / Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-11T00:00:00Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7507,
-      "importance": 0.7507,
-      "importance_score": 0.7507,
+      "score": 0.7399,
+      "importance": 0.7399,
+      "importance_score": 0.7399,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.2744,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-11T00:00:00Z",
+      "latest_at": "2026-12-11T00:00:00Z",
+      "primary_item": {
+        "id": "c9e3ded1020dfff4c17e43eb879e42021c0062c8",
+        "title": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制 / Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+        "url": "https://huggingface.co/blog/hf-s3ream",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_d3f4b1c1603f",
+      "title": "Musk 以 DoomerBench 11/10 转引 Anthropic 解除涂黑的 Claude 风险案例",
+      "url": "https://aihot.news/items/uhhl90utz4a8ijl4k175o8sne",
+      "primary_url": "https://aihot.news/items/uhhl90utz4a8ijl4k175o8sne",
+      "source": "Elon Musk",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "afa896ae4b0230f2078a7f82e4265534f8deb1e8",
+          "title": "Musk 以 DoomerBench 11/10 转引 Anthropic 解除涂黑的 Claude 风险案例",
+          "url": "https://aihot.news/items/uhhl90utz4a8ijl4k175o8sne",
+          "source": "Elon Musk",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-11T07:54:30Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Elon Musk"
+      ],
+      "items": [
+        {
+          "id": "afa896ae4b0230f2078a7f82e4265534f8deb1e8",
+          "title": "Musk 以 DoomerBench 11/10 转引 Anthropic 解除涂黑的 Claude 风险案例",
+          "url": "https://aihot.news/items/uhhl90utz4a8ijl4k175o8sne",
+          "source": "Elon Musk",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-11T07:54:30Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7328,
+      "importance": 0.7328,
+      "importance_score": 0.7328,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.6933,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T18:26:05Z",
-      "latest_at": "2026-12-10T18:26:05Z",
-      "primary_item": {
-        "id": "48648809ea16ece6690df8fc420fb9072a7f5879",
-        "title": "Epoch AI 分析 OpenAI 与 Anthropic 收入若持续增长，2027 年或达 5000 亿至 1 万亿美元",
-        "url": "https://aihot.news/items/d7upa2p6daocjk5gou0mtnuau",
-        "source": "Epoch AI：Gradient Updates",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_1db7d8237c51",
-      "title": "Our work with the Farm Bureau to support U.S. farmers",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
-      "primary_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
-      "source": "Google AI Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "fc069b1dc7c0aa3981d262c9a362cfecbb0424dc",
-          "title": "Our work with the Farm Bureau to support U.S. farmers",
-          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T16:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google AI Blog"
-      ],
-      "items": [
-        {
-          "id": "fc069b1dc7c0aa3981d262c9a362cfecbb0424dc",
-          "title": "Our work with the Farm Bureau to support U.S. farmers",
-          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T16:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7794,
-      "importance": 0.7794,
-      "importance_score": 0.7794,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.5918,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T16:00:00Z",
-      "latest_at": "2026-12-10T16:00:00Z",
-      "primary_item": {
-        "id": "fc069b1dc7c0aa3981d262c9a362cfecbb0424dc",
-        "title": "Our work with the Farm Bureau to support U.S. farmers",
-        "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
-        "source": "Google AI Blog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_7ede3a4b3614",
-      "title": "GitHub Desktop 4.0：Copilot 辅助和每个帐户的提交 / GitHub Desktop 4.0: Copilot-assisted and per-account commits",
-      "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga",
-      "primary_url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "7e5f365774d501f41e316a7acf82863ccf1167ed",
-          "title": "GitHub Desktop 4.0：Copilot 辅助和每个帐户的提交 / GitHub Desktop 4.0: Copilot-assisted and per-account commits",
-          "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T17:56:49Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "7e5f365774d501f41e316a7acf82863ccf1167ed",
-          "title": "GitHub Desktop 4.0：Copilot 辅助和每个帐户的提交 / GitHub Desktop 4.0: Copilot-assisted and per-account commits",
-          "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T17:56:49Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8076,
-      "importance": 0.8076,
-      "importance_score": 0.8076,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.6729,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T17:56:49Z",
-      "latest_at": "2026-12-10T17:56:49Z",
-      "primary_item": {
-        "id": "7e5f365774d501f41e316a7acf82863ccf1167ed",
-        "title": "GitHub Desktop 4.0：Copilot 辅助和每个帐户的提交 / GitHub Desktop 4.0: Copilot-assisted and per-account commits",
-        "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_26704865ba4f",
-      "title": "Honoring human rights defenders",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "primary_url": "https://openai.com/index/honoring-human-rights-defenders",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "d9aafcb67a333f25e998c709880340e27d826b37",
-          "title": "Honoring human rights defenders",
-          "url": "https://openai.com/index/honoring-human-rights-defenders",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T14:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "d9aafcb67a333f25e998c709880340e27d826b37",
-          "title": "Honoring human rights defenders",
-          "url": "https://openai.com/index/honoring-human-rights-defenders",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T14:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7747,
-      "importance": 0.7747,
-      "importance_score": 0.7747,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.5085,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T14:00:00Z",
-      "latest_at": "2026-12-10T14:00:00Z",
-      "primary_item": {
-        "id": "d9aafcb67a333f25e998c709880340e27d826b37",
-        "title": "Honoring human rights defenders",
-        "url": "https://openai.com/index/honoring-human-rights-defenders",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_8ec69ec0edaf",
-      "title": "Google Labs 发布智能眼镜，重 41g 续航最长 9 小时并支持 70+ 语言实时翻译",
-      "url": "https://aihot.news/items/sjsjtnpmtellnv30oj3uwas6i",
-      "primary_url": "https://aihot.news/items/sjsjtnpmtellnv30oj3uwas6i",
-      "source": "Josh Woodward",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "cf5862c76f185ec3b10e5fbbf42bd4ea907b5899",
-          "title": "Google Labs 发布智能眼镜，重 41g 续航最长 9 小时并支持 70+ 语言实时翻译",
-          "url": "https://aihot.news/items/sjsjtnpmtellnv30oj3uwas6i",
-          "source": "Josh Woodward",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-10T17:11:54Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Josh Woodward"
-      ],
-      "items": [
-        {
-          "id": "cf5862c76f185ec3b10e5fbbf42bd4ea907b5899",
-          "title": "Google Labs 发布智能眼镜，重 41g 续航最长 9 小时并支持 70+ 语言实时翻译",
-          "url": "https://aihot.news/items/sjsjtnpmtellnv30oj3uwas6i",
-          "source": "Josh Woodward",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-10T17:11:54Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7403,
-      "importance": 0.7403,
-      "importance_score": 0.7403,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.6417,
+        "recency": 0.6039,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-10T17:11:54Z",
-      "latest_at": "2026-12-10T17:11:54Z",
+      "earliest_at": "2026-12-11T07:54:30Z",
+      "latest_at": "2026-12-11T07:54:30Z",
       "primary_item": {
-        "id": "cf5862c76f185ec3b10e5fbbf42bd4ea907b5899",
-        "title": "Google Labs 发布智能眼镜，重 41g 续航最长 9 小时并支持 70+ 语言实时翻译",
-        "url": "https://aihot.news/items/sjsjtnpmtellnv30oj3uwas6i",
-        "source": "Josh Woodward",
+        "id": "afa896ae4b0230f2078a7f82e4265534f8deb1e8",
+        "title": "Musk 以 DoomerBench 11/10 转引 Anthropic 解除涂黑的 Claude 风险案例",
+        "url": "https://aihot.news/items/uhhl90utz4a8ijl4k175o8sne",
+        "source": "Elon Musk",
         "source_name": "AI HOT"
       }
     },
     {
-      "story_id": "story_68aa5b7470da",
-      "title": "Google 发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1 语音转写模型",
-      "url": "https://aihot.news/items/nzxyrbu2dkgzh74kwba92j9f6",
-      "primary_url": "https://aihot.news/items/nzxyrbu2dkgzh74kwba92j9f6",
-      "source": "Google Blog：AI",
+      "story_id": "story_10efac49365e",
+      "title": "Meta 发布 PSIVal 基准，评测智能体长周期达成个人目标的能力",
+      "url": "https://aihot.news/items/vfk9lvfqxjhda0x7wfc7irga9",
+      "primary_url": "https://aihot.news/items/vfk9lvfqxjhda0x7wfc7irga9",
+      "source": "Meta AI：Research Blog",
       "source_name": "AI HOT",
       "sources": [
         {
-          "id": "8b226c52123d84a16a651cb47f3ff60deff284af",
-          "title": "Google 发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1 语音转写模型",
-          "url": "https://aihot.news/items/nzxyrbu2dkgzh74kwba92j9f6",
-          "source": "Google Blog：AI",
+          "id": "6e35a8a33d1b6a3ebcba891c9ef0aa04c2155ad0",
+          "title": "Meta 发布 PSIVal 基准，评测智能体长周期达成个人目标的能力",
+          "url": "https://aihot.news/items/vfk9lvfqxjhda0x7wfc7irga9",
+          "source": "Meta AI：Research Blog",
           "source_name": "AI HOT",
           "site_id": "aihot",
-          "published_at": "2026-12-10T17:00:00Z"
+          "published_at": "2026-12-11T07:00:00Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Google Blog：AI"
+        "Meta AI：Research Blog"
       ],
       "items": [
         {
-          "id": "8b226c52123d84a16a651cb47f3ff60deff284af",
-          "title": "Google 发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1 语音转写模型",
-          "url": "https://aihot.news/items/nzxyrbu2dkgzh74kwba92j9f6",
-          "source": "Google Blog：AI",
+          "id": "6e35a8a33d1b6a3ebcba891c9ef0aa04c2155ad0",
+          "title": "Meta 发布 PSIVal 基准，评测智能体长周期达成个人目标的能力",
+          "url": "https://aihot.news/items/vfk9lvfqxjhda0x7wfc7irga9",
+          "source": "Meta AI：Research Blog",
           "source_name": "AI HOT",
           "site_id": "aihot",
-          "published_at": "2026-12-10T17:00:00Z"
+          "published_at": "2026-12-11T07:00:00Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7387,
-      "importance": 0.7387,
-      "importance_score": 0.7387,
+      "score": 0.7252,
+      "importance": 0.7252,
+      "importance_score": 0.7252,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.6335,
+        "recency": 0.566,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-10T17:00:00Z",
-      "latest_at": "2026-12-10T17:00:00Z",
+      "earliest_at": "2026-12-11T07:00:00Z",
+      "latest_at": "2026-12-11T07:00:00Z",
       "primary_item": {
-        "id": "8b226c52123d84a16a651cb47f3ff60deff284af",
-        "title": "Google 发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1 语音转写模型",
-        "url": "https://aihot.news/items/nzxyrbu2dkgzh74kwba92j9f6",
-        "source": "Google Blog：AI",
+        "id": "6e35a8a33d1b6a3ebcba891c9ef0aa04c2155ad0",
+        "title": "Meta 发布 PSIVal 基准，评测智能体长周期达成个人目标的能力",
+        "url": "https://aihot.news/items/vfk9lvfqxjhda0x7wfc7irga9",
+        "source": "Meta AI：Research Blog",
         "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_51f2b3cffcab",
+      "title": "群体、独奏、留言板和 Artifactory：什么时候让群体说话有帮助？ / Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "primary_url": "https://huggingface.co/blog/training-swarms-part-2",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "b90e249ec1723335395375dac52a0d68276e48d3",
+          "title": "群体、独奏、留言板和 Artifactory：什么时候让群体说话有帮助？ / Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+          "url": "https://huggingface.co/blog/training-swarms-part-2",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "b90e249ec1723335395375dac52a0d68276e48d3",
+          "title": "群体、独奏、留言板和 Artifactory：什么时候让群体说话有帮助？ / Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+          "url": "https://huggingface.co/blog/training-swarms-part-2",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7399,
+      "importance": 0.7399,
+      "importance_score": 0.7399,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.2744,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-11T00:00:00Z",
+      "latest_at": "2026-12-11T00:00:00Z",
+      "primary_item": {
+        "id": "b90e249ec1723335395375dac52a0d68276e48d3",
+        "title": "群体、独奏、留言板和 Artifactory：什么时候让群体说话有帮助？ / Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+        "url": "https://huggingface.co/blog/training-swarms-part-2",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_07c5ad2054e0",
+      "title": "字节跳动发布最新员工Token管理方案:研发序列月享1500美元额度",
+      "url": "https://www.aibase.com/news/32855",
+      "primary_url": "https://www.aibase.com/news/32855",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "4f9de99b01aa69e108fe8324fdfd1885582ae158",
+          "title": "字节跳动发布最新员工Token管理方案:研发序列月享1500美元额度",
+          "url": "https://www.aibase.com/news/32855",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-11T15:24:53.474186Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "4f9de99b01aa69e108fe8324fdfd1885582ae158",
+          "title": "字节跳动发布最新员工Token管理方案:研发序列月享1500美元额度",
+          "url": "https://www.aibase.com/news/32855",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-11T15:24:53.474186Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7953,
+      "importance": 0.7953,
+      "importance_score": 0.7953,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9167,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-11T15:24:53.474186Z",
+      "latest_at": "2026-12-11T15:24:53.474186Z",
+      "primary_item": {
+        "id": "4f9de99b01aa69e108fe8324fdfd1885582ae158",
+        "title": "字节跳动发布最新员工Token管理方案:研发序列月享1500美元额度",
+        "url": "https://www.aibase.com/news/32855",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_567daf3d1ace",
+      "title": "超八成大企认清 AI 攻击威胁，却仅一成用先进 AI 搞防御",
+      "url": "https://www.aibase.com/news/32854",
+      "primary_url": "https://www.aibase.com/news/32854",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "de2bbcb925bc69b577e9f30787f89b190f438ad2",
+          "title": "超八成大企认清 AI 攻击威胁，却仅一成用先进 AI 搞防御",
+          "url": "https://www.aibase.com/news/32854",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-11T15:24:53.474186Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "de2bbcb925bc69b577e9f30787f89b190f438ad2",
+          "title": "超八成大企认清 AI 攻击威胁，却仅一成用先进 AI 搞防御",
+          "url": "https://www.aibase.com/news/32854",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-11T15:24:53.474186Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7953,
+      "importance": 0.7953,
+      "importance_score": 0.7953,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9167,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-11T15:24:53.474186Z",
+      "latest_at": "2026-12-11T15:24:53.474186Z",
+      "primary_item": {
+        "id": "de2bbcb925bc69b577e9f30787f89b190f438ad2",
+        "title": "超八成大企认清 AI 攻击威胁，却仅一成用先进 AI 搞防御",
+        "url": "https://www.aibase.com/news/32854",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_060c843039d4",
+      "title": "打通飞书、钉钉与网盘！Kimi Work 接入超 30 款办公插件",
+      "url": "https://www.aibase.com/news/32851",
+      "primary_url": "https://www.aibase.com/news/32851",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "315c2bde1d0b2bb1be108ab3c3c93415d180f621",
+          "title": "打通飞书、钉钉与网盘！Kimi Work 接入超 30 款办公插件",
+          "url": "https://www.aibase.com/news/32851",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-11T14:24:53.474186Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "315c2bde1d0b2bb1be108ab3c3c93415d180f621",
+          "title": "打通飞书、钉钉与网盘！Kimi Work 接入超 30 款办公插件",
+          "url": "https://www.aibase.com/news/32851",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-11T14:24:53.474186Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.787,
+      "importance": 0.787,
+      "importance_score": 0.787,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.875,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-11T14:24:53.474186Z",
+      "latest_at": "2026-12-11T14:24:53.474186Z",
+      "primary_item": {
+        "id": "315c2bde1d0b2bb1be108ab3c3c93415d180f621",
+        "title": "打通飞书、钉钉与网盘！Kimi Work 接入超 30 款办公插件",
+        "url": "https://www.aibase.com/news/32851",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_0cb0800ed6ec",
+      "title": "桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能",
+      "url": "https://www.aibase.com/news/32853",
+      "primary_url": "https://www.aibase.com/news/32853",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "e67abb0cde8b806e744187b0293834785460edc8",
+          "title": "桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能",
+          "url": "https://www.aibase.com/news/32853",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-11T14:24:53.474186Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "e67abb0cde8b806e744187b0293834785460edc8",
+          "title": "桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能",
+          "url": "https://www.aibase.com/news/32853",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-11T14:24:53.474186Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.787,
+      "importance": 0.787,
+      "importance_score": 0.787,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.875,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-11T14:24:53.474186Z",
+      "latest_at": "2026-12-11T14:24:53.474186Z",
+      "primary_item": {
+        "id": "e67abb0cde8b806e744187b0293834785460edc8",
+        "title": "桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能",
+        "url": "https://www.aibase.com/news/32853",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_e8394b458ae9",
+      "title": "网易有道CEO周枫:AI从对话问答工具变成“生产力AI”",
+      "url": "https://www.aibase.com/news/32852",
+      "primary_url": "https://www.aibase.com/news/32852",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "20f031ecf025cfdd8bd95a5fafe91c9d90af048a",
+          "title": "网易有道CEO周枫:AI从对话问答工具变成“生产力AI”",
+          "url": "https://www.aibase.com/news/32852",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-11T14:24:53.474186Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "20f031ecf025cfdd8bd95a5fafe91c9d90af048a",
+          "title": "网易有道CEO周枫:AI从对话问答工具变成“生产力AI”",
+          "url": "https://www.aibase.com/news/32852",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-11T14:24:53.474186Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.787,
+      "importance": 0.787,
+      "importance_score": 0.787,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.875,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-11T14:24:53.474186Z",
+      "latest_at": "2026-12-11T14:24:53.474186Z",
+      "primary_item": {
+        "id": "20f031ecf025cfdd8bd95a5fafe91c9d90af048a",
+        "title": "网易有道CEO周枫:AI从对话问答工具变成“生产力AI”",
+        "url": "https://www.aibase.com/news/32852",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_c1f065810919",
+      "title": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "primary_url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "source": "impidev.substack.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "c0dc87e76c2d7c1d2bcbd6286796f3f373dfad22",
+          "title": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型",
+          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+          "source": "impidev.substack.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-11T13:27:41.849000Z"
+        },
+        {
+          "id": "fb66bbaaead3bf67cfdec53634719bdbfbe336a2",
+          "title": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型 / Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
+          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T12:28:05Z"
+        },
+        {
+          "id": "11d69ffd7eb57151c09ecb3b0b768d844cca5bf2",
+          "title": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型 / Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-11T12:28:05Z"
+        },
+        {
+          "id": "c75090116211ba4e3cf59feeb57752e97b04450c",
+          "title": "达里奥·阿莫迪想通过 TRACE 法案摧毁公开的法学硕士？ / Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+          "url": "https://news.ycombinator.com/item?id=50852005",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-11T12:28:05Z"
+        }
+      ],
+      "source_count": 4,
+      "source_names": [
+        "Hacker News",
+        "Hacker News · 24h最热",
+        "hackernews",
+        "impidev.substack.com"
+      ],
+      "items": [
+        {
+          "id": "c0dc87e76c2d7c1d2bcbd6286796f3f373dfad22",
+          "title": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型",
+          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+          "source": "impidev.substack.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-11T13:27:41.849000Z"
+        },
+        {
+          "id": "fb66bbaaead3bf67cfdec53634719bdbfbe336a2",
+          "title": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型 / Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
+          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T12:28:05Z"
+        },
+        {
+          "id": "11d69ffd7eb57151c09ecb3b0b768d844cca5bf2",
+          "title": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型 / Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-11T12:28:05Z"
+        },
+        {
+          "id": "c75090116211ba4e3cf59feeb57752e97b04450c",
+          "title": "达里奥·阿莫迪想通过 TRACE 法案摧毁公开的法学硕士？ / Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+          "url": "https://news.ycombinator.com/item?id=50852005",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-11T12:28:05Z"
+        }
+      ],
+      "item_count": 4,
+      "duplicate_count": 4,
+      "score": 0.5651,
+      "importance": 0.5651,
+      "importance_score": 0.5651,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8353,
+        "story_heat": 0.75
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-11T12:28:05Z",
+      "latest_at": "2026-12-11T13:27:41.849000Z",
+      "primary_item": {
+        "id": "c0dc87e76c2d7c1d2bcbd6286796f3f373dfad22",
+        "title": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型",
+        "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+        "source": "impidev.substack.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_27d1cb96a513",
+      "title": "Anthropic 声称其内部模型能够自我改进",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "primary_url": "https://www.anthropic.com/news/risk-report-updates",
+      "source": "www.anthropic.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "3ce3a8937ec41397c884d2e82e6098c6f995ea4e",
+          "title": "Anthropic 声称其内部模型能够自我改进",
+          "url": "https://www.anthropic.com/news/risk-report-updates",
+          "source": "www.anthropic.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-11T14:47:30.854000Z"
+        },
+        {
+          "id": "f1e48d06a20d34b656472f76f0dff2cb4777ed8b",
+          "title": "Anthropic 声称其内部模型能够自我改进 / Anthropic claims that their internal model can improve itself",
+          "url": "https://www.anthropic.com/news/risk-report-updates",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T09:13:04Z"
+        },
+        {
+          "id": "599b237cfa5256d60188e04bcabd88fd656bccaf",
+          "title": "Anthropic 声称其内部模型能够自我改进 / Updating the alignment and AI R&D risk assessments from our August Risk Report",
+          "url": "https://www.anthropic.com/news/risk-report-updates",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-11T09:13:04Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "Hacker News · 24h最热",
+        "www.anthropic.com"
+      ],
+      "items": [
+        {
+          "id": "3ce3a8937ec41397c884d2e82e6098c6f995ea4e",
+          "title": "Anthropic 声称其内部模型能够自我改进",
+          "url": "https://www.anthropic.com/news/risk-report-updates",
+          "source": "www.anthropic.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-11T14:47:30.854000Z"
+        },
+        {
+          "id": "f1e48d06a20d34b656472f76f0dff2cb4777ed8b",
+          "title": "Anthropic 声称其内部模型能够自我改进 / Anthropic claims that their internal model can improve itself",
+          "url": "https://www.anthropic.com/news/risk-report-updates",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T09:13:04Z"
+        },
+        {
+          "id": "599b237cfa5256d60188e04bcabd88fd656bccaf",
+          "title": "Anthropic 声称其内部模型能够自我改进 / Updating the alignment and AI R&D risk assessments from our August Risk Report",
+          "url": "https://www.anthropic.com/news/risk-report-updates",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-11T09:13:04Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5511,
+      "importance": 0.5511,
+      "importance_score": 0.5511,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8907,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-11T09:13:04Z",
+      "latest_at": "2026-12-11T14:47:30.854000Z",
+      "primary_item": {
+        "id": "3ce3a8937ec41397c884d2e82e6098c6f995ea4e",
+        "title": "Anthropic 声称其内部模型能够自我改进",
+        "url": "https://www.anthropic.com/news/risk-report-updates",
+        "source": "www.anthropic.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_1b0f3b8dfe46",
+      "title": "Google 最新搜索数据揭示了 AI 领域的赢家和输家 - Business Insider",
+      "url": "https://www.businessinsider.com/google-search-click-data-ctr-ai-overviews-mode-gemini-2026-12",
+      "primary_url": "https://www.businessinsider.com/google-search-click-data-ctr-ai-overviews-mode-gemini-2026-12",
+      "source": "www.businessinsider.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "5754b7230b1e169bb39c6349962388a36ad6d39c",
+          "title": "Google 最新搜索数据揭示了 AI 领域的赢家和输家 - Business Insider",
+          "url": "https://www.businessinsider.com/google-search-click-data-ctr-ai-overviews-mode-gemini-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-11T14:47:31.560000Z"
+        },
+        {
+          "id": "82e9981c4b8f449e8ccb0e3af66770f44797af24",
+          "title": "Google 的新 AI 搜索数据揭示了哪些网站能获得点击，哪些网站遭受重创",
+          "url": "https://www.businessinsider.com/google-search-click-data-ctr-ai-overviews-mode-gemini-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-11T11:19:44.700000Z"
+        },
+        {
+          "id": "df3206eb19a1979fa84ded6a34d6d1175df8dacf",
+          "title": "Google 的新 AI 搜索数据揭示了哪些网站能获得点击，哪些网站遭受重创 / Google's new AI Search data is revealing which sites get clicks — and which get crushed",
+          "url": "https://www.businessinsider.com/google-search-click-data-ctr-ai-overviews-mode-gemini-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T11:02:44Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Business Insider",
+        "www.businessinsider.com"
+      ],
+      "items": [
+        {
+          "id": "5754b7230b1e169bb39c6349962388a36ad6d39c",
+          "title": "Google 最新搜索数据揭示了 AI 领域的赢家和输家 - Business Insider",
+          "url": "https://www.businessinsider.com/google-search-click-data-ctr-ai-overviews-mode-gemini-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-11T14:47:31.560000Z"
+        },
+        {
+          "id": "82e9981c4b8f449e8ccb0e3af66770f44797af24",
+          "title": "Google 的新 AI 搜索数据揭示了哪些网站能获得点击，哪些网站遭受重创",
+          "url": "https://www.businessinsider.com/google-search-click-data-ctr-ai-overviews-mode-gemini-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-11T11:19:44.700000Z"
+        },
+        {
+          "id": "df3206eb19a1979fa84ded6a34d6d1175df8dacf",
+          "title": "Google 的新 AI 搜索数据揭示了哪些网站能获得点击，哪些网站遭受重创 / Google's new AI Search data is revealing which sites get clicks — and which get crushed",
+          "url": "https://www.businessinsider.com/google-search-click-data-ctr-ai-overviews-mode-gemini-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T11:02:44Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5511,
+      "importance": 0.5511,
+      "importance_score": 0.5511,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8907,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-11T11:02:44Z",
+      "latest_at": "2026-12-11T14:47:31.560000Z",
+      "primary_item": {
+        "id": "5754b7230b1e169bb39c6349962388a36ad6d39c",
+        "title": "Google 最新搜索数据揭示了 AI 领域的赢家和输家 - Business Insider",
+        "url": "https://www.businessinsider.com/google-search-click-data-ctr-ai-overviews-mode-gemini-2026-12",
+        "source": "www.businessinsider.com",
+        "source_name": "Buzzing"
       }
     }
   ]
