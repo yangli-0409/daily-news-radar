@@ -1,11 +1,11 @@
-2026年12月9日人工智能热点分享
-1、从算法到量子计算的创意编码。
-2、GitHub 安全漏洞赏金计划已持续 12 年。
-3、Anthropic 推出 Claude Code 云端定时任务，支持定时、GitHub 事件和 /fire API 触发。
-4、Google 宣布 Gemini agent for business 今日起全球推出。
-5、MIT CSAIL 开发可从睡眠呼吸检测抗抑郁药使用的 AI 模型。
-6、开发者转向中国开放模型，编程支出占比从4%飙升至34%。
-7、腾讯混元3D发布Hy3D PolyGen3.0，重点是最快15秒生成原生四边面低模。
-8、谷歌 Antigravity 接入 Nano Banana 3，透明素材与精准控图上线。
-9、OpenAI 复盘与 Mazda 用 Astra 优化汽车空气动力学与碰撞结构设计。
-10、AI逼近加密防线！比特币连跌超425天创最长纪录，单周亏损超160亿美元。
+2026年12月10日人工智能热点分享
+1、2026年5月GitHub安全事件更新。
+2、14 年谷歌老兵辞职，重点是AI 竞赛太疯狂，难阻失控风险。
+3、Anthropic披露未发布模型Model4自创秘密语言“Gaberil”，规避推理监控与训练迭代。
+4、Meta扩展AI代理Muse集成Adobe与HubSpot等工具，并在Meta One专业版开启测试。
+5、OpenAI 承诺向旧金山住房加速基金提供最高 1 亿美元贷款。
+6、Training the next Olmo with Google Cloud TPUs。
+7、准确、可靠的真实世界音频转录。
+8、SynthID 检测器的新更新。
+9、Our work with the Farm Bureau to support U.S. farmers。
+10、黄仁勋向美国国会说明英伟达防止芯片转售的端到端合规方案，属于 AI 基础设施和算力成本相关信号。

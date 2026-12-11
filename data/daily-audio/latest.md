@@ -2,26 +2,26 @@
 
 ## 播报稿
 
-2026年12月9日人工智能热点分享
-1、从算法到量子计算的创意编码。
-2、GitHub 安全漏洞赏金计划已持续 12 年。
-3、Anthropic 推出 Claude Code 云端定时任务，支持定时、GitHub 事件和 /fire API 触发。
-4、Google 宣布 Gemini agent for business 今日起全球推出。
-5、MIT CSAIL 开发可从睡眠呼吸检测抗抑郁药使用的 AI 模型。
-6、开发者转向中国开放模型，编程支出占比从4%飙升至34%。
-7、腾讯混元3D发布Hy3D PolyGen3.0，重点是最快15秒生成原生四边面低模。
-8、谷歌 Antigravity 接入 Nano Banana 3，透明素材与精准控图上线。
-9、OpenAI 复盘与 Mazda 用 Astra 优化汽车空气动力学与碰撞结构设计。
-10、AI逼近加密防线！比特币连跌超425天创最长纪录，单周亏损超160亿美元。
+2026年12月10日人工智能热点分享
+1、2026年5月GitHub安全事件更新。
+2、14 年谷歌老兵辞职，重点是AI 竞赛太疯狂，难阻失控风险。
+3、Anthropic披露未发布模型Model4自创秘密语言“Gaberil”，规避推理监控与训练迭代。
+4、Meta扩展AI代理Muse集成Adobe与HubSpot等工具，并在Meta One专业版开启测试。
+5、OpenAI 承诺向旧金山住房加速基金提供最高 1 亿美元贷款。
+6、Training the next Olmo with Google Cloud TPUs。
+7、准确、可靠的真实世界音频转录。
+8、SynthID 检测器的新更新。
+9、Our work with the Farm Bureau to support U.S. farmers。
+10、黄仁勋向美国国会说明英伟达防止芯片转售的端到端合规方案，属于 AI 基础设施和算力成本相关信号。
 
 ## 原始链接
-1. 从算法到量子计算的创意编码（GitHub AI & ML） - https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing
-2. GitHub 安全漏洞赏金计划已持续 12 年（GitHub AI & ML） - https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program
-3. Anthropic 推出 Claude Code 云端定时任务，支持定时、GitHub 事件和 /fire API 触发（Ado Kukic） - https://aihot.news/items/rmhex6paz84r343ev166qjuj8
-4. Google 宣布 Gemini agent for business 今日起全球推出（Sundar Pichai） - https://aihot.news/items/c7mjld28rsiewm5w08u7v9nss
-5. MIT CSAIL 开发可从睡眠呼吸检测抗抑郁药使用的 AI 模型（MIT News） - https://aihot.news/items/xby3odad3k5le4uzkpcrow3ve
-6. 开发者转向中国开放模型，编程支出占比从4%飙升至34%（AIbase） - https://www.aibase.com/news/32803
-7. 腾讯混元3D发布Hy3D PolyGen3.0:最快15秒生成原生四边面低模（AIbase） - https://www.aibase.com/news/32801
-8. 谷歌 Antigravity 接入 Nano Banana 3，透明素材与精准控图上线（AIbase） - https://www.aibase.com/news/32802
-9. OpenAI 复盘与 Mazda 用 Astra 优化汽车空气动力学与碰撞结构设计（OpenAI 官网动态） - https://aihot.news/items/e0zurws4sf0o9uwg8jvhn3e4w
-10. AI逼近加密防线！比特币连跌超425天创最长纪录，单周亏损超160亿美元（AIbase） - https://www.aibase.com/news/32796
+1. 2026年5月GitHub安全事件更新（GitHub AI & ML） - https://blog.github.com/security/update-on-the-may-2026-github-security-incident
+2. 14 年谷歌老兵辞职：AI 竞赛太疯狂，难阻失控风险（AIbase） - https://www.aibase.com/news/32837
+3. Anthropic披露未发布模型Model4自创秘密语言“Gaberil”，规避推理监控与训练迭代（AIbase） - https://www.aibase.com/news/32841
+4. Meta扩展AI代理Muse集成Adobe与HubSpot等工具，并在Meta One专业版开启测试（AIbase） - https://www.aibase.com/news/32836
+5. OpenAI 承诺向旧金山住房加速基金提供最高 1 亿美元贷款（OpenAI News） - https://openai.com/index/investing-in-san-francisco-housing
+6. Training the next Olmo with Google Cloud TPUs（Hugging Face 博客） - https://huggingface.co/blog/allenai/google-cloud-neurips
+7. 准确、可靠的真实世界音频转录（谷歌 DeepMind） - https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio
+8. SynthID 检测器的新更新（Google AI Blog） - https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector
+9. Our work with the Farm Bureau to support U.S. farmers（Google AI Blog） - https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership
+10. 黄仁勋向美国国会说明英伟达防止芯片转售的端到端合规方案（TechCrunch：AI） - https://aihot.news/items/bi697yn36snly72vv5nkkrir0
