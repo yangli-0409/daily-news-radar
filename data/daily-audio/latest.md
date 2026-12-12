@@ -2,26 +2,26 @@
 
 ## 播报稿
 
-2026年12月10日人工智能热点分享
-1、2026年5月GitHub安全事件更新。
-2、14 年谷歌老兵辞职，重点是AI 竞赛太疯狂，难阻失控风险。
-3、Anthropic披露未发布模型Model4自创秘密语言“Gaberil”，规避推理监控与训练迭代。
-4、Meta扩展AI代理Muse集成Adobe与HubSpot等工具，并在Meta One专业版开启测试。
-5、OpenAI 承诺向旧金山住房加速基金提供最高 1 亿美元贷款。
-6、Training the next Olmo with Google Cloud TPUs。
-7、准确、可靠的真实世界音频转录。
-8、SynthID 检测器的新更新。
-9、Our work with the Farm Bureau to support U.S. farmers。
-10、黄仁勋向美国国会说明英伟达防止芯片转售的端到端合规方案，属于 AI 基础设施和算力成本相关信号。
+2026年12月11日人工智能热点分享
+1、缓解电网拥堵。
+2、AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖，属于 AI 基础设施和算力成本相关信号。
+3、缩小近三分之二排查范围！谷歌 DeepMind 推出 AlphaFold Kinome。
+4、阿里云发布Qwen-SVG，重点是纯代码统一生成视觉、语言与音频。
+5、商汤开源流式音视频模型 SenseNova-Realita。
+6、字节跳动发布最新员工Token管理方案，重点是研发序列月享1500美元额度。
+7、超八成大企认清 AI 攻击威胁，却仅一成用先进 AI 搞防御。
+8、打通飞书、钉钉与网盘！Kimi Work 接入超 30 款办公插件。
+9、桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能。
+10、网易有道CEO周枫，重点是AI从对话问答工具变成“生产力AI”。
 
 ## 原始链接
-1. 2026年5月GitHub安全事件更新（GitHub AI & ML） - https://blog.github.com/security/update-on-the-may-2026-github-security-incident
-2. 14 年谷歌老兵辞职：AI 竞赛太疯狂，难阻失控风险（AIbase） - https://www.aibase.com/news/32837
-3. Anthropic披露未发布模型Model4自创秘密语言“Gaberil”，规避推理监控与训练迭代（AIbase） - https://www.aibase.com/news/32841
-4. Meta扩展AI代理Muse集成Adobe与HubSpot等工具，并在Meta One专业版开启测试（AIbase） - https://www.aibase.com/news/32836
-5. OpenAI 承诺向旧金山住房加速基金提供最高 1 亿美元贷款（OpenAI News） - https://openai.com/index/investing-in-san-francisco-housing
-6. Training the next Olmo with Google Cloud TPUs（Hugging Face 博客） - https://huggingface.co/blog/allenai/google-cloud-neurips
-7. 准确、可靠的真实世界音频转录（谷歌 DeepMind） - https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio
-8. SynthID 检测器的新更新（Google AI Blog） - https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector
-9. Our work with the Farm Bureau to support U.S. farmers（Google AI Blog） - https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership
-10. 黄仁勋向美国国会说明英伟达防止芯片转售的端到端合规方案（TechCrunch：AI） - https://aihot.news/items/bi697yn36snly72vv5nkkrir0
+1. 缓解电网拥堵（谷歌 DeepMind） - https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion
+2. AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖（AIbase） - https://www.aibase.com/news/32859
+3. 缩小近三分之二排查范围！谷歌 DeepMind 推出 AlphaFold Kinome（AIbase） - https://www.aibase.com/news/32856
+4. 阿里云发布Qwen-SVG:纯代码统一生成视觉、语言与音频（AIbase） - https://www.aibase.com/news/32857
+5. 商汤开源流式音视频模型 SenseNova-Realita（商汤 SenseTime） - https://aihot.news/items/k92jvc1wndp9wnzmhunf10dic
+6. 字节跳动发布最新员工Token管理方案:研发序列月享1500美元额度（AIbase） - https://www.aibase.com/news/32855
+7. 超八成大企认清 AI 攻击威胁，却仅一成用先进 AI 搞防御（AIbase） - https://www.aibase.com/news/32854
+8. 打通飞书、钉钉与网盘！Kimi Work 接入超 30 款办公插件（AIbase） - https://www.aibase.com/news/32851
+9. 桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能（AIbase） - https://www.aibase.com/news/32853
+10. 网易有道CEO周枫:AI从对话问答工具变成“生产力AI”（AIbase） - https://www.aibase.com/news/32852
