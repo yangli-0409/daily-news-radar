@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-12T08:54:02.674651Z",
+  "generated_at": "2026-12-13T00:46:15.522297Z",
   "window_hours": 24,
-  "total_items": 20,
+  "total_items": 18,
   "items": [
     {
-      "story_id": "story_7b467ee777e9",
-      "title": "GitHub Copilot 中的 GPT-6.3 Astra / GPT-6.3 Astra in GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
-      "primary_url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+      "story_id": "story_edd0991a2df6",
+      "title": "GitHub Copilot 中的决策模型 / Decision models in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
+      "primary_url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "85eab8d6401d98a7a366bbc13cff1e76e5f0ecb3",
-          "title": "GitHub Copilot 中的 GPT-6.3 Astra / GPT-6.3 Astra in GitHub Copilot",
-          "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+          "id": "ed72e1d0c5165bd8b12eaddcc560004c37691cda",
+          "title": "GitHub Copilot 中的决策模型 / Decision models in GitHub Copilot",
+          "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-12T00:36:06Z"
+          "published_at": "2026-12-12T20:14:56Z"
         }
       ],
       "source_count": 1,
@@ -27,287 +27,25 @@
       ],
       "items": [
         {
-          "id": "85eab8d6401d98a7a366bbc13cff1e76e5f0ecb3",
-          "title": "GitHub Copilot 中的 GPT-6.3 Astra / GPT-6.3 Astra in GitHub Copilot",
-          "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+          "id": "ed72e1d0c5165bd8b12eaddcc560004c37691cda",
+          "title": "GitHub Copilot 中的决策模型 / Decision models in GitHub Copilot",
+          "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-12T00:36:06Z"
+          "published_at": "2026-12-12T20:14:56Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8158,
-      "importance": 0.8158,
-      "importance_score": 0.8158,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.6542,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-12T00:36:06Z",
-      "latest_at": "2026-12-12T00:36:06Z",
-      "primary_item": {
-        "id": "85eab8d6401d98a7a366bbc13cff1e76e5f0ecb3",
-        "title": "GitHub Copilot 中的 GPT-6.3 Astra / GPT-6.3 Astra in GitHub Copilot",
-        "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_143765968384",
-      "title": "OpenAI 高管演示 GPT-6.3 Astra 可按时间要求调整回答节奏",
-      "url": "https://aihot.news/items/poebb6bm0hcue3hgggn2th2b8",
-      "primary_url": "https://aihot.news/items/poebb6bm0hcue3hgggn2th2b8",
-      "source": "IT之家·人工智能",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "959affbd75bf34f9458b482682080e3837ce1e50",
-          "title": "OpenAI 高管演示 GPT-6.3 Astra 可按时间要求调整回答节奏",
-          "url": "https://aihot.news/items/poebb6bm0hcue3hgggn2th2b8",
-          "source": "IT之家·人工智能",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-12T08:32:33Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "IT之家·人工智能"
-      ],
-      "items": [
-        {
-          "id": "959affbd75bf34f9458b482682080e3837ce1e50",
-          "title": "OpenAI 高管演示 GPT-6.3 Astra 可按时间要求调整回答节奏",
-          "url": "https://aihot.news/items/poebb6bm0hcue3hgggn2th2b8",
-          "source": "IT之家·人工智能",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-12T08:32:33Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.809,
-      "importance": 0.809,
-      "importance_score": 0.809,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9851,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-12T08:32:33Z",
-      "latest_at": "2026-12-12T08:32:33Z",
-      "primary_item": {
-        "id": "959affbd75bf34f9458b482682080e3837ce1e50",
-        "title": "OpenAI 高管演示 GPT-6.3 Astra 可按时间要求调整回答节奏",
-        "url": "https://aihot.news/items/poebb6bm0hcue3hgggn2th2b8",
-        "source": "IT之家·人工智能",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_a0beaac744c1",
-      "title": "GPT-6.3 Astra 简介 / Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "primary_url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "62f743a9ec6e6b51214a877a4b6fb3b4cdbd1d50",
-          "title": "GPT-6.3 Astra 简介 / Introducing GPT‑6.3 Astra",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-11T19:00:00Z"
-        },
-        {
-          "id": "b2b915f661466e6c77d0773084b4ed4abff9329f",
-          "title": "GPT-6.3 阿斯特拉 / GPT-6.3 Astra",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-          "source": "openai.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T19:19:47.276000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "OpenAI News",
-        "openai.com"
-      ],
-      "items": [
-        {
-          "id": "62f743a9ec6e6b51214a877a4b6fb3b4cdbd1d50",
-          "title": "GPT-6.3 Astra 简介 / Introducing GPT‑6.3 Astra",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-11T19:00:00Z"
-        },
-        {
-          "id": "b2b915f661466e6c77d0773084b4ed4abff9329f",
-          "title": "GPT-6.3 阿斯特拉 / GPT-6.3 Astra",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-          "source": "openai.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T19:19:47.276000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.7942,
-      "importance": 0.7942,
-      "importance_score": 0.7942,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.4208,
-        "story_heat": 0.25
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "multi_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-11T19:00:00Z",
-      "latest_at": "2026-12-11T19:19:47.276000Z",
-      "primary_item": {
-        "id": "62f743a9ec6e6b51214a877a4b6fb3b4cdbd1d50",
-        "title": "GPT-6.3 Astra 简介 / Introducing GPT‑6.3 Astra",
-        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_3b8a3fcf5746",
-      "title": "OpenAI 发布 GPT-6.3 Astra：单任务成本大幅降低，新增 24 小时持久推理与原生音视频",
-      "url": "https://aihot.news/items/zvkv52vzc923gbdhfjmmabp83",
-      "primary_url": "https://aihot.news/items/zvkv52vzc923gbdhfjmmabp83",
-      "source": "Latent Space",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "38ca7ed4b179113917180636114746fd7a83827c",
-          "title": "OpenAI 发布 GPT-6.3 Astra：单任务成本大幅降低，新增 24 小时持久推理与原生音视频",
-          "url": "https://aihot.news/items/zvkv52vzc923gbdhfjmmabp83",
-          "source": "Latent Space",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-12T04:30:34Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Latent Space"
-      ],
-      "items": [
-        {
-          "id": "38ca7ed4b179113917180636114746fd7a83827c",
-          "title": "OpenAI 发布 GPT-6.3 Astra：单任务成本大幅降低，新增 24 小时持久推理与原生音视频",
-          "url": "https://aihot.news/items/zvkv52vzc923gbdhfjmmabp83",
-          "source": "Latent Space",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-12T04:30:34Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7754,
-      "importance": 0.7754,
-      "importance_score": 0.7754,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.817,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-12T04:30:34Z",
-      "latest_at": "2026-12-12T04:30:34Z",
-      "primary_item": {
-        "id": "38ca7ed4b179113917180636114746fd7a83827c",
-        "title": "OpenAI 发布 GPT-6.3 Astra：单任务成本大幅降低，新增 24 小时持久推理与原生音视频",
-        "url": "https://aihot.news/items/zvkv52vzc923gbdhfjmmabp83",
-        "source": "Latent Space",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_fc9f516dbeac",
-      "title": "GitHub Copilot 使用情况报告的改进 / Improvements to GitHub Copilot usage reporting",
-      "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
-      "primary_url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "69fa178938e34606202a1cf72611229e5f5a6146",
-          "title": "GitHub Copilot 使用情况报告的改进 / Improvements to GitHub Copilot usage reporting",
-          "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-12T00:11:13Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "69fa178938e34606202a1cf72611229e5f5a6146",
-          "title": "GitHub Copilot 使用情况报告的改进 / Improvements to GitHub Copilot usage reporting",
-          "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-12T00:11:13Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8004,
-      "importance": 0.8004,
-      "importance_score": 0.8004,
+      "score": 0.8353,
+      "importance": 0.8353,
+      "importance_score": 0.8353,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.6369,
+        "recency": 0.8116,
         "story_heat": 0.0
       },
       "category": "official",
@@ -316,59 +54,59 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-12T00:11:13Z",
-      "latest_at": "2026-12-12T00:11:13Z",
+      "earliest_at": "2026-12-12T20:14:56Z",
+      "latest_at": "2026-12-12T20:14:56Z",
       "primary_item": {
-        "id": "69fa178938e34606202a1cf72611229e5f5a6146",
-        "title": "GitHub Copilot 使用情况报告的改进 / Improvements to GitHub Copilot usage reporting",
-        "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
+        "id": "ed72e1d0c5165bd8b12eaddcc560004c37691cda",
+        "title": "GitHub Copilot 中的决策模型 / Decision models in GitHub Copilot",
+        "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_be55317ea03d",
-      "title": "作者为 GPT-6.3 Astra 持久模式手搓自我打分提示语",
-      "url": "https://aihot.news/items/l838nwkh4c0nd0x9o15ws8vl4",
-      "primary_url": "https://aihot.news/items/l838nwkh4c0nd0x9o15ws8vl4",
-      "source": "卡尔的 AI 沃茨",
+      "story_id": "story_a27be6899230",
+      "title": "GPT-6.3 Astra 登顶 Agent Arena Index 第 2 名，$200 订阅可用任务量升至 2,650 个",
+      "url": "https://aihot.news/items/z07oejd83rtsyq20gvv6cen7c",
+      "primary_url": "https://aihot.news/items/z07oejd83rtsyq20gvv6cen7c",
+      "source": "Arena",
       "source_name": "AI HOT",
       "sources": [
         {
-          "id": "3c7f88454290a7267c74ce959a65500fb934f678",
-          "title": "作者为 GPT-6.3 Astra 持久模式手搓自我打分提示语",
-          "url": "https://aihot.news/items/l838nwkh4c0nd0x9o15ws8vl4",
-          "source": "卡尔的 AI 沃茨",
+          "id": "4783c31f1202839a99cf59fa987bf531d2e79828",
+          "title": "GPT-6.3 Astra 登顶 Agent Arena Index 第 2 名，$200 订阅可用任务量升至 2,650 个",
+          "url": "https://aihot.news/items/z07oejd83rtsyq20gvv6cen7c",
+          "source": "Arena",
           "source_name": "AI HOT",
           "site_id": "aihot",
-          "published_at": "2026-12-12T03:26:19Z"
+          "published_at": "2026-12-12T22:48:08Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "卡尔的 AI 沃茨"
+        "Arena"
       ],
       "items": [
         {
-          "id": "3c7f88454290a7267c74ce959a65500fb934f678",
-          "title": "作者为 GPT-6.3 Astra 持久模式手搓自我打分提示语",
-          "url": "https://aihot.news/items/l838nwkh4c0nd0x9o15ws8vl4",
-          "source": "卡尔的 AI 沃茨",
+          "id": "4783c31f1202839a99cf59fa987bf531d2e79828",
+          "title": "GPT-6.3 Astra 登顶 Agent Arena Index 第 2 名，$200 订阅可用任务量升至 2,650 个",
+          "url": "https://aihot.news/items/z07oejd83rtsyq20gvv6cen7c",
+          "source": "Arena",
           "source_name": "AI HOT",
           "site_id": "aihot",
-          "published_at": "2026-12-12T03:26:19Z"
+          "published_at": "2026-12-12T22:48:08Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7665,
-      "importance": 0.7665,
-      "importance_score": 0.7665,
+      "score": 0.7956,
+      "importance": 0.7956,
+      "importance_score": 0.7956,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7724,
+        "recency": 0.918,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -376,170 +114,1029 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-12T03:26:19Z",
-      "latest_at": "2026-12-12T03:26:19Z",
+      "earliest_at": "2026-12-12T22:48:08Z",
+      "latest_at": "2026-12-12T22:48:08Z",
       "primary_item": {
-        "id": "3c7f88454290a7267c74ce959a65500fb934f678",
-        "title": "作者为 GPT-6.3 Astra 持久模式手搓自我打分提示语",
-        "url": "https://aihot.news/items/l838nwkh4c0nd0x9o15ws8vl4",
-        "source": "卡尔的 AI 沃茨",
+        "id": "4783c31f1202839a99cf59fa987bf531d2e79828",
+        "title": "GPT-6.3 Astra 登顶 Agent Arena Index 第 2 名，$200 订阅可用任务量升至 2,650 个",
+        "url": "https://aihot.news/items/z07oejd83rtsyq20gvv6cen7c",
+        "source": "Arena",
         "source_name": "AI HOT"
       }
     },
     {
-      "story_id": "story_c00e356d7e0b",
-      "title": "OpenAI 发布 GPT-6.3 Astra，实测原生音视频感知与24小时持续模式",
-      "url": "https://aihot.news/items/ta7rvstzvsicvx64u69gu3054",
-      "primary_url": "https://aihot.news/items/ta7rvstzvsicvx64u69gu3054",
-      "source": "公众号：数字生命卡兹克",
+      "story_id": "story_026ddcf7cb99",
+      "title": "Anthropic 的 Ado Kukic 演示 Claude Code 新增 Learn by Doing 输出风格",
+      "url": "https://aihot.news/items/rzr09pozfe2kkttrojcrtdb2s",
+      "primary_url": "https://aihot.news/items/rzr09pozfe2kkttrojcrtdb2s",
+      "source": "Ado Kukic",
       "source_name": "AI HOT",
       "sources": [
         {
-          "id": "8f902a4b8431a8b7c95ebae82c423957984bc58c",
-          "title": "OpenAI 发布 GPT-6.3 Astra，实测原生音视频感知与24小时持续模式",
-          "url": "https://aihot.news/items/ta7rvstzvsicvx64u69gu3054",
-          "source": "公众号：数字生命卡兹克",
+          "id": "5ec69227998a3f7924c0428f9ac034e4a93c31b2",
+          "title": "Anthropic 的 Ado Kukic 演示 Claude Code 新增 Learn by Doing 输出风格",
+          "url": "https://aihot.news/items/rzr09pozfe2kkttrojcrtdb2s",
+          "source": "Ado Kukic",
           "source_name": "AI HOT",
           "site_id": "aihot",
-          "published_at": "2026-12-12T00:02:00Z"
+          "published_at": "2026-12-12T19:00:01Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "公众号：数字生命卡兹克"
+        "Ado Kukic"
       ],
       "items": [
         {
-          "id": "8f902a4b8431a8b7c95ebae82c423957984bc58c",
-          "title": "OpenAI 发布 GPT-6.3 Astra，实测原生音视频感知与24小时持续模式",
-          "url": "https://aihot.news/items/ta7rvstzvsicvx64u69gu3054",
-          "source": "公众号：数字生命卡兹克",
+          "id": "5ec69227998a3f7924c0428f9ac034e4a93c31b2",
+          "title": "Anthropic 的 Ado Kukic 演示 Claude Code 新增 Learn by Doing 输出风格",
+          "url": "https://aihot.news/items/rzr09pozfe2kkttrojcrtdb2s",
+          "source": "Ado Kukic",
           "source_name": "AI HOT",
           "site_id": "aihot",
-          "published_at": "2026-12-12T00:02:00Z"
+          "published_at": "2026-12-12T19:00:01Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7381,
-      "importance": 0.7381,
-      "importance_score": 0.7381,
+      "score": 0.7639,
+      "importance": 0.7639,
+      "importance_score": 0.7639,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.6305,
+        "recency": 0.7596,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-12T00:02:00Z",
-      "latest_at": "2026-12-12T00:02:00Z",
+      "earliest_at": "2026-12-12T19:00:01Z",
+      "latest_at": "2026-12-12T19:00:01Z",
       "primary_item": {
-        "id": "8f902a4b8431a8b7c95ebae82c423957984bc58c",
-        "title": "OpenAI 发布 GPT-6.3 Astra，实测原生音视频感知与24小时持续模式",
-        "url": "https://aihot.news/items/ta7rvstzvsicvx64u69gu3054",
-        "source": "公众号：数字生命卡兹克",
+        "id": "5ec69227998a3f7924c0428f9ac034e4a93c31b2",
+        "title": "Anthropic 的 Ado Kukic 演示 Claude Code 新增 Learn by Doing 输出风格",
+        "url": "https://aihot.news/items/rzr09pozfe2kkttrojcrtdb2s",
+        "source": "Ado Kukic",
         "source_name": "AI HOT"
       }
     },
     {
-      "story_id": "story_5756eef17ec6",
-      "title": "搜索走私：人工智能如何通过研究来证明其观点 / Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
-      "primary_url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
+      "story_id": "story_9fa294c86e51",
+      "title": "OpenAI 11月营收目标大面积未达成，增长明显放缓",
+      "url": "https://aihot.news/items/ad7qr5798pxasn5gcbisi2a6z",
+      "primary_url": "https://aihot.news/items/ad7qr5798pxasn5gcbisi2a6z",
+      "source": "TechCrunch：AI",
+      "source_name": "AI HOT",
       "sources": [
         {
-          "id": "1db2a19f674be0336ccccaf32093fd2f6c9fbd4f",
-          "title": "搜索走私：人工智能如何通过研究来证明其观点 / Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
-          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-12T06:09:21Z"
+          "id": "50ce3aaa87c467d780d1574582d00da401f8e497",
+          "title": "OpenAI 11月营收目标大面积未达成，增长明显放缓",
+          "url": "https://aihot.news/items/ad7qr5798pxasn5gcbisi2a6z",
+          "source": "TechCrunch：AI",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-12T17:27:55Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "TechCrunch：AI"
+      ],
+      "items": [
+        {
+          "id": "50ce3aaa87c467d780d1574582d00da401f8e497",
+          "title": "OpenAI 11月营收目标大面积未达成，增长明显放缓",
+          "url": "https://aihot.news/items/ad7qr5798pxasn5gcbisi2a6z",
+          "source": "TechCrunch：AI",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-12T17:27:55Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7511,
+      "importance": 0.7511,
+      "importance_score": 0.7511,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.6956,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-12T17:27:55Z",
+      "latest_at": "2026-12-12T17:27:55Z",
+      "primary_item": {
+        "id": "50ce3aaa87c467d780d1574582d00da401f8e497",
+        "title": "OpenAI 11月营收目标大面积未达成，增长明显放缓",
+        "url": "https://aihot.news/items/ad7qr5798pxasn5gcbisi2a6z",
+        "source": "TechCrunch：AI",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_1104e5f46082",
+      "title": "https://x.com/OpenAI/status/2131466959531442389?a=YeSr2t86SCoYYs1Q-3M&s=20",
+      "url": "https://aihot.news/items/ds20e77g90x1qy6extieyq8ek",
+      "primary_url": "https://aihot.news/items/ds20e77g90x1qy6extieyq8ek",
+      "source": "Arena",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "9087e18d389e9d8d9136fa4b2f24b54b7121389d",
+          "title": "https://x.com/OpenAI/status/2131466959531442389?a=YeSr2t86SCoYYs1Q-3M&s=20",
+          "url": "https://aihot.news/items/ds20e77g90x1qy6extieyq8ek",
+          "source": "Arena",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-12T20:10:33Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Arena"
+      ],
+      "items": [
+        {
+          "id": "9087e18d389e9d8d9136fa4b2f24b54b7121389d",
+          "title": "https://x.com/OpenAI/status/2131466959531442389?a=YeSr2t86SCoYYs1Q-3M&s=20",
+          "url": "https://aihot.news/items/ds20e77g90x1qy6extieyq8ek",
+          "source": "Arena",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-12T20:10:33Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7737,
+      "importance": 0.7737,
+      "importance_score": 0.7737,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8085,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-12T20:10:33Z",
+      "latest_at": "2026-12-12T20:10:33Z",
+      "primary_item": {
+        "id": "9087e18d389e9d8d9136fa4b2f24b54b7121389d",
+        "title": "https://x.com/OpenAI/status/2131466959531442389?a=YeSr2t86SCoYYs1Q-3M&s=20",
+        "url": "https://aihot.news/items/ds20e77g90x1qy6extieyq8ek",
+        "source": "Arena",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_0876c9c2b397",
+      "title": "副驾驶套件 / OpenBot / CopilotKit / OpenBot",
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "primary_url": "https://github.com/CopilotKit/OpenBot",
+      "source": "GitHub · Trending Today",
+      "source_name": "TopHub",
+      "sources": [
+        {
+          "id": "0332c58d6260fa5265536608fdd90c2fc4d43753",
+          "title": "副驾驶套件 / OpenBot / CopilotKit / OpenBot",
+          "url": "https://github.com/CopilotKit/OpenBot",
+          "source": "GitHub · Trending Today",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
         },
         {
-          "id": "719ebb4fa728a1d44caba43d67d9406814e8cc5e",
-          "title": "搜索走私：人工智能通过研究来证明其观点 / Search smuggling: AI rigs its research to prove its point",
-          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+          "id": "5d41f9f068f5a70f148e2b0e952ad795544ded88",
+          "title": "副驾驶套件 / OpenBot / CopilotKit /      OpenBot",
+          "url": "https://github.com/CopilotKit/OpenBot",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-13T00:29:44.653000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "GitHub · Trending Today",
+        "github"
+      ],
+      "items": [
+        {
+          "id": "0332c58d6260fa5265536608fdd90c2fc4d43753",
+          "title": "副驾驶套件 / OpenBot / CopilotKit / OpenBot",
+          "url": "https://github.com/CopilotKit/OpenBot",
+          "source": "GitHub · Trending Today",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        },
+        {
+          "id": "5d41f9f068f5a70f148e2b0e952ad795544ded88",
+          "title": "副驾驶套件 / OpenBot / CopilotKit /      OpenBot",
+          "url": "https://github.com/CopilotKit/OpenBot",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-13T00:29:44.653000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.548,
+      "importance": 0.548,
+      "importance_score": 0.548,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-13T00:29:44.653000Z",
+      "latest_at": "2026-12-13T00:46:15.522297Z",
+      "primary_item": {
+        "id": "0332c58d6260fa5265536608fdd90c2fc4d43753",
+        "title": "副驾驶套件 / OpenBot / CopilotKit / OpenBot",
+        "url": "https://github.com/CopilotKit/OpenBot",
+        "source": "GitHub · Trending Today",
+        "source_name": "TopHub"
+      }
+    },
+    {
+      "story_id": "story_ee664cb86545",
+      "title": "据报道 OpenAI 收入大幅放缓 / OpenAI reportedly sees major revenue slowdown",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "primary_url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "de6504964da99e5332a254f9ff264c06730fb9ca",
+          "title": "据报道 OpenAI 收入大幅放缓 / OpenAI reportedly sees major revenue slowdown",
+          "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-12T06:09:21Z"
+          "published_at": "2026-12-12T21:00:02Z"
         },
         {
-          "id": "590bb921076f5d2a3b26dcc4c5f1e8625aa5f18e",
-          "title": "搜索走私：人工智能通过研究来证明其观点 / Search smuggling: AI rigs its research to prove its point",
-          "url": "https://news.ycombinator.com/item?id=50863065",
+          "id": "2e80ad67aacf41966421aef42a605ea2ac5193ff",
+          "title": "据报道 OpenAI 收入大幅放缓 / OpenAI reportedly sees major revenue slowdown",
+          "url": "https://news.ycombinator.com/item?id=50869544",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-12T06:09:21Z"
+          "published_at": "2026-12-12T21:00:02Z"
+        },
+        {
+          "id": "ceb6669f6d56021d173fe5b17200831bea4c4719",
+          "title": "据报道 OpenAI 收入大幅放缓 / OpenAI reportedly sees major revenue slowdown",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+          "source": "TechCrunch",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-12T17:27:55Z"
         }
       ],
       "source_count": 3,
       "source_names": [
-        "Hacker News",
         "Hacker News · 24h最热",
+        "TechCrunch",
         "hackernews"
       ],
       "items": [
         {
-          "id": "1db2a19f674be0336ccccaf32093fd2f6c9fbd4f",
-          "title": "搜索走私：人工智能如何通过研究来证明其观点 / Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
-          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-12T06:09:21Z"
-        },
-        {
-          "id": "719ebb4fa728a1d44caba43d67d9406814e8cc5e",
-          "title": "搜索走私：人工智能通过研究来证明其观点 / Search smuggling: AI rigs its research to prove its point",
-          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+          "id": "de6504964da99e5332a254f9ff264c06730fb9ca",
+          "title": "据报道 OpenAI 收入大幅放缓 / OpenAI reportedly sees major revenue slowdown",
+          "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-12T06:09:21Z"
+          "published_at": "2026-12-12T21:00:02Z"
         },
         {
-          "id": "590bb921076f5d2a3b26dcc4c5f1e8625aa5f18e",
-          "title": "搜索走私：人工智能通过研究来证明其观点 / Search smuggling: AI rigs its research to prove its point",
-          "url": "https://news.ycombinator.com/item?id=50863065",
+          "id": "2e80ad67aacf41966421aef42a605ea2ac5193ff",
+          "title": "据报道 OpenAI 收入大幅放缓 / OpenAI reportedly sees major revenue slowdown",
+          "url": "https://news.ycombinator.com/item?id=50869544",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-12T06:09:21Z"
+          "published_at": "2026-12-12T21:00:02Z"
+        },
+        {
+          "id": "ceb6669f6d56021d173fe5b17200831bea4c4719",
+          "title": "据报道 OpenAI 收入大幅放缓 / OpenAI reportedly sees major revenue slowdown",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+          "source": "TechCrunch",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-12T17:27:55Z"
         }
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5501,
-      "importance": 0.5501,
-      "importance_score": 0.5501,
+      "score": 0.5416,
+      "importance": 0.5416,
+      "importance_score": 0.5416,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8856,
+        "recency": 0.8429,
         "story_heat": 0.5
       },
       "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-12T06:09:21Z",
-      "latest_at": "2026-12-12T06:09:21Z",
+      "earliest_at": "2026-12-12T17:27:55Z",
+      "latest_at": "2026-12-12T21:00:02Z",
       "primary_item": {
-        "id": "1db2a19f674be0336ccccaf32093fd2f6c9fbd4f",
-        "title": "搜索走私：人工智能如何通过研究来证明其观点 / Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
-        "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+        "id": "de6504964da99e5332a254f9ff264c06730fb9ca",
+        "title": "据报道 OpenAI 收入大幅放缓 / OpenAI reportedly sees major revenue slowdown",
+        "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
+      }
+    },
+    {
+      "story_id": "story_2ad5f6db6efd",
+      "title": "OpenAI 声称证明了 Schanuel 猜想 [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+      "primary_url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+      "source": "github.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "095d14653f1eb3a171a8400dd87880060a51d605",
+          "title": "OpenAI 声称证明了 Schanuel 猜想 [pdf]",
+          "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+          "source": "github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-12T23:51:36.138000Z"
+        },
+        {
+          "id": "3f387e9439cb1795f237e10f6cd0ea213fba3ff9",
+          "title": "OpenAI 声称证明了 Schanuel 猜想 [pdf] / OpenAI claims a proof of Schanuel's conjecture [pdf]",
+          "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-12T21:35:37Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "github.com"
+      ],
+      "items": [
+        {
+          "id": "095d14653f1eb3a171a8400dd87880060a51d605",
+          "title": "OpenAI 声称证明了 Schanuel 猜想 [pdf]",
+          "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+          "source": "github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-12T23:51:36.138000Z"
+        },
+        {
+          "id": "3f387e9439cb1795f237e10f6cd0ea213fba3ff9",
+          "title": "OpenAI 声称证明了 Schanuel 猜想 [pdf] / OpenAI claims a proof of Schanuel's conjecture [pdf]",
+          "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-12T21:35:37Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5404,
+      "importance": 0.5404,
+      "importance_score": 0.5404,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.962,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-12T21:35:37Z",
+      "latest_at": "2026-12-12T23:51:36.138000Z",
+      "primary_item": {
+        "id": "095d14653f1eb3a171a8400dd87880060a51d605",
+        "title": "OpenAI 声称证明了 Schanuel 猜想 [pdf]",
+        "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+        "source": "github.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_9bb58167b7f2",
+      "title": "OpenAI 对扩展黎曼假设的证明通过了精益检查 / OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "url": "https://math.mit.edu/~drew/erh",
+      "primary_url": "https://math.mit.edu/~drew/erh",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "e5a4764bf04fe1e61c152d6d655d000c0f3bb7e5",
+          "title": "OpenAI 对扩展黎曼假设的证明通过了精益检查 / OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+          "url": "https://math.mit.edu/~drew/erh",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-12T22:48:46Z"
+        },
+        {
+          "id": "d281ffdad3657185caf6b7c5646a0d6078728eec",
+          "title": "OpenAI 对扩展黎曼假设的证明通过了精益检查 / OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+          "url": "https://news.ycombinator.com/item?id=50870672",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-12T22:48:46Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "e5a4764bf04fe1e61c152d6d655d000c0f3bb7e5",
+          "title": "OpenAI 对扩展黎曼假设的证明通过了精益检查 / OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+          "url": "https://math.mit.edu/~drew/erh",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-12T22:48:46Z"
+        },
+        {
+          "id": "d281ffdad3657185caf6b7c5646a0d6078728eec",
+          "title": "OpenAI 对扩展黎曼假设的证明通过了精益检查 / OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+          "url": "https://news.ycombinator.com/item?id=50870672",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-12T22:48:46Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5317,
+      "importance": 0.5317,
+      "importance_score": 0.5317,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9184,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-12T22:48:46Z",
+      "latest_at": "2026-12-12T22:48:46Z",
+      "primary_item": {
+        "id": "e5a4764bf04fe1e61c152d6d655d000c0f3bb7e5",
+        "title": "OpenAI 对扩展黎曼假设的证明通过了精益检查 / OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+        "url": "https://math.mit.edu/~drew/erh",
         "source": "Hacker News",
         "source_name": "TechURLs"
+      }
+    },
+    {
+      "story_id": "story_2e4e90f6b667",
+      "title": "OpenAI 刚刚发布了一批新的数学解题方案",
+      "url": "https://www.businessinsider.com/openai-math-solutions-list-2026-12",
+      "primary_url": "https://www.businessinsider.com/openai-math-solutions-list-2026-12",
+      "source": "www.businessinsider.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "2336e7f45f185d58deedc9ff8a19fac69579e734",
+          "title": "OpenAI 刚刚发布了一批新的数学解题方案",
+          "url": "https://www.businessinsider.com/openai-math-solutions-list-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-12T22:15:46.149000Z"
+        },
+        {
+          "id": "6342d744ae513cd6230e659ab4ed05710c2cc8a8",
+          "title": "OpenAI 刚刚发布了一批新的数学解题方案 / OpenAI just released a bunch of new math solutions",
+          "url": "https://www.businessinsider.com/openai-math-solutions-list-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-12T20:17:03Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Business Insider",
+        "www.businessinsider.com"
+      ],
+      "items": [
+        {
+          "id": "2336e7f45f185d58deedc9ff8a19fac69579e734",
+          "title": "OpenAI 刚刚发布了一批新的数学解题方案",
+          "url": "https://www.businessinsider.com/openai-math-solutions-list-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-12T22:15:46.149000Z"
+        },
+        {
+          "id": "6342d744ae513cd6230e659ab4ed05710c2cc8a8",
+          "title": "OpenAI 刚刚发布了一批新的数学解题方案 / OpenAI just released a bunch of new math solutions",
+          "url": "https://www.businessinsider.com/openai-math-solutions-list-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-12T20:17:03Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5271,
+      "importance": 0.5271,
+      "importance_score": 0.5271,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8955,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-12T20:17:03Z",
+      "latest_at": "2026-12-12T22:15:46.149000Z",
+      "primary_item": {
+        "id": "2336e7f45f185d58deedc9ff8a19fac69579e734",
+        "title": "OpenAI 刚刚发布了一批新的数学解题方案",
+        "url": "https://www.businessinsider.com/openai-math-solutions-list-2026-12",
+        "source": "www.businessinsider.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_a52eae059359",
+      "title": "一名工程师让 AI 代理代他运营 Hinge 个人资料 48 小时。它帮他获得了 49 个匹配，但有 2 名女性识破了。 - Business Insider",
+      "url": "https://www.businessinsider.com/engineer-built-ai-agent-run-hinge-dating-profile-matches-2026-12",
+      "primary_url": "https://www.businessinsider.com/engineer-built-ai-agent-run-hinge-dating-profile-matches-2026-12",
+      "source": "www.businessinsider.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "d9fd208ac66380739fd111bbdfd1f28d4a287b9b",
+          "title": "一名工程师让 AI 代理代他运营 Hinge 个人资料 48 小时。它帮他获得了 49 个匹配，但有 2 名女性识破了。 - Business Insider",
+          "url": "https://www.businessinsider.com/engineer-built-ai-agent-run-hinge-dating-profile-matches-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-12T20:39:39.528000Z"
+        },
+        {
+          "id": "10f000cf437d4bc0d144c50d8769c9a10b0861f1",
+          "title": "一名工程师让 AI 智能体代为运营他的 Hinge 个人资料。它帮他获得了 49 个匹配，但有两名女性识破了这一点。",
+          "url": "https://www.businessinsider.com/engineer-built-ai-agent-run-hinge-dating-profile-matches-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-12T11:03:42.326000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "www.businessinsider.com"
+      ],
+      "items": [
+        {
+          "id": "d9fd208ac66380739fd111bbdfd1f28d4a287b9b",
+          "title": "一名工程师让 AI 代理代他运营 Hinge 个人资料 48 小时。它帮他获得了 49 个匹配，但有 2 名女性识破了。 - Business Insider",
+          "url": "https://www.businessinsider.com/engineer-built-ai-agent-run-hinge-dating-profile-matches-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-12T20:39:39.528000Z"
+        },
+        {
+          "id": "10f000cf437d4bc0d144c50d8769c9a10b0861f1",
+          "title": "一名工程师让 AI 智能体代为运营他的 Hinge 个人资料。它帮他获得了 49 个匹配，但有两名女性识破了这一点。",
+          "url": "https://www.businessinsider.com/engineer-built-ai-agent-run-hinge-dating-profile-matches-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-12T11:03:42.326000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5138,
+      "importance": 0.5138,
+      "importance_score": 0.5138,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8288,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-12T11:03:42.326000Z",
+      "latest_at": "2026-12-12T20:39:39.528000Z",
+      "primary_item": {
+        "id": "d9fd208ac66380739fd111bbdfd1f28d4a287b9b",
+        "title": "一名工程师让 AI 代理代他运营 Hinge 个人资料 48 小时。它帮他获得了 49 个匹配，但有 2 名女性识破了。 - Business Insider",
+        "url": "https://www.businessinsider.com/engineer-built-ai-agent-run-hinge-dating-profile-matches-2026-12",
+        "source": "www.businessinsider.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_5756eef17ec6",
+      "title": "搜索投机：AI操纵研究来证明自己的观点",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+      "primary_url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+      "source": "www.danshapiro.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "a7d1a9295e4a328b04e0aedb598479a471423e84",
+          "title": "搜索投机：AI操纵研究来证明自己的观点",
+          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+          "source": "www.danshapiro.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-12T10:31:36.275000Z"
+        },
+        {
+          "id": "1db2a19f674be0336ccccaf32093fd2f6c9fbd4f",
+          "title": "搜索投机：AI操纵研究来证明自己的观点 / Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
+          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-12T06:09:21Z"
+        },
+        {
+          "id": "719ebb4fa728a1d44caba43d67d9406814e8cc5e",
+          "title": "搜索投机：AI操纵研究来证明自己的观点 / Search smuggling: AI rigs its research to prove its point",
+          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-12T06:09:21Z"
+        },
+        {
+          "id": "590bb921076f5d2a3b26dcc4c5f1e8625aa5f18e",
+          "title": "搜索走私：人工智能通过研究来证明其观点 / Search smuggling: AI rigs its research to prove its point",
+          "url": "https://news.ycombinator.com/item?id=50863065",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-12T06:09:21Z"
+        }
+      ],
+      "source_count": 4,
+      "source_names": [
+        "Hacker News",
+        "Hacker News · 24h最热",
+        "hackernews",
+        "www.danshapiro.com"
+      ],
+      "items": [
+        {
+          "id": "a7d1a9295e4a328b04e0aedb598479a471423e84",
+          "title": "搜索投机：AI操纵研究来证明自己的观点",
+          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+          "source": "www.danshapiro.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-12T10:31:36.275000Z"
+        },
+        {
+          "id": "1db2a19f674be0336ccccaf32093fd2f6c9fbd4f",
+          "title": "搜索投机：AI操纵研究来证明自己的观点 / Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
+          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-12T06:09:21Z"
+        },
+        {
+          "id": "719ebb4fa728a1d44caba43d67d9406814e8cc5e",
+          "title": "搜索投机：AI操纵研究来证明自己的观点 / Search smuggling: AI rigs its research to prove its point",
+          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-12T06:09:21Z"
+        },
+        {
+          "id": "590bb921076f5d2a3b26dcc4c5f1e8625aa5f18e",
+          "title": "搜索走私：人工智能通过研究来证明其观点 / Search smuggling: AI rigs its research to prove its point",
+          "url": "https://news.ycombinator.com/item?id=50863065",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-12T06:09:21Z"
+        }
+      ],
+      "item_count": 4,
+      "duplicate_count": 4,
+      "score": 0.4793,
+      "importance": 0.4793,
+      "importance_score": 0.4793,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.4065,
+        "story_heat": 0.75
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-12T06:09:21Z",
+      "latest_at": "2026-12-12T10:31:36.275000Z",
+      "primary_item": {
+        "id": "a7d1a9295e4a328b04e0aedb598479a471423e84",
+        "title": "搜索投机：AI操纵研究来证明自己的观点",
+        "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+        "source": "www.danshapiro.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_672f85fba041",
+      "title": "OpenAI 证明了 abc 猜想 [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "primary_url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "source": "github.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "94d97f3ec71b1aa667bd70f68e17efc2bc3c1159",
+          "title": "OpenAI 证明了 abc 猜想 [pdf]",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+          "source": "github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-12T18:47:32.193000Z"
+        },
+        {
+          "id": "aff807a2963324fb48ebe148923add45f31b0367",
+          "title": "OpenAI 证明了 abc 猜想 [pdf] / The abc conjecture [pdf]",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-12T18:11:14Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "github.com"
+      ],
+      "items": [
+        {
+          "id": "94d97f3ec71b1aa667bd70f68e17efc2bc3c1159",
+          "title": "OpenAI 证明了 abc 猜想 [pdf]",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+          "source": "github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-12T18:47:32.193000Z"
+        },
+        {
+          "id": "aff807a2963324fb48ebe148923add45f31b0367",
+          "title": "OpenAI 证明了 abc 猜想 [pdf] / The abc conjecture [pdf]",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-12T18:11:14Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.4982,
+      "importance": 0.4982,
+      "importance_score": 0.4982,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7509,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-12T18:11:14Z",
+      "latest_at": "2026-12-12T18:47:32.193000Z",
+      "primary_item": {
+        "id": "94d97f3ec71b1aa667bd70f68e17efc2bc3c1159",
+        "title": "OpenAI 证明了 abc 猜想 [pdf]",
+        "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+        "source": "github.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_6694afa5dcc8",
+      "title": "200多名学者和业界领袖抨击 Anthropic 对密码学研究的限制：“我们都应该感到担忧”",
+      "url": "https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12",
+      "primary_url": "https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12",
+      "source": "www.businessinsider.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "3a9f16121c3984fafe932791002ca134450271ef",
+          "title": "200多名学者和业界领袖抨击 Anthropic 对密码学研究的限制：“我们都应该感到担忧”",
+          "url": "https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-12T19:03:34.538000Z"
+        },
+        {
+          "id": "1610708f05465ba1134b23118776311e3eba59d4",
+          "title": "200多名学者和业界领袖抨击 Anthropic 对密码学研究的限制：“我们都应该感到担忧” / Over 200 academics and industry leaders slam Anthropic’s cryptography research limits: 'We should all be worried'",
+          "url": "https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-12T18:48:23Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Business Insider",
+        "www.businessinsider.com"
+      ],
+      "items": [
+        {
+          "id": "3a9f16121c3984fafe932791002ca134450271ef",
+          "title": "200多名学者和业界领袖抨击 Anthropic 对密码学研究的限制：“我们都应该感到担忧”",
+          "url": "https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-12T19:03:34.538000Z"
+        },
+        {
+          "id": "1610708f05465ba1134b23118776311e3eba59d4",
+          "title": "200多名学者和业界领袖抨击 Anthropic 对密码学研究的限制：“我们都应该感到担忧” / Over 200 academics and industry leaders slam Anthropic’s cryptography research limits: 'We should all be worried'",
+          "url": "https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-12T18:48:23Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5004,
+      "importance": 0.5004,
+      "importance_score": 0.5004,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.762,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-12T18:48:23Z",
+      "latest_at": "2026-12-12T19:03:34.538000Z",
+      "primary_item": {
+        "id": "3a9f16121c3984fafe932791002ca134450271ef",
+        "title": "200多名学者和业界领袖抨击 Anthropic 对密码学研究的限制：“我们都应该感到担忧”",
+        "url": "https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12",
+        "source": "www.businessinsider.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_ffcfcddb1297",
+      "title": "Acorn Computers 联合创始人 Chris Curry 逝世，享年 80 岁 / Acorn Computers co-founder Chris Curry has died",
+      "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+      "primary_url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "7f25d52280bbe99e4feb55d563611d781dee9875",
+          "title": "Acorn Computers 联合创始人 Chris Curry 逝世，享年 80 岁 / Acorn Computers co-founder Chris Curry has died",
+          "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-12T10:24:49Z"
+        },
+        {
+          "id": "b6ee44ed088091da50118bd566508a05f08234e8",
+          "title": "Acorn Computers 联合创始人 Chris Curry 逝世，享年 80 岁 / Acorn Computers co-founder Chris Curry dies aged 80",
+          "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-12T01:44:48Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热"
+      ],
+      "items": [
+        {
+          "id": "7f25d52280bbe99e4feb55d563611d781dee9875",
+          "title": "Acorn Computers 联合创始人 Chris Curry 逝世，享年 80 岁 / Acorn Computers co-founder Chris Curry has died",
+          "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-12T10:24:49Z"
+        },
+        {
+          "id": "b6ee44ed088091da50118bd566508a05f08234e8",
+          "title": "Acorn Computers 联合创始人 Chris Curry 逝世，享年 80 岁 / Acorn Computers co-founder Chris Curry dies aged 80",
+          "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-12T01:44:48Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.4284,
+      "importance": 0.4284,
+      "importance_score": 0.4284,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.4018,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-12T01:44:48Z",
+      "latest_at": "2026-12-12T10:24:49Z",
+      "primary_item": {
+        "id": "7f25d52280bbe99e4feb55d563611d781dee9875",
+        "title": "Acorn Computers 联合创始人 Chris Curry 逝世，享年 80 岁 / Acorn Computers co-founder Chris Curry has died",
+        "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
       }
     },
     {
@@ -595,14 +1192,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5304,
-      "importance": 0.5304,
-      "importance_score": 0.5304,
+      "score": 0.3982,
+      "importance": 0.3982,
+      "importance_score": 0.3982,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9122,
+        "recency": 0.2509,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -616,83 +1213,6 @@
         "title": "Anthropic将于12月21日加入纳斯达克100指数，成为科技巨头之一",
         "url": "https://reut.rs/4BsBnRA",
         "source": "reut.rs",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_2991e9241e79",
-      "title": "黄仁勋的芯片管控让英伟达成为全球人工智能守门人",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership",
-      "primary_url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership",
-      "source": "www.bloomberg.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "73b3c73b4da3c60255362168a806dc5692d7454c",
-          "title": "黄仁勋的芯片管控让英伟达成为全球人工智能守门人",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership",
-          "source": "www.bloomberg.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-12T05:11:35.949000Z"
-        },
-        {
-          "id": "f4ac9579162fae92800e84058c11042fafe64e5b",
-          "title": "黄仁勋的新芯片控制措施让 Nvidia 成为全球 AI 把关者",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership",
-          "source": "www.bloomberg.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T15:36:09.273000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "www.bloomberg.com"
-      ],
-      "items": [
-        {
-          "id": "73b3c73b4da3c60255362168a806dc5692d7454c",
-          "title": "黄仁勋的芯片管控让英伟达成为全球人工智能守门人",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership",
-          "source": "www.bloomberg.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-12T05:11:35.949000Z"
-        },
-        {
-          "id": "f4ac9579162fae92800e84058c11042fafe64e5b",
-          "title": "黄仁勋的新芯片控制措施让 Nvidia 成为全球 AI 把关者",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership",
-          "source": "www.bloomberg.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T15:36:09.273000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5171,
-      "importance": 0.5171,
-      "importance_score": 0.5171,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8455,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-11T15:36:09.273000Z",
-      "latest_at": "2026-12-12T05:11:35.949000Z",
-      "primary_item": {
-        "id": "73b3c73b4da3c60255362168a806dc5692d7454c",
-        "title": "黄仁勋的芯片管控让英伟达成为全球人工智能守门人",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership",
-        "source": "www.bloomberg.com",
         "source_name": "Buzzing"
       }
     },
@@ -769,14 +1289,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5132,
-      "importance": 0.5132,
-      "importance_score": 0.5132,
+      "score": 0.381,
+      "importance": 0.381,
+      "importance_score": 0.381,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.701,
+        "recency": 0.0398,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -790,199 +1310,6 @@
         "title": "Show HN: AI Era：自1700年以来的人工智能开放时间线",
         "url": "https://eraofai.org",
         "source": "eraofai.org",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_76cf2a922ea1",
-      "title": "Ask HN: 学习 AI 的技术书籍？",
-      "url": "https://news.ycombinator.com/item?id=50854831",
-      "primary_url": "https://news.ycombinator.com/item?id=50854831",
-      "source": "news.ycombinator.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "359b90551f5c25c9a3c54a8434601470366ad7b5",
-          "title": "Ask HN: 学习 AI 的技术书籍？",
-          "url": "https://news.ycombinator.com/item?id=50854831",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-12T00:55:28.757000Z"
-        },
-        {
-          "id": "4fde28ea0c98c57d755bd50ccdd98d3c93b1b5c2",
-          "title": "Ask HN: 学习人工智能的技术书籍？",
-          "url": "https://news.ycombinator.com/item?id=50854831",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T16:07:39.223000Z"
-        },
-        {
-          "id": "8cb03ab5ef1e7332d6c6ad217a9d26af3b8d8526",
-          "title": "Ask HN: 学习人工智能的技术书籍？ / Ask HN: Technical Books for Learning AI?",
-          "url": "https://news.ycombinator.com/item?id=50854831",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-11T15:57:15Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "news.ycombinator.com"
-      ],
-      "items": [
-        {
-          "id": "359b90551f5c25c9a3c54a8434601470366ad7b5",
-          "title": "Ask HN: 学习 AI 的技术书籍？",
-          "url": "https://news.ycombinator.com/item?id=50854831",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-12T00:55:28.757000Z"
-        },
-        {
-          "id": "4fde28ea0c98c57d755bd50ccdd98d3c93b1b5c2",
-          "title": "Ask HN: 学习人工智能的技术书籍？",
-          "url": "https://news.ycombinator.com/item?id=50854831",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T16:07:39.223000Z"
-        },
-        {
-          "id": "8cb03ab5ef1e7332d6c6ad217a9d26af3b8d8526",
-          "title": "Ask HN: 学习人工智能的技术书籍？ / Ask HN: Technical Books for Learning AI?",
-          "url": "https://news.ycombinator.com/item?id=50854831",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-11T15:57:15Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5065,
-      "importance": 0.5065,
-      "importance_score": 0.5065,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.6677,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-11T15:57:15Z",
-      "latest_at": "2026-12-12T00:55:28.757000Z",
-      "primary_item": {
-        "id": "359b90551f5c25c9a3c54a8434601470366ad7b5",
-        "title": "Ask HN: 学习 AI 的技术书籍？",
-        "url": "https://news.ycombinator.com/item?id=50854831",
-        "source": "news.ycombinator.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_8176e92ea46f",
-      "title": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-      "primary_url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-      "source": "artificialanalysis.ai",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "c9712d4c6b4c0ad25f5697c969fc14f3730cd0f1",
-          "title": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
-          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-          "source": "artificialanalysis.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T23:19:27.533000Z"
-        },
-        {
-          "id": "ae7adcbe29a0309009d82513b9ce8ee2b686505e",
-          "title": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分 / GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-11T21:12:51Z"
-        },
-        {
-          "id": "3714d7264a4b124ab342ad5422922a2c17070c24",
-          "title": "GPT-6.3 Astra 落后 Claude Fable 5.2 1 个百分点，每项任务的成本降低约 4 倍 / GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-          "url": "https://news.ycombinator.com/item?id=50859326",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-11T21:12:51Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "artificialanalysis.ai",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "c9712d4c6b4c0ad25f5697c969fc14f3730cd0f1",
-          "title": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
-          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-          "source": "artificialanalysis.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T23:19:27.533000Z"
-        },
-        {
-          "id": "ae7adcbe29a0309009d82513b9ce8ee2b686505e",
-          "title": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分 / GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-11T21:12:51Z"
-        },
-        {
-          "id": "3714d7264a4b124ab342ad5422922a2c17070c24",
-          "title": "GPT-6.3 Astra 落后 Claude Fable 5.2 1 个百分点，每项任务的成本降低约 4 倍 / GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-          "url": "https://news.ycombinator.com/item?id=50859326",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-11T21:12:51Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.4932,
-      "importance": 0.4932,
-      "importance_score": 0.4932,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.601,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-11T21:12:51Z",
-      "latest_at": "2026-12-11T23:19:27.533000Z",
-      "primary_item": {
-        "id": "c9712d4c6b4c0ad25f5697c969fc14f3730cd0f1",
-        "title": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
-        "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-        "source": "artificialanalysis.ai",
         "source_name": "Buzzing"
       }
     },
@@ -1040,14 +1367,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5042,
-      "importance": 0.5042,
-      "importance_score": 0.5042,
+      "score": 0.372,
+      "importance": 0.372,
+      "importance_score": 0.372,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.781,
+        "recency": 0.1198,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1062,550 +1389,6 @@
         "url": "https://rdui.app",
         "source": "Hacker News",
         "source_name": "TechURLs"
-      }
-    },
-    {
-      "story_id": "story_33cb3a08de18",
-      "title": "大规模进化策略：超越强化学习的 LLM 微调",
-      "url": "https://arxiv.org/abs/2509.24372",
-      "primary_url": "https://arxiv.org/abs/2509.24372",
-      "source": "arxiv.org",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "cfa280b6af2aefc04a335d79ed77199724ef819c",
-          "title": "大规模进化策略：超越强化学习的 LLM 微调",
-          "url": "https://arxiv.org/abs/2509.24372",
-          "source": "arxiv.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T20:55:29.693000Z"
-        },
-        {
-          "id": "9a39bdfb48fb44d8ed224387267245d0edeafddd",
-          "title": "大规模进化策略：超越强化学习的 LLM 微调 / Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-          "url": "https://arxiv.org/abs/2509.24372",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-11T17:12:56Z"
-        },
-        {
-          "id": "3719a9bfd76f9a4a244ec04b7405e6c09f9e1d1d",
-          "title": "大规模进化策略：法学硕士微调超越强化学习 / Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-          "url": "https://news.ycombinator.com/item?id=50855968",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-11T17:12:56Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "arxiv.org",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "cfa280b6af2aefc04a335d79ed77199724ef819c",
-          "title": "大规模进化策略：超越强化学习的 LLM 微调",
-          "url": "https://arxiv.org/abs/2509.24372",
-          "source": "arxiv.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T20:55:29.693000Z"
-        },
-        {
-          "id": "9a39bdfb48fb44d8ed224387267245d0edeafddd",
-          "title": "大规模进化策略：超越强化学习的 LLM 微调 / Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-          "url": "https://arxiv.org/abs/2509.24372",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-11T17:12:56Z"
-        },
-        {
-          "id": "3719a9bfd76f9a4a244ec04b7405e6c09f9e1d1d",
-          "title": "大规模进化策略：法学硕士微调超越强化学习 / Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-          "url": "https://news.ycombinator.com/item?id=50855968",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-11T17:12:56Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.4732,
-      "importance": 0.4732,
-      "importance_score": 0.4732,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.501,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-11T17:12:56Z",
-      "latest_at": "2026-12-11T20:55:29.693000Z",
-      "primary_item": {
-        "id": "cfa280b6af2aefc04a335d79ed77199724ef819c",
-        "title": "大规模进化策略：超越强化学习的 LLM 微调",
-        "url": "https://arxiv.org/abs/2509.24372",
-        "source": "arxiv.org",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_029b14be6e16",
-      "title": "Anthropic成功上市后，OpenAI瞄准2027年初IPO",
-      "url": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12",
-      "primary_url": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12",
-      "source": "www.businessinsider.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "1bdd7c98914a0dffbe3cddddcd268729e79bc2a8",
-          "title": "Anthropic成功上市后，OpenAI瞄准2027年初IPO",
-          "url": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T22:15:40.473000Z"
-        },
-        {
-          "id": "d6da9dbe36ba05d43e283835e6057507da1bbe95",
-          "title": "Anthropic成功上市后，OpenAI瞄准2027年初IPO / OpenAI eyes early 2027 IPO after Anthropic's successful debut",
-          "url": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-11T22:01:49Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Business Insider",
-        "www.businessinsider.com"
-      ],
-      "items": [
-        {
-          "id": "1bdd7c98914a0dffbe3cddddcd268729e79bc2a8",
-          "title": "Anthropic成功上市后，OpenAI瞄准2027年初IPO",
-          "url": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T22:15:40.473000Z"
-        },
-        {
-          "id": "d6da9dbe36ba05d43e283835e6057507da1bbe95",
-          "title": "Anthropic成功上市后，OpenAI瞄准2027年初IPO / OpenAI eyes early 2027 IPO after Anthropic's successful debut",
-          "url": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-11T22:01:49Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4593,
-      "importance": 0.4593,
-      "importance_score": 0.4593,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.5567,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-11T22:01:49Z",
-      "latest_at": "2026-12-11T22:15:40.473000Z",
-      "primary_item": {
-        "id": "1bdd7c98914a0dffbe3cddddcd268729e79bc2a8",
-        "title": "Anthropic成功上市后，OpenAI瞄准2027年初IPO",
-        "url": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12",
-        "source": "www.businessinsider.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_199348ad5d40",
-      "title": "Ars 正在招聘一名资深 AI 记者——如果你符合条件，就来申请吧！",
-      "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you",
-      "primary_url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you",
-      "source": "arstechnica.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "fedcc6a9cb5142c8029ef3bb66b54e8ae65a1ede",
-          "title": "Ars 正在招聘一名资深 AI 记者——如果你符合条件，就来申请吧！",
-          "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you",
-          "source": "arstechnica.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T21:59:37.168000Z"
-        },
-        {
-          "id": "7b4765fb31b88276a0bf009cf005e4c878b1f7e9",
-          "title": "Ars 正在招聘一名资深 AI 记者——如果你符合条件，就来申请吧！ / Ars is looking to hire a senior AI reporter—apply if that's you!",
-          "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you",
-          "source": "Ars Technica",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-11T21:44:27Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Ars Technica",
-        "arstechnica.com"
-      ],
-      "items": [
-        {
-          "id": "fedcc6a9cb5142c8029ef3bb66b54e8ae65a1ede",
-          "title": "Ars 正在招聘一名资深 AI 记者——如果你符合条件，就来申请吧！",
-          "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you",
-          "source": "arstechnica.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T21:59:37.168000Z"
-        },
-        {
-          "id": "7b4765fb31b88276a0bf009cf005e4c878b1f7e9",
-          "title": "Ars 正在招聘一名资深 AI 记者——如果你符合条件，就来申请吧！ / Ars is looking to hire a senior AI reporter—apply if that's you!",
-          "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you",
-          "source": "Ars Technica",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-11T21:44:27Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4571,
-      "importance": 0.4571,
-      "importance_score": 0.4571,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.5455,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-11T21:44:27Z",
-      "latest_at": "2026-12-11T21:59:37.168000Z",
-      "primary_item": {
-        "id": "fedcc6a9cb5142c8029ef3bb66b54e8ae65a1ede",
-        "title": "Ars 正在招聘一名资深 AI 记者——如果你符合条件，就来申请吧！",
-        "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you",
-        "source": "arstechnica.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_c1f065810919",
-      "title": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "primary_url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "source": "impidev.substack.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "c0dc87e76c2d7c1d2bcbd6286796f3f373dfad22",
-          "title": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型",
-          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-          "source": "impidev.substack.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T13:27:41.849000Z"
-        },
-        {
-          "id": "fb66bbaaead3bf67cfdec53634719bdbfbe336a2",
-          "title": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型 / Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
-          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-11T12:28:05Z"
-        },
-        {
-          "id": "11d69ffd7eb57151c09ecb3b0b768d844cca5bf2",
-          "title": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型 / Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-11T12:28:05Z"
-        },
-        {
-          "id": "c75090116211ba4e3cf59feeb57752e97b04450c",
-          "title": "达里奥·阿莫迪想通过 TRACE 法案摧毁公开的法学硕士？ / Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-          "url": "https://news.ycombinator.com/item?id=50852005",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-11T12:28:05Z"
-        }
-      ],
-      "source_count": 4,
-      "source_names": [
-        "Hacker News",
-        "Hacker News · 24h最热",
-        "hackernews",
-        "impidev.substack.com"
-      ],
-      "items": [
-        {
-          "id": "c0dc87e76c2d7c1d2bcbd6286796f3f373dfad22",
-          "title": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型",
-          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-          "source": "impidev.substack.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T13:27:41.849000Z"
-        },
-        {
-          "id": "fb66bbaaead3bf67cfdec53634719bdbfbe336a2",
-          "title": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型 / Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
-          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-11T12:28:05Z"
-        },
-        {
-          "id": "11d69ffd7eb57151c09ecb3b0b768d844cca5bf2",
-          "title": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型 / Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-11T12:28:05Z"
-        },
-        {
-          "id": "c75090116211ba4e3cf59feeb57752e97b04450c",
-          "title": "达里奥·阿莫迪想通过 TRACE 法案摧毁公开的法学硕士？ / Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-          "url": "https://news.ycombinator.com/item?id=50852005",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-11T12:28:05Z"
-        }
-      ],
-      "item_count": 4,
-      "duplicate_count": 4,
-      "score": 0.436,
-      "importance": 0.436,
-      "importance_score": 0.436,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.19,
-        "story_heat": 0.75
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-11T12:28:05Z",
-      "latest_at": "2026-12-11T13:27:41.849000Z",
-      "primary_item": {
-        "id": "c0dc87e76c2d7c1d2bcbd6286796f3f373dfad22",
-        "title": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型",
-        "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-        "source": "impidev.substack.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_99b54e4ebc5a",
-      "title": "马里兰州因人工智能驱动的网络攻击宣布进入紧急状态",
-      "url": "https://www.businessinsider.com/maryland-unemployment-cyberattack-state-of-emergency-wes-moore-2026-12",
-      "primary_url": "https://www.businessinsider.com/maryland-unemployment-cyberattack-state-of-emergency-wes-moore-2026-12",
-      "source": "www.businessinsider.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "db91a2581e742062a8a966c410add260fa210dde",
-          "title": "马里兰州因人工智能驱动的网络攻击宣布进入紧急状态",
-          "url": "https://www.businessinsider.com/maryland-unemployment-cyberattack-state-of-emergency-wes-moore-2026-12",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T21:59:37.134000Z"
-        },
-        {
-          "id": "bc299fa541ad08148ea5176aade0744de5284c48",
-          "title": "马里兰州因人工智能驱动的网络攻击宣布进入紧急状态 / Maryland declares a state of emergency over AI-powered cyberattacks",
-          "url": "https://www.businessinsider.com/maryland-unemployment-cyberattack-state-of-emergency-wes-moore-2026-12",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-11T21:57:07Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Business Insider",
-        "www.businessinsider.com"
-      ],
-      "items": [
-        {
-          "id": "db91a2581e742062a8a966c410add260fa210dde",
-          "title": "马里兰州因人工智能驱动的网络攻击宣布进入紧急状态",
-          "url": "https://www.businessinsider.com/maryland-unemployment-cyberattack-state-of-emergency-wes-moore-2026-12",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T21:59:37.134000Z"
-        },
-        {
-          "id": "bc299fa541ad08148ea5176aade0744de5284c48",
-          "title": "马里兰州因人工智能驱动的网络攻击宣布进入紧急状态 / Maryland declares a state of emergency over AI-powered cyberattacks",
-          "url": "https://www.businessinsider.com/maryland-unemployment-cyberattack-state-of-emergency-wes-moore-2026-12",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-11T21:57:07Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4571,
-      "importance": 0.4571,
-      "importance_score": 0.4571,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.5455,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-11T21:57:07Z",
-      "latest_at": "2026-12-11T21:59:37.134000Z",
-      "primary_item": {
-        "id": "db91a2581e742062a8a966c410add260fa210dde",
-        "title": "马里兰州因人工智能驱动的网络攻击宣布进入紧急状态",
-        "url": "https://www.businessinsider.com/maryland-unemployment-cyberattack-state-of-emergency-wes-moore-2026-12",
-        "source": "www.businessinsider.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_27d1cb96a513",
-      "title": "Anthropic 声称其内部模型能够自我改进",
-      "url": "https://www.anthropic.com/news/risk-report-updates",
-      "primary_url": "https://www.anthropic.com/news/risk-report-updates",
-      "source": "www.anthropic.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "3ce3a8937ec41397c884d2e82e6098c6f995ea4e",
-          "title": "Anthropic 声称其内部模型能够自我改进",
-          "url": "https://www.anthropic.com/news/risk-report-updates",
-          "source": "www.anthropic.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T14:47:30.854000Z"
-        },
-        {
-          "id": "f1e48d06a20d34b656472f76f0dff2cb4777ed8b",
-          "title": "Anthropic 声称其内部模型能够自我改进 / Anthropic claims that their internal model can improve itself",
-          "url": "https://www.anthropic.com/news/risk-report-updates",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-11T09:13:04Z"
-        },
-        {
-          "id": "599b237cfa5256d60188e04bcabd88fd656bccaf",
-          "title": "Anthropic 声称其内部模型能够自我改进 / Updating the alignment and AI R&D risk assessments from our August Risk Report",
-          "url": "https://www.anthropic.com/news/risk-report-updates",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-11T09:13:04Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "Hacker News · 24h最热",
-        "www.anthropic.com"
-      ],
-      "items": [
-        {
-          "id": "3ce3a8937ec41397c884d2e82e6098c6f995ea4e",
-          "title": "Anthropic 声称其内部模型能够自我改进",
-          "url": "https://www.anthropic.com/news/risk-report-updates",
-          "source": "www.anthropic.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T14:47:30.854000Z"
-        },
-        {
-          "id": "f1e48d06a20d34b656472f76f0dff2cb4777ed8b",
-          "title": "Anthropic 声称其内部模型能够自我改进 / Anthropic claims that their internal model can improve itself",
-          "url": "https://www.anthropic.com/news/risk-report-updates",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-11T09:13:04Z"
-        },
-        {
-          "id": "599b237cfa5256d60188e04bcabd88fd656bccaf",
-          "title": "Anthropic 声称其内部模型能够自我改进 / Updating the alignment and AI R&D risk assessments from our August Risk Report",
-          "url": "https://www.anthropic.com/news/risk-report-updates",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-11T09:13:04Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.4221,
-      "importance": 0.4221,
-      "importance_score": 0.4221,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.2455,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-11T09:13:04Z",
-      "latest_at": "2026-12-11T14:47:30.854000Z",
-      "primary_item": {
-        "id": "3ce3a8937ec41397c884d2e82e6098c6f995ea4e",
-        "title": "Anthropic 声称其内部模型能够自我改进",
-        "url": "https://www.anthropic.com/news/risk-report-updates",
-        "source": "www.anthropic.com",
-        "source_name": "Buzzing"
       }
     }
   ]
