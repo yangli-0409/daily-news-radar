@@ -1,11 +1,11 @@
-2026年12月12日人工智能热点分享
-1、GitHub Copilot 中的决策模型。
-2、GPT-6.3 Astra 登顶 Agent Arena Index 第 2 名，$200 订阅可用任务量升至 2,650 个。
-3、Anthropic 的 Ado Kukic 演示 Claude Code 新增 Learn by Doing 输出风格。
-4、OpenAI 11月营收目标大面积未达成，增长明显放缓。
-5、据报道 OpenAI 收入大幅放缓。
-6、OpenAI 声称证明了 Schanuel 猜想 [pdf]。
-7、OpenAI 对扩展黎曼假设的证明通过了精益检查。
-8、OpenAI 刚刚发布了一批新的数学解题方案。
-9、一名工程师让 AI 代理代他运营 Hinge 个人资料 48 小时。它帮他获得了 49 个匹配，但有 2 名女性识破了。 - Business Insider。
-10、OpenAI 证明了 abc 猜想 [pdf]。
+2026年12月13日人工智能热点分享
+1、数学教授评 OpenAI 扩展黎曼猜想证明，重点是像超人类 AI 营造的迷幻梦境。
+2、GitHub Copilot 中的决策模型。
+3、OpenAI 发布 GPT-6.3 Astra，重点是Terminal-Bench 4.1 得 67.3%，价格不变。
+4、AlexsJones / llmfit。
+5、错题本系列1 ——做了二十年 ERP， 我给高三孩子写了个 AI 错题工具。
+6、我在路易斯安那州乡村待了4天，看看人工智能热潮对美国小镇意味着什么。
+7、OpenAI 对广义黎曼假设的证明通过了 Lean 检查。
+8、据报道，OpenAI收入增长大幅放缓。
+9、我们探访了正在重塑美国能源版图的巨型人工智能数据中心。
+10、OpenAI 声称证明了 Schanuel 猜想 [pdf]。
