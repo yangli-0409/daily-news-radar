@@ -2,26 +2,26 @@
 
 ## 播报稿
 
-2026年12月13日人工智能热点分享
-1、数学教授评 OpenAI 扩展黎曼猜想证明，重点是像超人类 AI 营造的迷幻梦境。
-2、GitHub Copilot 中的决策模型。
-3、OpenAI 发布 GPT-6.3 Astra，重点是Terminal-Bench 4.1 得 67.3%，价格不变。
-4、AlexsJones / llmfit。
-5、错题本系列1 ——做了二十年 ERP， 我给高三孩子写了个 AI 错题工具。
-6、我在路易斯安那州乡村待了4天，看看人工智能热潮对美国小镇意味着什么。
-7、OpenAI 对广义黎曼假设的证明通过了 Lean 检查。
-8、据报道，OpenAI收入增长大幅放缓。
-9、我们探访了正在重塑美国能源版图的巨型人工智能数据中心。
-10、OpenAI 声称证明了 Schanuel 猜想 [pdf]。
+2026年12月14日人工智能热点分享
+1、OpenAI 携手 NORAD 为“NORAD Tracks Santa”带来更多节日魔力。
+2、Google 在多国推出 Gemini 智能体，Gemini 4 Live 全球上线后台任务。
+3、OpenAI 的 Chat 与 Work 本周合并，GPT-6.3 Astra 进入 Chat。
+4、ChatGPT 与 Codex 共用额度，官方说明订阅计划几项变化。
+5、OpenAI 更新 GPT-5.5 Instant，对话体验强调更快、更有趣，属于模型产品体验优化。
+6、OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic。
+7、OpenAI 发布 Skydive，重点是macOS 端 ChatGPT 语音操控电脑的新界面。
+8、Gemini 应用上线 Agent 优先的新体验。
+9、Google 在 Gemini Live 推出免费智能体能力，覆盖 70+ 语言。
+10、Gemini 智能体功能上线，重点是持续会话、多任务委派与免费 Gemini Live 更新。
 
 ## 原始链接
-1. 数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境（The Decoder：AI News） - https://aihot.news/items/x0elp4jpmq1w5lgk4dchajgeh
-2. GitHub Copilot 中的决策模型（GitHub 更新日志） - https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk
-3. OpenAI 发布 GPT-6.3 Astra：Terminal-Bench 4.1 得 67.3%，价格不变（MarkTechPost） - https://aihot.news/items/qmkkrlr6gnhhqguil1f68dxbd
-4. AlexsJones / llmfit（github） - https://github.com/AlexsJones/llmfit
-5. 错题本系列1 ——做了二十年 ERP， 我给高三孩子写了个 AI 错题工具（掘金 · 人工智能本周最热） - https://juejin.cn/post/7717591358976229419
-6. 我在路易斯安那州乡村待了4天，看看人工智能热潮对美国小镇意味着什么（www.businessinsider.com） - https://www.businessinsider.com/meta-data-center-rural-louisiana-economy-2026-12
-7. OpenAI 对广义黎曼假设的证明通过了 Lean 检查（math.mit.edu） - https://math.mit.edu/~drew/erh
-8. 据报道，OpenAI收入增长大幅放缓（www.wsj.com） - https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98
-9. 我们探访了正在重塑美国能源版图的巨型人工智能数据中心（www.businessinsider.com） - https://www.businessinsider.com/giant-ai-data-centers-reshaping-americas-energy-map-2026-12
-10. OpenAI 声称证明了 Schanuel 猜想 [pdf]（github.com） - https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf
+1. OpenAI 携手 NORAD 为“NORAD Tracks Santa”带来更多节日魔力（OpenAI News） - https://openai.com/index/norad-tracks-santa-2026
+2. Google 在多国推出 Gemini 智能体，Gemini 4 Live 全球上线后台任务（The Decoder：AI News） - https://aihot.news/items/zzfov1yql6cbzflmogq3cu1o6
+3. OpenAI 的 Chat 与 Work 本周合并，GPT-6.3 Astra 进入 Chat（Tibo） - https://aihot.news/items/uyzps2a3zb3z3ejw7g2991lay
+4. ChatGPT 与 Codex 共用额度，官方说明订阅计划几项变化（ChatGPT） - https://aihot.news/items/em31sb0pwouj6z09m64go6lzb
+5. ChatGPT 合并 Chat 与 Work 为统一体验，Instant 支持自动启用更高推理（ChatGPT） - https://aihot.news/items/c0fwbn35w4nkyphcrn93g7c5l
+6. OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic（AIbase） - https://www.aibase.com/news/32886
+7. OpenAI 发布 Skydive：macOS 端 ChatGPT 语音操控电脑的新界面（OpenAI 官网动态） - https://aihot.news/items/bmyeqhrjzv7kug05nh2vpkmmo
+8. Gemini 应用上线 Agent 优先的新体验（Logan Kilpatrick） - https://aihot.news/items/l9iqjr2b24van64fqxwfdbu8o
+9. Google 在 Gemini Live 推出免费智能体能力，覆盖 70+ 语言（Google） - https://aihot.news/items/plh9wc09o6hvzwp09jqr0ga9h
+10. Gemini 智能体功能上线：持续会话、多任务委派与免费 Gemini Live 更新（Gemini） - https://aihot.news/items/q9n0abof5x8p52jx77ixuaccb
