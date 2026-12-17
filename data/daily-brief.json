@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-17T18:46:13.477495Z",
+  "generated_at": "2026-12-17T22:37:33.111081Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_da3b0da547a1",
-      "title": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
-      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
-      "primary_url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+      "story_id": "story_bc2af7fbda42",
+      "title": "使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果 / List GitHub Code Quality findings with the GitHub MCP server",
+      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
+      "primary_url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "18d7d64feb25096ca7d818109a327605ad5f1e8b",
-          "title": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
-          "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+          "id": "4ca6cae4b0fd1cd8eb2299d361405726cc257a74",
+          "title": "使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果 / List GitHub Code Quality findings with the GitHub MCP server",
+          "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T17:45:23Z"
+          "published_at": "2026-12-17T21:38:38Z"
         }
       ],
       "source_count": 1,
@@ -27,25 +27,25 @@
       ],
       "items": [
         {
-          "id": "18d7d64feb25096ca7d818109a327605ad5f1e8b",
-          "title": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
-          "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+          "id": "4ca6cae4b0fd1cd8eb2299d361405726cc257a74",
+          "title": "使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果 / List GitHub Code Quality findings with the GitHub MCP server",
+          "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T17:45:23Z"
+          "published_at": "2026-12-17T21:38:38Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8735,
-      "importance": 0.8735,
-      "importance_score": 0.8735,
+      "score": 0.8648,
+      "importance": 0.8648,
+      "importance_score": 0.8648,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
-        "ai_relevance": 0.94,
-        "recency": 0.9577,
+        "ai_relevance": 0.91,
+        "recency": 0.9591,
         "story_heat": 0.0
       },
       "category": "official",
@@ -54,12 +54,12 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-17T17:45:23Z",
-      "latest_at": "2026-12-17T17:45:23Z",
+      "earliest_at": "2026-12-17T21:38:38Z",
+      "latest_at": "2026-12-17T21:38:38Z",
       "primary_item": {
-        "id": "18d7d64feb25096ca7d818109a327605ad5f1e8b",
-        "title": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
-        "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+        "id": "4ca6cae4b0fd1cd8eb2299d361405726cc257a74",
+        "title": "使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果 / List GitHub Code Quality findings with the GitHub MCP server",
+        "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       }
@@ -99,14 +99,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8462,
-      "importance": 0.8462,
-      "importance_score": 0.8462,
+      "score": 0.8141,
+      "importance": 0.8141,
+      "importance_score": 0.8141,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9262,
+        "recency": 0.7656,
         "story_heat": 0.0
       },
       "category": "official",
@@ -123,6 +123,187 @@
         "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
         "source": "Google AI Blog",
         "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_be0f8a79232d",
+      "title": "重新运行检查并管理拉取请求中的评论 / Rerun checks and manage reviews from pull request Overview",
+      "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+      "primary_url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "aeb517b1de09eec0b69d6af5216a73fa37bbf652",
+          "title": "重新运行检查并管理拉取请求中的评论 / Rerun checks and manage reviews from pull request Overview",
+          "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T20:17:50Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "aeb517b1de09eec0b69d6af5216a73fa37bbf652",
+          "title": "重新运行检查并管理拉取请求中的评论 / Rerun checks and manage reviews from pull request Overview",
+          "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T20:17:50Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8416,
+      "importance": 0.8416,
+      "importance_score": 0.8416,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.903,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-17T20:17:50Z",
+      "latest_at": "2026-12-17T20:17:50Z",
+      "primary_item": {
+        "id": "aeb517b1de09eec0b69d6af5216a73fa37bbf652",
+        "title": "重新运行检查并管理拉取请求中的评论 / Rerun checks and manage reviews from pull request Overview",
+        "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_dd9531698474",
+      "title": "Suno 发布 Spin 实时改歌功能，iOS 与 Android 端已可用",
+      "url": "https://aihot.news/items/g6swewpgw7ej4hu4jhsbmwccm",
+      "primary_url": "https://aihot.news/items/g6swewpgw7ej4hu4jhsbmwccm",
+      "source": "Suno：Blog",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "be8b3981f32c33bc9c0a9dfc4e9d87a56d217d87",
+          "title": "Suno 发布 Spin 实时改歌功能，iOS 与 Android 端已可用",
+          "url": "https://aihot.news/items/g6swewpgw7ej4hu4jhsbmwccm",
+          "source": "Suno：Blog",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-17T21:05:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Suno：Blog"
+      ],
+      "items": [
+        {
+          "id": "be8b3981f32c33bc9c0a9dfc4e9d87a56d217d87",
+          "title": "Suno 发布 Spin 实时改歌功能，iOS 与 Android 端已可用",
+          "url": "https://aihot.news/items/g6swewpgw7ej4hu4jhsbmwccm",
+          "source": "Suno：Blog",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-17T21:05:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7991,
+      "importance": 0.7991,
+      "importance_score": 0.7991,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9357,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-17T21:05:00Z",
+      "latest_at": "2026-12-17T21:05:00Z",
+      "primary_item": {
+        "id": "be8b3981f32c33bc9c0a9dfc4e9d87a56d217d87",
+        "title": "Suno 发布 Spin 实时改歌功能，iOS 与 Android 端已可用",
+        "url": "https://aihot.news/items/g6swewpgw7ej4hu4jhsbmwccm",
+        "source": "Suno：Blog",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_810983c6ecaf",
+      "title": "Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
+      "url": "https://aihot.news/items/cuyobrnr0tj0xwvixkqnaupvn",
+      "primary_url": "https://aihot.news/items/cuyobrnr0tj0xwvixkqnaupvn",
+      "source": "Dario Amodei",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "4c57fd35bb831fe97270d9f50dd3cbe529934f1a",
+          "title": "Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
+          "url": "https://aihot.news/items/cuyobrnr0tj0xwvixkqnaupvn",
+          "source": "Dario Amodei",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-17T20:13:29Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Dario Amodei"
+      ],
+      "items": [
+        {
+          "id": "4c57fd35bb831fe97270d9f50dd3cbe529934f1a",
+          "title": "Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
+          "url": "https://aihot.news/items/cuyobrnr0tj0xwvixkqnaupvn",
+          "source": "Dario Amodei",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-17T20:13:29Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.792,
+      "importance": 0.792,
+      "importance_score": 0.792,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-17T20:13:29Z",
+      "latest_at": "2026-12-17T20:13:29Z",
+      "primary_item": {
+        "id": "4c57fd35bb831fe97270d9f50dd3cbe529934f1a",
+        "title": "Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
+        "url": "https://aihot.news/items/cuyobrnr0tj0xwvixkqnaupvn",
+        "source": "Dario Amodei",
+        "source_name": "AI HOT"
       }
     },
     {
@@ -160,14 +341,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8462,
-      "importance": 0.8462,
-      "importance_score": 0.8462,
+      "score": 0.8141,
+      "importance": 0.8141,
+      "importance_score": 0.8141,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9262,
+        "recency": 0.7656,
         "story_heat": 0.0
       },
       "category": "official",
@@ -187,21 +368,21 @@
       }
     },
     {
-      "story_id": "story_4ed35e5c009b",
-      "title": "秘密风险评估现在显示企业公开泄密 / Secret risk assessments now show enterprise public leaks",
-      "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
-      "primary_url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+      "story_id": "story_da3b0da547a1",
+      "title": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
+      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+      "primary_url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "702f31da3bc94e3d680997f0d0219f822b992760",
-          "title": "秘密风险评估现在显示企业公开泄密 / Secret risk assessments now show enterprise public leaks",
-          "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+          "id": "18d7d64feb25096ca7d818109a327605ad5f1e8b",
+          "title": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
+          "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T16:46:51Z"
+          "published_at": "2026-12-17T17:45:23Z"
         }
       ],
       "source_count": 1,
@@ -210,25 +391,25 @@
       ],
       "items": [
         {
-          "id": "702f31da3bc94e3d680997f0d0219f822b992760",
-          "title": "秘密风险评估现在显示企业公开泄密 / Secret risk assessments now show enterprise public leaks",
-          "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+          "id": "18d7d64feb25096ca7d818109a327605ad5f1e8b",
+          "title": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
+          "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T16:46:51Z"
+          "published_at": "2026-12-17T17:45:23Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8444,
-      "importance": 0.8444,
-      "importance_score": 0.8444,
+      "score": 0.8414,
+      "importance": 0.8414,
+      "importance_score": 0.8414,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.9171,
+        "ai_relevance": 0.94,
+        "recency": 0.7971,
         "story_heat": 0.0
       },
       "category": "official",
@@ -237,12 +418,12 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-17T16:46:51Z",
-      "latest_at": "2026-12-17T16:46:51Z",
+      "earliest_at": "2026-12-17T17:45:23Z",
+      "latest_at": "2026-12-17T17:45:23Z",
       "primary_item": {
-        "id": "702f31da3bc94e3d680997f0d0219f822b992760",
-        "title": "秘密风险评估现在显示企业公开泄密 / Secret risk assessments now show enterprise public leaks",
-        "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+        "id": "18d7d64feb25096ca7d818109a327605ad5f1e8b",
+        "title": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
+        "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       }
@@ -282,14 +463,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8032,
-      "importance": 0.8032,
-      "importance_score": 0.8032,
+      "score": 0.7711,
+      "importance": 0.7711,
+      "importance_score": 0.7711,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9561,
+        "recency": 0.7954,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -305,67 +486,6 @@
         "url": "https://aihot.news/items/xwq8fr25f0xg85saouk7kjzzx",
         "source": "TechCrunch：AI",
         "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_af9ed4a517ae",
-      "title": "启用之前，GitHub 代码质量会检查计费 / GitHub Code Quality checks billing before you enable it",
-      "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
-      "primary_url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "660793080010d4d4f2f069f8b0c5ecb0f89be6f5",
-          "title": "启用之前，GitHub 代码质量会检查计费 / GitHub Code Quality checks billing before you enable it",
-          "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-17T16:20:31Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "660793080010d4d4f2f069f8b0c5ecb0f89be6f5",
-          "title": "启用之前，GitHub 代码质量会检查计费 / GitHub Code Quality checks billing before you enable it",
-          "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-17T16:20:31Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8408,
-      "importance": 0.8408,
-      "importance_score": 0.8408,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.8988,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-17T16:20:31Z",
-      "latest_at": "2026-12-17T16:20:31Z",
-      "primary_item": {
-        "id": "660793080010d4d4f2f069f8b0c5ecb0f89be6f5",
-        "title": "启用之前，GitHub 代码质量会检查计费 / GitHub Code Quality checks billing before you enable it",
-        "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
       }
     },
     {
@@ -403,20 +523,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7715,
-      "importance": 0.7715,
-      "importance_score": 0.7715,
+      "score": 0.7394,
+      "importance": 0.7394,
+      "importance_score": 0.7394,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7976,
+        "recency": 0.6369,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-17T13:54:44.699993Z",
       "latest_at": "2026-12-17T13:54:44.699993Z",
@@ -463,20 +582,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7556,
-      "importance": 0.7556,
-      "importance_score": 0.7556,
+      "score": 0.7235,
+      "importance": 0.7235,
+      "importance_score": 0.7235,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.718,
+        "recency": 0.5573,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-17T12:00:06Z",
       "latest_at": "2026-12-17T12:00:06Z",
@@ -489,62 +607,64 @@
       }
     },
     {
-      "story_id": "story_319697f0cc2d",
-      "title": "报告揭露经台湾向中国走私 12 亿美元被禁 Nvidia Blackwell Ultra 芯片的管道",
-      "url": "https://aihot.news/items/txs8eb9is1enjhuvsg45gpuht",
-      "primary_url": "https://aihot.news/items/txs8eb9is1enjhuvsg45gpuht",
-      "source": "The Decoder：AI News",
-      "source_name": "AI HOT",
+      "story_id": "story_4ed35e5c009b",
+      "title": "秘密风险评估现在显示企业公开泄密 / Secret risk assessments now show enterprise public leaks",
+      "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+      "primary_url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "ed8d8d801c7398dc970e850ac768e27cd52790bf",
-          "title": "报告揭露经台湾向中国走私 12 亿美元被禁 Nvidia Blackwell Ultra 芯片的管道",
-          "url": "https://aihot.news/items/txs8eb9is1enjhuvsg45gpuht",
-          "source": "The Decoder：AI News",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-17T10:27:01Z"
+          "id": "702f31da3bc94e3d680997f0d0219f822b992760",
+          "title": "秘密风险评估现在显示企业公开泄密 / Secret risk assessments now show enterprise public leaks",
+          "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T16:46:51Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "The Decoder：AI News"
+        "GitHub Changelog"
       ],
       "items": [
         {
-          "id": "ed8d8d801c7398dc970e850ac768e27cd52790bf",
-          "title": "报告揭露经台湾向中国走私 12 亿美元被禁 Nvidia Blackwell Ultra 芯片的管道",
-          "url": "https://aihot.news/items/txs8eb9is1enjhuvsg45gpuht",
-          "source": "The Decoder：AI News",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-17T10:27:01Z"
+          "id": "702f31da3bc94e3d680997f0d0219f822b992760",
+          "title": "秘密风险评估现在显示企业公开泄密 / Secret risk assessments now show enterprise public leaks",
+          "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T16:46:51Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7427,
-      "importance": 0.7427,
-      "importance_score": 0.7427,
-      "importance_label": "行业动态",
+      "score": 0.8123,
+      "importance": 0.8123,
+      "importance_score": 0.8123,
+      "importance_label": "官方更新",
       "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.6533,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.7565,
         "story_heat": 0.0
       },
-      "category": "industry",
+      "category": "official",
       "reasons": [
-        "high_ai_relevance"
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-17T10:27:01Z",
-      "latest_at": "2026-12-17T10:27:01Z",
+      "earliest_at": "2026-12-17T16:46:51Z",
+      "latest_at": "2026-12-17T16:46:51Z",
       "primary_item": {
-        "id": "ed8d8d801c7398dc970e850ac768e27cd52790bf",
-        "title": "报告揭露经台湾向中国走私 12 亿美元被禁 Nvidia Blackwell Ultra 芯片的管道",
-        "url": "https://aihot.news/items/txs8eb9is1enjhuvsg45gpuht",
-        "source": "The Decoder：AI News",
-        "source_name": "AI HOT"
+        "id": "702f31da3bc94e3d680997f0d0219f822b992760",
+        "title": "秘密风险评估现在显示企业公开泄密 / Secret risk assessments now show enterprise public leaks",
+        "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
       }
     },
     {
@@ -582,20 +702,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7715,
-      "importance": 0.7715,
-      "importance_score": 0.7715,
+      "score": 0.7394,
+      "importance": 0.7394,
+      "importance_score": 0.7394,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7976,
+        "recency": 0.6369,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-17T13:54:44.699993Z",
       "latest_at": "2026-12-17T13:54:44.699993Z",
@@ -608,121 +727,63 @@
       }
     },
     {
-      "story_id": "story_1bfee92011a7",
-      "title": "Anthropic 数学家 Alpöge 借助 Claude 完成的 41 项猜想证明通过 Lean 独立验证，但因代码混淆遭数学界谴责",
-      "url": "https://aihot.news/items/xqoqgfsws929v0tsa08ptujm6",
-      "primary_url": "https://aihot.news/items/xqoqgfsws929v0tsa08ptujm6",
-      "source": "IT之家·人工智能",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "77dfbee52634808cdd8fee5793bdca101c14c220",
-          "title": "Anthropic 数学家 Alpöge 借助 Claude 完成的 41 项猜想证明通过 Lean 独立验证，但因代码混淆遭数学界谴责",
-          "url": "https://aihot.news/items/xqoqgfsws929v0tsa08ptujm6",
-          "source": "IT之家·人工智能",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-17T09:29:15Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "IT之家·人工智能"
-      ],
-      "items": [
-        {
-          "id": "77dfbee52634808cdd8fee5793bdca101c14c220",
-          "title": "Anthropic 数学家 Alpöge 借助 Claude 完成的 41 项猜想证明通过 Lean 独立验证，但因代码混淆遭数学界谴责",
-          "url": "https://aihot.news/items/xqoqgfsws929v0tsa08ptujm6",
-          "source": "IT之家·人工智能",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-17T09:29:15Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7346,
-      "importance": 0.7346,
-      "importance_score": 0.7346,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.6132,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-17T09:29:15Z",
-      "latest_at": "2026-12-17T09:29:15Z",
-      "primary_item": {
-        "id": "77dfbee52634808cdd8fee5793bdca101c14c220",
-        "title": "Anthropic 数学家 Alpöge 借助 Claude 完成的 41 项猜想证明通过 Lean 独立验证，但因代码混淆遭数学界谴责",
-        "url": "https://aihot.news/items/xqoqgfsws929v0tsa08ptujm6",
-        "source": "IT之家·人工智能",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_2521eacaea28",
-      "title": "绘制人工智能评估生态系统：专业知识、可及性和开放性 / Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "primary_url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "source": "Hugging Face Blog",
+      "story_id": "story_af9ed4a517ae",
+      "title": "启用之前，GitHub 代码质量会检查计费 / GitHub Code Quality checks billing before you enable it",
+      "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
+      "primary_url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
+      "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "5fcfefffe3686d68877f4d5e635e246735563a21",
-          "title": "绘制人工智能评估生态系统：专业知识、可及性和开放性 / Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-          "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-          "source": "Hugging Face Blog",
+          "id": "660793080010d4d4f2f069f8b0c5ecb0f89be6f5",
+          "title": "启用之前，GitHub 代码质量会检查计费 / GitHub Code Quality checks billing before you enable it",
+          "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
+          "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T00:00:00Z"
+          "published_at": "2026-12-17T16:20:31Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Hugging Face Blog"
+        "GitHub Changelog"
       ],
       "items": [
         {
-          "id": "5fcfefffe3686d68877f4d5e635e246735563a21",
-          "title": "绘制人工智能评估生态系统：专业知识、可及性和开放性 / Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-          "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-          "source": "Hugging Face Blog",
+          "id": "660793080010d4d4f2f069f8b0c5ecb0f89be6f5",
+          "title": "启用之前，GitHub 代码质量会检查计费 / GitHub Code Quality checks billing before you enable it",
+          "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
+          "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T00:00:00Z"
+          "published_at": "2026-12-17T16:20:31Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7286,
-      "importance": 0.7286,
-      "importance_score": 0.7286,
+      "score": 0.8086,
+      "importance": 0.8086,
+      "importance_score": 0.8086,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.2179,
+        "ai_relevance": 0.87,
+        "recency": 0.7382,
         "story_heat": 0.0
       },
       "category": "official",
       "reasons": [
         "official_source",
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-17T00:00:00Z",
-      "latest_at": "2026-12-17T00:00:00Z",
+      "earliest_at": "2026-12-17T16:20:31Z",
+      "latest_at": "2026-12-17T16:20:31Z",
       "primary_item": {
-        "id": "5fcfefffe3686d68877f4d5e635e246735563a21",
-        "title": "绘制人工智能评估生态系统：专业知识、可及性和开放性 / Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-        "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-        "source": "Hugging Face Blog",
+        "id": "660793080010d4d4f2f069f8b0c5ecb0f89be6f5",
+        "title": "启用之前，GitHub 代码质量会检查计费 / GitHub Code Quality checks billing before you enable it",
+        "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
+        "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       }
     },
@@ -761,20 +822,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7715,
-      "importance": 0.7715,
-      "importance_score": 0.7715,
+      "score": 0.7394,
+      "importance": 0.7394,
+      "importance_score": 0.7394,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7976,
+        "recency": 0.6369,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-17T13:54:44.699993Z",
       "latest_at": "2026-12-17T13:54:44.699993Z",
@@ -821,20 +881,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7715,
-      "importance": 0.7715,
-      "importance_score": 0.7715,
+      "score": 0.7394,
+      "importance": 0.7394,
+      "importance_score": 0.7394,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7976,
+        "recency": 0.6369,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-17T13:54:44.699993Z",
       "latest_at": "2026-12-17T13:54:44.699993Z",
@@ -881,20 +940,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7715,
-      "importance": 0.7715,
-      "importance_score": 0.7715,
+      "score": 0.7394,
+      "importance": 0.7394,
+      "importance_score": 0.7394,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7976,
+        "recency": 0.6369,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-17T13:54:44.699993Z",
       "latest_at": "2026-12-17T13:54:44.699993Z",
@@ -904,66 +962,6 @@
         "url": "https://www.aibase.com/news/32961",
         "source": "AIbase",
         "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_d685a3546b45",
-      "title": "GitHub Copilot 现已在 Xcode 中全面可用 / GitHub Copilot is now generally available in Xcode",
-      "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
-      "primary_url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "daf7c15ceeb94a33f5b742d24a47c12905b06a62",
-          "title": "GitHub Copilot 现已在 Xcode 中全面可用 / GitHub Copilot is now generally available in Xcode",
-          "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-17T01:09:56Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "daf7c15ceeb94a33f5b742d24a47c12905b06a62",
-          "title": "GitHub Copilot 现已在 Xcode 中全面可用 / GitHub Copilot is now generally available in Xcode",
-          "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-17T01:09:56Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7263,
-      "importance": 0.7263,
-      "importance_score": 0.7263,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.2665,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-17T01:09:56Z",
-      "latest_at": "2026-12-17T01:09:56Z",
-      "primary_item": {
-        "id": "daf7c15ceeb94a33f5b742d24a47c12905b06a62",
-        "title": "GitHub Copilot 现已在 Xcode 中全面可用 / GitHub Copilot is now generally available in Xcode",
-        "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
       }
     },
     {
@@ -1055,14 +1053,14 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.5949,
-      "importance": 0.5949,
-      "importance_score": 0.5949,
+      "score": 0.5627,
+      "importance": 0.5627,
+      "importance_score": 0.5627,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9843,
+        "recency": 0.8237,
         "story_heat": 0.75
       },
       "category": "multi_source",
@@ -1133,14 +1131,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5862,
-      "importance": 0.5862,
-      "importance_score": 0.5862,
+      "score": 0.5541,
+      "importance": 0.5541,
+      "importance_score": 0.5541,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.5,
         "ai_relevance": 0.67,
-        "recency": 0.8012,
+        "recency": 0.6406,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1158,196 +1156,157 @@
       }
     },
     {
-      "story_id": "story_98485e87b11c",
-      "title": "Claude 的猜想 / Introducing Claude Conjectures",
-      "url": "https://www.anthropic.com/conjectures",
-      "primary_url": "https://www.anthropic.com/conjectures",
-      "source": "Readhub · AI",
-      "source_name": "TopHub",
-      "sources": [
-        {
-          "id": "c31f7e554f7bf80d5ce7fa688ef7d8c4e2cec53d",
-          "title": "Claude 的猜想 / Introducing Claude Conjectures",
-          "url": "https://www.anthropic.com/conjectures",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "15383076f31f6d0fb4cf011a1d4d40f210ab2fb4",
-          "title": "Claude 的猜想",
-          "url": "https://www.anthropic.com/conjectures",
-          "source": "www.anthropic.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-17T18:23:37.446000Z"
-        },
-        {
-          "id": "756f5f00544dd055fcdade1c382bb9f0f1ee188c",
-          "title": "Claude 的猜想 / Claude Conjectures",
-          "url": "https://www.anthropic.com/conjectures",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-17T17:05:34Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "Readhub · AI",
-        "www.anthropic.com"
-      ],
-      "items": [
-        {
-          "id": "c31f7e554f7bf80d5ce7fa688ef7d8c4e2cec53d",
-          "title": "Claude 的猜想 / Introducing Claude Conjectures",
-          "url": "https://www.anthropic.com/conjectures",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "15383076f31f6d0fb4cf011a1d4d40f210ab2fb4",
-          "title": "Claude 的猜想",
-          "url": "https://www.anthropic.com/conjectures",
-          "source": "www.anthropic.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-17T18:23:37.446000Z"
-        },
-        {
-          "id": "756f5f00544dd055fcdade1c382bb9f0f1ee188c",
-          "title": "Claude 的猜想 / Claude Conjectures",
-          "url": "https://www.anthropic.com/conjectures",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-17T17:05:34Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.573,
-      "importance": 0.573,
-      "importance_score": 0.573,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 1.0,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-17T17:05:34Z",
-      "latest_at": "2026-12-17T18:46:13.477495Z",
-      "primary_item": {
-        "id": "c31f7e554f7bf80d5ce7fa688ef7d8c4e2cec53d",
-        "title": "Claude 的猜想 / Introducing Claude Conjectures",
-        "url": "https://www.anthropic.com/conjectures",
-        "source": "Readhub · AI",
-        "source_name": "TopHub"
-      }
-    },
-    {
-      "story_id": "story_773bfe3304b7",
-      "title": "Google 因怀疑违反 Gemini 条款，暂停了我们的整个 GCP 项目",
-      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
-      "primary_url": "https://canarics.com/blog/google-suspended-our-gcp-project",
-      "source": "canarics.com",
+      "story_id": "story_c3ecf16d0de9",
+      "title": "Anthropic公布人工智能发现的大量生物学靶点 - Axios",
+      "url": "https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science",
+      "primary_url": "https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science",
+      "source": "www.axios.com",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "2b6bd99be07971a4f43efaa55b8f3cb835aa4028",
-          "title": "Google 因怀疑违反 Gemini 条款，暂停了我们的整个 GCP 项目",
-          "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
-          "source": "canarics.com",
+          "id": "e29d1cc9a23639beb0f61094992873bb15b30576",
+          "title": "Anthropic公布人工智能发现的大量生物学靶点 - Axios",
+          "url": "https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science",
+          "source": "www.axios.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-17T18:09:57.638000Z"
+          "published_at": "2026-12-17T21:52:02.632000Z"
         },
         {
-          "id": "5510c49955db944834d85c77f446a2a5db57741f",
-          "title": "Google 因怀疑违反 Gemini 条款，暂停了我们的整个 GCP 项目 / Google suspended our whole GCP project on a suspected Gemini terms violation",
-          "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-17T16:45:43Z"
-        },
-        {
-          "id": "7e4ab49416c5f5711757f374600df9913321fe32",
-          "title": "Google 因涉嫌违反 Gemini 条款而暂停了整个 GCP 项目 / Google suspended our whole GCP project on a suspected Gemini terms violation",
-          "url": "https://news.ycombinator.com/item?id=50938539",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-17T16:45:43Z"
+          "id": "a121edea3e5318a98fdc889ec235fc7023b75b8f",
+          "title": "Anthropic公布AI识别出的大量生物学靶点",
+          "url": "https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science",
+          "source": "www.axios.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-17T17:35:42.550000Z"
         }
       ],
-      "source_count": 3,
+      "source_count": 2,
       "source_names": [
-        "Hacker News",
-        "canarics.com",
-        "hackernews"
+        "www.axios.com"
       ],
       "items": [
         {
-          "id": "2b6bd99be07971a4f43efaa55b8f3cb835aa4028",
-          "title": "Google 因怀疑违反 Gemini 条款，暂停了我们的整个 GCP 项目",
-          "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
-          "source": "canarics.com",
+          "id": "e29d1cc9a23639beb0f61094992873bb15b30576",
+          "title": "Anthropic公布人工智能发现的大量生物学靶点 - Axios",
+          "url": "https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science",
+          "source": "www.axios.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-17T18:09:57.638000Z"
+          "published_at": "2026-12-17T21:52:02.632000Z"
         },
         {
-          "id": "5510c49955db944834d85c77f446a2a5db57741f",
-          "title": "Google 因怀疑违反 Gemini 条款，暂停了我们的整个 GCP 项目 / Google suspended our whole GCP project on a suspected Gemini terms violation",
-          "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-17T16:45:43Z"
-        },
-        {
-          "id": "7e4ab49416c5f5711757f374600df9913321fe32",
-          "title": "Google 因涉嫌违反 Gemini 条款而暂停了整个 GCP 项目 / Google suspended our whole GCP project on a suspected Gemini terms violation",
-          "url": "https://news.ycombinator.com/item?id=50938539",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-17T16:45:43Z"
+          "id": "a121edea3e5318a98fdc889ec235fc7023b75b8f",
+          "title": "Anthropic公布AI识别出的大量生物学靶点",
+          "url": "https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science",
+          "source": "www.axios.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-17T17:35:42.550000Z"
         }
       ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.568,
-      "importance": 0.568,
-      "importance_score": 0.568,
-      "importance_label": "多源热议",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5417,
+      "importance": 0.5417,
+      "importance_score": 0.5417,
+      "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9748,
-        "story_heat": 0.5
+        "recency": 0.9684,
+        "story_heat": 0.25
       },
-      "category": "multi_source",
+      "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-17T16:45:43Z",
-      "latest_at": "2026-12-17T18:09:57.638000Z",
+      "earliest_at": "2026-12-17T17:35:42.550000Z",
+      "latest_at": "2026-12-17T21:52:02.632000Z",
       "primary_item": {
-        "id": "2b6bd99be07971a4f43efaa55b8f3cb835aa4028",
-        "title": "Google 因怀疑违反 Gemini 条款，暂停了我们的整个 GCP 项目",
-        "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
-        "source": "canarics.com",
+        "id": "e29d1cc9a23639beb0f61094992873bb15b30576",
+        "title": "Anthropic公布人工智能发现的大量生物学靶点 - Axios",
+        "url": "https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science",
+        "source": "www.axios.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_3df2963f802c",
+      "title": "据报道，OpenAI 暂缓推出智能音箱，正考虑其潜在商业用途",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
+      "primary_url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
+      "source": "arstechnica.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "fca165df0f5e6ee8837d986f9868ee533e4b7c56",
+          "title": "据报道，OpenAI 暂缓推出智能音箱，正考虑其潜在商业用途",
+          "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
+          "source": "arstechnica.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-17T21:52:03.087000Z"
+        },
+        {
+          "id": "c0a9a12f8a722a47b63ddfc6f2bfa0efc2517aa9",
+          "title": "据报道，OpenAI 暂缓推出智能音箱，正考虑其潜在商业用途 / OpenAI reportedly delays smart speaker as it mulls potential business use",
+          "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
+          "source": "Ars Technica",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-17T21:45:45Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Ars Technica",
+        "arstechnica.com"
+      ],
+      "items": [
+        {
+          "id": "fca165df0f5e6ee8837d986f9868ee533e4b7c56",
+          "title": "据报道，OpenAI 暂缓推出智能音箱，正考虑其潜在商业用途",
+          "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
+          "source": "arstechnica.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-17T21:52:03.087000Z"
+        },
+        {
+          "id": "c0a9a12f8a722a47b63ddfc6f2bfa0efc2517aa9",
+          "title": "据报道，OpenAI 暂缓推出智能音箱，正考虑其潜在商业用途 / OpenAI reportedly delays smart speaker as it mulls potential business use",
+          "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
+          "source": "Ars Technica",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-17T21:45:45Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5417,
+      "importance": 0.5417,
+      "importance_score": 0.5417,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9684,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-17T21:45:45Z",
+      "latest_at": "2026-12-17T21:52:03.087000Z",
+      "primary_item": {
+        "id": "fca165df0f5e6ee8837d986f9868ee533e4b7c56",
+        "title": "据报道，OpenAI 暂缓推出智能音箱，正考虑其潜在商业用途",
+        "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
+        "source": "arstechnica.com",
         "source_name": "Buzzing"
       }
     }
