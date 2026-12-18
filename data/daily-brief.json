@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T01:52:52.399073Z",
+  "generated_at": "2026-12-18T07:34:25.781293Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -38,14 +38,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8655,
-      "importance": 0.8655,
-      "importance_score": 0.8655,
+      "score": 0.818,
+      "importance": 0.818,
+      "importance_score": 0.818,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9623,
+        "recency": 0.7251,
         "story_heat": 0.0
       },
       "category": "official",
@@ -62,6 +62,66 @@
         "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_0085618138cb",
+      "title": "B站网页内容发布平台Toy开放公测：一键把网页变小游戏",
+      "url": "https://www.aibase.com/news/32977",
+      "primary_url": "https://www.aibase.com/news/32977",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "224ffa86b6d75f63fe9fb5f8416cdde98f53ac62",
+          "title": "B站网页内容发布平台Toy开放公测：一键把网页变小游戏",
+          "url": "https://www.aibase.com/news/32977",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-18T07:34:25.781293Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "224ffa86b6d75f63fe9fb5f8416cdde98f53ac62",
+          "title": "B站网页内容发布平台Toy开放公测：一键把网页变小游戏",
+          "url": "https://www.aibase.com/news/32977",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-18T07:34:25.781293Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-18T07:34:25.781293Z",
+      "latest_at": "2026-12-18T07:34:25.781293Z",
+      "primary_item": {
+        "id": "224ffa86b6d75f63fe9fb5f8416cdde98f53ac62",
+        "title": "B站网页内容发布平台Toy开放公测：一键把网页变小游戏",
+        "url": "https://www.aibase.com/news/32977",
+        "source": "AIbase",
+        "source_name": "AIbase"
       }
     },
     {
@@ -99,14 +159,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8537,
-      "importance": 0.8537,
-      "importance_score": 0.8537,
+      "score": 0.8063,
+      "importance": 0.8063,
+      "importance_score": 0.8063,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9037,
+        "recency": 0.6665,
         "story_heat": 0.0
       },
       "category": "official",
@@ -160,14 +220,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8638,
-      "importance": 0.8638,
-      "importance_score": 0.8638,
+      "score": 0.8164,
+      "importance": 0.8164,
+      "importance_score": 0.8164,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9541,
+        "recency": 0.7169,
         "story_heat": 0.0
       },
       "category": "official",
@@ -187,21 +247,21 @@
       }
     },
     {
-      "story_id": "story_88bd2f76ecf4",
-      "title": "Anthropic 桌面端上线测试版 Quick Write，支持跨应用语音输入与60种语言识别",
-      "url": "https://www.aibase.com/news/32970",
-      "primary_url": "https://www.aibase.com/news/32970",
+      "story_id": "story_0f24ab3b170f",
+      "title": "ChatGPT 智能体 Dots 登陆 Apple Watch：抬腕即可查看、语音聊天，接入四款苹果原生应用",
+      "url": "https://www.aibase.com/news/32984",
+      "primary_url": "https://www.aibase.com/news/32984",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "ccce4cc9a583f01f45a6541c2fb7515975a121ee",
-          "title": "Anthropic 桌面端上线测试版 Quick Write，支持跨应用语音输入与60种语言识别",
-          "url": "https://www.aibase.com/news/32970",
+          "id": "9659c2896370dfc894b59416ded3ce2118fd3bf6",
+          "title": "ChatGPT 智能体 Dots 登陆 Apple Watch：抬腕即可查看、语音聊天，接入四款苹果原生应用",
+          "url": "https://www.aibase.com/news/32984",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-18T01:52:52.399073Z"
+          "published_at": "2026-12-18T07:34:25.781293Z"
         }
       ],
       "source_count": 1,
@@ -210,13 +270,13 @@
       ],
       "items": [
         {
-          "id": "ccce4cc9a583f01f45a6541c2fb7515975a121ee",
-          "title": "Anthropic 桌面端上线测试版 Quick Write，支持跨应用语音输入与60种语言识别",
-          "url": "https://www.aibase.com/news/32970",
+          "id": "9659c2896370dfc894b59416ded3ce2118fd3bf6",
+          "title": "ChatGPT 智能体 Dots 登陆 Apple Watch：抬腕即可查看、语音聊天，接入四款苹果原生应用",
+          "url": "https://www.aibase.com/news/32984",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-18T01:52:52.399073Z"
+          "published_at": "2026-12-18T07:34:25.781293Z"
         }
       ],
       "item_count": 1,
@@ -236,12 +296,72 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-18T01:52:52.399073Z",
-      "latest_at": "2026-12-18T01:52:52.399073Z",
+      "earliest_at": "2026-12-18T07:34:25.781293Z",
+      "latest_at": "2026-12-18T07:34:25.781293Z",
       "primary_item": {
-        "id": "ccce4cc9a583f01f45a6541c2fb7515975a121ee",
-        "title": "Anthropic 桌面端上线测试版 Quick Write，支持跨应用语音输入与60种语言识别",
-        "url": "https://www.aibase.com/news/32970",
+        "id": "9659c2896370dfc894b59416ded3ce2118fd3bf6",
+        "title": "ChatGPT 智能体 Dots 登陆 Apple Watch：抬腕即可查看、语音聊天，接入四款苹果原生应用",
+        "url": "https://www.aibase.com/news/32984",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_d7c8bfae440e",
+      "title": "Meta发布Muse Realtime Voice，开放实时语音模型API",
+      "url": "https://www.aibase.com/news/32976",
+      "primary_url": "https://www.aibase.com/news/32976",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "b5e1330e29bfb34a1a5871e808bf82536d461463",
+          "title": "Meta发布Muse Realtime Voice，开放实时语音模型API",
+          "url": "https://www.aibase.com/news/32976",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-18T07:34:25.781293Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "b5e1330e29bfb34a1a5871e808bf82536d461463",
+          "title": "Meta发布Muse Realtime Voice，开放实时语音模型API",
+          "url": "https://www.aibase.com/news/32976",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-18T07:34:25.781293Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-18T07:34:25.781293Z",
+      "latest_at": "2026-12-18T07:34:25.781293Z",
+      "primary_item": {
+        "id": "b5e1330e29bfb34a1a5871e808bf82536d461463",
+        "title": "Meta发布Muse Realtime Voice，开放实时语音模型API",
+        "url": "https://www.aibase.com/news/32976",
         "source": "AIbase",
         "source_name": "AIbase"
       }
@@ -281,20 +401,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7973,
-      "importance": 0.7973,
-      "importance_score": 0.7973,
+      "score": 0.7498,
+      "importance": 0.7498,
+      "importance_score": 0.7498,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9264,
+        "recency": 0.6892,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-18T00:06:56Z",
       "latest_at": "2026-12-18T00:06:56Z",
@@ -341,20 +460,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7968,
-      "importance": 0.7968,
-      "importance_score": 0.7968,
+      "score": 0.7493,
+      "importance": 0.7493,
+      "importance_score": 0.7493,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9239,
+        "recency": 0.6867,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-18T00:03:20Z",
       "latest_at": "2026-12-18T00:03:20Z",
@@ -401,21 +519,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.787,
-      "importance": 0.787,
-      "importance_score": 0.787,
+      "score": 0.7396,
+      "importance": 0.7396,
+      "importance_score": 0.7396,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.6299,
+        "recency": 0.3928,
         "story_heat": 0.0
       },
       "category": "official",
       "reasons": [
         "official_source",
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-17T17:00:00Z",
       "latest_at": "2026-12-17T17:00:00Z",
@@ -425,66 +542,6 @@
         "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
         "source": "Google AI Blog",
         "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_07def4ee8192",
-      "title": "GPT-6.3 Astra 解析马赛克实测：22 分钟补全聊天记录，靠推理而非还原像素",
-      "url": "https://www.aibase.com/news/32971",
-      "primary_url": "https://www.aibase.com/news/32971",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "11f60380c5bb8b2777e3e59add88766c5c93f79d",
-          "title": "GPT-6.3 Astra 解析马赛克实测：22 分钟补全聊天记录，靠推理而非还原像素",
-          "url": "https://www.aibase.com/news/32971",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-18T01:52:52.399073Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "11f60380c5bb8b2777e3e59add88766c5c93f79d",
-          "title": "GPT-6.3 Astra 解析马赛克实测：22 分钟补全聊天记录，靠推理而非还原像素",
-          "url": "https://www.aibase.com/news/32971",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-18T01:52:52.399073Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T01:52:52.399073Z",
-      "latest_at": "2026-12-18T01:52:52.399073Z",
-      "primary_item": {
-        "id": "11f60380c5bb8b2777e3e59add88766c5c93f79d",
-        "title": "GPT-6.3 Astra 解析马赛克实测：22 分钟补全聊天记录，靠推理而非还原像素",
-        "url": "https://www.aibase.com/news/32971",
-        "source": "AIbase",
-        "source_name": "AIbase"
       }
     },
     {
@@ -522,14 +579,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8377,
-      "importance": 0.8377,
-      "importance_score": 0.8377,
+      "score": 0.7903,
+      "importance": 0.7903,
+      "importance_score": 0.7903,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8234,
+        "recency": 0.5863,
         "story_heat": 0.0
       },
       "category": "official",
@@ -583,20 +640,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.772,
-      "importance": 0.772,
-      "importance_score": 0.772,
+      "score": 0.7246,
+      "importance": 0.7246,
+      "importance_score": 0.7246,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8001,
+        "recency": 0.5629,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-17T21:05:00Z",
       "latest_at": "2026-12-17T21:05:00Z",
@@ -609,48 +665,48 @@
       }
     },
     {
-      "story_id": "story_810983c6ecaf",
-      "title": "Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
-      "url": "https://aihot.news/items/cuyobrnr0tj0xwvixkqnaupvn",
-      "primary_url": "https://aihot.news/items/cuyobrnr0tj0xwvixkqnaupvn",
-      "source": "Dario Amodei",
-      "source_name": "AI HOT",
+      "story_id": "story_87269d448349",
+      "title": "OpenAI上线首款Apple Watch版ChatGPT应用，支持表盘直连Dot代理与Mac菜单栏入口",
+      "url": "https://www.aibase.com/news/32978",
+      "primary_url": "https://www.aibase.com/news/32978",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "4c57fd35bb831fe97270d9f50dd3cbe529934f1a",
-          "title": "Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
-          "url": "https://aihot.news/items/cuyobrnr0tj0xwvixkqnaupvn",
-          "source": "Dario Amodei",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-17T20:13:29Z"
+          "id": "e8d1279844a08424cb99d5faf68a32c523a4297e",
+          "title": "OpenAI上线首款Apple Watch版ChatGPT应用，支持表盘直连Dot代理与Mac菜单栏入口",
+          "url": "https://www.aibase.com/news/32978",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-18T07:34:25.781293Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Dario Amodei"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "4c57fd35bb831fe97270d9f50dd3cbe529934f1a",
-          "title": "Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
-          "url": "https://aihot.news/items/cuyobrnr0tj0xwvixkqnaupvn",
-          "source": "Dario Amodei",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-17T20:13:29Z"
+          "id": "e8d1279844a08424cb99d5faf68a32c523a4297e",
+          "title": "OpenAI上线首款Apple Watch版ChatGPT应用，支持表盘直连Dot代理与Mac菜单栏入口",
+          "url": "https://www.aibase.com/news/32978",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-18T07:34:25.781293Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7649,
-      "importance": 0.7649,
-      "importance_score": 0.7649,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7643,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -658,14 +714,14 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-17T20:13:29Z",
-      "latest_at": "2026-12-17T20:13:29Z",
+      "earliest_at": "2026-12-18T07:34:25.781293Z",
+      "latest_at": "2026-12-18T07:34:25.781293Z",
       "primary_item": {
-        "id": "4c57fd35bb831fe97270d9f50dd3cbe529934f1a",
-        "title": "Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
-        "url": "https://aihot.news/items/cuyobrnr0tj0xwvixkqnaupvn",
-        "source": "Dario Amodei",
-        "source_name": "AI HOT"
+        "id": "e8d1279844a08424cb99d5faf68a32c523a4297e",
+        "title": "OpenAI上线首款Apple Watch版ChatGPT应用，支持表盘直连Dot代理与Mac菜单栏入口",
+        "url": "https://www.aibase.com/news/32978",
+        "source": "AIbase",
+        "source_name": "AIbase"
       }
     },
     {
@@ -703,21 +759,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.787,
-      "importance": 0.787,
-      "importance_score": 0.787,
+      "score": 0.7396,
+      "importance": 0.7396,
+      "importance_score": 0.7396,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.6299,
+        "recency": 0.3928,
         "story_heat": 0.0
       },
       "category": "official",
       "reasons": [
         "official_source",
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-17T17:00:00Z",
       "latest_at": "2026-12-17T17:00:00Z",
@@ -730,21 +785,21 @@
       }
     },
     {
-      "story_id": "story_88dd40b9c71d",
-      "title": "Mistral发布开放权重模型 Mistral Nano 与 Flash5，对标 DeepSeek V4.1Flash",
-      "url": "https://www.aibase.com/news/32969",
-      "primary_url": "https://www.aibase.com/news/32969",
+      "story_id": "story_d23b903365ba",
+      "title": "OpenCode 桌面版告别 Electron 转投 Rust：内存占用低至 40MB，性能最高提升 100 倍",
+      "url": "https://www.aibase.com/news/32980",
+      "primary_url": "https://www.aibase.com/news/32980",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "95323f4ca04fb028ed35e28d8015567c712859a1",
-          "title": "Mistral发布开放权重模型 Mistral Nano 与 Flash5，对标 DeepSeek V4.1Flash",
-          "url": "https://www.aibase.com/news/32969",
+          "id": "d436282f98b1762370403280d590bd24c493150d",
+          "title": "OpenCode 桌面版告别 Electron 转投 Rust：内存占用低至 40MB，性能最高提升 100 倍",
+          "url": "https://www.aibase.com/news/32980",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-18T01:52:52.399073Z"
+          "published_at": "2026-12-18T07:34:25.781293Z"
         }
       ],
       "source_count": 1,
@@ -753,13 +808,13 @@
       ],
       "items": [
         {
-          "id": "95323f4ca04fb028ed35e28d8015567c712859a1",
-          "title": "Mistral发布开放权重模型 Mistral Nano 与 Flash5，对标 DeepSeek V4.1Flash",
-          "url": "https://www.aibase.com/news/32969",
+          "id": "d436282f98b1762370403280d590bd24c493150d",
+          "title": "OpenCode 桌面版告别 Electron 转投 Rust：内存占用低至 40MB，性能最高提升 100 倍",
+          "url": "https://www.aibase.com/news/32980",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-18T01:52:52.399073Z"
+          "published_at": "2026-12-18T07:34:25.781293Z"
         }
       ],
       "item_count": 1,
@@ -779,73 +834,14 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-18T01:52:52.399073Z",
-      "latest_at": "2026-12-18T01:52:52.399073Z",
+      "earliest_at": "2026-12-18T07:34:25.781293Z",
+      "latest_at": "2026-12-18T07:34:25.781293Z",
       "primary_item": {
-        "id": "95323f4ca04fb028ed35e28d8015567c712859a1",
-        "title": "Mistral发布开放权重模型 Mistral Nano 与 Flash5，对标 DeepSeek V4.1Flash",
-        "url": "https://www.aibase.com/news/32969",
+        "id": "d436282f98b1762370403280d590bd24c493150d",
+        "title": "OpenCode 桌面版告别 Electron 转投 Rust：内存占用低至 40MB，性能最高提升 100 倍",
+        "url": "https://www.aibase.com/news/32980",
         "source": "AIbase",
         "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_7f7c2f602b49",
-      "title": "美国参议院要求 Nvidia 董事会明年 1 月就芯片走私指控公开作证",
-      "url": "https://aihot.news/items/xwq8fr25f0xg85saouk7kjzzx",
-      "primary_url": "https://aihot.news/items/xwq8fr25f0xg85saouk7kjzzx",
-      "source": "TechCrunch：AI",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "54b2a9ed103396deab2d35c82f3d81e5e2a4bf66",
-          "title": "美国参议院要求 Nvidia 董事会明年 1 月就芯片走私指控公开作证",
-          "url": "https://aihot.news/items/xwq8fr25f0xg85saouk7kjzzx",
-          "source": "TechCrunch：AI",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-17T17:42:57Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "TechCrunch：AI"
-      ],
-      "items": [
-        {
-          "id": "54b2a9ed103396deab2d35c82f3d81e5e2a4bf66",
-          "title": "美国参议院要求 Nvidia 董事会明年 1 月就芯片走私指控公开作证",
-          "url": "https://aihot.news/items/xwq8fr25f0xg85saouk7kjzzx",
-          "source": "TechCrunch：AI",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-17T17:42:57Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.744,
-      "importance": 0.744,
-      "importance_score": 0.744,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.6598,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-17T17:42:57Z",
-      "latest_at": "2026-12-17T17:42:57Z",
-      "primary_item": {
-        "id": "54b2a9ed103396deab2d35c82f3d81e5e2a4bf66",
-        "title": "美国参议院要求 Nvidia 董事会明年 1 月就芯片走私指控公开作证",
-        "url": "https://aihot.news/items/xwq8fr25f0xg85saouk7kjzzx",
-        "source": "TechCrunch：AI",
-        "source_name": "AI HOT"
       }
     },
     {
@@ -883,14 +879,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8145,
-      "importance": 0.8145,
-      "importance_score": 0.8145,
+      "score": 0.767,
+      "importance": 0.767,
+      "importance_score": 0.767,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7673,
+        "recency": 0.5301,
         "story_heat": 0.0
       },
       "category": "official",
@@ -910,21 +906,21 @@
       }
     },
     {
-      "story_id": "story_4a6ce40b54c6",
-      "title": "OpenAI 智能音箱跳票至 2027 年春：开发延期叠加供应链，定位转向企业用户",
-      "url": "https://www.aibase.com/news/32967",
-      "primary_url": "https://www.aibase.com/news/32967",
+      "story_id": "story_b686bbeabb1f",
+      "title": "工信部部署电信诈骗前端治理：加强电话卡入网风控，推进 AI 赋能反诈",
+      "url": "https://www.aibase.com/news/32975",
+      "primary_url": "https://www.aibase.com/news/32975",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "8aa8c3f64e998c599a63827a8582e2459a7c6a1b",
-          "title": "OpenAI 智能音箱跳票至 2027 年春：开发延期叠加供应链，定位转向企业用户",
-          "url": "https://www.aibase.com/news/32967",
+          "id": "a6d1aefa76b4ee2c4b89c6f1680e0b5daf9fb347",
+          "title": "工信部部署电信诈骗前端治理：加强电话卡入网风控，推进 AI 赋能反诈",
+          "url": "https://www.aibase.com/news/32975",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-18T01:52:52.399073Z"
+          "published_at": "2026-12-18T07:34:25.781293Z"
         }
       ],
       "source_count": 1,
@@ -933,13 +929,13 @@
       ],
       "items": [
         {
-          "id": "8aa8c3f64e998c599a63827a8582e2459a7c6a1b",
-          "title": "OpenAI 智能音箱跳票至 2027 年春：开发延期叠加供应链，定位转向企业用户",
-          "url": "https://www.aibase.com/news/32967",
+          "id": "a6d1aefa76b4ee2c4b89c6f1680e0b5daf9fb347",
+          "title": "工信部部署电信诈骗前端治理：加强电话卡入网风控，推进 AI 赋能反诈",
+          "url": "https://www.aibase.com/news/32975",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-18T01:52:52.399073Z"
+          "published_at": "2026-12-18T07:34:25.781293Z"
         }
       ],
       "item_count": 1,
@@ -959,12 +955,12 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-18T01:52:52.399073Z",
-      "latest_at": "2026-12-18T01:52:52.399073Z",
+      "earliest_at": "2026-12-18T07:34:25.781293Z",
+      "latest_at": "2026-12-18T07:34:25.781293Z",
       "primary_item": {
-        "id": "8aa8c3f64e998c599a63827a8582e2459a7c6a1b",
-        "title": "OpenAI 智能音箱跳票至 2027 年春：开发延期叠加供应链，定位转向企业用户",
-        "url": "https://www.aibase.com/news/32967",
+        "id": "a6d1aefa76b4ee2c4b89c6f1680e0b5daf9fb347",
+        "title": "工信部部署电信诈骗前端治理：加强电话卡入网风控，推进 AI 赋能反诈",
+        "url": "https://www.aibase.com/news/32975",
         "source": "AIbase",
         "source_name": "AIbase"
       }
@@ -1004,14 +1000,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8143,
-      "importance": 0.8143,
-      "importance_score": 0.8143,
+      "score": 0.7669,
+      "importance": 0.7669,
+      "importance_score": 0.7669,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.94,
-        "recency": 0.6615,
+        "recency": 0.4243,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1031,21 +1027,21 @@
       }
     },
     {
-      "story_id": "story_d270f9961212",
-      "title": "Suno推出免提示混音功能 Spin，底层搭载 v6模型并登陆双端",
-      "url": "https://www.aibase.com/news/32968",
-      "primary_url": "https://www.aibase.com/news/32968",
+      "story_id": "story_365f7d33e061",
+      "title": "微软 Copilot 负责人称软件工程师工作方式已变：内部酝酿新职称，生产力提升 3 至 5 倍",
+      "url": "https://www.aibase.com/news/32982",
+      "primary_url": "https://www.aibase.com/news/32982",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "799b4b3d4f88e0ca32b87fda4ab793247a4ca9ec",
-          "title": "Suno推出免提示混音功能 Spin，底层搭载 v6模型并登陆双端",
-          "url": "https://www.aibase.com/news/32968",
+          "id": "0a5378a95e7e96f4a8aa24ced1cbae1d2f5d44dc",
+          "title": "微软 Copilot 负责人称软件工程师工作方式已变：内部酝酿新职称，生产力提升 3 至 5 倍",
+          "url": "https://www.aibase.com/news/32982",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-18T01:52:52.399073Z"
+          "published_at": "2026-12-18T07:34:25.781293Z"
         }
       ],
       "source_count": 1,
@@ -1054,13 +1050,13 @@
       ],
       "items": [
         {
-          "id": "799b4b3d4f88e0ca32b87fda4ab793247a4ca9ec",
-          "title": "Suno推出免提示混音功能 Spin，底层搭载 v6模型并登陆双端",
-          "url": "https://www.aibase.com/news/32968",
+          "id": "0a5378a95e7e96f4a8aa24ced1cbae1d2f5d44dc",
+          "title": "微软 Copilot 负责人称软件工程师工作方式已变：内部酝酿新职称，生产力提升 3 至 5 倍",
+          "url": "https://www.aibase.com/news/32982",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-18T01:52:52.399073Z"
+          "published_at": "2026-12-18T07:34:25.781293Z"
         }
       ],
       "item_count": 1,
@@ -1080,32 +1076,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-18T01:52:52.399073Z",
-      "latest_at": "2026-12-18T01:52:52.399073Z",
+      "earliest_at": "2026-12-18T07:34:25.781293Z",
+      "latest_at": "2026-12-18T07:34:25.781293Z",
       "primary_item": {
-        "id": "799b4b3d4f88e0ca32b87fda4ab793247a4ca9ec",
-        "title": "Suno推出免提示混音功能 Spin，底层搭载 v6模型并登陆双端",
-        "url": "https://www.aibase.com/news/32968",
+        "id": "0a5378a95e7e96f4a8aa24ced1cbae1d2f5d44dc",
+        "title": "微软 Copilot 负责人称软件工程师工作方式已变：内部酝酿新职称，生产力提升 3 至 5 倍",
+        "url": "https://www.aibase.com/news/32982",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_44e6bd55015c",
-      "title": "三星折叠机跑起本地版 OpenAI Skydive：0.1 秒听懂指令，AI 看菜单找最便宜拉面",
-      "url": "https://www.aibase.com/news/32966",
-      "primary_url": "https://www.aibase.com/news/32966",
+      "story_id": "story_29a502810db4",
+      "title": "整合 Gemini 的 Googlebook 补齐桌面短板，端侧生态向混合形态演进",
+      "url": "https://www.aibase.com/news/32985",
+      "primary_url": "https://www.aibase.com/news/32985",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "f4b29a354aac64f6aebd52655bbfcc83cc7a6fb7",
-          "title": "三星折叠机跑起本地版 OpenAI Skydive：0.1 秒听懂指令，AI 看菜单找最便宜拉面",
-          "url": "https://www.aibase.com/news/32966",
+          "id": "b6189dc7c7efae95845f6d172903354ff745e946",
+          "title": "整合 Gemini 的 Googlebook 补齐桌面短板，端侧生态向混合形态演进",
+          "url": "https://www.aibase.com/news/32985",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-18T01:52:52.399073Z"
+          "published_at": "2026-12-18T07:34:25.781293Z"
         }
       ],
       "source_count": 1,
@@ -1114,13 +1110,13 @@
       ],
       "items": [
         {
-          "id": "f4b29a354aac64f6aebd52655bbfcc83cc7a6fb7",
-          "title": "三星折叠机跑起本地版 OpenAI Skydive：0.1 秒听懂指令，AI 看菜单找最便宜拉面",
-          "url": "https://www.aibase.com/news/32966",
+          "id": "b6189dc7c7efae95845f6d172903354ff745e946",
+          "title": "整合 Gemini 的 Googlebook 补齐桌面短板，端侧生态向混合形态演进",
+          "url": "https://www.aibase.com/news/32985",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-18T01:52:52.399073Z"
+          "published_at": "2026-12-18T07:34:25.781293Z"
         }
       ],
       "item_count": 1,
@@ -1140,12 +1136,12 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-18T01:52:52.399073Z",
-      "latest_at": "2026-12-18T01:52:52.399073Z",
+      "earliest_at": "2026-12-18T07:34:25.781293Z",
+      "latest_at": "2026-12-18T07:34:25.781293Z",
       "primary_item": {
-        "id": "f4b29a354aac64f6aebd52655bbfcc83cc7a6fb7",
-        "title": "三星折叠机跑起本地版 OpenAI Skydive：0.1 秒听懂指令，AI 看菜单找最便宜拉面",
-        "url": "https://www.aibase.com/news/32966",
+        "id": "b6189dc7c7efae95845f6d172903354ff745e946",
+        "title": "整合 Gemini 的 Googlebook 补齐桌面短板，端侧生态向混合形态演进",
+        "url": "https://www.aibase.com/news/32985",
         "source": "AIbase",
         "source_name": "AIbase"
       }
@@ -1185,21 +1181,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7852,
-      "importance": 0.7852,
-      "importance_score": 0.7852,
+      "score": 0.7377,
+      "importance": 0.7377,
+      "importance_score": 0.7377,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.6208,
+        "recency": 0.3836,
         "story_heat": 0.0
       },
       "category": "official",
       "reasons": [
         "official_source",
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-17T16:46:51Z",
       "latest_at": "2026-12-17T16:46:51Z",
