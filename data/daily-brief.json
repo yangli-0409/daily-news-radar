@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:52:11.805449Z",
+  "generated_at": "2026-12-19T07:16:08.455308Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -38,14 +38,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8276,
-      "importance": 0.8276,
-      "importance_score": 0.8276,
+      "score": 0.7826,
+      "importance": 0.7826,
+      "importance_score": 0.7826,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.7129,
+        "recency": 0.4879,
         "story_heat": 0.0
       },
       "category": "official",
@@ -99,14 +99,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8183,
-      "importance": 0.8183,
-      "importance_score": 0.8183,
+      "score": 0.7733,
+      "importance": 0.7733,
+      "importance_score": 0.7733,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7263,
+        "recency": 0.5013,
         "story_heat": 0.0
       },
       "category": "official",
@@ -160,21 +160,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7788,
-      "importance": 0.7788,
-      "importance_score": 0.7788,
+      "score": 0.7338,
+      "importance": 0.7338,
+      "importance_score": 0.7338,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.5888,
+        "recency": 0.3638,
         "story_heat": 0.0
       },
       "category": "official",
       "reasons": [
         "official_source",
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-18T16:00:00Z",
       "latest_at": "2026-12-18T16:00:00Z",
@@ -221,21 +220,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7788,
-      "importance": 0.7788,
-      "importance_score": 0.7788,
+      "score": 0.7338,
+      "importance": 0.7338,
+      "importance_score": 0.7338,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.5888,
+        "recency": 0.3638,
         "story_heat": 0.0
       },
       "category": "official",
       "reasons": [
         "official_source",
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-18T16:00:00Z",
       "latest_at": "2026-12-18T16:00:00Z",
@@ -282,20 +280,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7781,
-      "importance": 0.7781,
-      "importance_score": 0.7781,
+      "score": 0.7331,
+      "importance": 0.7331,
+      "importance_score": 0.7331,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8307,
+        "recency": 0.6057,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-18T21:48:25Z",
       "latest_at": "2026-12-18T21:48:25Z",
@@ -304,126 +301,6 @@
         "title": "Jan Leike 转发 Neel Nanda 从 Google 辞职：AI 发展过快，需放缓开发、加快安全",
         "url": "https://aihot.news/items/z3ii94hqkgmqb189a044npmpf",
         "source": "Jan Leike",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_bf8d20432f5f",
-      "title": "GPT-6.3 Astra (Medium) 上架 Arena，限时开放 Direct Mode 测试",
-      "url": "https://aihot.news/items/sczgjsm7gr7ggxp92lh1r0sok",
-      "primary_url": "https://aihot.news/items/sczgjsm7gr7ggxp92lh1r0sok",
-      "source": "Arena",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "fbacf74e1e4dd85838d0bbf6b941a7f859ff8d36",
-          "title": "GPT-6.3 Astra (Medium) 上架 Arena，限时开放 Direct Mode 测试",
-          "url": "https://aihot.news/items/sczgjsm7gr7ggxp92lh1r0sok",
-          "source": "Arena",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-18T19:21:02Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Arena"
-      ],
-      "items": [
-        {
-          "id": "fbacf74e1e4dd85838d0bbf6b941a7f859ff8d36",
-          "title": "GPT-6.3 Astra (Medium) 上架 Arena，限时开放 Direct Mode 测试",
-          "url": "https://aihot.news/items/sczgjsm7gr7ggxp92lh1r0sok",
-          "source": "Arena",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-18T19:21:02Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7577,
-      "importance": 0.7577,
-      "importance_score": 0.7577,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7284,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T19:21:02Z",
-      "latest_at": "2026-12-18T19:21:02Z",
-      "primary_item": {
-        "id": "fbacf74e1e4dd85838d0bbf6b941a7f859ff8d36",
-        "title": "GPT-6.3 Astra (Medium) 上架 Arena，限时开放 Direct Mode 测试",
-        "url": "https://aihot.news/items/sczgjsm7gr7ggxp92lh1r0sok",
-        "source": "Arena",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_f59612d5ab21",
-      "title": "Anthropic 员工分享 Claude Code 本地规划加云端执行的混合工作流",
-      "url": "https://aihot.news/items/fxululp3x8nbo6qnboxm6ycn4",
-      "primary_url": "https://aihot.news/items/fxululp3x8nbo6qnboxm6ycn4",
-      "source": "Ado Kukic",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "8bcca9598f513d7009e665a784c71e9db0a0fdfb",
-          "title": "Anthropic 员工分享 Claude Code 本地规划加云端执行的混合工作流",
-          "url": "https://aihot.news/items/fxululp3x8nbo6qnboxm6ycn4",
-          "source": "Ado Kukic",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-18T19:00:02Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Ado Kukic"
-      ],
-      "items": [
-        {
-          "id": "8bcca9598f513d7009e665a784c71e9db0a0fdfb",
-          "title": "Anthropic 员工分享 Claude Code 本地规划加云端执行的混合工作流",
-          "url": "https://aihot.news/items/fxululp3x8nbo6qnboxm6ycn4",
-          "source": "Ado Kukic",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-18T19:00:02Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7548,
-      "importance": 0.7548,
-      "importance_score": 0.7548,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7138,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T19:00:02Z",
-      "latest_at": "2026-12-18T19:00:02Z",
-      "primary_item": {
-        "id": "8bcca9598f513d7009e665a784c71e9db0a0fdfb",
-        "title": "Anthropic 员工分享 Claude Code 本地规划加云端执行的混合工作流",
-        "url": "https://aihot.news/items/fxululp3x8nbo6qnboxm6ycn4",
-        "source": "Ado Kukic",
         "source_name": "AI HOT"
       }
     },
@@ -462,14 +339,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8056,
-      "importance": 0.8056,
-      "importance_score": 0.8056,
+      "score": 0.7606,
+      "importance": 0.7606,
+      "importance_score": 0.7606,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7228,
+        "recency": 0.4978,
         "story_heat": 0.0
       },
       "category": "official",
@@ -486,242 +363,6 @@
         "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_56711c4ee489",
-      "title": "Gemini Helium 全球推送，覆盖 Gemini App、搜索 AI Mode、Workspace 和开发者 API",
-      "url": "https://aihot.news/items/mutz8svy1aatkx4m846dn4v9w",
-      "primary_url": "https://aihot.news/items/mutz8svy1aatkx4m846dn4v9w",
-      "source": "Google AI",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "a49e2f2367f68b53f2c980d503557c393750674b",
-          "title": "Gemini Helium 全球推送，覆盖 Gemini App、搜索 AI Mode、Workspace 和开发者 API",
-          "url": "https://aihot.news/items/mutz8svy1aatkx4m846dn4v9w",
-          "source": "Google AI",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-18T16:36:39Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google AI"
-      ],
-      "items": [
-        {
-          "id": "a49e2f2367f68b53f2c980d503557c393750674b",
-          "title": "Gemini Helium 全球推送，覆盖 Gemini App、搜索 AI Mode、Workspace 和开发者 API",
-          "url": "https://aihot.news/items/mutz8svy1aatkx4m846dn4v9w",
-          "source": "Google AI",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-18T16:36:39Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7348,
-      "importance": 0.7348,
-      "importance_score": 0.7348,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.6142,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-18T16:36:39Z",
-      "latest_at": "2026-12-18T16:36:39Z",
-      "primary_item": {
-        "id": "a49e2f2367f68b53f2c980d503557c393750674b",
-        "title": "Gemini Helium 全球推送，覆盖 Gemini App、搜索 AI Mode、Workspace 和开发者 API",
-        "url": "https://aihot.news/items/mutz8svy1aatkx4m846dn4v9w",
-        "source": "Google AI",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_c3405eb525b8",
-      "title": "Google DeepMind 推出 Gemini 新模型，成为 Gemini agent 默认模型",
-      "url": "https://aihot.news/items/svdwllxqwquedaimrfkuc8mzp",
-      "primary_url": "https://aihot.news/items/svdwllxqwquedaimrfkuc8mzp",
-      "source": "Google DeepMind",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "e7c440dee71e536ef7102fcb669529ffc157e464",
-          "title": "Google DeepMind 推出 Gemini 新模型，成为 Gemini agent 默认模型",
-          "url": "https://aihot.news/items/svdwllxqwquedaimrfkuc8mzp",
-          "source": "Google DeepMind",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-18T16:33:50Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google DeepMind"
-      ],
-      "items": [
-        {
-          "id": "e7c440dee71e536ef7102fcb669529ffc157e464",
-          "title": "Google DeepMind 推出 Gemini 新模型，成为 Gemini agent 默认模型",
-          "url": "https://aihot.news/items/svdwllxqwquedaimrfkuc8mzp",
-          "source": "Google DeepMind",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-18T16:33:50Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7344,
-      "importance": 0.7344,
-      "importance_score": 0.7344,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.6122,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-18T16:33:50Z",
-      "latest_at": "2026-12-18T16:33:50Z",
-      "primary_item": {
-        "id": "e7c440dee71e536ef7102fcb669529ffc157e464",
-        "title": "Google DeepMind 推出 Gemini 新模型，成为 Gemini agent 默认模型",
-        "url": "https://aihot.news/items/svdwllxqwquedaimrfkuc8mzp",
-        "source": "Google DeepMind",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_76130a859eea",
-      "title": "OpenAI 介绍 ChatGPT iOS 和 Android 实时视频对话的使用方法",
-      "url": "https://aihot.news/items/ncud8tr81k9bv8lvmorwv0npz",
-      "primary_url": "https://aihot.news/items/ncud8tr81k9bv8lvmorwv0npz",
-      "source": "OpenAI",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "b44bc105d587ee8b2d411bd7ac7bc865e34606ef",
-          "title": "OpenAI 介绍 ChatGPT iOS 和 Android 实时视频对话的使用方法",
-          "url": "https://aihot.news/items/ncud8tr81k9bv8lvmorwv0npz",
-          "source": "OpenAI",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-18T16:22:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI"
-      ],
-      "items": [
-        {
-          "id": "b44bc105d587ee8b2d411bd7ac7bc865e34606ef",
-          "title": "OpenAI 介绍 ChatGPT iOS 和 Android 实时视频对话的使用方法",
-          "url": "https://aihot.news/items/ncud8tr81k9bv8lvmorwv0npz",
-          "source": "OpenAI",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-18T16:22:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7328,
-      "importance": 0.7328,
-      "importance_score": 0.7328,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.604,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-18T16:22:00Z",
-      "latest_at": "2026-12-18T16:22:00Z",
-      "primary_item": {
-        "id": "b44bc105d587ee8b2d411bd7ac7bc865e34606ef",
-        "title": "OpenAI 介绍 ChatGPT iOS 和 Android 实时视频对话的使用方法",
-        "url": "https://aihot.news/items/ncud8tr81k9bv8lvmorwv0npz",
-        "source": "OpenAI",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_6779ba01f80e",
-      "title": "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
-      "url": "https://aihot.news/items/abk23wtff8x00mztbp95ucjyr",
-      "primary_url": "https://aihot.news/items/abk23wtff8x00mztbp95ucjyr",
-      "source": "Google Blog：AI",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "fb77884efc5dfdff58208166529a98d34c849e2a",
-          "title": "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
-          "url": "https://aihot.news/items/abk23wtff8x00mztbp95ucjyr",
-          "source": "Google Blog：AI",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-18T16:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google Blog：AI"
-      ],
-      "items": [
-        {
-          "id": "fb77884efc5dfdff58208166529a98d34c849e2a",
-          "title": "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
-          "url": "https://aihot.news/items/abk23wtff8x00mztbp95ucjyr",
-          "source": "Google Blog：AI",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-18T16:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7298,
-      "importance": 0.7298,
-      "importance_score": 0.7298,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.5888,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-18T16:00:00Z",
-      "latest_at": "2026-12-18T16:00:00Z",
-      "primary_item": {
-        "id": "fb77884efc5dfdff58208166529a98d34c849e2a",
-        "title": "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
-        "url": "https://aihot.news/items/abk23wtff8x00mztbp95ucjyr",
-        "source": "Google Blog：AI",
-        "source_name": "AI HOT"
       }
     },
     {
@@ -759,21 +400,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7703,
-      "importance": 0.7703,
-      "importance_score": 0.7703,
+      "score": 0.7253,
+      "importance": 0.7253,
+      "importance_score": 0.7253,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.4864,
+        "recency": 0.2614,
         "story_heat": 0.0
       },
       "category": "official",
       "reasons": [
         "official_source",
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-18T13:32:36Z",
       "latest_at": "2026-12-18T13:32:36Z",
@@ -786,64 +426,213 @@
       }
     },
     {
-      "story_id": "story_5cd848dde971",
-      "title": "AI Scan 添加了针对弱加密和经典加密的警报 / AI Scan adds alerts for weak and classical cryptography",
-      "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
-      "primary_url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
+      "story_id": "story_1e81f7a864f1",
+      "title": "扩大我们在人工智能研究方面的保障措施",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "primary_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "www.anthropic.com",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "bb3b81fc8878408953a227409becb506ded315a0",
-          "title": "AI Scan 添加了针对弱加密和经典加密的警报 / AI Scan adds alerts for weak and classical cryptography",
-          "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T13:37:18Z"
+          "id": "65006c3151f24b2dee310ea5da76aef24f37b8c2",
+          "title": "扩大我们在人工智能研究方面的保障措施",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "source": "www.anthropic.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-19T03:59:32.302000Z"
+        },
+        {
+          "id": "126f769bb4f2ed7e8a202b7feb8c6e8e96fd66db",
+          "title": "扩大我们在 AI 研究方面的保障措施",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "source": "www.anthropic.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-19T02:23:33.594000Z"
+        },
+        {
+          "id": "f7a661736cbab11821e3d71b792e9206ef2963d3",
+          "title": "扩大我们在 AI 研究方面的保障措施 / Expanding our safeguards on AI research",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-19T01:45:19Z"
+        },
+        {
+          "id": "6636ac81556b64970a7f0241fc2eaae8fd51eb77",
+          "title": "扩大对人工智能研究的保障 / Expanding our safeguards on AI research",
+          "url": "https://news.ycombinator.com/item?id=50960304",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T01:45:19Z"
         }
       ],
-      "source_count": 1,
+      "source_count": 4,
       "source_names": [
-        "GitHub Changelog"
+        "Hacker News",
+        "hackernews",
+        "www.anthropic.com"
       ],
       "items": [
         {
-          "id": "bb3b81fc8878408953a227409becb506ded315a0",
-          "title": "AI Scan 添加了针对弱加密和经典加密的警报 / AI Scan adds alerts for weak and classical cryptography",
-          "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T13:37:18Z"
+          "id": "65006c3151f24b2dee310ea5da76aef24f37b8c2",
+          "title": "扩大我们在人工智能研究方面的保障措施",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "source": "www.anthropic.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-19T03:59:32.302000Z"
+        },
+        {
+          "id": "126f769bb4f2ed7e8a202b7feb8c6e8e96fd66db",
+          "title": "扩大我们在 AI 研究方面的保障措施",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "source": "www.anthropic.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-19T02:23:33.594000Z"
+        },
+        {
+          "id": "f7a661736cbab11821e3d71b792e9206ef2963d3",
+          "title": "扩大我们在 AI 研究方面的保障措施 / Expanding our safeguards on AI research",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-19T01:45:19Z"
+        },
+        {
+          "id": "6636ac81556b64970a7f0241fc2eaae8fd51eb77",
+          "title": "扩大对人工智能研究的保障 / Expanding our safeguards on AI research",
+          "url": "https://news.ycombinator.com/item?id=50960304",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T01:45:19Z"
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7589,
-      "importance": 0.7589,
-      "importance_score": 0.7589,
-      "importance_label": "官方更新",
+      "item_count": 4,
+      "duplicate_count": 4,
+      "score": 0.5707,
+      "importance": 0.5707,
+      "importance_score": 0.5707,
+      "importance_label": "多源热议",
       "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.4897,
-        "story_heat": 0.0
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8635,
+        "story_heat": 0.75
       },
-      "category": "official",
+      "category": "multi_source",
       "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-18T13:37:18Z",
-      "latest_at": "2026-12-18T13:37:18Z",
+      "earliest_at": "2026-12-19T01:45:19Z",
+      "latest_at": "2026-12-19T03:59:32.302000Z",
       "primary_item": {
-        "id": "bb3b81fc8878408953a227409becb506ded315a0",
-        "title": "AI Scan 添加了针对弱加密和经典加密的警报 / AI Scan adds alerts for weak and classical cryptography",
-        "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
+        "id": "65006c3151f24b2dee310ea5da76aef24f37b8c2",
+        "title": "扩大我们在人工智能研究方面的保障措施",
+        "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "source": "www.anthropic.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_029680800c53",
+      "title": "随着市场对人工智能交易的信心回归，美股连续第三天上涨 - Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
+      "primary_url": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
+      "source": "www.bloomberg.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "29a10298f57c7259e1f2e4dce99683cc49b40927",
+          "title": "随着市场对人工智能交易的信心回归，美股连续第三天上涨 - Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-19T03:59:32.629000Z"
+        },
+        {
+          "id": "c3c06f3809b82105d9e7fcd4e097b8c72dd9ad9c",
+          "title": "随着市场对 AI 交易的信心回归，美股连续第三天大涨",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-18T21:51:56.214000Z"
+        },
+        {
+          "id": "dd78ae029e82b50dc30d6d77e7615525e7169bb4",
+          "title": "美光前景令AI热潮降温，美股期货走低",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-18T13:19:50.365000Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "www.bloomberg.com"
+      ],
+      "items": [
+        {
+          "id": "29a10298f57c7259e1f2e4dce99683cc49b40927",
+          "title": "随着市场对人工智能交易的信心回归，美股连续第三天上涨 - Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-19T03:59:32.629000Z"
+        },
+        {
+          "id": "c3c06f3809b82105d9e7fcd4e097b8c72dd9ad9c",
+          "title": "随着市场对 AI 交易的信心回归，美股连续第三天大涨",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-18T21:51:56.214000Z"
+        },
+        {
+          "id": "dd78ae029e82b50dc30d6d77e7615525e7169bb4",
+          "title": "美光前景令AI热潮降温，美股期货走低",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-18T13:19:50.365000Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5457,
+      "importance": 0.5457,
+      "importance_score": 0.5457,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8635,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-18T13:19:50.365000Z",
+      "latest_at": "2026-12-19T03:59:32.629000Z",
+      "primary_item": {
+        "id": "29a10298f57c7259e1f2e4dce99683cc49b40927",
+        "title": "随着市场对人工智能交易的信心回归，美股连续第三天上涨 - Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
+        "source": "www.bloomberg.com",
+        "source_name": "Buzzing"
       }
     },
     {
@@ -919,14 +708,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5618,
-      "importance": 0.5618,
-      "importance_score": 0.5618,
+      "score": 0.5168,
+      "importance": 0.5168,
+      "importance_score": 0.5168,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9441,
+        "recency": 0.7192,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1016,14 +805,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5574,
-      "importance": 0.5574,
-      "importance_score": 0.5574,
+      "score": 0.5124,
+      "importance": 0.5124,
+      "importance_score": 0.5124,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9218,
+        "recency": 0.6969,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1038,6 +827,160 @@
         "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
         "source": "apnews.com",
         "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_1f345144a9e4",
+      "title": "Google 顶尖 AI 研究员辞职，警告可能发生“AI 切尔诺贝利”事件并呼吁放慢发展步伐 - The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+      "primary_url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+      "source": "www.theguardian.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "07919c6660785f2d5056b5e0277499a4a003db93",
+          "title": "Google 顶尖 AI 研究员辞职，警告可能发生“AI 切尔诺贝利”事件并呼吁放慢发展步伐 - The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+          "source": "www.theguardian.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-19T02:39:50.399000Z"
+        },
+        {
+          "id": "7d618d972cc824e478f8ce9d2ffacd81333c1ac8",
+          "title": "谷歌首席人工智能研究员辞职，警告可能发生“人工智能切尔诺贝利”事件并呼吁放缓发展",
+          "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+          "source": "www.theguardian.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-18T19:43:44.264000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "www.theguardian.com"
+      ],
+      "items": [
+        {
+          "id": "07919c6660785f2d5056b5e0277499a4a003db93",
+          "title": "Google 顶尖 AI 研究员辞职，警告可能发生“AI 切尔诺贝利”事件并呼吁放慢发展步伐 - The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+          "source": "www.theguardian.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-19T02:39:50.399000Z"
+        },
+        {
+          "id": "7d618d972cc824e478f8ce9d2ffacd81333c1ac8",
+          "title": "谷歌首席人工智能研究员辞职，警告可能发生“人工智能切尔诺贝利”事件并呼吁放缓发展",
+          "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+          "source": "www.theguardian.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-18T19:43:44.264000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5096,
+      "importance": 0.5096,
+      "importance_score": 0.5096,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8081,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-18T19:43:44.264000Z",
+      "latest_at": "2026-12-19T02:39:50.399000Z",
+      "primary_item": {
+        "id": "07919c6660785f2d5056b5e0277499a4a003db93",
+        "title": "Google 顶尖 AI 研究员辞职，警告可能发生“AI 切尔诺贝利”事件并呼吁放慢发展步伐 - The Guardian",
+        "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+        "source": "www.theguardian.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_5fe17be173f7",
+      "title": "波莫纳学院曾经是一个伟大的学术机构，现在由僵尸经营 / Pomona College, once a great academic institution, is now run by zombies",
+      "url": "https://statmodeling.stat.columbia.edu/2026/12/18/pomona-college-a-once-great-academic-institution-has-been-taken-over-by-zombies-no-im-not-kidding",
+      "primary_url": "https://statmodeling.stat.columbia.edu/2026/12/18/pomona-college-a-once-great-academic-institution-has-been-taken-over-by-zombies-no-im-not-kidding",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "f50132ae8225d7bdb8ea6e2a828b5034206fa7f6",
+          "title": "波莫纳学院曾经是一个伟大的学术机构，现在由僵尸经营 / Pomona College, once a great academic institution, is now run by zombies",
+          "url": "https://statmodeling.stat.columbia.edu/2026/12/18/pomona-college-a-once-great-academic-institution-has-been-taken-over-by-zombies-no-im-not-kidding",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-19T02:24:14Z"
+        },
+        {
+          "id": "6f631c4809b5d63d1aee24c8073bdf21ae35b037",
+          "title": "波莫纳学院，曾经伟大的学术机构，被僵尸接管 / Pomona College, a once-great academic institution, taken over by zombies",
+          "url": "https://statmodeling.stat.columbia.edu/2026/12/18/pomona-college-a-once-great-academic-institution-has-been-taken-over-by-zombies-no-im-not-kidding",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-18T16:40:13Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热"
+      ],
+      "items": [
+        {
+          "id": "f50132ae8225d7bdb8ea6e2a828b5034206fa7f6",
+          "title": "波莫纳学院曾经是一个伟大的学术机构，现在由僵尸经营 / Pomona College, once a great academic institution, is now run by zombies",
+          "url": "https://statmodeling.stat.columbia.edu/2026/12/18/pomona-college-a-once-great-academic-institution-has-been-taken-over-by-zombies-no-im-not-kidding",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-19T02:24:14Z"
+        },
+        {
+          "id": "6f631c4809b5d63d1aee24c8073bdf21ae35b037",
+          "title": "波莫纳学院，曾经伟大的学术机构，被僵尸接管 / Pomona College, a once-great academic institution, taken over by zombies",
+          "url": "https://statmodeling.stat.columbia.edu/2026/12/18/pomona-college-a-once-great-academic-institution-has-been-taken-over-by-zombies-no-im-not-kidding",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-18T16:40:13Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5075,
+      "importance": 0.5075,
+      "importance_score": 0.5075,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7973,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-18T16:40:13Z",
+      "latest_at": "2026-12-19T02:24:14Z",
+      "primary_item": {
+        "id": "f50132ae8225d7bdb8ea6e2a828b5034206fa7f6",
+        "title": "波莫纳学院曾经是一个伟大的学术机构，现在由僵尸经营 / Pomona College, once a great academic institution, is now run by zombies",
+        "url": "https://statmodeling.stat.columbia.edu/2026/12/18/pomona-college-a-once-great-academic-institution-has-been-taken-over-by-zombies-no-im-not-kidding",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
       }
     },
     {
@@ -1132,14 +1075,14 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.544,
-      "importance": 0.544,
-      "importance_score": 0.544,
+      "score": 0.499,
+      "importance": 0.499,
+      "importance_score": 0.499,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.73,
+        "recency": 0.505,
         "story_heat": 0.75
       },
       "category": "multi_source",
@@ -1183,8 +1126,8 @@
           "published_at": "2026-12-18T17:03:49.250000Z"
         },
         {
-          "id": "3b61bd862eb4b447c4d0763c9c1ef3431b76f47d",
-          "title": "Ask HN: 在人工智能时代，LICENCE 有什么意义？ / Ask HN: What is the point of LICENCE in AI age?",
+          "id": "200d63e194e8a9941258611d2b5554d486ac9eaa",
+          "title": "Ask HN: 在人工智能时代，LICENCE 有什么意义？ / Ask HN: What is the point of LICENCE in the AI age?",
           "url": "https://news.ycombinator.com/item?id=50954030",
           "source": "hackernews",
           "source_name": "NewsNow",
@@ -1217,8 +1160,8 @@
           "published_at": "2026-12-18T17:03:49.250000Z"
         },
         {
-          "id": "3b61bd862eb4b447c4d0763c9c1ef3431b76f47d",
-          "title": "Ask HN: 在人工智能时代，LICENCE 有什么意义？ / Ask HN: What is the point of LICENCE in AI age?",
+          "id": "200d63e194e8a9941258611d2b5554d486ac9eaa",
+          "title": "Ask HN: 在人工智能时代，LICENCE 有什么意义？ / Ask HN: What is the point of LICENCE in the AI age?",
           "url": "https://news.ycombinator.com/item?id=50954030",
           "source": "hackernews",
           "source_name": "NewsNow",
@@ -1228,14 +1171,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5418,
-      "importance": 0.5418,
-      "importance_score": 0.5418,
+      "score": 0.4968,
+      "importance": 0.4968,
+      "importance_score": 0.4968,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8441,
+        "recency": 0.6191,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1306,14 +1249,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5235,
-      "importance": 0.5235,
-      "importance_score": 0.5235,
+      "score": 0.4785,
+      "importance": 0.4785,
+      "importance_score": 0.4785,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8773,
+        "recency": 0.6523,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1384,14 +1327,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5168,
-      "importance": 0.5168,
-      "importance_score": 0.5168,
+      "score": 0.4718,
+      "importance": 0.4718,
+      "importance_score": 0.4718,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8441,
+        "recency": 0.6191,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1406,6 +1349,239 @@
         "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away",
         "source": "arstechnica.com",
         "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_a112d738e686",
+      "title": "我今天从 Google 辞职了。我领导 AI 可解释性团队已有 3 年。",
+      "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+      "primary_url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+      "source": "twitter.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "d2125647b8d1f488669253ac83cb4f0cdc33cae3",
+          "title": "我今天从 Google 辞职了。我领导 AI 可解释性团队已有 3 年。",
+          "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+          "source": "twitter.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-18T21:19:45.197000Z"
+        },
+        {
+          "id": "2b05b61fa068c231207eb1efb0de630f91e86043",
+          "title": "我今天从 Google 辞职了。我领导 AI 可解释性团队已有 3 年。 / I resigned from Google today. I ran the AI interpretability team for 3 years",
+          "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-18T20:30:37Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "twitter.com"
+      ],
+      "items": [
+        {
+          "id": "d2125647b8d1f488669253ac83cb4f0cdc33cae3",
+          "title": "我今天从 Google 辞职了。我领导 AI 可解释性团队已有 3 年。",
+          "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+          "source": "twitter.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-18T21:19:45.197000Z"
+        },
+        {
+          "id": "2b05b61fa068c231207eb1efb0de630f91e86043",
+          "title": "我今天从 Google 辞职了。我领导 AI 可解释性团队已有 3 年。 / I resigned from Google today. I ran the AI interpretability team for 3 years",
+          "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-18T20:30:37Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.4652,
+      "importance": 0.4652,
+      "importance_score": 0.4652,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.5858,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-18T20:30:37Z",
+      "latest_at": "2026-12-18T21:19:45.197000Z",
+      "primary_item": {
+        "id": "d2125647b8d1f488669253ac83cb4f0cdc33cae3",
+        "title": "我今天从 Google 辞职了。我领导 AI 可解释性团队已有 3 年。",
+        "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+        "source": "twitter.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_1269c8bcc1bb",
+      "title": "Microsoft 因用于 AI 处理芯片的技术遭起诉",
+      "url": "https://reut.rs/4Dpy5AC",
+      "primary_url": "https://reut.rs/4Dpy5AC",
+      "source": "reut.rs",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "280d676fb6bc1b492bb8076e10a9afa2f6a1030f",
+          "title": "Microsoft 因用于 AI 处理芯片的技术遭起诉",
+          "url": "https://reut.rs/4Dpy5AC",
+          "source": "reut.rs",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-18T20:47:37.745000Z"
+        },
+        {
+          "id": "add3f6820099dc6b8316b59621acc34a2389ba1d",
+          "title": "微软因用于 AI 处理芯片的技术遭起诉",
+          "url": "https://reut.rs/4Dpy5AC",
+          "source": "reut.rs",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-18T20:47:37.694000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "reut.rs"
+      ],
+      "items": [
+        {
+          "id": "280d676fb6bc1b492bb8076e10a9afa2f6a1030f",
+          "title": "Microsoft 因用于 AI 处理芯片的技术遭起诉",
+          "url": "https://reut.rs/4Dpy5AC",
+          "source": "reut.rs",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-18T20:47:37.745000Z"
+        },
+        {
+          "id": "add3f6820099dc6b8316b59621acc34a2389ba1d",
+          "title": "微软因用于 AI 处理芯片的技术遭起诉",
+          "url": "https://reut.rs/4Dpy5AC",
+          "source": "reut.rs",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-18T20:47:37.694000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.4607,
+      "importance": 0.4607,
+      "importance_score": 0.4607,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.5635,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-18T20:47:37.694000Z",
+      "latest_at": "2026-12-18T20:47:37.745000Z",
+      "primary_item": {
+        "id": "280d676fb6bc1b492bb8076e10a9afa2f6a1030f",
+        "title": "Microsoft 因用于 AI 处理芯片的技术遭起诉",
+        "url": "https://reut.rs/4Dpy5AC",
+        "source": "reut.rs",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_a847c77b701c",
+      "title": "《连线》杂志编辑评选出 20 本关于技术、人工智能和科幻的最佳书籍 / 20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+      "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time",
+      "primary_url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time",
+      "source": "Wired AI",
+      "source_name": "OPML RSS",
+      "sources": [
+        {
+          "id": "9b84c3271f262dcf474045dc2e4f230443460307",
+          "title": "《连线》杂志编辑评选出 20 本关于技术、人工智能和科幻的最佳书籍 / 20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+          "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time",
+          "source": "Wired AI",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-18T11:00:00Z"
+        },
+        {
+          "id": "917bd8ce67dd4b910fdfd41abf3b2242c59680fc",
+          "title": "《连线》编辑评选出 20 部关于科技、人工智能和科幻的最佳电视节目 / 20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+          "url": "https://www.wired.com/story/the-20-most-wired-tv-shows-of-all-time",
+          "source": "Wired",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-18T11:00:00Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Wired",
+        "Wired AI"
+      ],
+      "items": [
+        {
+          "id": "9b84c3271f262dcf474045dc2e4f230443460307",
+          "title": "《连线》杂志编辑评选出 20 本关于技术、人工智能和科幻的最佳书籍 / 20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+          "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time",
+          "source": "Wired AI",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-18T11:00:00Z"
+        },
+        {
+          "id": "917bd8ce67dd4b910fdfd41abf3b2242c59680fc",
+          "title": "《连线》编辑评选出 20 部关于科技、人工智能和科幻的最佳电视节目 / 20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+          "url": "https://www.wired.com/story/the-20-most-wired-tv-shows-of-all-time",
+          "source": "Wired",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-18T11:00:00Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.4571,
+      "importance": 0.4571,
+      "importance_score": 0.4571,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.5,
+        "ai_relevance": 0.67,
+        "recency": 0.1555,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-18T11:00:00Z",
+      "latest_at": "2026-12-18T11:00:00Z",
+      "primary_item": {
+        "id": "9b84c3271f262dcf474045dc2e4f230443460307",
+        "title": "《连线》杂志编辑评选出 20 本关于技术、人工智能和科幻的最佳书籍 / 20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+        "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time",
+        "source": "Wired AI",
+        "source_name": "OPML RSS"
       }
     }
   ]
