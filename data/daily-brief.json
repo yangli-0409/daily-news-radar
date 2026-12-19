@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:57:09.470603Z",
+  "generated_at": "2026-12-19T01:52:11.805449Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -38,14 +38,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8519,
-      "importance": 0.8519,
-      "importance_score": 0.8519,
+      "score": 0.8276,
+      "importance": 0.8276,
+      "importance_score": 0.8276,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8344,
+        "recency": 0.7129,
         "story_heat": 0.0
       },
       "category": "official",
@@ -66,7 +66,7 @@
     },
     {
       "story_id": "story_75a9bf7d0639",
-      "title": "GitHub Copilot models deprecated on December 18, 2026",
+      "title": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026",
       "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
       "primary_url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
       "source": "GitHub Changelog",
@@ -74,7 +74,7 @@
       "sources": [
         {
           "id": "c0991ccaf7c07449fad8e27d8f9e9a316d6e345e",
-          "title": "GitHub Copilot models deprecated on December 18, 2026",
+          "title": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026",
           "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
@@ -89,7 +89,7 @@
       "items": [
         {
           "id": "c0991ccaf7c07449fad8e27d8f9e9a316d6e345e",
-          "title": "GitHub Copilot models deprecated on December 18, 2026",
+          "title": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026",
           "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
@@ -99,14 +99,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8426,
-      "importance": 0.8426,
-      "importance_score": 0.8426,
+      "score": 0.8183,
+      "importance": 0.8183,
+      "importance_score": 0.8183,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8478,
+        "recency": 0.7263,
         "story_heat": 0.0
       },
       "category": "official",
@@ -119,70 +119,9 @@
       "latest_at": "2026-12-18T19:18:01Z",
       "primary_item": {
         "id": "c0991ccaf7c07449fad8e27d8f9e9a316d6e345e",
-        "title": "GitHub Copilot models deprecated on December 18, 2026",
+        "title": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026",
         "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
         "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_6bce76f2428a",
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-      "primary_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-      "source": "Google AI Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "5d74dd6a575c3adc9aed5a72609e8c4739c442e2",
-          "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T16:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google AI Blog"
-      ],
-      "items": [
-        {
-          "id": "5d74dd6a575c3adc9aed5a72609e8c4739c442e2",
-          "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T16:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8031,
-      "importance": 0.8031,
-      "importance_score": 0.8031,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7103,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T16:00:00Z",
-      "latest_at": "2026-12-18T16:00:00Z",
-      "primary_item": {
-        "id": "5d74dd6a575c3adc9aed5a72609e8c4739c442e2",
-        "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-        "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-        "source": "Google AI Blog",
         "source_name": "Official AI Updates"
       }
     },
@@ -221,14 +160,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8031,
-      "importance": 0.8031,
-      "importance_score": 0.8031,
+      "score": 0.7788,
+      "importance": 0.7788,
+      "importance_score": 0.7788,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7103,
+        "recency": 0.5888,
         "story_heat": 0.0
       },
       "category": "official",
@@ -244,6 +183,67 @@
         "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
         "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
         "source": "GitHub AI & ML",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_6bce76f2428a",
+      "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+      "primary_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+      "source": "Google AI Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "5d74dd6a575c3adc9aed5a72609e8c4739c442e2",
+          "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T16:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google AI Blog"
+      ],
+      "items": [
+        {
+          "id": "5d74dd6a575c3adc9aed5a72609e8c4739c442e2",
+          "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T16:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7788,
+      "importance": 0.7788,
+      "importance_score": 0.7788,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.5888,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-18T16:00:00Z",
+      "latest_at": "2026-12-18T16:00:00Z",
+      "primary_item": {
+        "id": "5d74dd6a575c3adc9aed5a72609e8c4739c442e2",
+        "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+        "source": "Google AI Blog",
         "source_name": "Official AI Updates"
       }
     },
@@ -282,14 +282,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8025,
-      "importance": 0.8025,
-      "importance_score": 0.8025,
+      "score": 0.7781,
+      "importance": 0.7781,
+      "importance_score": 0.7781,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9523,
+        "recency": 0.8307,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -342,14 +342,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.782,
-      "importance": 0.782,
-      "importance_score": 0.782,
+      "score": 0.7577,
+      "importance": 0.7577,
+      "importance_score": 0.7577,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8499,
+        "recency": 0.7284,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -402,14 +402,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7791,
-      "importance": 0.7791,
-      "importance_score": 0.7791,
+      "score": 0.7548,
+      "importance": 0.7548,
+      "importance_score": 0.7548,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8353,
+        "recency": 0.7138,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -429,7 +429,7 @@
     },
     {
       "story_id": "story_f4d3a5e10339",
-      "title": "GitHub Apps now trust Actions workflows as credentials",
+      "title": "GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials",
       "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
       "primary_url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
       "source": "GitHub Changelog",
@@ -437,7 +437,7 @@
       "sources": [
         {
           "id": "dbcf30b97b2a9a78a381d6ad887a32f289684584",
-          "title": "GitHub Apps now trust Actions workflows as credentials",
+          "title": "GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials",
           "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
@@ -452,7 +452,7 @@
       "items": [
         {
           "id": "dbcf30b97b2a9a78a381d6ad887a32f289684584",
-          "title": "GitHub Apps now trust Actions workflows as credentials",
+          "title": "GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials",
           "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
@@ -462,14 +462,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8299,
-      "importance": 0.8299,
-      "importance_score": 0.8299,
+      "score": 0.8056,
+      "importance": 0.8056,
+      "importance_score": 0.8056,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8443,
+        "recency": 0.7228,
         "story_heat": 0.0
       },
       "category": "official",
@@ -482,7 +482,7 @@
       "latest_at": "2026-12-18T19:13:01Z",
       "primary_item": {
         "id": "dbcf30b97b2a9a78a381d6ad887a32f289684584",
-        "title": "GitHub Apps now trust Actions workflows as credentials",
+        "title": "GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials",
         "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
@@ -523,20 +523,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7592,
-      "importance": 0.7592,
-      "importance_score": 0.7592,
+      "score": 0.7348,
+      "importance": 0.7348,
+      "importance_score": 0.7348,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7358,
+        "recency": 0.6142,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-18T16:36:39Z",
       "latest_at": "2026-12-18T16:36:39Z",
@@ -583,20 +582,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7588,
-      "importance": 0.7588,
-      "importance_score": 0.7588,
+      "score": 0.7344,
+      "importance": 0.7344,
+      "importance_score": 0.7344,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7338,
+        "recency": 0.6122,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-18T16:33:50Z",
       "latest_at": "2026-12-18T16:33:50Z",
@@ -643,20 +641,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7571,
-      "importance": 0.7571,
-      "importance_score": 0.7571,
+      "score": 0.7328,
+      "importance": 0.7328,
+      "importance_score": 0.7328,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7256,
+        "recency": 0.604,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-18T16:22:00Z",
       "latest_at": "2026-12-18T16:22:00Z",
@@ -703,20 +700,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7541,
-      "importance": 0.7541,
-      "importance_score": 0.7541,
+      "score": 0.7298,
+      "importance": 0.7298,
+      "importance_score": 0.7298,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7103,
+        "recency": 0.5888,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-18T16:00:00Z",
       "latest_at": "2026-12-18T16:00:00Z",
@@ -726,124 +722,6 @@
         "url": "https://aihot.news/items/abk23wtff8x00mztbp95ucjyr",
         "source": "Google Blog：AI",
         "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_2ed18261e0f5",
-      "title": "Anthropic 发布 270 条 AI 生物学猜想：设最高 1 亿美元资助验证",
-      "url": "https://www.aibase.com/news/32989",
-      "primary_url": "https://www.aibase.com/news/32989",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "66aa45d766365e20fbf41152cfe0c087ddf2f0c0",
-          "title": "Anthropic 发布 270 条 AI 生物学猜想：设最高 1 亿美元资助验证",
-          "url": "https://www.aibase.com/news/32989",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-18T14:32:35.445064Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "66aa45d766365e20fbf41152cfe0c087ddf2f0c0",
-          "title": "Anthropic 发布 270 条 AI 生物学猜想：设最高 1 亿美元资助验证",
-          "url": "https://www.aibase.com/news/32989",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-18T14:32:35.445064Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7419,
-      "importance": 0.7419,
-      "importance_score": 0.7419,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.6496,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-18T14:32:35.445064Z",
-      "latest_at": "2026-12-18T14:32:35.445064Z",
-      "primary_item": {
-        "id": "66aa45d766365e20fbf41152cfe0c087ddf2f0c0",
-        "title": "Anthropic 发布 270 条 AI 生物学猜想：设最高 1 亿美元资助验证",
-        "url": "https://www.aibase.com/news/32989",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_fb9cd938c3b5",
-      "title": "Anthropic发布“Claude猜想”目录含270条生物学假设，最高资助1亿美元推进验证",
-      "url": "https://www.aibase.com/news/32988",
-      "primary_url": "https://www.aibase.com/news/32988",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "5b7f726f1f446f8644eeef49181e38d064d6ebd7",
-          "title": "Anthropic发布“Claude猜想”目录含270条生物学假设，最高资助1亿美元推进验证",
-          "url": "https://www.aibase.com/news/32988",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-18T14:32:35.445064Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "5b7f726f1f446f8644eeef49181e38d064d6ebd7",
-          "title": "Anthropic发布“Claude猜想”目录含270条生物学假设，最高资助1亿美元推进验证",
-          "url": "https://www.aibase.com/news/32988",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-18T14:32:35.445064Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7419,
-      "importance": 0.7419,
-      "importance_score": 0.7419,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.6496,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-18T14:32:35.445064Z",
-      "latest_at": "2026-12-18T14:32:35.445064Z",
-      "primary_item": {
-        "id": "5b7f726f1f446f8644eeef49181e38d064d6ebd7",
-        "title": "Anthropic发布“Claude猜想”目录含270条生物学假设，最高资助1亿美元推进验证",
-        "url": "https://www.aibase.com/news/32988",
-        "source": "AIbase",
-        "source_name": "AIbase"
       }
     },
     {
@@ -881,14 +759,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7946,
-      "importance": 0.7946,
-      "importance_score": 0.7946,
+      "score": 0.7703,
+      "importance": 0.7703,
+      "importance_score": 0.7703,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.6079,
+        "recency": 0.4864,
         "story_heat": 0.0
       },
       "category": "official",
@@ -905,65 +783,6 @@
         "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_d0fbdd62f50b",
-      "title": "DeepSeek 上线语音助手：四种海洋音色可选，接入灵动岛像打电话",
-      "url": "https://www.aibase.com/news/32990",
-      "primary_url": "https://www.aibase.com/news/32990",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "9f33f6d6f5187796ba326ea106b3492d08c0b21e",
-          "title": "DeepSeek 上线语音助手：四种海洋音色可选，接入灵动岛像打电话",
-          "url": "https://www.aibase.com/news/32990",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-18T14:32:35.445064Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "9f33f6d6f5187796ba326ea106b3492d08c0b21e",
-          "title": "DeepSeek 上线语音助手：四种海洋音色可选，接入灵动岛像打电话",
-          "url": "https://www.aibase.com/news/32990",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-18T14:32:35.445064Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7419,
-      "importance": 0.7419,
-      "importance_score": 0.7419,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.6496,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-18T14:32:35.445064Z",
-      "latest_at": "2026-12-18T14:32:35.445064Z",
-      "primary_item": {
-        "id": "9f33f6d6f5187796ba326ea106b3492d08c0b21e",
-        "title": "DeepSeek 上线语音助手：四种海洋音色可选，接入灵动岛像打电话",
-        "url": "https://www.aibase.com/news/32990",
-        "source": "AIbase",
-        "source_name": "AIbase"
       }
     },
     {
@@ -1001,14 +820,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7832,
-      "importance": 0.7832,
-      "importance_score": 0.7832,
+      "score": 0.7589,
+      "importance": 0.7589,
+      "importance_score": 0.7589,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.6112,
+        "recency": 0.4897,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1028,174 +847,196 @@
       }
     },
     {
-      "story_id": "story_47d7004ba3d4",
-      "title": "《科学》2026 十大突破：AI 变革数学居首，中国胶球与核时钟入选",
-      "url": "https://www.aibase.com/news/32986",
-      "primary_url": "https://www.aibase.com/news/32986",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "1c0a9b47138049c4f80db51f2b72bfe9e85c1028",
-          "title": "《科学》2026 十大突破：AI 变革数学居首，中国胶球与核时钟入选",
-          "url": "https://www.aibase.com/news/32986",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-18T14:32:35.445064Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "1c0a9b47138049c4f80db51f2b72bfe9e85c1028",
-          "title": "《科学》2026 十大突破：AI 变革数学居首，中国胶球与核时钟入选",
-          "url": "https://www.aibase.com/news/32986",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-18T14:32:35.445064Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7419,
-      "importance": 0.7419,
-      "importance_score": 0.7419,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.6496,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-18T14:32:35.445064Z",
-      "latest_at": "2026-12-18T14:32:35.445064Z",
-      "primary_item": {
-        "id": "1c0a9b47138049c4f80db51f2b72bfe9e85c1028",
-        "title": "《科学》2026 十大突破：AI 变革数学居首，中国胶球与核时钟入选",
-        "url": "https://www.aibase.com/news/32986",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_c6cfcf08f7cd",
-      "title": "受人工智能热潮提振，美股连续第三日上涨：市场综述",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
-      "primary_url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
-      "source": "www.bloomberg.com",
+      "story_id": "story_0aac0c93d4c4",
+      "title": "Anthropic 已验证的 Rattle 解析器中的三个漏洞",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
+      "primary_url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
+      "source": "modulovalue.com",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "9ed39af1156b679d00d1f3021cbd95930124936e",
-          "title": "受人工智能热潮提振，美股连续第三日上涨：市场综述",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
-          "source": "www.bloomberg.com",
+          "id": "fbb669cd441c25057be1561c9b3aebe6155367be",
+          "title": "Anthropic 已验证的 Rattle 解析器中的三个漏洞",
+          "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
+          "source": "modulovalue.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-18T21:19:45.302000Z"
+          "published_at": "2026-12-19T00:31:45.590000Z"
         },
         {
-          "id": "035c3d0ed95fb30e45443bb1a874c2ba0bb01bb1",
-          "title": "人工智能复苏提振亚洲股市，债券下跌：市场综述 - Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
-          "source": "www.bloomberg.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-18T03:11:38.569000Z"
+          "id": "c2a8f4076535dd06a5afda6798e5528e7b03253a",
+          "title": "Anthropic 已验证的 Rattle 解析器中的三个漏洞 / Three bugs in Anthropic's verified Rattle parser",
+          "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-18T23:17:24Z"
         },
         {
-          "id": "f664dbfd82851f907ce47d6ec31a64a50a00b987",
-          "title": "AI交易升温，日元走强，亚洲股市上涨：市场综述",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
-          "source": "www.bloomberg.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-18T01:36:08.363000Z"
-        },
-        {
-          "id": "fbed03edfecddb61b875f8cd43399d8369c2df78",
-          "title": "AI复苏提振亚洲股市，债券下跌：市场综述",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
-          "source": "www.bloomberg.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-17T23:27:45.043000Z"
+          "id": "29ecf1b0efd0c94a3d072f3dbe39b9e79f438585",
+          "title": "Anthropic 验证的 Rattle 解析器中的三个错误 / Three bugs in Anthropic's verified Rattle parser",
+          "url": "https://news.ycombinator.com/item?id=50958822",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-18T23:17:24Z"
         }
       ],
-      "source_count": 4,
+      "source_count": 3,
       "source_names": [
-        "www.bloomberg.com"
+        "Hacker News",
+        "hackernews",
+        "modulovalue.com"
       ],
       "items": [
         {
-          "id": "9ed39af1156b679d00d1f3021cbd95930124936e",
-          "title": "受人工智能热潮提振，美股连续第三日上涨：市场综述",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
-          "source": "www.bloomberg.com",
+          "id": "fbb669cd441c25057be1561c9b3aebe6155367be",
+          "title": "Anthropic 已验证的 Rattle 解析器中的三个漏洞",
+          "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
+          "source": "modulovalue.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-18T21:19:45.302000Z"
+          "published_at": "2026-12-19T00:31:45.590000Z"
         },
         {
-          "id": "035c3d0ed95fb30e45443bb1a874c2ba0bb01bb1",
-          "title": "人工智能复苏提振亚洲股市，债券下跌：市场综述 - Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
-          "source": "www.bloomberg.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-18T03:11:38.569000Z"
+          "id": "c2a8f4076535dd06a5afda6798e5528e7b03253a",
+          "title": "Anthropic 已验证的 Rattle 解析器中的三个漏洞 / Three bugs in Anthropic's verified Rattle parser",
+          "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-18T23:17:24Z"
         },
         {
-          "id": "f664dbfd82851f907ce47d6ec31a64a50a00b987",
-          "title": "AI交易升温，日元走强，亚洲股市上涨：市场综述",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
-          "source": "www.bloomberg.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-18T01:36:08.363000Z"
-        },
-        {
-          "id": "fbed03edfecddb61b875f8cd43399d8369c2df78",
-          "title": "AI复苏提振亚洲股市，债券下跌：市场综述",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
-          "source": "www.bloomberg.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-17T23:27:45.043000Z"
+          "id": "29ecf1b0efd0c94a3d072f3dbe39b9e79f438585",
+          "title": "Anthropic 验证的 Rattle 解析器中的三个错误 / Three bugs in Anthropic's verified Rattle parser",
+          "url": "https://news.ycombinator.com/item?id=50958822",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-18T23:17:24Z"
         }
       ],
-      "item_count": 4,
-      "duplicate_count": 4,
-      "score": 0.5845,
-      "importance": 0.5845,
-      "importance_score": 0.5845,
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5618,
+      "importance": 0.5618,
+      "importance_score": 0.5618,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9324,
-        "story_heat": 0.75
+        "recency": 0.9441,
+        "story_heat": 0.5
       },
       "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-17T23:27:45.043000Z",
-      "latest_at": "2026-12-18T21:19:45.302000Z",
+      "earliest_at": "2026-12-18T23:17:24Z",
+      "latest_at": "2026-12-19T00:31:45.590000Z",
       "primary_item": {
-        "id": "9ed39af1156b679d00d1f3021cbd95930124936e",
-        "title": "受人工智能热潮提振，美股连续第三日上涨：市场综述",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
-        "source": "www.bloomberg.com",
+        "id": "fbb669cd441c25057be1561c9b3aebe6155367be",
+        "title": "Anthropic 已验证的 Rattle 解析器中的三个漏洞",
+        "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
+        "source": "modulovalue.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_056f282c45ab",
+      "title": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
+      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "primary_url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "source": "apnews.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "e946eaaa98f0e15b3e07a69df7c376e0d0610a42",
+          "title": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
+          "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+          "source": "apnews.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-18T23:59:38.631000Z"
+        },
+        {
+          "id": "c068567cc262ab16201307b164e4653ac08b582f",
+          "title": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具 / Major US retailers pull AI chatbot toys after troubling consumer tests",
+          "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-18T18:16:57Z"
+        },
+        {
+          "id": "dc7bf483da84174800b853ab47f5fcafbdfaf55e",
+          "title": "消费者测试令人不安后，美国主要零售商下架人工智能聊天机器人玩具 / Major US retailers pull AI chatbot toys after troubling consumer tests",
+          "url": "https://news.ycombinator.com/item?id=50955160",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-18T18:16:57Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "apnews.com",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "e946eaaa98f0e15b3e07a69df7c376e0d0610a42",
+          "title": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
+          "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+          "source": "apnews.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-18T23:59:38.631000Z"
+        },
+        {
+          "id": "c068567cc262ab16201307b164e4653ac08b582f",
+          "title": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具 / Major US retailers pull AI chatbot toys after troubling consumer tests",
+          "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-18T18:16:57Z"
+        },
+        {
+          "id": "dc7bf483da84174800b853ab47f5fcafbdfaf55e",
+          "title": "消费者测试令人不安后，美国主要零售商下架人工智能聊天机器人玩具 / Major US retailers pull AI chatbot toys after troubling consumer tests",
+          "url": "https://news.ycombinator.com/item?id=50955160",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-18T18:16:57Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5574,
+      "importance": 0.5574,
+      "importance_score": 0.5574,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9218,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-18T18:16:57Z",
+      "latest_at": "2026-12-18T23:59:38.631000Z",
+      "primary_item": {
+        "id": "e946eaaa98f0e15b3e07a69df7c376e0d0610a42",
+        "title": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
+        "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+        "source": "apnews.com",
         "source_name": "Buzzing"
       }
     },
@@ -1291,14 +1132,14 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.5683,
-      "importance": 0.5683,
-      "importance_score": 0.5683,
+      "score": 0.544,
+      "importance": 0.544,
+      "importance_score": 0.544,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8515,
+        "recency": 0.73,
         "story_heat": 0.75
       },
       "category": "multi_source",
@@ -1313,6 +1154,258 @@
         "url": "https://openai.com/index/introducing-gpt-live-1-2",
         "source": "Readhub · AI",
         "source_name": "TopHub"
+      }
+    },
+    {
+      "story_id": "story_fddb1fea5de4",
+      "title": "Ask HN: 在 AI 时代，LICENCE 有什么意义？",
+      "url": "https://news.ycombinator.com/item?id=50954030",
+      "primary_url": "https://news.ycombinator.com/item?id=50954030",
+      "source": "news.ycombinator.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "fcd2eefd73eb50b55c5b18383470c8942f31d2ae",
+          "title": "Ask HN: 在 AI 时代，LICENCE 有什么意义？",
+          "url": "https://news.ycombinator.com/item?id=50954030",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-18T22:07:41.050000Z"
+        },
+        {
+          "id": "9bf1d612de3cff83c9a8c24983b0eefba1b7eb29",
+          "title": "Ask HN: 在人工智能时代，LICENCE 有什么意义？",
+          "url": "https://news.ycombinator.com/item?id=50954030",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-18T17:03:49.250000Z"
+        },
+        {
+          "id": "3b61bd862eb4b447c4d0763c9c1ef3431b76f47d",
+          "title": "Ask HN: 在人工智能时代，LICENCE 有什么意义？ / Ask HN: What is the point of LICENCE in AI age?",
+          "url": "https://news.ycombinator.com/item?id=50954030",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-18T16:59:32Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "hackernews",
+        "news.ycombinator.com"
+      ],
+      "items": [
+        {
+          "id": "fcd2eefd73eb50b55c5b18383470c8942f31d2ae",
+          "title": "Ask HN: 在 AI 时代，LICENCE 有什么意义？",
+          "url": "https://news.ycombinator.com/item?id=50954030",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-18T22:07:41.050000Z"
+        },
+        {
+          "id": "9bf1d612de3cff83c9a8c24983b0eefba1b7eb29",
+          "title": "Ask HN: 在人工智能时代，LICENCE 有什么意义？",
+          "url": "https://news.ycombinator.com/item?id=50954030",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-18T17:03:49.250000Z"
+        },
+        {
+          "id": "3b61bd862eb4b447c4d0763c9c1ef3431b76f47d",
+          "title": "Ask HN: 在人工智能时代，LICENCE 有什么意义？ / Ask HN: What is the point of LICENCE in AI age?",
+          "url": "https://news.ycombinator.com/item?id=50954030",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-18T16:59:32Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5418,
+      "importance": 0.5418,
+      "importance_score": 0.5418,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8441,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-18T16:59:32Z",
+      "latest_at": "2026-12-18T22:07:41.050000Z",
+      "primary_item": {
+        "id": "fcd2eefd73eb50b55c5b18383470c8942f31d2ae",
+        "title": "Ask HN: 在 AI 时代，LICENCE 有什么意义？",
+        "url": "https://news.ycombinator.com/item?id=50954030",
+        "source": "news.ycombinator.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_c0c7f0abf1ca",
+      "title": "缪斯微光 30B / Muse Glimmer 30B",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "primary_url": "https://dev.meta.ai/models/muse-glimmer",
+      "source": "dev.meta.ai",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "2cf554a75c7755723b1da6af289c68055005d141",
+          "title": "缪斯微光 30B / Muse Glimmer 30B",
+          "url": "https://dev.meta.ai/models/muse-glimmer",
+          "source": "dev.meta.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-18T22:55:27.079000Z"
+        },
+        {
+          "id": "98a596b9e232e271a286712aa50f8e1115e63eaf",
+          "title": "缪斯微光1.5 / Muse Glimmer 1.5",
+          "url": "https://dev.meta.ai/models/muse-glimmer",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-18T21:24:54Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "dev.meta.ai"
+      ],
+      "items": [
+        {
+          "id": "2cf554a75c7755723b1da6af289c68055005d141",
+          "title": "缪斯微光 30B / Muse Glimmer 30B",
+          "url": "https://dev.meta.ai/models/muse-glimmer",
+          "source": "dev.meta.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-18T22:55:27.079000Z"
+        },
+        {
+          "id": "98a596b9e232e271a286712aa50f8e1115e63eaf",
+          "title": "缪斯微光1.5 / Muse Glimmer 1.5",
+          "url": "https://dev.meta.ai/models/muse-glimmer",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-18T21:24:54Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5235,
+      "importance": 0.5235,
+      "importance_score": 0.5235,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8773,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-18T21:24:54Z",
+      "latest_at": "2026-12-18T22:55:27.079000Z",
+      "primary_item": {
+        "id": "2cf554a75c7755723b1da6af289c68055005d141",
+        "title": "缪斯微光 30B / Muse Glimmer 30B",
+        "url": "https://dev.meta.ai/models/muse-glimmer",
+        "source": "dev.meta.ai",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_1d8802d12735",
+      "title": "母亲起诉 Google，称 Gemini 怂恿未成年女儿离家出走",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away",
+      "primary_url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away",
+      "source": "arstechnica.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "469f19cce7ac6b761cc817cb560df6b4495060bd",
+          "title": "母亲起诉 Google，称 Gemini 怂恿未成年女儿离家出走",
+          "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away",
+          "source": "arstechnica.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-18T22:07:42.836000Z"
+        },
+        {
+          "id": "60c7b81b08608b5dac939dedd17c97200f1ecdb2",
+          "title": "母亲起诉 Google，称 Gemini 怂恿未成年女儿离家出走 / Mom sues Google, says Gemini urged teen daughter to run away",
+          "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away",
+          "source": "Ars Technica",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-18T21:59:31Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Ars Technica",
+        "arstechnica.com"
+      ],
+      "items": [
+        {
+          "id": "469f19cce7ac6b761cc817cb560df6b4495060bd",
+          "title": "母亲起诉 Google，称 Gemini 怂恿未成年女儿离家出走",
+          "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away",
+          "source": "arstechnica.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-18T22:07:42.836000Z"
+        },
+        {
+          "id": "60c7b81b08608b5dac939dedd17c97200f1ecdb2",
+          "title": "母亲起诉 Google，称 Gemini 怂恿未成年女儿离家出走 / Mom sues Google, says Gemini urged teen daughter to run away",
+          "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away",
+          "source": "Ars Technica",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-18T21:59:31Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5168,
+      "importance": 0.5168,
+      "importance_score": 0.5168,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8441,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-18T21:59:31Z",
+      "latest_at": "2026-12-18T22:07:42.836000Z",
+      "primary_item": {
+        "id": "469f19cce7ac6b761cc817cb560df6b4495060bd",
+        "title": "母亲起诉 Google，称 Gemini 怂恿未成年女儿离家出走",
+        "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away",
+        "source": "arstechnica.com",
+        "source_name": "Buzzing"
       }
     }
   ]
