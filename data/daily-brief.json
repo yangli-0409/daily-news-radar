@@ -1,8 +1,362 @@
 {
-  "generated_at": "2026-12-20T02:59:06.164011Z",
+  "generated_at": "2026-12-20T09:05:31.263824Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
+    {
+      "story_id": "story_930ed52d7923",
+      "title": "OpenAI 发布 896 页证明，宣称解决千禧年大奖难题 Birch and Swinnerton-Dyer 猜想",
+      "url": "https://aihot.news/items/flv25a9dmvw9dy4yals2bp92w",
+      "primary_url": "https://aihot.news/items/flv25a9dmvw9dy4yals2bp92w",
+      "source": "Rohan Paul",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "bcc6131476b1d23e0a920594109986d6235d3307",
+          "title": "OpenAI 发布 896 页证明，宣称解决千禧年大奖难题 Birch and Swinnerton-Dyer 猜想",
+          "url": "https://aihot.news/items/flv25a9dmvw9dy4yals2bp92w",
+          "source": "Rohan Paul",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-20T05:59:22Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Rohan Paul"
+      ],
+      "items": [
+        {
+          "id": "bcc6131476b1d23e0a920594109986d6235d3307",
+          "title": "OpenAI 发布 896 页证明，宣称解决千禧年大奖难题 Birch and Swinnerton-Dyer 猜想",
+          "url": "https://aihot.news/items/flv25a9dmvw9dy4yals2bp92w",
+          "source": "Rohan Paul",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-20T05:59:22Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7861,
+      "importance": 0.7861,
+      "importance_score": 0.7861,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8707,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-20T05:59:22Z",
+      "latest_at": "2026-12-20T05:59:22Z",
+      "primary_item": {
+        "id": "bcc6131476b1d23e0a920594109986d6235d3307",
+        "title": "OpenAI 发布 896 页证明，宣称解决千禧年大奖难题 Birch and Swinnerton-Dyer 猜想",
+        "url": "https://aihot.news/items/flv25a9dmvw9dy4yals2bp92w",
+        "source": "Rohan Paul",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_2c0222d62e03",
+      "title": "Anthropic 限制外部用户用 Claude 研究 AI 预训练，LeCun 等科技人士齐声反对",
+      "url": "https://aihot.news/items/cf72s6ob1w2zuxfprnn05i7jv",
+      "primary_url": "https://aihot.news/items/cf72s6ob1w2zuxfprnn05i7jv",
+      "source": "IT之家·人工智能",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "b3eb04657985587148f3e52d6d10e2b8e9aeb482",
+          "title": "Anthropic 限制外部用户用 Claude 研究 AI 预训练，LeCun 等科技人士齐声反对",
+          "url": "https://aihot.news/items/cf72s6ob1w2zuxfprnn05i7jv",
+          "source": "IT之家·人工智能",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-20T05:10:38Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "IT之家·人工智能"
+      ],
+      "items": [
+        {
+          "id": "b3eb04657985587148f3e52d6d10e2b8e9aeb482",
+          "title": "Anthropic 限制外部用户用 Claude 研究 AI 预训练，LeCun 等科技人士齐声反对",
+          "url": "https://aihot.news/items/cf72s6ob1w2zuxfprnn05i7jv",
+          "source": "IT之家·人工智能",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-20T05:10:38Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7794,
+      "importance": 0.7794,
+      "importance_score": 0.7794,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8369,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-20T05:10:38Z",
+      "latest_at": "2026-12-20T05:10:38Z",
+      "primary_item": {
+        "id": "b3eb04657985587148f3e52d6d10e2b8e9aeb482",
+        "title": "Anthropic 限制外部用户用 Claude 研究 AI 预训练，LeCun 等科技人士齐声反对",
+        "url": "https://aihot.news/items/cf72s6ob1w2zuxfprnn05i7jv",
+        "source": "IT之家·人工智能",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_aafdc45f96b0",
+      "title": "Google DeepMind研究员因AI升级速度加快而辞职：“如果我们不放慢脚步，我不确定我们能否在为时已晚之前察觉到问题” - TechRadar",
+      "url": "https://www.techradar.com/ai-platforms-assistants/were-heading-towards-an-ai-chernobyl-according-to-a-leading-google-deepmind-researcher-who-just-resigned-over-the-unchecked-pace-of-ai-development",
+      "primary_url": "https://www.techradar.com/ai-platforms-assistants/were-heading-towards-an-ai-chernobyl-according-to-a-leading-google-deepmind-researcher-who-just-resigned-over-the-unchecked-pace-of-ai-development",
+      "source": "www.techradar.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "b50651fbe4147f777756b46efe2bd868bfb60a0a",
+          "title": "Google DeepMind研究员因AI升级速度加快而辞职：“如果我们不放慢脚步，我不确定我们能否在为时已晚之前察觉到问题” - TechRadar",
+          "url": "https://www.techradar.com/ai-platforms-assistants/were-heading-towards-an-ai-chernobyl-according-to-a-leading-google-deepmind-researcher-who-just-resigned-over-the-unchecked-pace-of-ai-development",
+          "source": "www.techradar.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-20T06:23:35.417000Z"
+        },
+        {
+          "id": "1d383a9a89f4fd93bda90bd1ff8d1d561465349e",
+          "title": "Google DeepMind研究员因AI升级速度加快而辞职：“如果我们不放慢脚步，我不确定我们能否在为时已晚之前察觉到问题” - TechRadar / We're heading towards an 'AI Chernobyl' says a leading Google researcher",
+          "url": "https://www.techradar.com/ai-platforms-assistants/were-heading-towards-an-ai-chernobyl-according-to-a-leading-google-deepmind-researcher-who-just-resigned-over-the-unchecked-pace-of-ai-development",
+          "source": "TechRadar",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-19T20:30:00Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "TechRadar",
+        "www.techradar.com"
+      ],
+      "items": [
+        {
+          "id": "b50651fbe4147f777756b46efe2bd868bfb60a0a",
+          "title": "Google DeepMind研究员因AI升级速度加快而辞职：“如果我们不放慢脚步，我不确定我们能否在为时已晚之前察觉到问题” - TechRadar",
+          "url": "https://www.techradar.com/ai-platforms-assistants/were-heading-towards-an-ai-chernobyl-according-to-a-leading-google-deepmind-researcher-who-just-resigned-over-the-unchecked-pace-of-ai-development",
+          "source": "www.techradar.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-20T06:23:35.417000Z"
+        },
+        {
+          "id": "1d383a9a89f4fd93bda90bd1ff8d1d561465349e",
+          "title": "Google DeepMind研究员因AI升级速度加快而辞职：“如果我们不放慢脚步，我不确定我们能否在为时已晚之前察觉到问题” - TechRadar / We're heading towards an 'AI Chernobyl' says a leading Google researcher",
+          "url": "https://www.techradar.com/ai-platforms-assistants/were-heading-towards-an-ai-chernobyl-according-to-a-leading-google-deepmind-researcher-who-just-resigned-over-the-unchecked-pace-of-ai-development",
+          "source": "TechRadar",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-19T20:30:00Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5255,
+      "importance": 0.5255,
+      "importance_score": 0.5255,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8875,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-19T20:30:00Z",
+      "latest_at": "2026-12-20T06:23:35.417000Z",
+      "primary_item": {
+        "id": "b50651fbe4147f777756b46efe2bd868bfb60a0a",
+        "title": "Google DeepMind研究员因AI升级速度加快而辞职：“如果我们不放慢脚步，我不确定我们能否在为时已晚之前察觉到问题” - TechRadar",
+        "url": "https://www.techradar.com/ai-platforms-assistants/were-heading-towards-an-ai-chernobyl-according-to-a-leading-google-deepmind-researcher-who-just-resigned-over-the-unchecked-pace-of-ai-development",
+        "source": "www.techradar.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_63cf05c9cb3f",
+      "title": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "primary_url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "source": "compute.cheap",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "20966d9ce1305949ec47cfd5611edd06577e91a2",
+          "title": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
+          "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+          "source": "compute.cheap",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-20T05:03:29.867000Z"
+        },
+        {
+          "id": "b9471f42bd2f8aec263b3ad7a914b1d4b5b1b98b",
+          "title": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s / Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+          "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-20T02:44:21Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "compute.cheap"
+      ],
+      "items": [
+        {
+          "id": "20966d9ce1305949ec47cfd5611edd06577e91a2",
+          "title": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
+          "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+          "source": "compute.cheap",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-20T05:03:29.867000Z"
+        },
+        {
+          "id": "b9471f42bd2f8aec263b3ad7a914b1d4b5b1b98b",
+          "title": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s / Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+          "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-20T02:44:21Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5144,
+      "importance": 0.5144,
+      "importance_score": 0.5144,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8319,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-20T02:44:21Z",
+      "latest_at": "2026-12-20T05:03:29.867000Z",
+      "primary_item": {
+        "id": "20966d9ce1305949ec47cfd5611edd06577e91a2",
+        "title": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
+        "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+        "source": "compute.cheap",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_51792dbb7157",
+      "title": "Google 发布可减少编码智能体 token 使用量的开源工具",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "primary_url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "source": "cloud.google.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "c4c4849ad635044da87da592e80bc6680773b537",
+          "title": "Google 发布可减少编码智能体 token 使用量的开源工具",
+          "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+          "source": "cloud.google.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-20T03:11:37.872000Z"
+        },
+        {
+          "id": "ebdb3c111087bf3757d164d617fed820c74a966d",
+          "title": "Google 发布可减少编码智能体 token 使用量的开源工具 / Google releases an open-source tool that reduces coding agent token usage",
+          "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-19T16:58:16Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "cloud.google.com"
+      ],
+      "items": [
+        {
+          "id": "c4c4849ad635044da87da592e80bc6680773b537",
+          "title": "Google 发布可减少编码智能体 token 使用量的开源工具",
+          "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+          "source": "cloud.google.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-20T03:11:37.872000Z"
+        },
+        {
+          "id": "ebdb3c111087bf3757d164d617fed820c74a966d",
+          "title": "Google 发布可减少编码智能体 token 使用量的开源工具 / Google releases an open-source tool that reduces coding agent token usage",
+          "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-19T16:58:16Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.4988,
+      "importance": 0.4988,
+      "importance_score": 0.4988,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7542,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-19T16:58:16Z",
+      "latest_at": "2026-12-20T03:11:37.872000Z",
+      "primary_item": {
+        "id": "c4c4849ad635044da87da592e80bc6680773b537",
+        "title": "Google 发布可减少编码智能体 token 使用量的开源工具",
+        "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+        "source": "cloud.google.com",
+        "source_name": "Buzzing"
+      }
+    },
     {
       "story_id": "story_7bbd39d1de25",
       "title": "别按 Claude API 的费率付费",
@@ -76,14 +430,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5438,
-      "importance": 0.5438,
-      "importance_score": 0.5438,
+      "score": 0.4929,
+      "importance": 0.4929,
+      "importance_score": 0.4929,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8542,
+        "recency": 0.5997,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -209,14 +563,14 @@
       ],
       "item_count": 5,
       "duplicate_count": 5,
-      "score": 0.5381,
-      "importance": 0.5381,
-      "importance_score": 0.5381,
+      "score": 0.4872,
+      "importance": 0.4872,
+      "importance_score": 0.4872,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.5753,
+        "recency": 0.3209,
         "story_heat": 1.0
       },
       "category": "multi_source",
@@ -287,14 +641,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5346,
-      "importance": 0.5346,
-      "importance_score": 0.5346,
+      "score": 0.4837,
+      "importance": 0.4837,
+      "importance_score": 0.4837,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9329,
+        "recency": 0.6784,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -365,14 +719,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5276,
-      "importance": 0.5276,
-      "importance_score": 0.5276,
+      "score": 0.4767,
+      "importance": 0.4767,
+      "importance_score": 0.4767,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8978,
+        "recency": 0.6433,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -443,14 +797,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5203,
-      "importance": 0.5203,
-      "importance_score": 0.5203,
+      "score": 0.4694,
+      "importance": 0.4694,
+      "importance_score": 0.4694,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8616,
+        "recency": 0.6072,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -521,14 +875,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5164,
-      "importance": 0.5164,
-      "importance_score": 0.5164,
+      "score": 0.4655,
+      "importance": 0.4655,
+      "importance_score": 0.4655,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8421,
+        "recency": 0.5876,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -599,14 +953,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5075,
-      "importance": 0.5075,
-      "importance_score": 0.5075,
+      "score": 0.4566,
+      "importance": 0.4566,
+      "importance_score": 0.4566,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7976,
+        "recency": 0.5432,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -677,14 +1031,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4942,
-      "importance": 0.4942,
-      "importance_score": 0.4942,
+      "score": 0.4433,
+      "importance": 0.4433,
+      "importance_score": 0.4433,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.731,
+        "recency": 0.4766,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -698,83 +1052,6 @@
         "title": "是时候摆脱 Claude 了",
         "url": "https://twitter.com/ylecun/status/2134295429923676256",
         "source": "twitter.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_0c77bc41e960",
-      "title": "人工智能如何扭曲软件开发者的就业市场 - Financial Times",
-      "url": "https://www.ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da?syn-25a6b1a6=1",
-      "primary_url": "https://www.ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da?syn-25a6b1a6=1",
-      "source": "www.ft.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "332963892c2777a56127aa9bd45b2540f3179793",
-          "title": "人工智能如何扭曲软件开发者的就业市场 - Financial Times",
-          "url": "https://www.ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da?syn-25a6b1a6=1",
-          "source": "www.ft.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-19T19:43:38.397000Z"
-        },
-        {
-          "id": "827664353707fc8f1223dd3d0a6e8bc77eafdb7d",
-          "title": "人工智能如何扭曲软件开发人员的就业市场",
-          "url": "https://www.ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da?syn-25a6b1a6=1",
-          "source": "www.ft.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-19T06:07:37.375000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "www.ft.com"
-      ],
-      "items": [
-        {
-          "id": "332963892c2777a56127aa9bd45b2540f3179793",
-          "title": "人工智能如何扭曲软件开发者的就业市场 - Financial Times",
-          "url": "https://www.ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da?syn-25a6b1a6=1",
-          "source": "www.ft.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-19T19:43:38.397000Z"
-        },
-        {
-          "id": "827664353707fc8f1223dd3d0a6e8bc77eafdb7d",
-          "title": "人工智能如何扭曲软件开发人员的就业市场",
-          "url": "https://www.ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da?syn-25a6b1a6=1",
-          "source": "www.ft.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-19T06:07:37.375000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4875,
-      "importance": 0.4875,
-      "importance_score": 0.4875,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.6976,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-19T06:07:37.375000Z",
-      "latest_at": "2026-12-19T19:43:38.397000Z",
-      "primary_item": {
-        "id": "332963892c2777a56127aa9bd45b2540f3179793",
-        "title": "人工智能如何扭曲软件开发者的就业市场 - Financial Times",
-        "url": "https://www.ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da?syn-25a6b1a6=1",
-        "source": "www.ft.com",
         "source_name": "Buzzing"
       }
     },
@@ -850,14 +1127,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.4836,
-      "importance": 0.4836,
-      "importance_score": 0.4836,
+      "score": 0.4327,
+      "importance": 0.4327,
+      "importance_score": 0.4327,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.5532,
+        "recency": 0.2987,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -946,14 +1223,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5054,
-      "importance": 0.5054,
-      "importance_score": 0.5054,
+      "score": 0.4545,
+      "importance": 0.4545,
+      "importance_score": 0.4545,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.6622,
+        "recency": 0.4077,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1023,14 +1300,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4588,
-      "importance": 0.4588,
-      "importance_score": 0.4588,
+      "score": 0.4079,
+      "importance": 0.4079,
+      "importance_score": 0.4079,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.554,
+        "recency": 0.2996,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1100,14 +1377,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4497,
-      "importance": 0.4497,
-      "importance_score": 0.4497,
+      "score": 0.3988,
+      "importance": 0.3988,
+      "importance_score": 0.3988,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.5086,
+        "recency": 0.2541,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1197,14 +1474,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.477,
-      "importance": 0.477,
-      "importance_score": 0.477,
+      "score": 0.4261,
+      "importance": 0.4261,
+      "importance_score": 0.4261,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.5198,
+        "recency": 0.2654,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1275,14 +1552,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4352,
-      "importance": 0.4352,
-      "importance_score": 0.4352,
+      "score": 0.3844,
+      "importance": 0.3844,
+      "importance_score": 0.3844,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.4362,
+        "recency": 0.1818,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1353,14 +1630,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4287,
-      "importance": 0.4287,
-      "importance_score": 0.4287,
+      "score": 0.3778,
+      "importance": 0.3778,
+      "importance_score": 0.3778,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.4034,
+        "recency": 0.1489,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1375,316 +1652,6 @@
         "url": "https://www.vox.com/future-perfect/515025/ai-hardwired-pause-chips-compute-nvidia",
         "source": "Recode",
         "source_name": "TechURLs"
-      }
-    },
-    {
-      "story_id": "story_8eeea7a52172",
-      "title": "语义化版本控制已死 / Semantic Versioning Is Dead",
-      "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
-      "primary_url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "abb804533c47863128549950c867bbdc8ad17569",
-          "title": "语义化版本控制已死 / Semantic Versioning Is Dead",
-          "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-19T15:53:34Z"
-        },
-        {
-          "id": "d6d2b612ff4848a0e6fd3df68a3279f4b40d79d2",
-          "title": "语义化版本控制已死 / Semantic versioning is dead?",
-          "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-19T15:53:34Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "items": [
-        {
-          "id": "abb804533c47863128549950c867bbdc8ad17569",
-          "title": "语义化版本控制已死 / Semantic Versioning Is Dead",
-          "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-19T15:53:34Z"
-        },
-        {
-          "id": "d6d2b612ff4848a0e6fd3df68a3279f4b40d79d2",
-          "title": "语义化版本控制已死 / Semantic versioning is dead?",
-          "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-19T15:53:34Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4556,
-      "importance": 0.4556,
-      "importance_score": 0.4556,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.5378,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-19T15:53:34Z",
-      "latest_at": "2026-12-19T15:53:34Z",
-      "primary_item": {
-        "id": "abb804533c47863128549950c867bbdc8ad17569",
-        "title": "语义化版本控制已死 / Semantic Versioning Is Dead",
-        "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      }
-    },
-    {
-      "story_id": "story_53b45cb5c6bf",
-      "title": "Manifold 开源 Chicane 帮助防御人工智能攻击 / Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-      "primary_url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "b9d7ea059d757617c880edef8e55541e8b692dc9",
-          "title": "Manifold 开源 Chicane 帮助防御人工智能攻击 / Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-          "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-19T17:41:33Z"
-        },
-        {
-          "id": "52417a8a12891dd8bbff43c45fa1df5ad741681e",
-          "title": "Manifold 开源 Chicane 帮助防御人工智能攻击 / Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-          "url": "https://news.ycombinator.com/item?id=50967788",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-19T17:41:33Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "b9d7ea059d757617c880edef8e55541e8b692dc9",
-          "title": "Manifold 开源 Chicane 帮助防御人工智能攻击 / Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-          "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-19T17:41:33Z"
-        },
-        {
-          "id": "52417a8a12891dd8bbff43c45fa1df5ad741681e",
-          "title": "Manifold 开源 Chicane 帮助防御人工智能攻击 / Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-          "url": "https://news.ycombinator.com/item?id=50967788",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-19T17:41:33Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4706,
-      "importance": 0.4706,
-      "importance_score": 0.4706,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.6128,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-19T17:41:33Z",
-      "latest_at": "2026-12-19T17:41:33Z",
-      "primary_item": {
-        "id": "b9d7ea059d757617c880edef8e55541e8b692dc9",
-        "title": "Manifold 开源 Chicane 帮助防御人工智能攻击 / Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-        "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
-      }
-    },
-    {
-      "story_id": "story_fd0b5ad66704",
-      "title": "HiveForensics-AI / knolo-core",
-      "url": "https://github.com/HiveForensics-AI/knolo-core",
-      "primary_url": "https://github.com/HiveForensics-AI/knolo-core",
-      "source": "GitHub · Trending Today",
-      "source_name": "TopHub",
-      "sources": [
-        {
-          "id": "b09bddeac8568d5c68abb52f6c92a721cc98a0b8",
-          "title": "HiveForensics-AI / knolo-core",
-          "url": "https://github.com/HiveForensics-AI/knolo-core",
-          "source": "GitHub · Trending Today",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "9bdd0795997914f971a1ebf6ea8a8474c4737671",
-          "title": "HiveForensics-AI /      knolo-core",
-          "url": "https://github.com/HiveForensics-AI/knolo-core",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-19T13:03:16.318000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "GitHub · Trending Today",
-        "github"
-      ],
-      "items": [
-        {
-          "id": "b09bddeac8568d5c68abb52f6c92a721cc98a0b8",
-          "title": "HiveForensics-AI / knolo-core",
-          "url": "https://github.com/HiveForensics-AI/knolo-core",
-          "source": "GitHub · Trending Today",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "9bdd0795997914f971a1ebf6ea8a8474c4737671",
-          "title": "HiveForensics-AI /      knolo-core",
-          "url": "https://github.com/HiveForensics-AI/knolo-core",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-19T13:03:16.318000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4352,
-      "importance": 0.4352,
-      "importance_score": 0.4352,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.4362,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-19T13:03:16.318000Z",
-      "latest_at": "2026-12-19T13:27:14.883347Z",
-      "primary_item": {
-        "id": "b09bddeac8568d5c68abb52f6c92a721cc98a0b8",
-        "title": "HiveForensics-AI / knolo-core",
-        "url": "https://github.com/HiveForensics-AI/knolo-core",
-        "source": "GitHub · Trending Today",
-        "source_name": "TopHub"
-      }
-    },
-    {
-      "story_id": "story_a123c3cfef34",
-      "title": "接受“全部拒绝”的网站中，42%仍加载了跟踪器 / 42% of websites that accepted \"Reject all\" still loaded trackers",
-      "url": "https://opendingo.com/research/2026-11-popular-websites",
-      "primary_url": "https://opendingo.com/research/2026-11-popular-websites",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "c1413c4e461d1686496d9e5faa5820fdb57dd08f",
-          "title": "接受“全部拒绝”的网站中，42%仍加载了跟踪器 / 42% of websites that accepted \"Reject all\" still loaded trackers",
-          "url": "https://opendingo.com/research/2026-11-popular-websites",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-19T05:17:10Z"
-        },
-        {
-          "id": "6912c3512fd5a5addc08319fe30331ce9713e682",
-          "title": "接受“全部拒绝”的网站中，42%仍加载了跟踪器 / “Reject all” didn’t stop tracking on popular websites where the click worked",
-          "url": "https://opendingo.com/research/2026-11-popular-websites",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-19T05:17:10Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "items": [
-        {
-          "id": "c1413c4e461d1686496d9e5faa5820fdb57dd08f",
-          "title": "接受“全部拒绝”的网站中，42%仍加载了跟踪器 / 42% of websites that accepted \"Reject all\" still loaded trackers",
-          "url": "https://opendingo.com/research/2026-11-popular-websites",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-19T05:17:10Z"
-        },
-        {
-          "id": "6912c3512fd5a5addc08319fe30331ce9713e682",
-          "title": "接受“全部拒绝”的网站中，42%仍加载了跟踪器 / “Reject all” didn’t stop tracking on popular websites where the click worked",
-          "url": "https://opendingo.com/research/2026-11-popular-websites",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-19T05:17:10Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.3672,
-      "importance": 0.3672,
-      "importance_score": 0.3672,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.0959,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-19T05:17:10Z",
-      "latest_at": "2026-12-19T05:17:10Z",
-      "primary_item": {
-        "id": "c1413c4e461d1686496d9e5faa5820fdb57dd08f",
-        "title": "接受“全部拒绝”的网站中，42%仍加载了跟踪器 / 42% of websites that accepted \"Reject all\" still loaded trackers",
-        "url": "https://opendingo.com/research/2026-11-popular-websites",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
       }
     }
   ]
