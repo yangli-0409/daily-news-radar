@@ -1,11 +1,11 @@
-2026年12月19日人工智能热点分享
-1、GitHub Copilot 中的 Gemini Helium。
-2、GitHub Copilot 模型已于 2026 年 12 月 18 日弃用。
-3、0x4m4 / hexstrike-ai。
-4、HiveForensics-AI / knolo-core。
-5、扩大我们在人工智能研究方面的保障措施。
-6、随着市场对人工智能交易的信心回归，美股连续第三天上涨 - Bloomberg。
-7、消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具。
-8、Google 顶尖 AI 研究员辞职，警告可能发生“AI 切尔诺贝利”事件并呼吁放慢发展步伐 - The Guardian。
-9、支持全双工视频的 GPT‑Live‑1.2。
-10、Ask HN，重点是在 AI 时代，LICENCE 有什么意义？。
+2026年12月20日人工智能热点分享
+1、OpenAI 发布 896 页证明，宣称解决千禧年大奖难题 Birch and Swinnerton-Dyer 猜想。
+2、Anthropic 限制外部用户用 Claude 研究 AI 预训练，LeCun 等科技人士齐声反对。
+3、SnailSploit / 克劳德-雷德 / SnailSploit / Claude-Red。
+4、出口管制成为AI领域最新热点，重点是本周关注什么 - Yahoo Finance。
+5、国防部将与人工智能初创公司合作，从乌克兰寻求战场经验 - Financial Times。
+6、随着外界对 OpenAI 未来的疑虑加深，贷款方提出了更苛刻的要求 - Financial Times。
+7、人工智能时代档案还能保持开放吗？，这条新闻关注相关变化背后的原因和影响。
+8、Google DeepMind研究员因AI升级速度加快而辞职，重点是“如果我们不放慢脚步，我不确定我们能否在为时已晚之前察觉到问题” - TechRadar。
+9、Google 发布可减少编码智能体 token 使用量的开源工具，说明 AI 编码能力正在嵌入协作和生产力工具。
+10、别按 Claude API 的费率付费。
