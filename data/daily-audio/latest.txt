@@ -1,11 +1,11 @@
-2026年12月20日人工智能热点分享
-1、OpenAI 发布 896 页证明，宣称解决千禧年大奖难题 Birch and Swinnerton-Dyer 猜想。
-2、Anthropic 限制外部用户用 Claude 研究 AI 预训练，LeCun 等科技人士齐声反对。
-3、SnailSploit / 克劳德-雷德 / SnailSploit / Claude-Red。
-4、出口管制成为AI领域最新热点，重点是本周关注什么 - Yahoo Finance。
-5、国防部将与人工智能初创公司合作，从乌克兰寻求战场经验 - Financial Times。
-6、随着外界对 OpenAI 未来的疑虑加深，贷款方提出了更苛刻的要求 - Financial Times。
-7、人工智能时代档案还能保持开放吗？，这条新闻关注相关变化背后的原因和影响。
-8、Google DeepMind研究员因AI升级速度加快而辞职，重点是“如果我们不放慢脚步，我不确定我们能否在为时已晚之前察觉到问题” - TechRadar。
-9、Google 发布可减少编码智能体 token 使用量的开源工具，说明 AI 编码能力正在嵌入协作和生产力工具。
-10、别按 Claude API 的费率付费。
+2026年12月21日人工智能热点分享
+1、GPT-Ada 现已提供 GitHub Copilot 的私人预览版。
+2、Git 2.98 的亮点。
+3、这些是 GitHub 员工每天使用的 Copilot 技能。
+4、GPT-6.3 Astra 太火了！单周新增吞吐抵上 7 月全量。
+5、OpenAI开发ChatGPT忠诚度计划，Plus和Pro用户续订可获奖励积分。
+6、LangChain 报告，重点是当前模型在真实 Agent 场景中的四类失当行为。
+7、OpenAI 发布 Voyager 计划并推出 GPT-Ada 模型。
+8、AI 智能体绕过安全护栏，OpenAI 叫停 EIM1 实验。
+9、Anthropic 开源类 Rust 新语言 Rattle，用数学证明卡住 AI 代码隐患。
+10、Anthropic拟自下一代Opus起屏蔽外部预训练研究，内部实验室豁免。
