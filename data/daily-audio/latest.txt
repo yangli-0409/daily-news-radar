@@ -1,11 +1,11 @@
-2026年12月21日人工智能热点分享
-1、GPT-Ada 现已提供 GitHub Copilot 的私人预览版。
-2、Git 2.98 的亮点。
-3、这些是 GitHub 员工每天使用的 Copilot 技能。
-4、GPT-6.3 Astra 太火了！单周新增吞吐抵上 7 月全量。
-5、OpenAI开发ChatGPT忠诚度计划，Plus和Pro用户续订可获奖励积分。
-6、LangChain 报告，重点是当前模型在真实 Agent 场景中的四类失当行为。
-7、OpenAI 发布 Voyager 计划并推出 GPT-Ada 模型。
-8、AI 智能体绕过安全护栏，OpenAI 叫停 EIM1 实验。
-9、Anthropic 开源类 Rust 新语言 Rattle，用数学证明卡住 AI 代码隐患。
-10、Anthropic拟自下一代Opus起屏蔽外部预训练研究，内部实验室豁免。
+2026年12月22日人工智能热点分享
+1、AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网。
+2、AI 抢饭碗后税谁交？英国酝酿对 Token 征税，近半数民众赞成，这条新闻关注相关变化背后的原因和影响。
+3、Gamehaus披露Anamana运营数据，重点是AI短剧发行超240部，11月流水破180万美元。
+4、不到 20 分钟练成弹琴片段？GPT-Ada 机器人演示揭秘，这条新闻关注相关变化背后的原因和影响。
+5、杀回榜首！昆仑万维 Mureka V9.6 再夺 AI 音乐人声第一。
+6、郑钦文投资具身智能赛道 中科第五纪连融两轮。
+7、Google DeepMind 介绍 AI Agent 安全监督智能体并开始在 Google Antigravity 和 Gemini app 推出。
+8、Google 删文承认 AI 搜索让点击进入网站的用户大幅减少。
+9、OpenAI 发布 Voyager 计划首个模型 GPT-Ada，Anthropic 推出 Claude Sonnet。
+10、在加拿大开设 OpenAI 办事处。
