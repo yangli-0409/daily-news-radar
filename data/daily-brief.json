@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-22T07:12:37.270329Z",
+  "generated_at": "2026-12-22T15:10:40.196596Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_17adf294f1b3",
-      "title": "AI 不能盲听同伴指令、删库先问人，Claude 新版“宪法”划定红线",
-      "url": "https://www.aibase.com/news/33024",
-      "primary_url": "https://www.aibase.com/news/33024",
+      "story_id": "story_335b230967be",
+      "title": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
+      "url": "https://www.aibase.com/news/33045",
+      "primary_url": "https://www.aibase.com/news/33045",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "1eaa2dcee7b8b6636a7c1a424ca9179483c460ae",
-          "title": "AI 不能盲听同伴指令、删库先问人，Claude 新版“宪法”划定红线",
-          "url": "https://www.aibase.com/news/33024",
+          "id": "aa8b089737087227316157cc050cb9b0f3cd8196",
+          "title": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
+          "url": "https://www.aibase.com/news/33045",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-22T07:12:37.270329Z"
+          "published_at": "2026-12-22T15:10:40.196596Z"
         }
       ],
       "source_count": 1,
@@ -27,13 +27,13 @@
       ],
       "items": [
         {
-          "id": "1eaa2dcee7b8b6636a7c1a424ca9179483c460ae",
-          "title": "AI 不能盲听同伴指令、删库先问人，Claude 新版“宪法”划定红线",
-          "url": "https://www.aibase.com/news/33024",
+          "id": "aa8b089737087227316157cc050cb9b0f3cd8196",
+          "title": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
+          "url": "https://www.aibase.com/news/33045",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-22T07:12:37.270329Z"
+          "published_at": "2026-12-22T15:10:40.196596Z"
         }
       ],
       "item_count": 1,
@@ -53,14 +53,433 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-22T07:12:37.270329Z",
-      "latest_at": "2026-12-22T07:12:37.270329Z",
+      "earliest_at": "2026-12-22T15:10:40.196596Z",
+      "latest_at": "2026-12-22T15:10:40.196596Z",
       "primary_item": {
-        "id": "1eaa2dcee7b8b6636a7c1a424ca9179483c460ae",
-        "title": "AI 不能盲听同伴指令、删库先问人，Claude 新版“宪法”划定红线",
-        "url": "https://www.aibase.com/news/33024",
+        "id": "aa8b089737087227316157cc050cb9b0f3cd8196",
+        "title": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
+        "url": "https://www.aibase.com/news/33045",
         "source": "AIbase",
         "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_a3017bec1f90",
+      "title": "Google DeepMind 介绍 AI Agent 安全监督智能体并开始在 Google Antigravity 和 Gemini app 推出",
+      "url": "https://aihot.news/items/npqocaykhnau5s3rsf42p4qs1",
+      "primary_url": "https://aihot.news/items/npqocaykhnau5s3rsf42p4qs1",
+      "source": "Google DeepMind：Blog",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "a70867bb9c5290503209cc4f630b504cfb134d15",
+          "title": "Google DeepMind 介绍 AI Agent 安全监督智能体并开始在 Google Antigravity 和 Gemini app 推出",
+          "url": "https://aihot.news/items/npqocaykhnau5s3rsf42p4qs1",
+          "source": "Google DeepMind：Blog",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-22T14:02:46Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google DeepMind：Blog"
+      ],
+      "items": [
+        {
+          "id": "a70867bb9c5290503209cc4f630b504cfb134d15",
+          "title": "Google DeepMind 介绍 AI Agent 安全监督智能体并开始在 Google Antigravity 和 Gemini app 推出",
+          "url": "https://aihot.news/items/npqocaykhnau5s3rsf42p4qs1",
+          "source": "Google DeepMind：Blog",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-22T14:02:46Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8026,
+      "importance": 0.8026,
+      "importance_score": 0.8026,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9528,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-22T14:02:46Z",
+      "latest_at": "2026-12-22T14:02:46Z",
+      "primary_item": {
+        "id": "a70867bb9c5290503209cc4f630b504cfb134d15",
+        "title": "Google DeepMind 介绍 AI Agent 安全监督智能体并开始在 Google Antigravity 和 Gemini app 推出",
+        "url": "https://aihot.news/items/npqocaykhnau5s3rsf42p4qs1",
+        "source": "Google DeepMind：Blog",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_f464114175b1",
+      "title": "Google 删文承认 AI 搜索让点击进入网站的用户大幅减少",
+      "url": "https://aihot.news/items/qqtyh09pic0y29j2o2hb7t6wq",
+      "primary_url": "https://aihot.news/items/qqtyh09pic0y29j2o2hb7t6wq",
+      "source": "The Verge：AI",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "4388a30414199d6fa5aa6ab61e9bd8c2f82b3489",
+          "title": "Google 删文承认 AI 搜索让点击进入网站的用户大幅减少",
+          "url": "https://aihot.news/items/qqtyh09pic0y29j2o2hb7t6wq",
+          "source": "The Verge：AI",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-22T13:27:18Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "The Verge：AI"
+      ],
+      "items": [
+        {
+          "id": "4388a30414199d6fa5aa6ab61e9bd8c2f82b3489",
+          "title": "Google 删文承认 AI 搜索让点击进入网站的用户大幅减少",
+          "url": "https://aihot.news/items/qqtyh09pic0y29j2o2hb7t6wq",
+          "source": "The Verge：AI",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-22T13:27:18Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7976,
+      "importance": 0.7976,
+      "importance_score": 0.7976,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9282,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-22T13:27:18Z",
+      "latest_at": "2026-12-22T13:27:18Z",
+      "primary_item": {
+        "id": "4388a30414199d6fa5aa6ab61e9bd8c2f82b3489",
+        "title": "Google 删文承认 AI 搜索让点击进入网站的用户大幅减少",
+        "url": "https://aihot.news/items/qqtyh09pic0y29j2o2hb7t6wq",
+        "source": "The Verge：AI",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_f671437cbdab",
+      "title": "OpenAI 发布 Voyager 计划首个模型 GPT-Ada，Anthropic 推出 Claude Sonnet / Opus 5.6",
+      "url": "https://aihot.news/items/az3c3cq83tnxux1133youz0i3",
+      "primary_url": "https://aihot.news/items/az3c3cq83tnxux1133youz0i3",
+      "source": "IT之家·人工智能",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "8a6db2fd72c9f9f06abec4cf5603b0d99a05cdd8",
+          "title": "OpenAI 发布 Voyager 计划首个模型 GPT-Ada，Anthropic 推出 Claude Sonnet / Opus 5.6",
+          "url": "https://aihot.news/items/az3c3cq83tnxux1133youz0i3",
+          "source": "IT之家·人工智能",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-22T12:43:44Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "IT之家·人工智能"
+      ],
+      "items": [
+        {
+          "id": "8a6db2fd72c9f9f06abec4cf5603b0d99a05cdd8",
+          "title": "OpenAI 发布 Voyager 计划首个模型 GPT-Ada，Anthropic 推出 Claude Sonnet / Opus 5.6",
+          "url": "https://aihot.news/items/az3c3cq83tnxux1133youz0i3",
+          "source": "IT之家·人工智能",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-22T12:43:44Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7916,
+      "importance": 0.7916,
+      "importance_score": 0.7916,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.898,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-22T12:43:44Z",
+      "latest_at": "2026-12-22T12:43:44Z",
+      "primary_item": {
+        "id": "8a6db2fd72c9f9f06abec4cf5603b0d99a05cdd8",
+        "title": "OpenAI 发布 Voyager 计划首个模型 GPT-Ada，Anthropic 推出 Claude Sonnet / Opus 5.6",
+        "url": "https://aihot.news/items/az3c3cq83tnxux1133youz0i3",
+        "source": "IT之家·人工智能",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_1db7ddd3f80b",
+      "title": "AI 抢饭碗后税谁交？英国酝酿对 Token 征税，近半数民众赞成",
+      "url": "https://www.aibase.com/news/33049",
+      "primary_url": "https://www.aibase.com/news/33049",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "35c5e469cd8e6fb955dd1ed9d325d2adca7cef9d",
+          "title": "AI 抢饭碗后税谁交？英国酝酿对 Token 征税，近半数民众赞成",
+          "url": "https://www.aibase.com/news/33049",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-22T15:10:40.196596Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "35c5e469cd8e6fb955dd1ed9d325d2adca7cef9d",
+          "title": "AI 抢饭碗后税谁交？英国酝酿对 Token 征税，近半数民众赞成",
+          "url": "https://www.aibase.com/news/33049",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-22T15:10:40.196596Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-22T15:10:40.196596Z",
+      "latest_at": "2026-12-22T15:10:40.196596Z",
+      "primary_item": {
+        "id": "35c5e469cd8e6fb955dd1ed9d325d2adca7cef9d",
+        "title": "AI 抢饭碗后税谁交？英国酝酿对 Token 征税，近半数民众赞成",
+        "url": "https://www.aibase.com/news/33049",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_d788d6201efd",
+      "title": "Gamehaus披露Anamana运营数据:AI短剧发行超240部，11月流水破180万美元",
+      "url": "https://www.aibase.com/news/33046",
+      "primary_url": "https://www.aibase.com/news/33046",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "72ce2da1b5bb1ee28971eac1055c6b667bf77f65",
+          "title": "Gamehaus披露Anamana运营数据:AI短剧发行超240部，11月流水破180万美元",
+          "url": "https://www.aibase.com/news/33046",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-22T15:10:40.196596Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "72ce2da1b5bb1ee28971eac1055c6b667bf77f65",
+          "title": "Gamehaus披露Anamana运营数据:AI短剧发行超240部，11月流水破180万美元",
+          "url": "https://www.aibase.com/news/33046",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-22T15:10:40.196596Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-22T15:10:40.196596Z",
+      "latest_at": "2026-12-22T15:10:40.196596Z",
+      "primary_item": {
+        "id": "72ce2da1b5bb1ee28971eac1055c6b667bf77f65",
+        "title": "Gamehaus披露Anamana运营数据:AI短剧发行超240部，11月流水破180万美元",
+        "url": "https://www.aibase.com/news/33046",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_28d968d7b7b0",
+      "title": "在加拿大开设 OpenAI 办事处 / Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "primary_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "aff91b32ebd526fe7d97d5982e84f3d91a06f095",
+          "title": "在加拿大开设 OpenAI 办事处 / Opening an OpenAI Office in Canada",
+          "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-22T00:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "aff91b32ebd526fe7d97d5982e84f3d91a06f095",
+          "title": "在加拿大开设 OpenAI 办事处 / Opening an OpenAI Office in Canada",
+          "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-22T00:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7465,
+      "importance": 0.7465,
+      "importance_score": 0.7465,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.3676,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-22T00:00:00Z",
+      "latest_at": "2026-12-22T00:00:00Z",
+      "primary_item": {
+        "id": "aff91b32ebd526fe7d97d5982e84f3d91a06f095",
+        "title": "在加拿大开设 OpenAI 办事处 / Opening an OpenAI Office in Canada",
+        "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_9cae26dd35b9",
+      "title": "Waymo 2026 年度回顾：商业服务从 5 座城市扩展到 15 座",
+      "url": "https://aihot.news/items/cig8qsem3t0t0rmvip2pz3o7h",
+      "primary_url": "https://aihot.news/items/cig8qsem3t0t0rmvip2pz3o7h",
+      "source": "Waymo：Blog",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "9b8d11b1cab6b36032662571bb82cac62534ea4c",
+          "title": "Waymo 2026 年度回顾：商业服务从 5 座城市扩展到 15 座",
+          "url": "https://aihot.news/items/cig8qsem3t0t0rmvip2pz3o7h",
+          "source": "Waymo：Blog",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-22T07:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Waymo：Blog"
+      ],
+      "items": [
+        {
+          "id": "9b8d11b1cab6b36032662571bb82cac62534ea4c",
+          "title": "Waymo 2026 年度回顾：商业服务从 5 座城市扩展到 15 座",
+          "url": "https://aihot.news/items/cig8qsem3t0t0rmvip2pz3o7h",
+          "source": "Waymo：Blog",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-22T07:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7439,
+      "importance": 0.7439,
+      "importance_score": 0.7439,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.6593,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-22T07:00:00Z",
+      "latest_at": "2026-12-22T07:00:00Z",
+      "primary_item": {
+        "id": "9b8d11b1cab6b36032662571bb82cac62534ea4c",
+        "title": "Waymo 2026 年度回顾：商业服务从 5 座城市扩展到 15 座",
+        "url": "https://aihot.news/items/cig8qsem3t0t0rmvip2pz3o7h",
+        "source": "Waymo：Blog",
+        "source_name": "AI HOT"
       }
     },
     {
@@ -98,21 +517,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8083,
-      "importance": 0.8083,
-      "importance_score": 0.8083,
+      "score": 0.7419,
+      "importance": 0.7419,
+      "importance_score": 0.7419,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.6167,
+        "recency": 0.2847,
         "story_heat": 0.0
       },
       "category": "official",
       "reasons": [
         "official_source",
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-21T22:00:36Z",
       "latest_at": "2026-12-21T22:00:36Z",
@@ -159,20 +577,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8019,
-      "importance": 0.8019,
-      "importance_score": 0.8019,
+      "score": 0.7355,
+      "importance": 0.7355,
+      "importance_score": 0.7355,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9496,
+        "recency": 0.6176,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-22T06:00:00Z",
       "latest_at": "2026-12-22T06:00:00Z",
@@ -238,22 +655,21 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.8017,
-      "importance": 0.8017,
-      "importance_score": 0.8017,
+      "score": 0.7353,
+      "importance": 0.7353,
+      "importance_score": 0.7353,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.4584,
+        "recency": 0.1264,
         "story_heat": 0.25
       },
       "category": "official",
       "reasons": [
         "official_source",
         "multi_source",
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-21T18:12:39Z",
       "latest_at": "2026-12-22T00:54:00.909574Z",
@@ -266,21 +682,21 @@
       }
     },
     {
-      "story_id": "story_4348cd81c259",
-      "title": "AI 替你约饭局！Meta 上线 Muse Network 打通好友助手",
-      "url": "https://www.aibase.com/news/33042",
-      "primary_url": "https://www.aibase.com/news/33042",
+      "story_id": "story_5911c77f6201",
+      "title": "不到 20 分钟练成弹琴片段？GPT-Ada 机器人演示揭秘",
+      "url": "https://www.aibase.com/news/33044",
+      "primary_url": "https://www.aibase.com/news/33044",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "a44663c8e593536eba5bb7329f13ba1da534152f",
-          "title": "AI 替你约饭局！Meta 上线 Muse Network 打通好友助手",
-          "url": "https://www.aibase.com/news/33042",
+          "id": "3d7e83637d6f14ef5ed1ac8399422daba3553957",
+          "title": "不到 20 分钟练成弹琴片段？GPT-Ada 机器人演示揭秘",
+          "url": "https://www.aibase.com/news/33044",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-22T07:12:37.270329Z"
+          "published_at": "2026-12-22T15:10:40.196596Z"
         }
       ],
       "source_count": 1,
@@ -289,13 +705,13 @@
       ],
       "items": [
         {
-          "id": "a44663c8e593536eba5bb7329f13ba1da534152f",
-          "title": "AI 替你约饭局！Meta 上线 Muse Network 打通好友助手",
-          "url": "https://www.aibase.com/news/33042",
+          "id": "3d7e83637d6f14ef5ed1ac8399422daba3553957",
+          "title": "不到 20 分钟练成弹琴片段？GPT-Ada 机器人演示揭秘",
+          "url": "https://www.aibase.com/news/33044",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-22T07:12:37.270329Z"
+          "published_at": "2026-12-22T15:10:40.196596Z"
         }
       ],
       "item_count": 1,
@@ -315,74 +731,14 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-22T07:12:37.270329Z",
-      "latest_at": "2026-12-22T07:12:37.270329Z",
+      "earliest_at": "2026-12-22T15:10:40.196596Z",
+      "latest_at": "2026-12-22T15:10:40.196596Z",
       "primary_item": {
-        "id": "a44663c8e593536eba5bb7329f13ba1da534152f",
-        "title": "AI 替你约饭局！Meta 上线 Muse Network 打通好友助手",
-        "url": "https://www.aibase.com/news/33042",
+        "id": "3d7e83637d6f14ef5ed1ac8399422daba3553957",
+        "title": "不到 20 分钟练成弹琴片段？GPT-Ada 机器人演示揭秘",
+        "url": "https://www.aibase.com/news/33044",
         "source": "AIbase",
         "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_de65a73d4584",
-      "title": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，智能成本大幅下降并伴随 #DeClaude 抵制",
-      "url": "https://aihot.news/items/to5qjj9su2v5fv30r0ziermdw",
-      "primary_url": "https://aihot.news/items/to5qjj9su2v5fv30r0ziermdw",
-      "source": "Latent Space",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "fe0d4e6e549c36b1971f7f80e33b82be947c2d37",
-          "title": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，智能成本大幅下降并伴随 #DeClaude 抵制",
-          "url": "https://aihot.news/items/to5qjj9su2v5fv30r0ziermdw",
-          "source": "Latent Space",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-22T03:18:21Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Latent Space"
-      ],
-      "items": [
-        {
-          "id": "fe0d4e6e549c36b1971f7f80e33b82be947c2d37",
-          "title": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，智能成本大幅下降并伴随 #DeClaude 抵制",
-          "url": "https://aihot.news/items/to5qjj9su2v5fv30r0ziermdw",
-          "source": "Latent Space",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-22T03:18:21Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7795,
-      "importance": 0.7795,
-      "importance_score": 0.7795,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.8373,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-22T03:18:21Z",
-      "latest_at": "2026-12-22T03:18:21Z",
-      "primary_item": {
-        "id": "fe0d4e6e549c36b1971f7f80e33b82be947c2d37",
-        "title": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，智能成本大幅下降并伴随 #DeClaude 抵制",
-        "url": "https://aihot.news/items/to5qjj9su2v5fv30r0ziermdw",
-        "source": "Latent Space",
-        "source_name": "AI HOT"
       }
     },
     {
@@ -439,22 +795,21 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.7718,
-      "importance": 0.7718,
-      "importance_score": 0.7718,
+      "score": 0.7054,
+      "importance": 0.7054,
+      "importance_score": 0.7054,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.4289,
+        "recency": 0.0969,
         "story_heat": 0.25
       },
       "category": "official",
       "reasons": [
         "official_source",
         "multi_source",
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-21T17:30:16Z",
       "latest_at": "2026-12-21T18:24:44Z",
@@ -464,6 +819,66 @@
         "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
         "source": "GitHub AI & ML",
         "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_144029059184",
+      "title": "杀回榜首！昆仑万维 Mureka V9.6 再夺 AI 音乐人声第一",
+      "url": "https://www.aibase.com/news/33047",
+      "primary_url": "https://www.aibase.com/news/33047",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "9d729ab2b0076b8b964408f885a34100ae3b395e",
+          "title": "杀回榜首！昆仑万维 Mureka V9.6 再夺 AI 音乐人声第一",
+          "url": "https://www.aibase.com/news/33047",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-22T15:10:40.196596Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "9d729ab2b0076b8b964408f885a34100ae3b395e",
+          "title": "杀回榜首！昆仑万维 Mureka V9.6 再夺 AI 音乐人声第一",
+          "url": "https://www.aibase.com/news/33047",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-22T15:10:40.196596Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-22T15:10:40.196596Z",
+      "latest_at": "2026-12-22T15:10:40.196596Z",
+      "primary_item": {
+        "id": "9d729ab2b0076b8b964408f885a34100ae3b395e",
+        "title": "杀回榜首！昆仑万维 Mureka V9.6 再夺 AI 音乐人声第一",
+        "url": "https://www.aibase.com/news/33047",
+        "source": "AIbase",
+        "source_name": "AIbase"
       }
     },
     {
@@ -501,21 +916,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7884,
-      "importance": 0.7884,
-      "importance_score": 0.7884,
+      "score": 0.722,
+      "importance": 0.722,
+      "importance_score": 0.722,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.6369,
+        "recency": 0.305,
         "story_heat": 0.0
       },
       "category": "official",
       "reasons": [
         "official_source",
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-21T22:29:48Z",
       "latest_at": "2026-12-21T22:29:48Z",
@@ -528,21 +942,21 @@
       }
     },
     {
-      "story_id": "story_74043a73b1cd",
-      "title": "AI 生图必须亮“身份证”，纽约州连签两项新规",
-      "url": "https://www.aibase.com/news/33041",
-      "primary_url": "https://www.aibase.com/news/33041",
+      "story_id": "story_74da4e3632e3",
+      "title": "郑钦文投资具身智能赛道 中科第五纪连融两轮",
+      "url": "https://www.aibase.com/news/33050",
+      "primary_url": "https://www.aibase.com/news/33050",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "d4b1341baf1ef45054cb97363faef84412b3d6d8",
-          "title": "AI 生图必须亮“身份证”，纽约州连签两项新规",
-          "url": "https://www.aibase.com/news/33041",
+          "id": "292e722062124dee65469e289474ed6ecfa773b7",
+          "title": "郑钦文投资具身智能赛道 中科第五纪连融两轮",
+          "url": "https://www.aibase.com/news/33050",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-22T07:12:37.270329Z"
+          "published_at": "2026-12-22T15:10:40.196596Z"
         }
       ],
       "source_count": 1,
@@ -551,13 +965,13 @@
       ],
       "items": [
         {
-          "id": "d4b1341baf1ef45054cb97363faef84412b3d6d8",
-          "title": "AI 生图必须亮“身份证”，纽约州连签两项新规",
-          "url": "https://www.aibase.com/news/33041",
+          "id": "292e722062124dee65469e289474ed6ecfa773b7",
+          "title": "郑钦文投资具身智能赛道 中科第五纪连融两轮",
+          "url": "https://www.aibase.com/news/33050",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-22T07:12:37.270329Z"
+          "published_at": "2026-12-22T15:10:40.196596Z"
         }
       ],
       "item_count": 1,
@@ -577,266 +991,28 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-22T07:12:37.270329Z",
-      "latest_at": "2026-12-22T07:12:37.270329Z",
+      "earliest_at": "2026-12-22T15:10:40.196596Z",
+      "latest_at": "2026-12-22T15:10:40.196596Z",
       "primary_item": {
-        "id": "d4b1341baf1ef45054cb97363faef84412b3d6d8",
-        "title": "AI 生图必须亮“身份证”，纽约州连签两项新规",
-        "url": "https://www.aibase.com/news/33041",
+        "id": "292e722062124dee65469e289474ed6ecfa773b7",
+        "title": "郑钦文投资具身智能赛道 中科第五纪连融两轮",
+        "url": "https://www.aibase.com/news/33050",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_1e89be424321",
-      "title": "Simon Willison 实测 Claude Sonnet 5.6 与 Opus 5.6，Anthropic 同步收紧模型使用限制",
-      "url": "https://aihot.news/items/wjmduceyj5eg2lp8qgginlh68",
-      "primary_url": "https://aihot.news/items/wjmduceyj5eg2lp8qgginlh68",
-      "source": "Simon Willison 博客",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "5d9a3770a55016779be546d19f74b71d9aa97ac9",
-          "title": "Simon Willison 实测 Claude Sonnet 5.6 与 Opus 5.6，Anthropic 同步收紧模型使用限制",
-          "url": "https://aihot.news/items/wjmduceyj5eg2lp8qgginlh68",
-          "source": "Simon Willison 博客",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-21T23:47:39Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Simon Willison 博客"
-      ],
-      "items": [
-        {
-          "id": "5d9a3770a55016779be546d19f74b71d9aa97ac9",
-          "title": "Simon Willison 实测 Claude Sonnet 5.6 与 Opus 5.6，Anthropic 同步收紧模型使用限制",
-          "url": "https://aihot.news/items/wjmduceyj5eg2lp8qgginlh68",
-          "source": "Simon Willison 博客",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-21T23:47:39Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7502,
-      "importance": 0.7502,
-      "importance_score": 0.7502,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.691,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-21T23:47:39Z",
-      "latest_at": "2026-12-21T23:47:39Z",
-      "primary_item": {
-        "id": "5d9a3770a55016779be546d19f74b71d9aa97ac9",
-        "title": "Simon Willison 实测 Claude Sonnet 5.6 与 Opus 5.6，Anthropic 同步收紧模型使用限制",
-        "url": "https://aihot.news/items/wjmduceyj5eg2lp8qgginlh68",
-        "source": "Simon Willison 博客",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_b2314f97e658",
-      "title": "2026 年 70 条最有用的提示和提示 / 70 of our most helpful tips and prompts of 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
-      "primary_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
-      "source": "Google AI Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "a49ed6bb45fa608b7ea889933ae6d524634e1fff",
-          "title": "2026 年 70 条最有用的提示和提示 / 70 of our most helpful tips and prompts of 2026",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-21T16:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google AI Blog"
-      ],
-      "items": [
-        {
-          "id": "a49ed6bb45fa608b7ea889933ae6d524634e1fff",
-          "title": "2026 年 70 条最有用的提示和提示 / 70 of our most helpful tips and prompts of 2026",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-21T16:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7462,
-      "importance": 0.7462,
-      "importance_score": 0.7462,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.3662,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-21T16:00:00Z",
-      "latest_at": "2026-12-21T16:00:00Z",
-      "primary_item": {
-        "id": "a49ed6bb45fa608b7ea889933ae6d524634e1fff",
-        "title": "2026 年 70 条最有用的提示和提示 / 70 of our most helpful tips and prompts of 2026",
-        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
-        "source": "Google AI Blog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_c77b7864e7a2",
-      "title": "美国国会通过《出口管制现代化法案》，拟禁售最强 AI 芯片并管制云端租用",
-      "url": "https://aihot.news/items/mbn9upyl0gs94mjcdqlqo9mpo",
-      "primary_url": "https://aihot.news/items/mbn9upyl0gs94mjcdqlqo9mpo",
-      "source": "Rohan Paul",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "09ae86415e5f2ef80f817f35eb9ef5308c8d2a32",
-          "title": "美国国会通过《出口管制现代化法案》，拟禁售最强 AI 芯片并管制云端租用",
-          "url": "https://aihot.news/items/mbn9upyl0gs94mjcdqlqo9mpo",
-          "source": "Rohan Paul",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-21T22:31:56Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Rohan Paul"
-      ],
-      "items": [
-        {
-          "id": "09ae86415e5f2ef80f817f35eb9ef5308c8d2a32",
-          "title": "美国国会通过《出口管制现代化法案》，拟禁售最强 AI 芯片并管制云端租用",
-          "url": "https://aihot.news/items/mbn9upyl0gs94mjcdqlqo9mpo",
-          "source": "Rohan Paul",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-21T22:31:56Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7397,
-      "importance": 0.7397,
-      "importance_score": 0.7397,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.6384,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-21T22:31:56Z",
-      "latest_at": "2026-12-21T22:31:56Z",
-      "primary_item": {
-        "id": "09ae86415e5f2ef80f817f35eb9ef5308c8d2a32",
-        "title": "美国国会通过《出口管制现代化法案》，拟禁售最强 AI 芯片并管制云端租用",
-        "url": "https://aihot.news/items/mbn9upyl0gs94mjcdqlqo9mpo",
-        "source": "Rohan Paul",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_97e8fd3199f9",
-      "title": "OpenAI 发布 GPT-Ada 并推出 Voyager 前沿模型合作计划",
-      "url": "https://aihot.news/items/s8ir5burld0aj21bki911nd8d",
-      "primary_url": "https://aihot.news/items/s8ir5burld0aj21bki911nd8d",
-      "source": "公众号：数字生命卡兹克",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "b57b016dc9797bf77c59b0c2aa1c130f15ec7774",
-          "title": "OpenAI 发布 GPT-Ada 并推出 Voyager 前沿模型合作计划",
-          "url": "https://aihot.news/items/s8ir5burld0aj21bki911nd8d",
-          "source": "公众号：数字生命卡兹克",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-21T22:25:12Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "公众号：数字生命卡兹克"
-      ],
-      "items": [
-        {
-          "id": "b57b016dc9797bf77c59b0c2aa1c130f15ec7774",
-          "title": "OpenAI 发布 GPT-Ada 并推出 Voyager 前沿模型合作计划",
-          "url": "https://aihot.news/items/s8ir5burld0aj21bki911nd8d",
-          "source": "公众号：数字生命卡兹克",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-21T22:25:12Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7387,
-      "importance": 0.7387,
-      "importance_score": 0.7387,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.6337,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-21T22:25:12Z",
-      "latest_at": "2026-12-21T22:25:12Z",
-      "primary_item": {
-        "id": "b57b016dc9797bf77c59b0c2aa1c130f15ec7774",
-        "title": "OpenAI 发布 GPT-Ada 并推出 Voyager 前沿模型合作计划",
-        "url": "https://aihot.news/items/s8ir5burld0aj21bki911nd8d",
-        "source": "公众号：数字生命卡兹克",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_465d812f9680",
-      "title": "DeepSeek或将推出C端付费功能:告别完全免费，采用按量计费模式",
-      "url": "https://www.aibase.com/news/33029",
-      "primary_url": "https://www.aibase.com/news/33029",
+      "story_id": "story_17adf294f1b3",
+      "title": "AI 不能盲听同伴指令、删库先问人，Claude 新版“宪法”划定红线",
+      "url": "https://www.aibase.com/news/33024",
+      "primary_url": "https://www.aibase.com/news/33024",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "b33b4b99ff885592f88284f68054e860523b685f",
-          "title": "DeepSeek或将推出C端付费功能:告别完全免费，采用按量计费模式",
-          "url": "https://www.aibase.com/news/33029",
+          "id": "1eaa2dcee7b8b6636a7c1a424ca9179483c460ae",
+          "title": "AI 不能盲听同伴指令、删库先问人，Claude 新版“宪法”划定红线",
+          "url": "https://www.aibase.com/news/33024",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -849,9 +1025,9 @@
       ],
       "items": [
         {
-          "id": "b33b4b99ff885592f88284f68054e860523b685f",
-          "title": "DeepSeek或将推出C端付费功能:告别完全免费，采用按量计费模式",
-          "url": "https://www.aibase.com/news/33029",
+          "id": "1eaa2dcee7b8b6636a7c1a424ca9179483c460ae",
+          "title": "AI 不能盲听同伴指令、删库先问人，Claude 新版“宪法”划定红线",
+          "url": "https://www.aibase.com/news/33024",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -860,385 +1036,317 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
+      "score": 0.7456,
+      "importance": 0.7456,
+      "importance_score": 0.7456,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.668,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-22T07:12:37.270329Z",
       "latest_at": "2026-12-22T07:12:37.270329Z",
       "primary_item": {
-        "id": "b33b4b99ff885592f88284f68054e860523b685f",
-        "title": "DeepSeek或将推出C端付费功能:告别完全免费，采用按量计费模式",
-        "url": "https://www.aibase.com/news/33029",
+        "id": "1eaa2dcee7b8b6636a7c1a424ca9179483c460ae",
+        "title": "AI 不能盲听同伴指令、删库先问人，Claude 新版“宪法”划定红线",
+        "url": "https://www.aibase.com/news/33024",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_cdf638b5f85e",
-      "title": "Meta 推出 Muse Network 让个人 Muse 智能体互相协作",
-      "url": "https://aihot.news/items/ji9jj19qdpawqgnlvdea9crrx",
-      "primary_url": "https://aihot.news/items/ji9jj19qdpawqgnlvdea9crrx",
-      "source": "Meta：Newsroom · AI",
-      "source_name": "AI HOT",
+      "story_id": "story_1d334f1fc6a5",
+      "title": "Ask HN: 有没有办法增加一个非 AI 的首页？",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "primary_url": "https://news.ycombinator.com/item?id=51004044",
+      "source": "news.ycombinator.com",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "b2a94a5c627073eb717ef664fb33e0a310991fbe",
-          "title": "Meta 推出 Muse Network 让个人 Muse 智能体互相协作",
-          "url": "https://aihot.news/items/ji9jj19qdpawqgnlvdea9crrx",
-          "source": "Meta：Newsroom · AI",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-21T20:20:58Z"
+          "id": "ca2f3a03de26cee9096d1f1d49b7e80f37f372b4",
+          "title": "Ask HN: 有没有办法增加一个非 AI 的首页？",
+          "url": "https://news.ycombinator.com/item?id=51004044",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-22T10:39:46.552000Z"
+        },
+        {
+          "id": "d931fd7208faf8d9d6120ee9f4f430190b4fab74",
+          "title": "Ask HN: 我们能不能有一个非 AI 的替代版首页？",
+          "url": "https://news.ycombinator.com/item?id=51004044",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-22T09:51:39.132000Z"
+        },
+        {
+          "id": "6490e5f5d37ec20aee219d3b87777ea355c36331",
+          "title": "Ask HN: 我们能不能有一个非 AI 的替代版首页？ / Ask HN: Any way we could have an additional, non-AI frontpage?",
+          "url": "https://news.ycombinator.com/item?id=51004044",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-22T09:36:14Z"
+        },
+        {
+          "id": "96c73b8656e033e648d16c6b64fa29380317a74b",
+          "title": "Ask HN: 我们能不能有一个非 AI 的替代版首页？ / Ask HN: Any way we could have an alternative, non-AI frontpage?",
+          "url": "https://news.ycombinator.com/item?id=51004044",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-22T09:36:14Z"
         }
       ],
-      "source_count": 1,
+      "source_count": 4,
       "source_names": [
-        "Meta：Newsroom · AI"
+        "Hacker News",
+        "hackernews",
+        "news.ycombinator.com"
       ],
       "items": [
         {
-          "id": "b2a94a5c627073eb717ef664fb33e0a310991fbe",
-          "title": "Meta 推出 Muse Network 让个人 Muse 智能体互相协作",
-          "url": "https://aihot.news/items/ji9jj19qdpawqgnlvdea9crrx",
-          "source": "Meta：Newsroom · AI",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-21T20:20:58Z"
+          "id": "ca2f3a03de26cee9096d1f1d49b7e80f37f372b4",
+          "title": "Ask HN: 有没有办法增加一个非 AI 的首页？",
+          "url": "https://news.ycombinator.com/item?id=51004044",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-22T10:39:46.552000Z"
+        },
+        {
+          "id": "d931fd7208faf8d9d6120ee9f4f430190b4fab74",
+          "title": "Ask HN: 我们能不能有一个非 AI 的替代版首页？",
+          "url": "https://news.ycombinator.com/item?id=51004044",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-22T09:51:39.132000Z"
+        },
+        {
+          "id": "6490e5f5d37ec20aee219d3b87777ea355c36331",
+          "title": "Ask HN: 我们能不能有一个非 AI 的替代版首页？ / Ask HN: Any way we could have an additional, non-AI frontpage?",
+          "url": "https://news.ycombinator.com/item?id=51004044",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-22T09:36:14Z"
+        },
+        {
+          "id": "96c73b8656e033e648d16c6b64fa29380317a74b",
+          "title": "Ask HN: 我们能不能有一个非 AI 的替代版首页？ / Ask HN: Any way we could have an alternative, non-AI frontpage?",
+          "url": "https://news.ycombinator.com/item?id=51004044",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-22T09:36:14Z"
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7215,
-      "importance": 0.7215,
-      "importance_score": 0.7215,
-      "importance_label": "行业动态",
+      "item_count": 4,
+      "duplicate_count": 4,
+      "score": 0.5604,
+      "importance": 0.5604,
+      "importance_score": 0.5604,
+      "importance_label": "多源热议",
       "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.5475,
-        "story_heat": 0.0
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8119,
+        "story_heat": 0.75
       },
-      "category": "industry",
+      "category": "multi_source",
       "reasons": [
-        "high_ai_relevance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-21T20:20:58Z",
-      "latest_at": "2026-12-21T20:20:58Z",
+      "earliest_at": "2026-12-22T09:36:14Z",
+      "latest_at": "2026-12-22T10:39:46.552000Z",
       "primary_item": {
-        "id": "b2a94a5c627073eb717ef664fb33e0a310991fbe",
-        "title": "Meta 推出 Muse Network 让个人 Muse 智能体互相协作",
-        "url": "https://aihot.news/items/ji9jj19qdpawqgnlvdea9crrx",
-        "source": "Meta：Newsroom · AI",
-        "source_name": "AI HOT"
+        "id": "ca2f3a03de26cee9096d1f1d49b7e80f37f372b4",
+        "title": "Ask HN: 有没有办法增加一个非 AI 的首页？",
+        "url": "https://news.ycombinator.com/item?id=51004044",
+        "source": "news.ycombinator.com",
+        "source_name": "Buzzing"
       }
     },
     {
-      "story_id": "story_9579d2f7c3b8",
-      "title": "Google 就删除承认 AI 搜索导致点击下滑的博客文章道歉，称系“编辑疏漏”",
-      "url": "https://aihot.news/items/rr0j3jfeyqdcvctrgrg1ihnmr",
-      "primary_url": "https://aihot.news/items/rr0j3jfeyqdcvctrgrg1ihnmr",
-      "source": "TechCrunch：AI",
-      "source_name": "AI HOT",
+      "story_id": "story_df811de4e4c4",
+      "title": "IACR 董事会关于人工智能与开放密码学研究未来的声明",
+      "url": "https://iacr.org/policy/ai_statement.html",
+      "primary_url": "https://iacr.org/policy/ai_statement.html",
+      "source": "iacr.org",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "34eca7aaf3b55b1f2b90b1a6e373c380da4cadb0",
-          "title": "Google 就删除承认 AI 搜索导致点击下滑的博客文章道歉，称系“编辑疏漏”",
-          "url": "https://aihot.news/items/rr0j3jfeyqdcvctrgrg1ihnmr",
-          "source": "TechCrunch：AI",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-21T20:14:47Z"
+          "id": "499227f55c0d7a903ccce737313d89e9c77dbd04",
+          "title": "IACR 董事会关于人工智能与开放密码学研究未来的声明",
+          "url": "https://iacr.org/policy/ai_statement.html",
+          "source": "iacr.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-22T13:19:31.871000Z"
+        },
+        {
+          "id": "5e028985bb8f07dfd38de45d922579eeb91fde6f",
+          "title": "IACR 董事会关于人工智能与开放密码学研究未来的声明 / IACR Board Statement on AI and the Future of Open Cryptographic Research",
+          "url": "https://iacr.org/policy/ai_statement.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-21T22:56:11Z"
+        },
+        {
+          "id": "94864d3781f2a5d470dd6d1385dce248fb447647",
+          "title": "IACR 董事会关于人工智能和开放密码研究的未来的声明 / IACR Board Statement on AI and the Future of Open Cryptographic Research",
+          "url": "https://news.ycombinator.com/item?id=50998800",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-21T22:56:11Z"
         }
       ],
-      "source_count": 1,
+      "source_count": 3,
       "source_names": [
-        "TechCrunch：AI"
+        "Hacker News · 24h最热",
+        "hackernews",
+        "iacr.org"
       ],
       "items": [
         {
-          "id": "34eca7aaf3b55b1f2b90b1a6e373c380da4cadb0",
-          "title": "Google 就删除承认 AI 搜索导致点击下滑的博客文章道歉，称系“编辑疏漏”",
-          "url": "https://aihot.news/items/rr0j3jfeyqdcvctrgrg1ihnmr",
-          "source": "TechCrunch：AI",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-21T20:14:47Z"
+          "id": "499227f55c0d7a903ccce737313d89e9c77dbd04",
+          "title": "IACR 董事会关于人工智能与开放密码学研究未来的声明",
+          "url": "https://iacr.org/policy/ai_statement.html",
+          "source": "iacr.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-22T13:19:31.871000Z"
+        },
+        {
+          "id": "5e028985bb8f07dfd38de45d922579eeb91fde6f",
+          "title": "IACR 董事会关于人工智能与开放密码学研究未来的声明 / IACR Board Statement on AI and the Future of Open Cryptographic Research",
+          "url": "https://iacr.org/policy/ai_statement.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-21T22:56:11Z"
+        },
+        {
+          "id": "94864d3781f2a5d470dd6d1385dce248fb447647",
+          "title": "IACR 董事会关于人工智能和开放密码研究的未来的声明 / IACR Board Statement on AI and the Future of Open Cryptographic Research",
+          "url": "https://news.ycombinator.com/item?id=50998800",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-21T22:56:11Z"
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7206,
-      "importance": 0.7206,
-      "importance_score": 0.7206,
-      "importance_label": "行业动态",
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5576,
+      "importance": 0.5576,
+      "importance_score": 0.5576,
+      "importance_label": "多源热议",
       "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.5432,
-        "story_heat": 0.0
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9228,
+        "story_heat": 0.5
       },
-      "category": "industry",
+      "category": "multi_source",
       "reasons": [
-        "high_ai_relevance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-21T20:14:47Z",
-      "latest_at": "2026-12-21T20:14:47Z",
+      "earliest_at": "2026-12-21T22:56:11Z",
+      "latest_at": "2026-12-22T13:19:31.871000Z",
       "primary_item": {
-        "id": "34eca7aaf3b55b1f2b90b1a6e373c380da4cadb0",
-        "title": "Google 就删除承认 AI 搜索导致点击下滑的博客文章道歉，称系“编辑疏漏”",
-        "url": "https://aihot.news/items/rr0j3jfeyqdcvctrgrg1ihnmr",
-        "source": "TechCrunch：AI",
-        "source_name": "AI HOT"
+        "id": "499227f55c0d7a903ccce737313d89e9c77dbd04",
+        "title": "IACR 董事会关于人工智能与开放密码学研究未来的声明",
+        "url": "https://iacr.org/policy/ai_statement.html",
+        "source": "iacr.org",
+        "source_name": "Buzzing"
       }
     },
     {
-      "story_id": "story_2c52adff5cb8",
-      "title": "Claude Opus 5.6 与 Claude Sonnet 5.6 上线 OpenRouter",
-      "url": "https://aihot.news/items/dfzfouyd8mwieviqu7usm17or",
-      "primary_url": "https://aihot.news/items/dfzfouyd8mwieviqu7usm17or",
-      "source": "OpenRouter",
-      "source_name": "AI HOT",
+      "story_id": "story_799d7395d3f7",
+      "title": "克劳德 3D 构建 / Claude 3D Builds",
+      "url": "https://www.producthunt.com/products/claude",
+      "primary_url": "https://www.producthunt.com/products/claude",
+      "source": "producthunt",
+      "source_name": "NewsNow",
       "sources": [
         {
-          "id": "e3e959ffa4df8862bbf747fc398c36b27c8a0168",
-          "title": "Claude Opus 5.6 与 Claude Sonnet 5.6 上线 OpenRouter",
-          "url": "https://aihot.news/items/dfzfouyd8mwieviqu7usm17or",
-          "source": "OpenRouter",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-21T20:14:08Z"
+          "id": "c100fa0d9903de62efd7fde9b940be4bcd170491",
+          "title": "克劳德 3D 构建 / Claude 3D Builds",
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-22T15:14:01.181000Z"
+        },
+        {
+          "id": "7e8b800056ac858fd510dee045c70771e62a168e",
+          "title": "近距离工作 5.6 / Claude Opus 5.6",
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-22T15:14:01.181000Z"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "source_names": [
-        "OpenRouter"
+        "producthunt"
       ],
       "items": [
         {
-          "id": "e3e959ffa4df8862bbf747fc398c36b27c8a0168",
-          "title": "Claude Opus 5.6 与 Claude Sonnet 5.6 上线 OpenRouter",
-          "url": "https://aihot.news/items/dfzfouyd8mwieviqu7usm17or",
-          "source": "OpenRouter",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-21T20:14:08Z"
+          "id": "c100fa0d9903de62efd7fde9b940be4bcd170491",
+          "title": "克劳德 3D 构建 / Claude 3D Builds",
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-22T15:14:01.181000Z"
+        },
+        {
+          "id": "7e8b800056ac858fd510dee045c70771e62a168e",
+          "title": "近距离工作 5.6 / Claude Opus 5.6",
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-22T15:14:01.181000Z"
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7205,
-      "importance": 0.7205,
-      "importance_score": 0.7205,
-      "importance_label": "行业动态",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.548,
+      "importance": 0.548,
+      "importance_score": 0.548,
+      "importance_label": "值得关注",
       "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.5427,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-21T20:14:08Z",
-      "latest_at": "2026-12-21T20:14:08Z",
-      "primary_item": {
-        "id": "e3e959ffa4df8862bbf747fc398c36b27c8a0168",
-        "title": "Claude Opus 5.6 与 Claude Sonnet 5.6 上线 OpenRouter",
-        "url": "https://aihot.news/items/dfzfouyd8mwieviqu7usm17or",
-        "source": "OpenRouter",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_5ee45df49d7e",
-      "title": "这些是 GitHub 员工每天使用的 Copilot 技能 / These are the Copilot skills GitHub employees use every day",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
-      "primary_url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
-      "source": "GitHub AI & ML",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "6d283278e29ed75cb04951f45292207f71f9afe3",
-          "title": "这些是 GitHub 员工每天使用的 Copilot 技能 / These are the Copilot skills GitHub employees use every day",
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-21T16:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub AI & ML"
-      ],
-      "items": [
-        {
-          "id": "6d283278e29ed75cb04951f45292207f71f9afe3",
-          "title": "这些是 GitHub 员工每天使用的 Copilot 技能 / These are the Copilot skills GitHub employees use every day",
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-21T16:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7462,
-      "importance": 0.7462,
-      "importance_score": 0.7462,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.3662,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-21T16:00:00Z",
-      "latest_at": "2026-12-21T16:00:00Z",
-      "primary_item": {
-        "id": "6d283278e29ed75cb04951f45292207f71f9afe3",
-        "title": "这些是 GitHub 员工每天使用的 Copilot 技能 / These are the Copilot skills GitHub employees use every day",
-        "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
-        "source": "GitHub AI & ML",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_b1183dba3fe7",
-      "title": "Claude Opus 5.6 在未公开数据的 RNA 设计任务上超过 57 名人类专家的最佳成绩",
-      "url": "https://aihot.news/items/kff1c3pyqewm6sh7ygyr8kf5x",
-      "primary_url": "https://aihot.news/items/kff1c3pyqewm6sh7ygyr8kf5x",
-      "source": "Rohan Paul",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "c5242183d1125ddeb7728944eeed850b03af11cf",
-          "title": "Claude Opus 5.6 在未公开数据的 RNA 设计任务上超过 57 名人类专家的最佳成绩",
-          "url": "https://aihot.news/items/kff1c3pyqewm6sh7ygyr8kf5x",
-          "source": "Rohan Paul",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-21T21:39:59Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Rohan Paul"
-      ],
-      "items": [
-        {
-          "id": "c5242183d1125ddeb7728944eeed850b03af11cf",
-          "title": "Claude Opus 5.6 在未公开数据的 RNA 设计任务上超过 57 名人类专家的最佳成绩",
-          "url": "https://aihot.news/items/kff1c3pyqewm6sh7ygyr8kf5x",
-          "source": "Rohan Paul",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-21T21:39:59Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7325,
-      "importance": 0.7325,
-      "importance_score": 0.7325,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.6023,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-21T21:39:59Z",
-      "latest_at": "2026-12-21T21:39:59Z",
-      "primary_item": {
-        "id": "c5242183d1125ddeb7728944eeed850b03af11cf",
-        "title": "Claude Opus 5.6 在未公开数据的 RNA 设计任务上超过 57 名人类专家的最佳成绩",
-        "url": "https://aihot.news/items/kff1c3pyqewm6sh7ygyr8kf5x",
-        "source": "Rohan Paul",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_bb5522740754",
-      "title": "OpenAI发布GPT-6.2Cyber并放宽安全限制，ExploitBench Plus跑分领先",
-      "url": "https://www.aibase.com/news/33026",
-      "primary_url": "https://www.aibase.com/news/33026",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "059255c1ed8e98210971806d57117a2da8374924",
-          "title": "OpenAI发布GPT-6.2Cyber并放宽安全限制，ExploitBench Plus跑分领先",
-          "url": "https://www.aibase.com/news/33026",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T07:12:37.270329Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "059255c1ed8e98210971806d57117a2da8374924",
-          "title": "OpenAI发布GPT-6.2Cyber并放宽安全限制，ExploitBench Plus跑分领先",
-          "url": "https://www.aibase.com/news/33026",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T07:12:37.270329Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
         "recency": 1.0,
-        "story_heat": 0.0
+        "story_heat": 0.25
       },
-      "category": "industry",
+      "category": "watch",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-22T07:12:37.270329Z",
-      "latest_at": "2026-12-22T07:12:37.270329Z",
+      "earliest_at": "2026-12-22T15:14:01.181000Z",
+      "latest_at": "2026-12-22T15:14:01.181000Z",
       "primary_item": {
-        "id": "059255c1ed8e98210971806d57117a2da8374924",
-        "title": "OpenAI发布GPT-6.2Cyber并放宽安全限制，ExploitBench Plus跑分领先",
-        "url": "https://www.aibase.com/news/33026",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "id": "c100fa0d9903de62efd7fde9b940be4bcd170491",
+        "title": "克劳德 3D 构建 / Claude 3D Builds",
+        "url": "https://www.producthunt.com/products/claude",
+        "source": "producthunt",
+        "source_name": "NewsNow"
       }
     }
   ]
