@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T20:55:36.186446Z",
+  "generated_at": "2026-12-23T00:55:32.177302Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -38,14 +38,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8294,
-      "importance": 0.8294,
-      "importance_score": 0.8294,
+      "score": 0.796,
+      "importance": 0.796,
+      "importance_score": 0.796,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8419,
+        "recency": 0.6752,
         "story_heat": 0.0
       },
       "category": "official",
@@ -99,14 +99,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8199,
-      "importance": 0.8199,
-      "importance_score": 0.8199,
+      "score": 0.7866,
+      "importance": 0.7866,
+      "importance_score": 0.7866,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7947,
+        "recency": 0.6281,
         "story_heat": 0.0
       },
       "category": "official",
@@ -160,14 +160,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8288,
-      "importance": 0.8288,
-      "importance_score": 0.8288,
+      "score": 0.7954,
+      "importance": 0.7954,
+      "importance_score": 0.7954,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8389,
+        "recency": 0.6722,
         "story_heat": 0.0
       },
       "category": "official",
@@ -221,14 +221,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7987,
-      "importance": 0.7987,
-      "importance_score": 0.7987,
+      "score": 0.7654,
+      "importance": 0.7654,
+      "importance_score": 0.7654,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9336,
+        "recency": 0.767,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -281,14 +281,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7975,
-      "importance": 0.7975,
-      "importance_score": 0.7975,
+      "score": 0.7642,
+      "importance": 0.7642,
+      "importance_score": 0.7642,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9275,
+        "recency": 0.7609,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -341,14 +341,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7888,
-      "importance": 0.7888,
-      "importance_score": 0.7888,
+      "score": 0.7555,
+      "importance": 0.7555,
+      "importance_score": 0.7555,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8842,
+        "recency": 0.7176,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -401,20 +401,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7821,
-      "importance": 0.7821,
-      "importance_score": 0.7821,
+      "score": 0.7488,
+      "importance": 0.7488,
+      "importance_score": 0.7488,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8506,
+        "recency": 0.684,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-22T17:20:26Z",
       "latest_at": "2026-12-22T17:20:26Z",
@@ -461,20 +460,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7641,
-      "importance": 0.7641,
-      "importance_score": 0.7641,
+      "score": 0.7308,
+      "importance": 0.7308,
+      "importance_score": 0.7308,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7605,
+        "recency": 0.5938,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-22T15:10:40.196596Z",
       "latest_at": "2026-12-22T15:10:40.196596Z",
@@ -521,20 +519,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7626,
-      "importance": 0.7626,
-      "importance_score": 0.7626,
+      "score": 0.7293,
+      "importance": 0.7293,
+      "importance_score": 0.7293,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7531,
+        "recency": 0.5864,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-22T15:00:00Z",
       "latest_at": "2026-12-22T15:00:00Z",
@@ -581,20 +578,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7547,
-      "importance": 0.7547,
-      "importance_score": 0.7547,
+      "score": 0.7213,
+      "importance": 0.7213,
+      "importance_score": 0.7213,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7133,
+        "recency": 0.5467,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-22T14:02:46Z",
       "latest_at": "2026-12-22T14:02:46Z",
@@ -603,183 +599,6 @@
         "title": "Google DeepMind 介绍 AI Agent 安全监督智能体并开始在 Google Antigravity 和 Gemini app 推出",
         "url": "https://aihot.news/items/npqocaykhnau5s3rsf42p4qs1",
         "source": "Google DeepMind：Blog",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_f464114175b1",
-      "title": "Google 删文承认 AI 搜索让点击进入网站的用户大幅减少",
-      "url": "https://aihot.news/items/qqtyh09pic0y29j2o2hb7t6wq",
-      "primary_url": "https://aihot.news/items/qqtyh09pic0y29j2o2hb7t6wq",
-      "source": "The Verge：AI",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "4388a30414199d6fa5aa6ab61e9bd8c2f82b3489",
-          "title": "Google 删文承认 AI 搜索让点击进入网站的用户大幅减少",
-          "url": "https://aihot.news/items/qqtyh09pic0y29j2o2hb7t6wq",
-          "source": "The Verge：AI",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-22T13:27:18Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "The Verge：AI"
-      ],
-      "items": [
-        {
-          "id": "4388a30414199d6fa5aa6ab61e9bd8c2f82b3489",
-          "title": "Google 删文承认 AI 搜索让点击进入网站的用户大幅减少",
-          "url": "https://aihot.news/items/qqtyh09pic0y29j2o2hb7t6wq",
-          "source": "The Verge：AI",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-22T13:27:18Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7497,
-      "importance": 0.7497,
-      "importance_score": 0.7497,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.6887,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-22T13:27:18Z",
-      "latest_at": "2026-12-22T13:27:18Z",
-      "primary_item": {
-        "id": "4388a30414199d6fa5aa6ab61e9bd8c2f82b3489",
-        "title": "Google 删文承认 AI 搜索让点击进入网站的用户大幅减少",
-        "url": "https://aihot.news/items/qqtyh09pic0y29j2o2hb7t6wq",
-        "source": "The Verge：AI",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_f671437cbdab",
-      "title": "OpenAI 发布 Voyager 计划首个模型 GPT-Ada，Anthropic 推出 Claude Sonnet / Opus 5.6",
-      "url": "https://aihot.news/items/az3c3cq83tnxux1133youz0i3",
-      "primary_url": "https://aihot.news/items/az3c3cq83tnxux1133youz0i3",
-      "source": "IT之家·人工智能",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "8a6db2fd72c9f9f06abec4cf5603b0d99a05cdd8",
-          "title": "OpenAI 发布 Voyager 计划首个模型 GPT-Ada，Anthropic 推出 Claude Sonnet / Opus 5.6",
-          "url": "https://aihot.news/items/az3c3cq83tnxux1133youz0i3",
-          "source": "IT之家·人工智能",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-22T12:43:44Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "IT之家·人工智能"
-      ],
-      "items": [
-        {
-          "id": "8a6db2fd72c9f9f06abec4cf5603b0d99a05cdd8",
-          "title": "OpenAI 发布 Voyager 计划首个模型 GPT-Ada，Anthropic 推出 Claude Sonnet / Opus 5.6",
-          "url": "https://aihot.news/items/az3c3cq83tnxux1133youz0i3",
-          "source": "IT之家·人工智能",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-22T12:43:44Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7437,
-      "importance": 0.7437,
-      "importance_score": 0.7437,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.6584,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-22T12:43:44Z",
-      "latest_at": "2026-12-22T12:43:44Z",
-      "primary_item": {
-        "id": "8a6db2fd72c9f9f06abec4cf5603b0d99a05cdd8",
-        "title": "OpenAI 发布 Voyager 计划首个模型 GPT-Ada，Anthropic 推出 Claude Sonnet / Opus 5.6",
-        "url": "https://aihot.news/items/az3c3cq83tnxux1133youz0i3",
-        "source": "IT之家·人工智能",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_53a35fb14d65",
-      "title": "Mistral 宣布成立 Mistral Discovery 科学发现研究团队",
-      "url": "https://aihot.news/items/tygh3vsjpzn856mpwxcwsvhqh",
-      "primary_url": "https://aihot.news/items/tygh3vsjpzn856mpwxcwsvhqh",
-      "source": "Mistral AI：News",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "c69f31ef5657e3be4b66e311af01db00850d721e",
-          "title": "Mistral 宣布成立 Mistral Discovery 科学发现研究团队",
-          "url": "https://aihot.news/items/tygh3vsjpzn856mpwxcwsvhqh",
-          "source": "Mistral AI：News",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-22T12:00:42Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Mistral AI：News"
-      ],
-      "items": [
-        {
-          "id": "c69f31ef5657e3be4b66e311af01db00850d721e",
-          "title": "Mistral 宣布成立 Mistral Discovery 科学发现研究团队",
-          "url": "https://aihot.news/items/tygh3vsjpzn856mpwxcwsvhqh",
-          "source": "Mistral AI：News",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-22T12:00:42Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7377,
-      "importance": 0.7377,
-      "importance_score": 0.7377,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.6285,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-22T12:00:42Z",
-      "latest_at": "2026-12-22T12:00:42Z",
-      "primary_item": {
-        "id": "c69f31ef5657e3be4b66e311af01db00850d721e",
-        "title": "Mistral 宣布成立 Mistral Discovery 科学发现研究团队",
-        "url": "https://aihot.news/items/tygh3vsjpzn856mpwxcwsvhqh",
-        "source": "Mistral AI：News",
         "source_name": "AI HOT"
       }
     },
@@ -818,20 +637,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7641,
-      "importance": 0.7641,
-      "importance_score": 0.7641,
+      "score": 0.7308,
+      "importance": 0.7308,
+      "importance_score": 0.7308,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7605,
+        "recency": 0.5938,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-22T15:10:40.196596Z",
       "latest_at": "2026-12-22T15:10:40.196596Z",
@@ -878,20 +696,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7641,
-      "importance": 0.7641,
-      "importance_score": 0.7641,
+      "score": 0.7308,
+      "importance": 0.7308,
+      "importance_score": 0.7308,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7605,
+        "recency": 0.5938,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-22T15:10:40.196596Z",
       "latest_at": "2026-12-22T15:10:40.196596Z",
@@ -938,20 +755,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7641,
-      "importance": 0.7641,
-      "importance_score": 0.7641,
+      "score": 0.7308,
+      "importance": 0.7308,
+      "importance_score": 0.7308,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7605,
+        "recency": 0.5938,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-22T15:10:40.196596Z",
       "latest_at": "2026-12-22T15:10:40.196596Z",
@@ -998,20 +814,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7641,
-      "importance": 0.7641,
-      "importance_score": 0.7641,
+      "score": 0.7308,
+      "importance": 0.7308,
+      "importance_score": 0.7308,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7605,
+        "recency": 0.5938,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-22T15:10:40.196596Z",
       "latest_at": "2026-12-22T15:10:40.196596Z",
@@ -1058,20 +873,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7641,
-      "importance": 0.7641,
-      "importance_score": 0.7641,
+      "score": 0.7308,
+      "importance": 0.7308,
+      "importance_score": 0.7308,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7605,
+        "recency": 0.5938,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-22T15:10:40.196596Z",
       "latest_at": "2026-12-22T15:10:40.196596Z",
@@ -1084,177 +898,468 @@
       }
     },
     {
-      "story_id": "story_817f3317d116",
-      "title": "Claude Opus 5.6 默认要求保留数据",
-      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-      "primary_url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-      "source": "claude.com",
+      "story_id": "story_bc5ac5f251f8",
+      "title": "Google让Gemini重回前沿",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+      "primary_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+      "source": "blog.google",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "ccf5a279929e51e35bbd39a633547373fa21c202",
-          "title": "Claude Opus 5.6 默认要求保留数据",
-          "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-          "source": "claude.com",
+          "id": "047bdc50a8d26f4f81a741cf098f191f122efc57",
+          "title": "Google让Gemini重回前沿",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+          "source": "blog.google",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-22T17:51:57.592000Z"
+          "published_at": "2026-12-22T22:23:46.399000Z"
         },
         {
-          "id": "d6a19bac0579c0b3ee86e2d4febff55bc80ccc6b",
-          "title": "Claude Opus 5.6 默认要求保留数据 / Claude Opus 5.6 requires data retention by default",
-          "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+          "id": "57d872b0c46f774c95434c77dc2918b2b3098de2",
+          "title": "Google让Gemini重回前沿 / How we got Gemini back to the frontier",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        },
+        {
+          "id": "98ff5e84754d4f7b40b74685548248e002d12baf",
+          "title": "Google让Gemini重回前沿 / Google got Gemini back to the frontier",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-22T17:21:32Z"
+          "published_at": "2026-12-22T19:47:35Z"
         },
         {
-          "id": "1b6e8b853c981c27ee75730b70005ca495f5c485",
-          "title": "Claude Opus 5.6 默认要求保留数据 / Claude Opus 5.6 requires data retention by default",
-          "url": "https://news.ycombinator.com/item?id=51009951",
+          "id": "e250af9d268ded33144b0ece9472f0c0399b42b7",
+          "title": "谷歌让 Gemini 重返前沿 / Google got Gemini back to the frontier",
+          "url": "https://news.ycombinator.com/item?id=51012173",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-22T17:21:32Z"
+          "published_at": "2026-12-22T19:47:35Z"
+        }
+      ],
+      "source_count": 4,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "Readhub · AI",
+        "blog.google",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "047bdc50a8d26f4f81a741cf098f191f122efc57",
+          "title": "Google让Gemini重回前沿",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+          "source": "blog.google",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-22T22:23:46.399000Z"
+        },
+        {
+          "id": "57d872b0c46f774c95434c77dc2918b2b3098de2",
+          "title": "Google让Gemini重回前沿 / How we got Gemini back to the frontier",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        },
+        {
+          "id": "98ff5e84754d4f7b40b74685548248e002d12baf",
+          "title": "Google让Gemini重回前沿 / Google got Gemini back to the frontier",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-22T19:47:35Z"
+        },
+        {
+          "id": "e250af9d268ded33144b0ece9472f0c0399b42b7",
+          "title": "谷歌让 Gemini 重返前沿 / Google got Gemini back to the frontier",
+          "url": "https://news.ycombinator.com/item?id=51012173",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-22T19:47:35Z"
+        }
+      ],
+      "item_count": 4,
+      "duplicate_count": 4,
+      "score": 0.5769,
+      "importance": 0.5769,
+      "importance_score": 0.5769,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8946,
+        "story_heat": 0.75
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-22T19:47:35Z",
+      "latest_at": "2026-12-22T22:23:46.399000Z",
+      "primary_item": {
+        "id": "047bdc50a8d26f4f81a741cf098f191f122efc57",
+        "title": "Google让Gemini重回前沿",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+        "source": "blog.google",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_c0efd3bb69fc",
+      "title": "OpenAI 安全案例方法的更新 / An update on OpenAI's approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "primary_url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "aef49e6535e77b17762578b89d8d9f810563e131",
+          "title": "OpenAI 安全案例方法的更新 / An update on OpenAI's approach to safety cases",
+          "url": "https://openai.com/index/openai-safety-cases-update",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-22T22:40:46Z"
+        },
+        {
+          "id": "f143534a5c7cfd430fa2246a5a9517f03b59944c",
+          "title": "OpenAI 安全案例方法的更新 / An update on OpenAI's approach to safety cases",
+          "url": "https://news.ycombinator.com/item?id=51015090",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-22T22:40:46Z"
+        },
+        {
+          "id": "d3619f4594ab4685c9fbec3a7fdda2a96e02dd97",
+          "title": "OpenAI 安全案例方法的更新 / An update on OpenAI’s approach to safety cases",
+          "url": "https://openai.com/index/openai-safety-cases-update",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
         }
       ],
       "source_count": 3,
       "source_names": [
         "Hacker News · 24h最热",
-        "claude.com",
+        "Readhub · AI",
         "hackernews"
       ],
       "items": [
         {
-          "id": "ccf5a279929e51e35bbd39a633547373fa21c202",
-          "title": "Claude Opus 5.6 默认要求保留数据",
-          "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-          "source": "claude.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-22T17:51:57.592000Z"
-        },
-        {
-          "id": "d6a19bac0579c0b3ee86e2d4febff55bc80ccc6b",
-          "title": "Claude Opus 5.6 默认要求保留数据 / Claude Opus 5.6 requires data retention by default",
-          "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+          "id": "aef49e6535e77b17762578b89d8d9f810563e131",
+          "title": "OpenAI 安全案例方法的更新 / An update on OpenAI's approach to safety cases",
+          "url": "https://openai.com/index/openai-safety-cases-update",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-22T17:21:32Z"
+          "published_at": "2026-12-22T22:40:46Z"
         },
         {
-          "id": "1b6e8b853c981c27ee75730b70005ca495f5c485",
-          "title": "Claude Opus 5.6 默认要求保留数据 / Claude Opus 5.6 requires data retention by default",
-          "url": "https://news.ycombinator.com/item?id=51009951",
+          "id": "f143534a5c7cfd430fa2246a5a9517f03b59944c",
+          "title": "OpenAI 安全案例方法的更新 / An update on OpenAI's approach to safety cases",
+          "url": "https://news.ycombinator.com/item?id=51015090",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-22T17:21:32Z"
+          "published_at": "2026-12-22T22:40:46Z"
+        },
+        {
+          "id": "d3619f4594ab4685c9fbec3a7fdda2a96e02dd97",
+          "title": "OpenAI 安全案例方法的更新 / An update on OpenAI’s approach to safety cases",
+          "url": "https://openai.com/index/openai-safety-cases-update",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
         }
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5475,
-      "importance": 0.5475,
-      "importance_score": 0.5475,
+      "score": 0.5543,
+      "importance": 0.5543,
+      "importance_score": 0.5543,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8725,
+        "recency": 0.9064,
         "story_heat": 0.5
       },
       "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-22T17:21:32Z",
-      "latest_at": "2026-12-22T17:51:57.592000Z",
+      "earliest_at": "2026-12-22T20:55:36.186446Z",
+      "latest_at": "2026-12-22T22:40:46Z",
       "primary_item": {
-        "id": "ccf5a279929e51e35bbd39a633547373fa21c202",
-        "title": "Claude Opus 5.6 默认要求保留数据",
-        "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-        "source": "claude.com",
+        "id": "aef49e6535e77b17762578b89d8d9f810563e131",
+        "title": "OpenAI 安全案例方法的更新 / An update on OpenAI's approach to safety cases",
+        "url": "https://openai.com/index/openai-safety-cases-update",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
+      }
+    },
+    {
+      "story_id": "story_eabb91c16847",
+      "title": "我不同意由人工智能公司统治",
+      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
+      "primary_url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
+      "source": "humanparadox.org",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "027d67a124d476652157bbea200e1ffaf264cbed",
+          "title": "我不同意由人工智能公司统治",
+          "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
+          "source": "humanparadox.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-22T22:39:37.398000Z"
+        },
+        {
+          "id": "0ca6a7f408bf02e402f71acd895be1698850d78b",
+          "title": "我不同意由人工智能公司统治 / I do not consent to be governed by AI corporations",
+          "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-22T19:28:08Z"
+        },
+        {
+          "id": "0532c8f76c310cb5a43278ec07d633572581145e",
+          "title": "我不同意接受人工智能公司的管辖 / I do not consent to be governed by AI corporations",
+          "url": "https://news.ycombinator.com/item?id=51011848",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-22T19:28:08Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews",
+        "humanparadox.org"
+      ],
+      "items": [
+        {
+          "id": "027d67a124d476652157bbea200e1ffaf264cbed",
+          "title": "我不同意由人工智能公司统治",
+          "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
+          "source": "humanparadox.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-22T22:39:37.398000Z"
+        },
+        {
+          "id": "0ca6a7f408bf02e402f71acd895be1698850d78b",
+          "title": "我不同意由人工智能公司统治 / I do not consent to be governed by AI corporations",
+          "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-22T19:28:08Z"
+        },
+        {
+          "id": "0532c8f76c310cb5a43278ec07d633572581145e",
+          "title": "我不同意接受人工智能公司的管辖 / I do not consent to be governed by AI corporations",
+          "url": "https://news.ycombinator.com/item?id=51011848",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-22T19:28:08Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5541,
+      "importance": 0.5541,
+      "importance_score": 0.5541,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9056,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-22T19:28:08Z",
+      "latest_at": "2026-12-22T22:39:37.398000Z",
+      "primary_item": {
+        "id": "027d67a124d476652157bbea200e1ffaf264cbed",
+        "title": "我不同意由人工智能公司统治",
+        "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
+        "source": "humanparadox.org",
         "source_name": "Buzzing"
       }
     },
     {
-      "story_id": "story_7b480c91428f",
-      "title": "Anthropic 正在速通“信任”难题",
-      "url": "https://news.ycombinator.com/item?id=51010557",
-      "primary_url": "https://news.ycombinator.com/item?id=51010557",
+      "story_id": "story_1f2a872a86ba",
+      "title": "Cloudflare 的 Responsible AI 页面不再声称他们不会用你的数据训练 LLM",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "primary_url": "https://news.ycombinator.com/item?id=51016411",
       "source": "news.ycombinator.com",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "2ccdea86c6d8418daf20415f31926aae38ee4729",
-          "title": "Anthropic 正在速通“信任”难题",
-          "url": "https://news.ycombinator.com/item?id=51010557",
+          "id": "c3deb011b597e2c760c5497052c4e0a4a9f69f1e",
+          "title": "Cloudflare 的 Responsible AI 页面不再声称他们不会用你的数据训练 LLM",
+          "url": "https://news.ycombinator.com/item?id=51016411",
           "source": "news.ycombinator.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-22T20:47:37.740000Z"
+          "published_at": "2026-12-23T00:33:22.384000Z"
         },
         {
-          "id": "54a81623337eef24b612f9bc07c3c69d1d69d030",
-          "title": "Anthropic 正在速通“信任”难题 / Anthropic is speedrunning the \"trust\" problem",
-          "url": "https://news.ycombinator.com/item?id=51010557",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-22T18:00:00Z"
+          "id": "ed82bbaed3433917f79161de84d5ee2f506cac1e",
+          "title": "Cloudflare 的 Responsible AI 页面不再声称他们不会用你的数据训练 LLM / Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+          "url": "https://news.ycombinator.com/item?id=51016411",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T00:28:03Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News",
+        "hackernews",
         "news.ycombinator.com"
       ],
       "items": [
         {
-          "id": "2ccdea86c6d8418daf20415f31926aae38ee4729",
-          "title": "Anthropic 正在速通“信任”难题",
-          "url": "https://news.ycombinator.com/item?id=51010557",
+          "id": "c3deb011b597e2c760c5497052c4e0a4a9f69f1e",
+          "title": "Cloudflare 的 Responsible AI 页面不再声称他们不会用你的数据训练 LLM",
+          "url": "https://news.ycombinator.com/item?id=51016411",
           "source": "news.ycombinator.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-22T20:47:37.740000Z"
+          "published_at": "2026-12-23T00:33:22.384000Z"
         },
         {
-          "id": "54a81623337eef24b612f9bc07c3c69d1d69d030",
-          "title": "Anthropic 正在速通“信任”难题 / Anthropic is speedrunning the \"trust\" problem",
-          "url": "https://news.ycombinator.com/item?id=51010557",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-22T18:00:00Z"
+          "id": "ed82bbaed3433917f79161de84d5ee2f506cac1e",
+          "title": "Cloudflare 的 Responsible AI 页面不再声称他们不会用你的数据训练 LLM / Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+          "url": "https://news.ycombinator.com/item?id=51016411",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T00:28:03Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5469,
-      "importance": 0.5469,
-      "importance_score": 0.5469,
+      "score": 0.5449,
+      "importance": 0.5449,
+      "importance_score": 0.5449,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9945,
+        "recency": 0.9846,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-22T18:00:00Z",
-      "latest_at": "2026-12-22T20:47:37.740000Z",
+      "earliest_at": "2026-12-23T00:28:03Z",
+      "latest_at": "2026-12-23T00:33:22.384000Z",
       "primary_item": {
-        "id": "2ccdea86c6d8418daf20415f31926aae38ee4729",
-        "title": "Anthropic 正在速通“信任”难题",
-        "url": "https://news.ycombinator.com/item?id=51010557",
+        "id": "c3deb011b597e2c760c5497052c4e0a4a9f69f1e",
+        "title": "Cloudflare 的 Responsible AI 页面不再声称他们不会用你的数据训练 LLM",
+        "url": "https://news.ycombinator.com/item?id=51016411",
         "source": "news.ycombinator.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_b25022c8760d",
+      "title": "Mistral 推出全新 Max-Tier：Vibe 用量达 1,800 美元",
+      "url": "https://mistral.ai/pricing",
+      "primary_url": "https://mistral.ai/pricing",
+      "source": "mistral.ai",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "fc0166b9486803c2457717a74996714858ae1d81",
+          "title": "Mistral 推出全新 Max-Tier：Vibe 用量达 1,800 美元",
+          "url": "https://mistral.ai/pricing",
+          "source": "mistral.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T00:33:22.380000Z"
+        },
+        {
+          "id": "39cdee90f630794ed975c66cbbeac1f50ebaf087",
+          "title": "Mistral 推出全新 Max-Tier：Vibe 用量达 1,800 美元 / Mistral launching new Max-Tier: $1.8k in Vibe usage",
+          "url": "https://mistral.ai/pricing",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-22T22:02:33Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "mistral.ai"
+      ],
+      "items": [
+        {
+          "id": "fc0166b9486803c2457717a74996714858ae1d81",
+          "title": "Mistral 推出全新 Max-Tier：Vibe 用量达 1,800 美元",
+          "url": "https://mistral.ai/pricing",
+          "source": "mistral.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T00:33:22.380000Z"
+        },
+        {
+          "id": "39cdee90f630794ed975c66cbbeac1f50ebaf087",
+          "title": "Mistral 推出全新 Max-Tier：Vibe 用量达 1,800 美元 / Mistral launching new Max-Tier: $1.8k in Vibe usage",
+          "url": "https://mistral.ai/pricing",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-22T22:02:33Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5449,
+      "importance": 0.5449,
+      "importance_score": 0.5449,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9846,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-22T22:02:33Z",
+      "latest_at": "2026-12-23T00:33:22.380000Z",
+      "primary_item": {
+        "id": "fc0166b9486803c2457717a74996714858ae1d81",
+        "title": "Mistral 推出全新 Max-Tier：Vibe 用量达 1,800 美元",
+        "url": "https://mistral.ai/pricing",
+        "source": "mistral.ai",
         "source_name": "Buzzing"
       }
     }
