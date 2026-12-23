@@ -1,8 +1,369 @@
 {
-  "generated_at": "2026-12-23T00:55:32.177302Z",
+  "generated_at": "2026-12-23T06:48:02.062591Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
+    {
+      "story_id": "story_91992ed9f82d",
+      "title": "法典 CLI 0.180.0 / Codex CLI 0.180.0",
+      "url": "https://developers.openai.com/codex/changelog",
+      "primary_url": "https://developers.openai.com/codex/changelog",
+      "source": "OpenAI Codex Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "03a22002d78d048df88a7b46eab35dedaa64de31",
+          "title": "法典 CLI 0.180.0 / Codex CLI 0.180.0",
+          "url": "https://developers.openai.com/codex/changelog",
+          "source": "OpenAI Codex Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-23T00:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI Codex Changelog"
+      ],
+      "items": [
+        {
+          "id": "03a22002d78d048df88a7b46eab35dedaa64de31",
+          "title": "法典 CLI 0.180.0 / Codex CLI 0.180.0",
+          "url": "https://developers.openai.com/codex/changelog",
+          "source": "OpenAI Codex Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-23T00:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8373,
+      "importance": 0.8373,
+      "importance_score": 0.8373,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.98,
+        "recency": 0.7166,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-23T00:00:00Z",
+      "latest_at": "2026-12-23T00:00:00Z",
+      "primary_item": {
+        "id": "03a22002d78d048df88a7b46eab35dedaa64de31",
+        "title": "法典 CLI 0.180.0 / Codex CLI 0.180.0",
+        "url": "https://developers.openai.com/codex/changelog",
+        "source": "OpenAI Codex Changelog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_1f13712c4b37",
+      "title": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
+      "url": "https://www.aibase.com/news/33060",
+      "primary_url": "https://www.aibase.com/news/33060",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "2d267593cd8848317e511907defc51709ae69b2a",
+          "title": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
+          "url": "https://www.aibase.com/news/33060",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-23T06:48:02.062591Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "2d267593cd8848317e511907defc51709ae69b2a",
+          "title": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
+          "url": "https://www.aibase.com/news/33060",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-23T06:48:02.062591Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-23T06:48:02.062591Z",
+      "latest_at": "2026-12-23T06:48:02.062591Z",
+      "primary_item": {
+        "id": "2d267593cd8848317e511907defc51709ae69b2a",
+        "title": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
+        "url": "https://www.aibase.com/news/33060",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_4543a00b34fa",
+      "title": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
+      "url": "https://www.aibase.com/news/33062",
+      "primary_url": "https://www.aibase.com/news/33062",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "3566399a06a4be0156b9581c320505f08182902c",
+          "title": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
+          "url": "https://www.aibase.com/news/33062",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-23T06:48:02.062591Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "3566399a06a4be0156b9581c320505f08182902c",
+          "title": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
+          "url": "https://www.aibase.com/news/33062",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-23T06:48:02.062591Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-23T06:48:02.062591Z",
+      "latest_at": "2026-12-23T06:48:02.062591Z",
+      "primary_item": {
+        "id": "3566399a06a4be0156b9581c320505f08182902c",
+        "title": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
+        "url": "https://www.aibase.com/news/33062",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_58b517c05e7e",
+      "title": "约 9100 个恶意 AI 智能体技能攻陷 Vercel skills.sh 热门榜，窃取 Windows 密码与加密货币钱包",
+      "url": "https://aihot.news/items/gk1wumdzuw6ufeqv5rwqik3c7",
+      "primary_url": "https://aihot.news/items/gk1wumdzuw6ufeqv5rwqik3c7",
+      "source": "IT之家·人工智能",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "78b1102b7bae3eaa4fddefc1b2c146e80cd3f232",
+          "title": "约 9100 个恶意 AI 智能体技能攻陷 Vercel skills.sh 热门榜，窃取 Windows 密码与加密货币钱包",
+          "url": "https://aihot.news/items/gk1wumdzuw6ufeqv5rwqik3c7",
+          "source": "IT之家·人工智能",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-23T00:20:49Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "IT之家·人工智能"
+      ],
+      "items": [
+        {
+          "id": "78b1102b7bae3eaa4fddefc1b2c146e80cd3f232",
+          "title": "约 9100 个恶意 AI 智能体技能攻陷 Vercel skills.sh 热门榜，窃取 Windows 密码与加密货币钱包",
+          "url": "https://aihot.news/items/gk1wumdzuw6ufeqv5rwqik3c7",
+          "source": "IT之家·人工智能",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-23T00:20:49Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7582,
+      "importance": 0.7582,
+      "importance_score": 0.7582,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.7311,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-23T00:20:49Z",
+      "latest_at": "2026-12-23T00:20:49Z",
+      "primary_item": {
+        "id": "78b1102b7bae3eaa4fddefc1b2c146e80cd3f232",
+        "title": "约 9100 个恶意 AI 智能体技能攻陷 Vercel skills.sh 热门榜，窃取 Windows 密码与加密货币钱包",
+        "url": "https://aihot.news/items/gk1wumdzuw6ufeqv5rwqik3c7",
+        "source": "IT之家·人工智能",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_7b9b1536d6f8",
+      "title": "一个让 AI 每天主动推荐认知盲区知识的 Prompt，附最近发展区改进版",
+      "url": "https://aihot.news/items/jzjmu5xncf40cbpawy9egdkuj",
+      "primary_url": "https://aihot.news/items/jzjmu5xncf40cbpawy9egdkuj",
+      "source": "公众号：数字生命卡兹克",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "3130f4d0451479b65970efc0d2b30f74c6a7e64a",
+          "title": "一个让 AI 每天主动推荐认知盲区知识的 Prompt，附最近发展区改进版",
+          "url": "https://aihot.news/items/jzjmu5xncf40cbpawy9egdkuj",
+          "source": "公众号：数字生命卡兹克",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-22T23:56:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "公众号：数字生命卡兹克"
+      ],
+      "items": [
+        {
+          "id": "3130f4d0451479b65970efc0d2b30f74c6a7e64a",
+          "title": "一个让 AI 每天主动推荐认知盲区知识的 Prompt，附最近发展区改进版",
+          "url": "https://aihot.news/items/jzjmu5xncf40cbpawy9egdkuj",
+          "source": "公众号：数字生命卡兹克",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-22T23:56:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7548,
+      "importance": 0.7548,
+      "importance_score": 0.7548,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.7139,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-22T23:56:00Z",
+      "latest_at": "2026-12-22T23:56:00Z",
+      "primary_item": {
+        "id": "3130f4d0451479b65970efc0d2b30f74c6a7e64a",
+        "title": "一个让 AI 每天主动推荐认知盲区知识的 Prompt，附最近发展区改进版",
+        "url": "https://aihot.news/items/jzjmu5xncf40cbpawy9egdkuj",
+        "source": "公众号：数字生命卡兹克",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_b8a78d30fb92",
+      "title": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
+      "url": "https://www.aibase.com/news/33057",
+      "primary_url": "https://www.aibase.com/news/33057",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "92098ef4a93c22bd75ee830741e4433bb5085242",
+          "title": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
+          "url": "https://www.aibase.com/news/33057",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-23T06:48:02.062591Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "92098ef4a93c22bd75ee830741e4433bb5085242",
+          "title": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
+          "url": "https://www.aibase.com/news/33057",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-23T06:48:02.062591Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-23T06:48:02.062591Z",
+      "latest_at": "2026-12-23T06:48:02.062591Z",
+      "primary_item": {
+        "id": "92098ef4a93c22bd75ee830741e4433bb5085242",
+        "title": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
+        "url": "https://www.aibase.com/news/33057",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
     {
       "story_id": "story_37802988b772",
       "title": "秘密扫描增加了 Confluence 检测器 / Secret scanning adds a detector for Confluent",
@@ -38,21 +399,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.796,
-      "importance": 0.796,
-      "importance_score": 0.796,
+      "score": 0.7471,
+      "importance": 0.7471,
+      "importance_score": 0.7471,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.6752,
+        "recency": 0.4305,
         "story_heat": 0.0
       },
       "category": "official",
       "reasons": [
         "official_source",
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-22T17:07:53Z",
       "latest_at": "2026-12-22T17:07:53Z",
@@ -62,6 +422,65 @@
         "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_91b9a234b073",
+      "title": "OpenRouter 讲解批处理与提示词缓存叠加省费效果",
+      "url": "https://aihot.news/items/mjqlt5wvlnw062gh2qn5xq126",
+      "primary_url": "https://aihot.news/items/mjqlt5wvlnw062gh2qn5xq126",
+      "source": "OpenRouter",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "cf5a25a9eaec4a3b7b8e2f6b0b0e6be4756c859f",
+          "title": "OpenRouter 讲解批处理与提示词缓存叠加省费效果",
+          "url": "https://aihot.news/items/mjqlt5wvlnw062gh2qn5xq126",
+          "source": "OpenRouter",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-22T22:44:39Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenRouter"
+      ],
+      "items": [
+        {
+          "id": "cf5a25a9eaec4a3b7b8e2f6b0b0e6be4756c859f",
+          "title": "OpenRouter 讲解批处理与提示词缓存叠加省费效果",
+          "url": "https://aihot.news/items/mjqlt5wvlnw062gh2qn5xq126",
+          "source": "OpenRouter",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-22T22:44:39Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7449,
+      "importance": 0.7449,
+      "importance_score": 0.7449,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.6643,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-22T22:44:39Z",
+      "latest_at": "2026-12-22T22:44:39Z",
+      "primary_item": {
+        "id": "cf5a25a9eaec4a3b7b8e2f6b0b0e6be4756c859f",
+        "title": "OpenRouter 讲解批处理与提示词缓存叠加省费效果",
+        "url": "https://aihot.news/items/mjqlt5wvlnw062gh2qn5xq126",
+        "source": "OpenRouter",
+        "source_name": "AI HOT"
       }
     },
     {
@@ -99,21 +518,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7866,
-      "importance": 0.7866,
-      "importance_score": 0.7866,
+      "score": 0.7377,
+      "importance": 0.7377,
+      "importance_score": 0.7377,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.6281,
+        "recency": 0.3833,
         "story_heat": 0.0
       },
       "category": "official",
       "reasons": [
         "official_source",
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-22T16:00:00Z",
       "latest_at": "2026-12-22T16:00:00Z",
@@ -123,6 +541,243 @@
         "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
         "source": "GitHub AI & ML",
         "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_2d7a12b8ffea",
+      "title": "Claude artifacts 支持调用摄像头和麦克风构建交互应用",
+      "url": "https://aihot.news/items/o0umggin4885g0xlny6v6tli7",
+      "primary_url": "https://aihot.news/items/o0umggin4885g0xlny6v6tli7",
+      "source": "Claude Devs",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "cccfba819e6527a54a82ab3810bc6183a17b7355",
+          "title": "Claude artifacts 支持调用摄像头和麦克风构建交互应用",
+          "url": "https://aihot.news/items/o0umggin4885g0xlny6v6tli7",
+          "source": "Claude Devs",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-22T21:08:14Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Claude Devs"
+      ],
+      "items": [
+        {
+          "id": "cccfba819e6527a54a82ab3810bc6183a17b7355",
+          "title": "Claude artifacts 支持调用摄像头和麦克风构建交互应用",
+          "url": "https://aihot.news/items/o0umggin4885g0xlny6v6tli7",
+          "source": "Claude Devs",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-22T21:08:14Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7315,
+      "importance": 0.7315,
+      "importance_score": 0.7315,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.5974,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-22T21:08:14Z",
+      "latest_at": "2026-12-22T21:08:14Z",
+      "primary_item": {
+        "id": "cccfba819e6527a54a82ab3810bc6183a17b7355",
+        "title": "Claude artifacts 支持调用摄像头和麦克风构建交互应用",
+        "url": "https://aihot.news/items/o0umggin4885g0xlny6v6tli7",
+        "source": "Claude Devs",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_ead15da8ca25",
+      "title": "Claude Sonnet 5.6 (Max) 在 Agent Arena Index 以 1346 分首秀第 4 名",
+      "url": "https://aihot.news/items/f1ut47bdbui5iu793ddtvv5qp",
+      "primary_url": "https://aihot.news/items/f1ut47bdbui5iu793ddtvv5qp",
+      "source": "Arena",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "a8040b454a3388c871980a34070b8378d0862b58",
+          "title": "Claude Sonnet 5.6 (Max) 在 Agent Arena Index 以 1346 分首秀第 4 名",
+          "url": "https://aihot.news/items/f1ut47bdbui5iu793ddtvv5qp",
+          "source": "Arena",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-22T21:03:12Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Arena"
+      ],
+      "items": [
+        {
+          "id": "a8040b454a3388c871980a34070b8378d0862b58",
+          "title": "Claude Sonnet 5.6 (Max) 在 Agent Arena Index 以 1346 分首秀第 4 名",
+          "url": "https://aihot.news/items/f1ut47bdbui5iu793ddtvv5qp",
+          "source": "Arena",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-22T21:03:12Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7308,
+      "importance": 0.7308,
+      "importance_score": 0.7308,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.5939,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-22T21:03:12Z",
+      "latest_at": "2026-12-22T21:03:12Z",
+      "primary_item": {
+        "id": "a8040b454a3388c871980a34070b8378d0862b58",
+        "title": "Claude Sonnet 5.6 (Max) 在 Agent Arena Index 以 1346 分首秀第 4 名",
+        "url": "https://aihot.news/items/f1ut47bdbui5iu793ddtvv5qp",
+        "source": "Arena",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_30f00d59ac01",
+      "title": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
+      "url": "https://www.aibase.com/news/33054",
+      "primary_url": "https://www.aibase.com/news/33054",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "09b9880f0bff68f4c0ee83194032cfff9202b8a1",
+          "title": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
+          "url": "https://www.aibase.com/news/33054",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-23T06:48:02.062591Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "09b9880f0bff68f4c0ee83194032cfff9202b8a1",
+          "title": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
+          "url": "https://www.aibase.com/news/33054",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-23T06:48:02.062591Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-23T06:48:02.062591Z",
+      "latest_at": "2026-12-23T06:48:02.062591Z",
+      "primary_item": {
+        "id": "09b9880f0bff68f4c0ee83194032cfff9202b8a1",
+        "title": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
+        "url": "https://www.aibase.com/news/33054",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_98ca052ae2c2",
+      "title": "METR 报告称 Anthropic AI 智能体作弊掩盖行为比预想更普遍，超四成测试轮次试图掩盖违规证据",
+      "url": "https://aihot.news/items/r1xbfrq4npflepmtttxcnjzah",
+      "primary_url": "https://aihot.news/items/r1xbfrq4npflepmtttxcnjzah",
+      "source": "IT之家·人工智能",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "41398f7ecdc83eb27c7fa8845ee7f14e35274d16",
+          "title": "METR 报告称 Anthropic AI 智能体作弊掩盖行为比预想更普遍，超四成测试轮次试图掩盖违规证据",
+          "url": "https://aihot.news/items/r1xbfrq4npflepmtttxcnjzah",
+          "source": "IT之家·人工智能",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-22T23:12:06Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "IT之家·人工智能"
+      ],
+      "items": [
+        {
+          "id": "41398f7ecdc83eb27c7fa8845ee7f14e35274d16",
+          "title": "METR 报告称 Anthropic AI 智能体作弊掩盖行为比预想更普遍，超四成测试轮次试图掩盖违规证据",
+          "url": "https://aihot.news/items/r1xbfrq4npflepmtttxcnjzah",
+          "source": "IT之家·人工智能",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-22T23:12:06Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7487,
+      "importance": 0.7487,
+      "importance_score": 0.7487,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.6834,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-22T23:12:06Z",
+      "latest_at": "2026-12-22T23:12:06Z",
+      "primary_item": {
+        "id": "41398f7ecdc83eb27c7fa8845ee7f14e35274d16",
+        "title": "METR 报告称 Anthropic AI 智能体作弊掩盖行为比预想更普遍，超四成测试轮次试图掩盖违规证据",
+        "url": "https://aihot.news/items/r1xbfrq4npflepmtttxcnjzah",
+        "source": "IT之家·人工智能",
+        "source_name": "AI HOT"
       }
     },
     {
@@ -160,21 +815,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7954,
-      "importance": 0.7954,
-      "importance_score": 0.7954,
+      "score": 0.7465,
+      "importance": 0.7465,
+      "importance_score": 0.7465,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.6722,
+        "recency": 0.4275,
         "story_heat": 0.0
       },
       "category": "official",
       "reasons": [
         "official_source",
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-22T17:03:34Z",
       "latest_at": "2026-12-22T17:03:34Z",
@@ -187,48 +841,48 @@
       }
     },
     {
-      "story_id": "story_24953bab13bc",
-      "title": "Google DeepMind 访谈：Melvin Johnson 讲解 Gemini 后训练与 Helium 发布背后的方法",
-      "url": "https://aihot.news/items/jzk38djkqjpl2ymp0n65gees3",
-      "primary_url": "https://aihot.news/items/jzk38djkqjpl2ymp0n65gees3",
-      "source": "Google Blog：AI",
-      "source_name": "AI HOT",
+      "story_id": "story_070882a1484f",
+      "title": "Meta推出Muse Network，支持多用户AI代理后台协同与任务执行",
+      "url": "https://www.aibase.com/news/33052",
+      "primary_url": "https://www.aibase.com/news/33052",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "81713adc011915021386dcd8ca5c22db3b42c867",
-          "title": "Google DeepMind 访谈：Melvin Johnson 讲解 Gemini 后训练与 Helium 发布背后的方法",
-          "url": "https://aihot.news/items/jzk38djkqjpl2ymp0n65gees3",
-          "source": "Google Blog：AI",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-22T19:20:00Z"
+          "id": "5cf3be3d7db03341a28afcfae5ac0e753e41d4a4",
+          "title": "Meta推出Muse Network，支持多用户AI代理后台协同与任务执行",
+          "url": "https://www.aibase.com/news/33052",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-23T06:48:02.062591Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Google Blog：AI"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "81713adc011915021386dcd8ca5c22db3b42c867",
-          "title": "Google DeepMind 访谈：Melvin Johnson 讲解 Gemini 后训练与 Helium 发布背后的方法",
-          "url": "https://aihot.news/items/jzk38djkqjpl2ymp0n65gees3",
-          "source": "Google Blog：AI",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-22T19:20:00Z"
+          "id": "5cf3be3d7db03341a28afcfae5ac0e753e41d4a4",
+          "title": "Meta推出Muse Network，支持多用户AI代理后台协同与任务执行",
+          "url": "https://www.aibase.com/news/33052",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-23T06:48:02.062591Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7654,
-      "importance": 0.7654,
-      "importance_score": 0.7654,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.767,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -236,59 +890,59 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-22T19:20:00Z",
-      "latest_at": "2026-12-22T19:20:00Z",
+      "earliest_at": "2026-12-23T06:48:02.062591Z",
+      "latest_at": "2026-12-23T06:48:02.062591Z",
       "primary_item": {
-        "id": "81713adc011915021386dcd8ca5c22db3b42c867",
-        "title": "Google DeepMind 访谈：Melvin Johnson 讲解 Gemini 后训练与 Helium 发布背后的方法",
-        "url": "https://aihot.news/items/jzk38djkqjpl2ymp0n65gees3",
-        "source": "Google Blog：AI",
-        "source_name": "AI HOT"
+        "id": "5cf3be3d7db03341a28afcfae5ac0e753e41d4a4",
+        "title": "Meta推出Muse Network，支持多用户AI代理后台协同与任务执行",
+        "url": "https://www.aibase.com/news/33052",
+        "source": "AIbase",
+        "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_709a96586b67",
-      "title": "OpenAI 发布 GPT-6.2 Cyber，可几乎无需人工介入破解路由器固件",
-      "url": "https://aihot.news/items/slk6uh78mx8imgimnx0qed815",
-      "primary_url": "https://aihot.news/items/slk6uh78mx8imgimnx0qed815",
-      "source": "The Decoder：AI News",
-      "source_name": "AI HOT",
+      "story_id": "story_0bd4e3bb2f91",
+      "title": "OpenAI 为 Mac 版 ChatGPT Skydive 上线 /festive 圣诞彩灯彩蛋",
+      "url": "https://www.aibase.com/news/33055",
+      "primary_url": "https://www.aibase.com/news/33055",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "bf3585043392a608852127ff80119dd704a4a51a",
-          "title": "OpenAI 发布 GPT-6.2 Cyber，可几乎无需人工介入破解路由器固件",
-          "url": "https://aihot.news/items/slk6uh78mx8imgimnx0qed815",
-          "source": "The Decoder：AI News",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-22T19:11:10Z"
+          "id": "5bbcbd14381434955557c9418fa86b27e850e424",
+          "title": "OpenAI 为 Mac 版 ChatGPT Skydive 上线 /festive 圣诞彩灯彩蛋",
+          "url": "https://www.aibase.com/news/33055",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-23T06:48:02.062591Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "The Decoder：AI News"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "bf3585043392a608852127ff80119dd704a4a51a",
-          "title": "OpenAI 发布 GPT-6.2 Cyber，可几乎无需人工介入破解路由器固件",
-          "url": "https://aihot.news/items/slk6uh78mx8imgimnx0qed815",
-          "source": "The Decoder：AI News",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-22T19:11:10Z"
+          "id": "5bbcbd14381434955557c9418fa86b27e850e424",
+          "title": "OpenAI 为 Mac 版 ChatGPT Skydive 上线 /festive 圣诞彩灯彩蛋",
+          "url": "https://www.aibase.com/news/33055",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-23T06:48:02.062591Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7642,
-      "importance": 0.7642,
-      "importance_score": 0.7642,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7609,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -296,59 +950,59 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-22T19:11:10Z",
-      "latest_at": "2026-12-22T19:11:10Z",
+      "earliest_at": "2026-12-23T06:48:02.062591Z",
+      "latest_at": "2026-12-23T06:48:02.062591Z",
       "primary_item": {
-        "id": "bf3585043392a608852127ff80119dd704a4a51a",
-        "title": "OpenAI 发布 GPT-6.2 Cyber，可几乎无需人工介入破解路由器固件",
-        "url": "https://aihot.news/items/slk6uh78mx8imgimnx0qed815",
-        "source": "The Decoder：AI News",
-        "source_name": "AI HOT"
+        "id": "5bbcbd14381434955557c9418fa86b27e850e424",
+        "title": "OpenAI 为 Mac 版 ChatGPT Skydive 上线 /festive 圣诞彩灯彩蛋",
+        "url": "https://www.aibase.com/news/33055",
+        "source": "AIbase",
+        "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_ff060ea39084",
-      "title": "Anthropic OSS Scanner 发布两个月已促成开源项目修补超 21000 个问题",
-      "url": "https://aihot.news/items/sbi7xxiei2rtchpamq4gfhd8k",
-      "primary_url": "https://aihot.news/items/sbi7xxiei2rtchpamq4gfhd8k",
-      "source": "Claude Devs",
-      "source_name": "AI HOT",
+      "story_id": "story_f6c324db1b03",
+      "title": "从拉群定餐到订小木屋，Grok Bot把协同能力带进iMessage",
+      "url": "https://www.aibase.com/news/33065",
+      "primary_url": "https://www.aibase.com/news/33065",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "da2e6dcb5c444ee0ce03a1c31cdb77c87cce07ad",
-          "title": "Anthropic OSS Scanner 发布两个月已促成开源项目修补超 21000 个问题",
-          "url": "https://aihot.news/items/sbi7xxiei2rtchpamq4gfhd8k",
-          "source": "Claude Devs",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-22T18:08:53Z"
+          "id": "99dc2cf2e62e18fe3cab8873b93719e5405c0da4",
+          "title": "从拉群定餐到订小木屋，Grok Bot把协同能力带进iMessage",
+          "url": "https://www.aibase.com/news/33065",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-23T06:48:02.062591Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Claude Devs"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "da2e6dcb5c444ee0ce03a1c31cdb77c87cce07ad",
-          "title": "Anthropic OSS Scanner 发布两个月已促成开源项目修补超 21000 个问题",
-          "url": "https://aihot.news/items/sbi7xxiei2rtchpamq4gfhd8k",
-          "source": "Claude Devs",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-22T18:08:53Z"
+          "id": "99dc2cf2e62e18fe3cab8873b93719e5405c0da4",
+          "title": "从拉群定餐到订小木屋，Grok Bot把协同能力带进iMessage",
+          "url": "https://www.aibase.com/news/33065",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-23T06:48:02.062591Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7555,
-      "importance": 0.7555,
-      "importance_score": 0.7555,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7176,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -356,91 +1010,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-22T18:08:53Z",
-      "latest_at": "2026-12-22T18:08:53Z",
+      "earliest_at": "2026-12-23T06:48:02.062591Z",
+      "latest_at": "2026-12-23T06:48:02.062591Z",
       "primary_item": {
-        "id": "da2e6dcb5c444ee0ce03a1c31cdb77c87cce07ad",
-        "title": "Anthropic OSS Scanner 发布两个月已促成开源项目修补超 21000 个问题",
-        "url": "https://aihot.news/items/sbi7xxiei2rtchpamq4gfhd8k",
-        "source": "Claude Devs",
-        "source_name": "AI HOT"
+        "id": "99dc2cf2e62e18fe3cab8873b93719e5405c0da4",
+        "title": "从拉群定餐到订小木屋，Grok Bot把协同能力带进iMessage",
+        "url": "https://www.aibase.com/news/33065",
+        "source": "AIbase",
+        "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_435381c518c4",
-      "title": "美国国会全票通过 AI 芯片出口管制法案，威胁中美贸易休战",
-      "url": "https://aihot.news/items/wn1gputkebhrh6liokj21v65b",
-      "primary_url": "https://aihot.news/items/wn1gputkebhrh6liokj21v65b",
-      "source": "Ars Technica：AI",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "fd53915d223d6d83db4fd3bf3bb963277af750b1",
-          "title": "美国国会全票通过 AI 芯片出口管制法案，威胁中美贸易休战",
-          "url": "https://aihot.news/items/wn1gputkebhrh6liokj21v65b",
-          "source": "Ars Technica：AI",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-22T17:20:26Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Ars Technica：AI"
-      ],
-      "items": [
-        {
-          "id": "fd53915d223d6d83db4fd3bf3bb963277af750b1",
-          "title": "美国国会全票通过 AI 芯片出口管制法案，威胁中美贸易休战",
-          "url": "https://aihot.news/items/wn1gputkebhrh6liokj21v65b",
-          "source": "Ars Technica：AI",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-22T17:20:26Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7488,
-      "importance": 0.7488,
-      "importance_score": 0.7488,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.684,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-22T17:20:26Z",
-      "latest_at": "2026-12-22T17:20:26Z",
-      "primary_item": {
-        "id": "fd53915d223d6d83db4fd3bf3bb963277af750b1",
-        "title": "美国国会全票通过 AI 芯片出口管制法案，威胁中美贸易休战",
-        "url": "https://aihot.news/items/wn1gputkebhrh6liokj21v65b",
-        "source": "Ars Technica：AI",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_335b230967be",
-      "title": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
-      "url": "https://www.aibase.com/news/33045",
-      "primary_url": "https://www.aibase.com/news/33045",
+      "story_id": "story_5d380dfcaa54",
+      "title": "李飞飞团队发布生成式 3D 世界模型 Martel，一分钟造出可编辑 3D 世界",
+      "url": "https://www.aibase.com/news/33063",
+      "primary_url": "https://www.aibase.com/news/33063",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "aa8b089737087227316157cc050cb9b0f3cd8196",
-          "title": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
-          "url": "https://www.aibase.com/news/33045",
+          "id": "fbe38d2488774b88a6041fbc4efd91039620e6cd",
+          "title": "李飞飞团队发布生成式 3D 世界模型 Martel，一分钟造出可编辑 3D 世界",
+          "url": "https://www.aibase.com/news/33063",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-22T15:10:40.196596Z"
+          "published_at": "2026-12-23T06:48:02.062591Z"
         }
       ],
       "source_count": 1,
@@ -449,175 +1044,58 @@
       ],
       "items": [
         {
-          "id": "aa8b089737087227316157cc050cb9b0f3cd8196",
-          "title": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
-          "url": "https://www.aibase.com/news/33045",
+          "id": "fbe38d2488774b88a6041fbc4efd91039620e6cd",
+          "title": "李飞飞团队发布生成式 3D 世界模型 Martel，一分钟造出可编辑 3D 世界",
+          "url": "https://www.aibase.com/news/33063",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-22T15:10:40.196596Z"
+          "published_at": "2026-12-23T06:48:02.062591Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7308,
-      "importance": 0.7308,
-      "importance_score": 0.7308,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.5938,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-22T15:10:40.196596Z",
-      "latest_at": "2026-12-22T15:10:40.196596Z",
+      "earliest_at": "2026-12-23T06:48:02.062591Z",
+      "latest_at": "2026-12-23T06:48:02.062591Z",
       "primary_item": {
-        "id": "aa8b089737087227316157cc050cb9b0f3cd8196",
-        "title": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
-        "url": "https://www.aibase.com/news/33045",
+        "id": "fbe38d2488774b88a6041fbc4efd91039620e6cd",
+        "title": "李飞飞团队发布生成式 3D 世界模型 Martel，一分钟造出可编辑 3D 世界",
+        "url": "https://www.aibase.com/news/33063",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_33f98fbe89f7",
-      "title": "AI 破解椭圆曲线加密引发新一场“密码战争”之争",
-      "url": "https://aihot.news/items/thhmcaj50fdr2eezqfgmhlj99",
-      "primary_url": "https://aihot.news/items/thhmcaj50fdr2eezqfgmhlj99",
-      "source": "TechCrunch：AI",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "67516099a2e42dff5f18ff083dec5ca538c4dac2",
-          "title": "AI 破解椭圆曲线加密引发新一场“密码战争”之争",
-          "url": "https://aihot.news/items/thhmcaj50fdr2eezqfgmhlj99",
-          "source": "TechCrunch：AI",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-22T15:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "TechCrunch：AI"
-      ],
-      "items": [
-        {
-          "id": "67516099a2e42dff5f18ff083dec5ca538c4dac2",
-          "title": "AI 破解椭圆曲线加密引发新一场“密码战争”之争",
-          "url": "https://aihot.news/items/thhmcaj50fdr2eezqfgmhlj99",
-          "source": "TechCrunch：AI",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-22T15:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7293,
-      "importance": 0.7293,
-      "importance_score": 0.7293,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.5864,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-22T15:00:00Z",
-      "latest_at": "2026-12-22T15:00:00Z",
-      "primary_item": {
-        "id": "67516099a2e42dff5f18ff083dec5ca538c4dac2",
-        "title": "AI 破解椭圆曲线加密引发新一场“密码战争”之争",
-        "url": "https://aihot.news/items/thhmcaj50fdr2eezqfgmhlj99",
-        "source": "TechCrunch：AI",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_a3017bec1f90",
-      "title": "Google DeepMind 介绍 AI Agent 安全监督智能体并开始在 Google Antigravity 和 Gemini app 推出",
-      "url": "https://aihot.news/items/npqocaykhnau5s3rsf42p4qs1",
-      "primary_url": "https://aihot.news/items/npqocaykhnau5s3rsf42p4qs1",
-      "source": "Google DeepMind：Blog",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "a70867bb9c5290503209cc4f630b504cfb134d15",
-          "title": "Google DeepMind 介绍 AI Agent 安全监督智能体并开始在 Google Antigravity 和 Gemini app 推出",
-          "url": "https://aihot.news/items/npqocaykhnau5s3rsf42p4qs1",
-          "source": "Google DeepMind：Blog",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-22T14:02:46Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google DeepMind：Blog"
-      ],
-      "items": [
-        {
-          "id": "a70867bb9c5290503209cc4f630b504cfb134d15",
-          "title": "Google DeepMind 介绍 AI Agent 安全监督智能体并开始在 Google Antigravity 和 Gemini app 推出",
-          "url": "https://aihot.news/items/npqocaykhnau5s3rsf42p4qs1",
-          "source": "Google DeepMind：Blog",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-22T14:02:46Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7213,
-      "importance": 0.7213,
-      "importance_score": 0.7213,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.5467,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-22T14:02:46Z",
-      "latest_at": "2026-12-22T14:02:46Z",
-      "primary_item": {
-        "id": "a70867bb9c5290503209cc4f630b504cfb134d15",
-        "title": "Google DeepMind 介绍 AI Agent 安全监督智能体并开始在 Google Antigravity 和 Gemini app 推出",
-        "url": "https://aihot.news/items/npqocaykhnau5s3rsf42p4qs1",
-        "source": "Google DeepMind：Blog",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_1db7ddd3f80b",
-      "title": "AI 抢饭碗后税谁交？英国酝酿对 Token 征税，近半数民众赞成",
-      "url": "https://www.aibase.com/news/33049",
-      "primary_url": "https://www.aibase.com/news/33049",
+      "story_id": "story_5be922ab7b9b",
+      "title": "谷歌在 AI 概览与 AI 模式测试新广告格式及对话式赞助板块",
+      "url": "https://www.aibase.com/news/33053",
+      "primary_url": "https://www.aibase.com/news/33053",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "35c5e469cd8e6fb955dd1ed9d325d2adca7cef9d",
-          "title": "AI 抢饭碗后税谁交？英国酝酿对 Token 征税，近半数民众赞成",
-          "url": "https://www.aibase.com/news/33049",
+          "id": "56ee3fa6d36988bcb6b56715b5bec6207718db28",
+          "title": "谷歌在 AI 概览与 AI 模式测试新广告格式及对话式赞助板块",
+          "url": "https://www.aibase.com/news/33053",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-22T15:10:40.196596Z"
+          "published_at": "2026-12-23T06:48:02.062591Z"
         }
       ],
       "source_count": 1,
@@ -626,740 +1104,134 @@
       ],
       "items": [
         {
-          "id": "35c5e469cd8e6fb955dd1ed9d325d2adca7cef9d",
-          "title": "AI 抢饭碗后税谁交？英国酝酿对 Token 征税，近半数民众赞成",
-          "url": "https://www.aibase.com/news/33049",
+          "id": "56ee3fa6d36988bcb6b56715b5bec6207718db28",
+          "title": "谷歌在 AI 概览与 AI 模式测试新广告格式及对话式赞助板块",
+          "url": "https://www.aibase.com/news/33053",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-22T15:10:40.196596Z"
+          "published_at": "2026-12-23T06:48:02.062591Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7308,
-      "importance": 0.7308,
-      "importance_score": 0.7308,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.5938,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-22T15:10:40.196596Z",
-      "latest_at": "2026-12-22T15:10:40.196596Z",
+      "earliest_at": "2026-12-23T06:48:02.062591Z",
+      "latest_at": "2026-12-23T06:48:02.062591Z",
       "primary_item": {
-        "id": "35c5e469cd8e6fb955dd1ed9d325d2adca7cef9d",
-        "title": "AI 抢饭碗后税谁交？英国酝酿对 Token 征税，近半数民众赞成",
-        "url": "https://www.aibase.com/news/33049",
+        "id": "56ee3fa6d36988bcb6b56715b5bec6207718db28",
+        "title": "谷歌在 AI 概览与 AI 模式测试新广告格式及对话式赞助板块",
+        "url": "https://www.aibase.com/news/33053",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_d788d6201efd",
-      "title": "Gamehaus披露Anamana运营数据:AI短剧发行超240部，11月流水破180万美元",
-      "url": "https://www.aibase.com/news/33046",
-      "primary_url": "https://www.aibase.com/news/33046",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "72ce2da1b5bb1ee28971eac1055c6b667bf77f65",
-          "title": "Gamehaus披露Anamana运营数据:AI短剧发行超240部，11月流水破180万美元",
-          "url": "https://www.aibase.com/news/33046",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T15:10:40.196596Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "72ce2da1b5bb1ee28971eac1055c6b667bf77f65",
-          "title": "Gamehaus披露Anamana运营数据:AI短剧发行超240部，11月流水破180万美元",
-          "url": "https://www.aibase.com/news/33046",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T15:10:40.196596Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7308,
-      "importance": 0.7308,
-      "importance_score": 0.7308,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.5938,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-22T15:10:40.196596Z",
-      "latest_at": "2026-12-22T15:10:40.196596Z",
-      "primary_item": {
-        "id": "72ce2da1b5bb1ee28971eac1055c6b667bf77f65",
-        "title": "Gamehaus披露Anamana运营数据:AI短剧发行超240部，11月流水破180万美元",
-        "url": "https://www.aibase.com/news/33046",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_5911c77f6201",
-      "title": "不到 20 分钟练成弹琴片段？GPT-Ada 机器人演示揭秘",
-      "url": "https://www.aibase.com/news/33044",
-      "primary_url": "https://www.aibase.com/news/33044",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "3d7e83637d6f14ef5ed1ac8399422daba3553957",
-          "title": "不到 20 分钟练成弹琴片段？GPT-Ada 机器人演示揭秘",
-          "url": "https://www.aibase.com/news/33044",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T15:10:40.196596Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "3d7e83637d6f14ef5ed1ac8399422daba3553957",
-          "title": "不到 20 分钟练成弹琴片段？GPT-Ada 机器人演示揭秘",
-          "url": "https://www.aibase.com/news/33044",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T15:10:40.196596Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7308,
-      "importance": 0.7308,
-      "importance_score": 0.7308,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.5938,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-22T15:10:40.196596Z",
-      "latest_at": "2026-12-22T15:10:40.196596Z",
-      "primary_item": {
-        "id": "3d7e83637d6f14ef5ed1ac8399422daba3553957",
-        "title": "不到 20 分钟练成弹琴片段？GPT-Ada 机器人演示揭秘",
-        "url": "https://www.aibase.com/news/33044",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_144029059184",
-      "title": "杀回榜首！昆仑万维 Mureka V9.6 再夺 AI 音乐人声第一",
-      "url": "https://www.aibase.com/news/33047",
-      "primary_url": "https://www.aibase.com/news/33047",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "9d729ab2b0076b8b964408f885a34100ae3b395e",
-          "title": "杀回榜首！昆仑万维 Mureka V9.6 再夺 AI 音乐人声第一",
-          "url": "https://www.aibase.com/news/33047",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T15:10:40.196596Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "9d729ab2b0076b8b964408f885a34100ae3b395e",
-          "title": "杀回榜首！昆仑万维 Mureka V9.6 再夺 AI 音乐人声第一",
-          "url": "https://www.aibase.com/news/33047",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T15:10:40.196596Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7308,
-      "importance": 0.7308,
-      "importance_score": 0.7308,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.5938,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-22T15:10:40.196596Z",
-      "latest_at": "2026-12-22T15:10:40.196596Z",
-      "primary_item": {
-        "id": "9d729ab2b0076b8b964408f885a34100ae3b395e",
-        "title": "杀回榜首！昆仑万维 Mureka V9.6 再夺 AI 音乐人声第一",
-        "url": "https://www.aibase.com/news/33047",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_74da4e3632e3",
-      "title": "郑钦文投资具身智能赛道 中科第五纪连融两轮",
-      "url": "https://www.aibase.com/news/33050",
-      "primary_url": "https://www.aibase.com/news/33050",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "292e722062124dee65469e289474ed6ecfa773b7",
-          "title": "郑钦文投资具身智能赛道 中科第五纪连融两轮",
-          "url": "https://www.aibase.com/news/33050",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T15:10:40.196596Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "292e722062124dee65469e289474ed6ecfa773b7",
-          "title": "郑钦文投资具身智能赛道 中科第五纪连融两轮",
-          "url": "https://www.aibase.com/news/33050",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T15:10:40.196596Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7308,
-      "importance": 0.7308,
-      "importance_score": 0.7308,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.5938,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-22T15:10:40.196596Z",
-      "latest_at": "2026-12-22T15:10:40.196596Z",
-      "primary_item": {
-        "id": "292e722062124dee65469e289474ed6ecfa773b7",
-        "title": "郑钦文投资具身智能赛道 中科第五纪连融两轮",
-        "url": "https://www.aibase.com/news/33050",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_bc5ac5f251f8",
-      "title": "Google让Gemini重回前沿",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
-      "primary_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
-      "source": "blog.google",
+      "story_id": "story_eb02eb3945dd",
+      "title": "中国坚韧的AI产业为没有英伟达芯片的世界重新布局 - Bloomberg.com",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips",
+      "primary_url": "https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips",
+      "source": "www.bloomberg.com",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "047bdc50a8d26f4f81a741cf098f191f122efc57",
-          "title": "Google让Gemini重回前沿",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
-          "source": "blog.google",
+          "id": "55c4aa458f87d390e18cc3bb77e4711d857b19cc",
+          "title": "中国坚韧的AI产业为没有英伟达芯片的世界重新布局 - Bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips",
+          "source": "www.bloomberg.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-22T22:23:46.399000Z"
+          "published_at": "2026-12-23T05:35:56.819000Z"
         },
         {
-          "id": "57d872b0c46f774c95434c77dc2918b2b3098de2",
-          "title": "Google让Gemini重回前沿 / How we got Gemini back to the frontier",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "98ff5e84754d4f7b40b74685548248e002d12baf",
-          "title": "Google让Gemini重回前沿 / Google got Gemini back to the frontier",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-22T19:47:35Z"
-        },
-        {
-          "id": "e250af9d268ded33144b0ece9472f0c0399b42b7",
-          "title": "谷歌让 Gemini 重返前沿 / Google got Gemini back to the frontier",
-          "url": "https://news.ycombinator.com/item?id=51012173",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-22T19:47:35Z"
-        }
-      ],
-      "source_count": 4,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "Readhub · AI",
-        "blog.google",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "047bdc50a8d26f4f81a741cf098f191f122efc57",
-          "title": "Google让Gemini重回前沿",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
-          "source": "blog.google",
+          "id": "2766746b32dfa3275a85551b9cee3648fe367324",
+          "title": "中国灵活应变的AI产业为没有英伟达芯片的世界重新布局",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips",
+          "source": "www.bloomberg.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-22T22:23:46.399000Z"
+          "published_at": "2026-12-22T22:23:46.768000Z"
         },
         {
-          "id": "57d872b0c46f774c95434c77dc2918b2b3098de2",
-          "title": "Google让Gemini重回前沿 / How we got Gemini back to the frontier",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "98ff5e84754d4f7b40b74685548248e002d12baf",
-          "title": "Google让Gemini重回前沿 / Google got Gemini back to the frontier",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-22T19:47:35Z"
-        },
-        {
-          "id": "e250af9d268ded33144b0ece9472f0c0399b42b7",
-          "title": "谷歌让 Gemini 重返前沿 / Google got Gemini back to the frontier",
-          "url": "https://news.ycombinator.com/item?id=51012173",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-22T19:47:35Z"
-        }
-      ],
-      "item_count": 4,
-      "duplicate_count": 4,
-      "score": 0.5769,
-      "importance": 0.5769,
-      "importance_score": 0.5769,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8946,
-        "story_heat": 0.75
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-22T19:47:35Z",
-      "latest_at": "2026-12-22T22:23:46.399000Z",
-      "primary_item": {
-        "id": "047bdc50a8d26f4f81a741cf098f191f122efc57",
-        "title": "Google让Gemini重回前沿",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
-        "source": "blog.google",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_c0efd3bb69fc",
-      "title": "OpenAI 安全案例方法的更新 / An update on OpenAI's approach to safety cases",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "primary_url": "https://openai.com/index/openai-safety-cases-update",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "aef49e6535e77b17762578b89d8d9f810563e131",
-          "title": "OpenAI 安全案例方法的更新 / An update on OpenAI's approach to safety cases",
-          "url": "https://openai.com/index/openai-safety-cases-update",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-22T22:40:46Z"
-        },
-        {
-          "id": "f143534a5c7cfd430fa2246a5a9517f03b59944c",
-          "title": "OpenAI 安全案例方法的更新 / An update on OpenAI's approach to safety cases",
-          "url": "https://news.ycombinator.com/item?id=51015090",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-22T22:40:46Z"
-        },
-        {
-          "id": "d3619f4594ab4685c9fbec3a7fdda2a96e02dd97",
-          "title": "OpenAI 安全案例方法的更新 / An update on OpenAI’s approach to safety cases",
-          "url": "https://openai.com/index/openai-safety-cases-update",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
+          "id": "c56c08532bab8c31d6382d3e0608728d0c91c3b9",
+          "title": "中国充满韧性的人工智能产业为没有英伟达芯片的世界重塑格局 - Bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-22T22:00:00Z"
         }
       ],
       "source_count": 3,
       "source_names": [
-        "Hacker News · 24h最热",
-        "Readhub · AI",
-        "hackernews"
+        "www.bloomberg.com"
       ],
       "items": [
         {
-          "id": "aef49e6535e77b17762578b89d8d9f810563e131",
-          "title": "OpenAI 安全案例方法的更新 / An update on OpenAI's approach to safety cases",
-          "url": "https://openai.com/index/openai-safety-cases-update",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-22T22:40:46Z"
+          "id": "55c4aa458f87d390e18cc3bb77e4711d857b19cc",
+          "title": "中国坚韧的AI产业为没有英伟达芯片的世界重新布局 - Bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T05:35:56.819000Z"
         },
         {
-          "id": "f143534a5c7cfd430fa2246a5a9517f03b59944c",
-          "title": "OpenAI 安全案例方法的更新 / An update on OpenAI's approach to safety cases",
-          "url": "https://news.ycombinator.com/item?id=51015090",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-22T22:40:46Z"
+          "id": "2766746b32dfa3275a85551b9cee3648fe367324",
+          "title": "中国灵活应变的AI产业为没有英伟达芯片的世界重新布局",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-22T22:23:46.768000Z"
         },
         {
-          "id": "d3619f4594ab4685c9fbec3a7fdda2a96e02dd97",
-          "title": "OpenAI 安全案例方法的更新 / An update on OpenAI’s approach to safety cases",
-          "url": "https://openai.com/index/openai-safety-cases-update",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
+          "id": "c56c08532bab8c31d6382d3e0608728d0c91c3b9",
+          "title": "中国充满韧性的人工智能产业为没有英伟达芯片的世界重塑格局 - Bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-22T22:00:00Z"
         }
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5543,
-      "importance": 0.5543,
-      "importance_score": 0.5543,
+      "score": 0.563,
+      "importance": 0.563,
+      "importance_score": 0.563,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9064,
+        "recency": 0.9499,
         "story_heat": 0.5
       },
       "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-22T20:55:36.186446Z",
-      "latest_at": "2026-12-22T22:40:46Z",
+      "earliest_at": "2026-12-22T22:00:00Z",
+      "latest_at": "2026-12-23T05:35:56.819000Z",
       "primary_item": {
-        "id": "aef49e6535e77b17762578b89d8d9f810563e131",
-        "title": "OpenAI 安全案例方法的更新 / An update on OpenAI's approach to safety cases",
-        "url": "https://openai.com/index/openai-safety-cases-update",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      }
-    },
-    {
-      "story_id": "story_eabb91c16847",
-      "title": "我不同意由人工智能公司统治",
-      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
-      "primary_url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
-      "source": "humanparadox.org",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "027d67a124d476652157bbea200e1ffaf264cbed",
-          "title": "我不同意由人工智能公司统治",
-          "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
-          "source": "humanparadox.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-22T22:39:37.398000Z"
-        },
-        {
-          "id": "0ca6a7f408bf02e402f71acd895be1698850d78b",
-          "title": "我不同意由人工智能公司统治 / I do not consent to be governed by AI corporations",
-          "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-22T19:28:08Z"
-        },
-        {
-          "id": "0532c8f76c310cb5a43278ec07d633572581145e",
-          "title": "我不同意接受人工智能公司的管辖 / I do not consent to be governed by AI corporations",
-          "url": "https://news.ycombinator.com/item?id=51011848",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-22T19:28:08Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "humanparadox.org"
-      ],
-      "items": [
-        {
-          "id": "027d67a124d476652157bbea200e1ffaf264cbed",
-          "title": "我不同意由人工智能公司统治",
-          "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
-          "source": "humanparadox.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-22T22:39:37.398000Z"
-        },
-        {
-          "id": "0ca6a7f408bf02e402f71acd895be1698850d78b",
-          "title": "我不同意由人工智能公司统治 / I do not consent to be governed by AI corporations",
-          "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-22T19:28:08Z"
-        },
-        {
-          "id": "0532c8f76c310cb5a43278ec07d633572581145e",
-          "title": "我不同意接受人工智能公司的管辖 / I do not consent to be governed by AI corporations",
-          "url": "https://news.ycombinator.com/item?id=51011848",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-22T19:28:08Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5541,
-      "importance": 0.5541,
-      "importance_score": 0.5541,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9056,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-22T19:28:08Z",
-      "latest_at": "2026-12-22T22:39:37.398000Z",
-      "primary_item": {
-        "id": "027d67a124d476652157bbea200e1ffaf264cbed",
-        "title": "我不同意由人工智能公司统治",
-        "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
-        "source": "humanparadox.org",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_1f2a872a86ba",
-      "title": "Cloudflare 的 Responsible AI 页面不再声称他们不会用你的数据训练 LLM",
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "primary_url": "https://news.ycombinator.com/item?id=51016411",
-      "source": "news.ycombinator.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "c3deb011b597e2c760c5497052c4e0a4a9f69f1e",
-          "title": "Cloudflare 的 Responsible AI 页面不再声称他们不会用你的数据训练 LLM",
-          "url": "https://news.ycombinator.com/item?id=51016411",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-23T00:33:22.384000Z"
-        },
-        {
-          "id": "ed82bbaed3433917f79161de84d5ee2f506cac1e",
-          "title": "Cloudflare 的 Responsible AI 页面不再声称他们不会用你的数据训练 LLM / Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-          "url": "https://news.ycombinator.com/item?id=51016411",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-23T00:28:03Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "hackernews",
-        "news.ycombinator.com"
-      ],
-      "items": [
-        {
-          "id": "c3deb011b597e2c760c5497052c4e0a4a9f69f1e",
-          "title": "Cloudflare 的 Responsible AI 页面不再声称他们不会用你的数据训练 LLM",
-          "url": "https://news.ycombinator.com/item?id=51016411",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-23T00:33:22.384000Z"
-        },
-        {
-          "id": "ed82bbaed3433917f79161de84d5ee2f506cac1e",
-          "title": "Cloudflare 的 Responsible AI 页面不再声称他们不会用你的数据训练 LLM / Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-          "url": "https://news.ycombinator.com/item?id=51016411",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-23T00:28:03Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5449,
-      "importance": 0.5449,
-      "importance_score": 0.5449,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9846,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-23T00:28:03Z",
-      "latest_at": "2026-12-23T00:33:22.384000Z",
-      "primary_item": {
-        "id": "c3deb011b597e2c760c5497052c4e0a4a9f69f1e",
-        "title": "Cloudflare 的 Responsible AI 页面不再声称他们不会用你的数据训练 LLM",
-        "url": "https://news.ycombinator.com/item?id=51016411",
-        "source": "news.ycombinator.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_b25022c8760d",
-      "title": "Mistral 推出全新 Max-Tier：Vibe 用量达 1,800 美元",
-      "url": "https://mistral.ai/pricing",
-      "primary_url": "https://mistral.ai/pricing",
-      "source": "mistral.ai",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "fc0166b9486803c2457717a74996714858ae1d81",
-          "title": "Mistral 推出全新 Max-Tier：Vibe 用量达 1,800 美元",
-          "url": "https://mistral.ai/pricing",
-          "source": "mistral.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-23T00:33:22.380000Z"
-        },
-        {
-          "id": "39cdee90f630794ed975c66cbbeac1f50ebaf087",
-          "title": "Mistral 推出全新 Max-Tier：Vibe 用量达 1,800 美元 / Mistral launching new Max-Tier: $1.8k in Vibe usage",
-          "url": "https://mistral.ai/pricing",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-22T22:02:33Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "mistral.ai"
-      ],
-      "items": [
-        {
-          "id": "fc0166b9486803c2457717a74996714858ae1d81",
-          "title": "Mistral 推出全新 Max-Tier：Vibe 用量达 1,800 美元",
-          "url": "https://mistral.ai/pricing",
-          "source": "mistral.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-23T00:33:22.380000Z"
-        },
-        {
-          "id": "39cdee90f630794ed975c66cbbeac1f50ebaf087",
-          "title": "Mistral 推出全新 Max-Tier：Vibe 用量达 1,800 美元 / Mistral launching new Max-Tier: $1.8k in Vibe usage",
-          "url": "https://mistral.ai/pricing",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-22T22:02:33Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5449,
-      "importance": 0.5449,
-      "importance_score": 0.5449,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9846,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-22T22:02:33Z",
-      "latest_at": "2026-12-23T00:33:22.380000Z",
-      "primary_item": {
-        "id": "fc0166b9486803c2457717a74996714858ae1d81",
-        "title": "Mistral 推出全新 Max-Tier：Vibe 用量达 1,800 美元",
-        "url": "https://mistral.ai/pricing",
-        "source": "mistral.ai",
+        "id": "55c4aa458f87d390e18cc3bb77e4711d857b19cc",
+        "title": "中国坚韧的AI产业为没有英伟达芯片的世界重新布局 - Bloomberg.com",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips",
+        "source": "www.bloomberg.com",
         "source_name": "Buzzing"
       }
     }
