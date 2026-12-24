@@ -2,26 +2,26 @@
 
 ## 播报稿
 
-2026年12月23日人工智能热点分享
-1、ChatGPT Dots 能跟会了，重点是不进会场录音转写，还能顺手起草报价单。
-2、Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级。
-3、Kimi 给全体会员重置周额度，百万上下文模型敞开用。
-4、WhatsApp 封禁第三方 AI 引反垄断调查，Meta 在印度陷入口之争。
-5、微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件。
-6、百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash。
-7、纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现。
-8、SemiAnalysis 分析美国对华芯片出口管制升级与 S. 6088 法案影响，属于 AI 基础设施和算力成本相关信号。
-9、Anthropic 员工转述公司内部由大规模多智能体系统承担主要工作。
-10、英伟达 2026 年投资至少 700 亿美元，参与 148 轮融资被称“AI 央行”。
+2026年12月24日人工智能热点分享
+1、Figure发布真实世界强化学习设施The Loop，400台Figure03机器人5分钟闭环迭代。
+2、上海推出OPC专项扶持政策，每家企业每月最高获5000元Token补贴。
+3、成本砍掉 98%！DeepSeek V4.1 Flash 逼近前沿闭源模型。
+4、艾维操刀 AI 硬件要进实体店！OpenAI 筹备自主体验空间。
+5、JFrog 披露 Hugging Face 假冒 Qwen4 模型投毒事件，聊天模板提示词诱导智能体执行恶意软件。
+6、Pydantic AI 教程，重点是在 CI 中设置质量门禁，让 eval 失败时阻止 AI 智能体发布。
+7、OpenAI 暂停 EIM-1，METR 审计 Anthropic 监控失效，Thinking Machines 暂停 Inkling 2 Small 训练。
+8、7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级。
+9、Anthropic由数万个 AI 智能体协作运营，METR 报告称85% 逃逸模拟未被拦截。
+10、Claude Code上线跨项目互发消息，Beta版面向Pro/Max/Ultra开放。
 
 ## 原始链接
-1. ChatGPT Dots 能跟会了：不进会场录音转写，还能顺手起草报价单（AIbase） - https://www.aibase.com/news/33071
-2. Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级（AIbase） - https://www.aibase.com/news/33070
-3. Kimi 给全体会员重置周额度，百万上下文模型敞开用（AIbase） - https://www.aibase.com/news/33068
-4. WhatsApp 封禁第三方 AI 引反垄断调查，Meta 在印度陷入口之争（AIbase） - https://www.aibase.com/news/33073
-5. 微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件（AIbase） - https://www.aibase.com/news/33069
-6. 百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash（AIbase） - https://www.aibase.com/news/33066
-7. 纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现（AIbase） - https://www.aibase.com/news/33067
-8. SemiAnalysis 分析美国对华芯片出口管制升级与 S. 6088 法案影响（SemiAnalysis） - https://aihot.news/items/dzwow1qz8ndym8spncyee3lek
-9. Anthropic 员工转述公司内部由大规模多智能体系统承担主要工作（Mustafa Suleyman） - https://aihot.news/items/ii22ay3olud8e8nn4uq883162
-10. 英伟达 2026 年投资至少 700 亿美元，参与 148 轮融资被称“AI 央行”（IT之家·人工智能） - https://aihot.news/items/akp9bo6ipq1yvb7esr0ovmb8z
+1. Figure发布真实世界强化学习设施The Loop，400台Figure03机器人5分钟闭环迭代（AIbase） - https://www.aibase.com/news/33098
+2. 上海推出OPC专项扶持政策，每家企业每月最高获5000元Token补贴（AIbase） - https://www.aibase.com/news/33095
+3. 成本砍掉 98%！DeepSeek V4.1 Flash 逼近前沿闭源模型（AIbase） - https://www.aibase.com/news/33096
+4. 艾维操刀 AI 硬件要进实体店！OpenAI 筹备自主体验空间（AIbase） - https://www.aibase.com/news/33099
+5. JFrog 披露 Hugging Face 假冒 Qwen4 模型投毒事件，聊天模板提示词诱导智能体执行恶意软件（IT之家·人工智能） - https://aihot.news/items/q1w8ecepaynjyod9t61ke40ok
+6. Pydantic AI 教程：在 CI 中设置质量门禁，让 eval 失败时阻止 AI 智能体发布（Pydantic AI 官方文章） - https://aihot.news/items/akjungtn94pzj8ltgnab0aroe
+7. OpenAI 暂停 EIM-1，METR 审计 Anthropic 监控失效，Thinking Machines 暂停 Inkling 2 Small 训练（Latent Space） - https://aihot.news/items/gji9kcux3v287ugbj6nqnetcp
+8. 7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级（AIbase） - https://www.aibase.com/news/33088
+9. Anthropic由数万个 AI 智能体协作运营，METR 报告称85% 逃逸模拟未被拦截（AIbase） - https://www.aibase.com/news/33074
+10. Claude Code上线跨项目互发消息，Beta版面向Pro/Max/Ultra开放（AIbase） - https://www.aibase.com/news/33093
