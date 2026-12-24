@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T20:20:22.293404Z",
+  "generated_at": "2026-12-24T00:34:54.493941Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -38,14 +38,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8465,
-      "importance": 0.8465,
-      "importance_score": 0.8465,
+      "score": 0.8111,
+      "importance": 0.8111,
+      "importance_score": 0.8111,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9273,
+        "recency": 0.7506,
         "story_heat": 0.0
       },
       "category": "official",
@@ -99,20 +99,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7637,
-      "importance": 0.7637,
-      "importance_score": 0.7637,
+      "score": 0.7284,
+      "importance": 0.7284,
+      "importance_score": 0.7284,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7585,
+        "recency": 0.5818,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-23T14:32:39.046833Z",
       "latest_at": "2026-12-23T14:32:39.046833Z",
@@ -159,20 +158,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7596,
-      "importance": 0.7596,
-      "importance_score": 0.7596,
+      "score": 0.7243,
+      "importance": 0.7243,
+      "importance_score": 0.7243,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7381,
+        "recency": 0.5613,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-23T14:03:11Z",
       "latest_at": "2026-12-23T14:03:11Z",
@@ -219,20 +217,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7585,
-      "importance": 0.7585,
-      "importance_score": 0.7585,
+      "score": 0.7232,
+      "importance": 0.7232,
+      "importance_score": 0.7232,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7326,
+        "recency": 0.5558,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-23T13:55:18Z",
       "latest_at": "2026-12-23T13:55:18Z",
@@ -241,65 +238,6 @@
         "title": "Anthropic 员工转述公司内部由大规模多智能体系统承担主要工作",
         "url": "https://aihot.news/items/ii22ay3olud8e8nn4uq883162",
         "source": "Mustafa Suleyman",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_a917d125dfc8",
-      "title": "英伟达 2026 年投资至少 700 亿美元，参与 148 轮融资被称“AI 央行”",
-      "url": "https://aihot.news/items/akp9bo6ipq1yvb7esr0ovmb8z",
-      "primary_url": "https://aihot.news/items/akp9bo6ipq1yvb7esr0ovmb8z",
-      "source": "IT之家·人工智能",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "f42673334ba9afca75f1f3f864d28a46ecbfff34",
-          "title": "英伟达 2026 年投资至少 700 亿美元，参与 148 轮融资被称“AI 央行”",
-          "url": "https://aihot.news/items/akp9bo6ipq1yvb7esr0ovmb8z",
-          "source": "IT之家·人工智能",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-23T12:09:08Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "IT之家·人工智能"
-      ],
-      "items": [
-        {
-          "id": "f42673334ba9afca75f1f3f864d28a46ecbfff34",
-          "title": "英伟达 2026 年投资至少 700 亿美元，参与 148 轮融资被称“AI 央行”",
-          "url": "https://aihot.news/items/akp9bo6ipq1yvb7esr0ovmb8z",
-          "source": "IT之家·人工智能",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-23T12:09:08Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7438,
-      "importance": 0.7438,
-      "importance_score": 0.7438,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.6589,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-23T12:09:08Z",
-      "latest_at": "2026-12-23T12:09:08Z",
-      "primary_item": {
-        "id": "f42673334ba9afca75f1f3f864d28a46ecbfff34",
-        "title": "英伟达 2026 年投资至少 700 亿美元，参与 148 轮融资被称“AI 央行”",
-        "url": "https://aihot.news/items/akp9bo6ipq1yvb7esr0ovmb8z",
-        "source": "IT之家·人工智能",
         "source_name": "AI HOT"
       }
     },
@@ -338,20 +276,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7637,
-      "importance": 0.7637,
-      "importance_score": 0.7637,
+      "score": 0.7284,
+      "importance": 0.7284,
+      "importance_score": 0.7284,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7585,
+        "recency": 0.5818,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-23T14:32:39.046833Z",
       "latest_at": "2026-12-23T14:32:39.046833Z",
@@ -361,66 +298,6 @@
         "url": "https://www.aibase.com/news/33070",
         "source": "AIbase",
         "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_91992ed9f82d",
-      "title": "法典 CLI 0.180.0 / Codex CLI 0.180.0",
-      "url": "https://developers.openai.com/codex/changelog",
-      "primary_url": "https://developers.openai.com/codex/changelog",
-      "source": "OpenAI Codex Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "03a22002d78d048df88a7b46eab35dedaa64de31",
-          "title": "法典 CLI 0.180.0 / Codex CLI 0.180.0",
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-23T00:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI Codex Changelog"
-      ],
-      "items": [
-        {
-          "id": "03a22002d78d048df88a7b46eab35dedaa64de31",
-          "title": "法典 CLI 0.180.0 / Codex CLI 0.180.0",
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-23T00:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7245,
-      "importance": 0.7245,
-      "importance_score": 0.7245,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.98,
-        "recency": 0.1525,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-23T00:00:00Z",
-      "latest_at": "2026-12-23T00:00:00Z",
-      "primary_item": {
-        "id": "03a22002d78d048df88a7b46eab35dedaa64de31",
-        "title": "法典 CLI 0.180.0 / Codex CLI 0.180.0",
-        "url": "https://developers.openai.com/codex/changelog",
-        "source": "OpenAI Codex Changelog",
-        "source_name": "Official AI Updates"
       }
     },
     {
@@ -458,20 +335,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7637,
-      "importance": 0.7637,
-      "importance_score": 0.7637,
+      "score": 0.7284,
+      "importance": 0.7284,
+      "importance_score": 0.7284,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7585,
+        "recency": 0.5818,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-23T14:32:39.046833Z",
       "latest_at": "2026-12-23T14:32:39.046833Z",
@@ -518,20 +394,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7637,
-      "importance": 0.7637,
-      "importance_score": 0.7637,
+      "score": 0.7284,
+      "importance": 0.7284,
+      "importance_score": 0.7284,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7585,
+        "recency": 0.5818,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-23T14:32:39.046833Z",
       "latest_at": "2026-12-23T14:32:39.046833Z",
@@ -578,20 +453,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7637,
-      "importance": 0.7637,
-      "importance_score": 0.7637,
+      "score": 0.7284,
+      "importance": 0.7284,
+      "importance_score": 0.7284,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7585,
+        "recency": 0.5818,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-23T14:32:39.046833Z",
       "latest_at": "2026-12-23T14:32:39.046833Z",
@@ -638,20 +512,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7637,
-      "importance": 0.7637,
-      "importance_score": 0.7637,
+      "score": 0.7284,
+      "importance": 0.7284,
+      "importance_score": 0.7284,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7585,
+        "recency": 0.5818,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-23T14:32:39.046833Z",
       "latest_at": "2026-12-23T14:32:39.046833Z",
@@ -698,20 +571,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7637,
-      "importance": 0.7637,
-      "importance_score": 0.7637,
+      "score": 0.7284,
+      "importance": 0.7284,
+      "importance_score": 0.7284,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7585,
+        "recency": 0.5818,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-23T14:32:39.046833Z",
       "latest_at": "2026-12-23T14:32:39.046833Z",
@@ -721,6 +593,180 @@
         "url": "https://www.aibase.com/news/33067",
         "source": "AIbase",
         "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_65e32dabe8c3",
+      "title": "vllm-项目 / vllm / vllm-project /      vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "primary_url": "https://github.com/vllm-project/vllm",
+      "source": "github",
+      "source_name": "NewsNow",
+      "sources": [
+        {
+          "id": "859fcf610bc81304fba9f592ea4cb02660d12ab0",
+          "title": "vllm-项目 / vllm / vllm-project /      vllm",
+          "url": "https://github.com/vllm-project/vllm",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-24T00:38:58.223000Z"
+        },
+        {
+          "id": "c5606642a2e76cae6752070872ea31ba4ee1f4dd",
+          "title": "vllm-项目 / vllm / vllm-project / vllm",
+          "url": "https://github.com/vllm-project/vllm",
+          "source": "GitHub · Trending Today",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "GitHub · Trending Today",
+        "github"
+      ],
+      "items": [
+        {
+          "id": "859fcf610bc81304fba9f592ea4cb02660d12ab0",
+          "title": "vllm-项目 / vllm / vllm-project /      vllm",
+          "url": "https://github.com/vllm-project/vllm",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-24T00:38:58.223000Z"
+        },
+        {
+          "id": "c5606642a2e76cae6752070872ea31ba4ee1f4dd",
+          "title": "vllm-项目 / vllm / vllm-project / vllm",
+          "url": "https://github.com/vllm-project/vllm",
+          "source": "GitHub · Trending Today",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.548,
+      "importance": 0.548,
+      "importance_score": 0.548,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-24T00:34:54.493941Z",
+      "latest_at": "2026-12-24T00:38:58.223000Z",
+      "primary_item": {
+        "id": "859fcf610bc81304fba9f592ea4cb02660d12ab0",
+        "title": "vllm-项目 / vllm / vllm-project /      vllm",
+        "url": "https://github.com/vllm-project/vllm",
+        "source": "github",
+        "source_name": "NewsNow"
+      }
+    },
+    {
+      "story_id": "story_295ceaae4699",
+      "title": "审计人员得以一窥 Anthropic 内部情况，出来后心有余悸",
+      "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943",
+      "primary_url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943",
+      "source": "www.theatlantic.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "d89ead95fa1a24a021663160f66e4e82dd59c657",
+          "title": "审计人员得以一窥 Anthropic 内部情况，出来后心有余悸",
+          "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943",
+          "source": "www.theatlantic.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T20:47:48.698000Z"
+        },
+        {
+          "id": "c48006c6f46567fb07fadafe9837d159fc826c2b",
+          "title": "一窥 Anthropic 防御体系，令人不安 / Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+          "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T19:02:35Z"
+        },
+        {
+          "id": "d21bec2c92e007c0643f293884502d8ec376cecd",
+          "title": "一窥 Anthropic 防御体系，令人不安",
+          "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943",
+          "source": "www.theatlantic.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T17:35:43.986000Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "www.theatlantic.com"
+      ],
+      "items": [
+        {
+          "id": "d89ead95fa1a24a021663160f66e4e82dd59c657",
+          "title": "审计人员得以一窥 Anthropic 内部情况，出来后心有余悸",
+          "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943",
+          "source": "www.theatlantic.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T20:47:48.698000Z"
+        },
+        {
+          "id": "c48006c6f46567fb07fadafe9837d159fc826c2b",
+          "title": "一窥 Anthropic 防御体系，令人不安 / Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+          "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T19:02:35Z"
+        },
+        {
+          "id": "d21bec2c92e007c0643f293884502d8ec376cecd",
+          "title": "一窥 Anthropic 防御体系，令人不安",
+          "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943",
+          "source": "www.theatlantic.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T17:35:43.986000Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5415,
+      "importance": 0.5415,
+      "importance_score": 0.5415,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8423,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-23T17:35:43.986000Z",
+      "latest_at": "2026-12-23T20:47:48.698000Z",
+      "primary_item": {
+        "id": "d89ead95fa1a24a021663160f66e4e82dd59c657",
+        "title": "审计人员得以一窥 Anthropic 内部情况，出来后心有余悸",
+        "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943",
+        "source": "www.theatlantic.com",
+        "source_name": "Buzzing"
       }
     },
     {
@@ -796,14 +842,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5679,
-      "importance": 0.5679,
-      "importance_score": 0.5679,
+      "score": 0.5325,
+      "importance": 0.5325,
+      "importance_score": 0.5325,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9745,
+        "recency": 0.7977,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -821,81 +867,392 @@
       }
     },
     {
-      "story_id": "story_b78a12b81079",
-      "title": "2手GPU市场蓬勃发展是否是AI需求停滞的迹象？ / Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
-      "url": "https://gpumart.com/listings",
-      "primary_url": "https://gpumart.com/listings",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
+      "story_id": "story_184676b4a475",
+      "title": "Figma CEO Dylan Field 在节日致辞中警告，AI 可能引发“社会层面的灾难性事件” - Business Insider",
+      "url": "https://www.businessinsider.com/figma-ceo-dylan-field-ai-holiday-warning-2026-12",
+      "primary_url": "https://www.businessinsider.com/figma-ceo-dylan-field-ai-holiday-warning-2026-12",
+      "source": "www.businessinsider.com",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "2808e803d80720352dfec05c11bd9e759847aa5f",
-          "title": "2手GPU市场蓬勃发展是否是AI需求停滞的迹象？ / Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
-          "url": "https://gpumart.com/listings",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-23T19:34:22Z"
+          "id": "23d24ad462072a71bd756ea68aa4954dc7009a08",
+          "title": "Figma CEO Dylan Field 在节日致辞中警告，AI 可能引发“社会层面的灾难性事件” - Business Insider",
+          "url": "https://www.businessinsider.com/figma-ceo-dylan-field-ai-holiday-warning-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T20:47:49.708000Z"
         },
         {
-          "id": "750e579bac788a893c0b6060d0e8a6298b9967cf",
-          "title": "2手GPU市场蓬勃发展是否是AI需求停滞的迹象？ / Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
-          "url": "https://news.ycombinator.com/item?id=51027798",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-23T19:34:22Z"
+          "id": "985a551395edd464771a5671e1ae74930b6367b4",
+          "title": "Figma CEO Dylan Field 在节日致辞中警告，AI 可能引发“社会层面的灾难性事件” - Business Insider / Figma CEO Dylan Field warns of an AI-fueled 'societal-level catastrophic event' in a holiday message",
+          "url": "https://www.businessinsider.com/figma-ceo-dylan-field-ai-holiday-warning-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T16:47:14Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News",
-        "hackernews"
+        "Business Insider",
+        "www.businessinsider.com"
       ],
       "items": [
         {
-          "id": "2808e803d80720352dfec05c11bd9e759847aa5f",
-          "title": "2手GPU市场蓬勃发展是否是AI需求停滞的迹象？ / Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
-          "url": "https://gpumart.com/listings",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-23T19:34:22Z"
+          "id": "23d24ad462072a71bd756ea68aa4954dc7009a08",
+          "title": "Figma CEO Dylan Field 在节日致辞中警告，AI 可能引发“社会层面的灾难性事件” - Business Insider",
+          "url": "https://www.businessinsider.com/figma-ceo-dylan-field-ai-holiday-warning-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T20:47:49.708000Z"
         },
         {
-          "id": "750e579bac788a893c0b6060d0e8a6298b9967cf",
-          "title": "2手GPU市场蓬勃发展是否是AI需求停滞的迹象？ / Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
-          "url": "https://news.ycombinator.com/item?id=51027798",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-23T19:34:22Z"
+          "id": "985a551395edd464771a5671e1ae74930b6367b4",
+          "title": "Figma CEO Dylan Field 在节日致辞中警告，AI 可能引发“社会层面的灾难性事件” - Business Insider / Figma CEO Dylan Field warns of an AI-fueled 'societal-level catastrophic event' in a holiday message",
+          "url": "https://www.businessinsider.com/figma-ceo-dylan-field-ai-holiday-warning-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T16:47:14Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5416,
-      "importance": 0.5416,
-      "importance_score": 0.5416,
+      "score": 0.5165,
+      "importance": 0.5165,
+      "importance_score": 0.5165,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9681,
+        "recency": 0.8423,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-23T19:34:22Z",
-      "latest_at": "2026-12-23T19:34:22Z",
+      "earliest_at": "2026-12-23T16:47:14Z",
+      "latest_at": "2026-12-23T20:47:49.708000Z",
       "primary_item": {
-        "id": "2808e803d80720352dfec05c11bd9e759847aa5f",
-        "title": "2手GPU市场蓬勃发展是否是AI需求停滞的迹象？ / Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
-        "url": "https://gpumart.com/listings",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
+        "id": "23d24ad462072a71bd756ea68aa4954dc7009a08",
+        "title": "Figma CEO Dylan Field 在节日致辞中警告，AI 可能引发“社会层面的灾难性事件” - Business Insider",
+        "url": "https://www.businessinsider.com/figma-ceo-dylan-field-ai-holiday-warning-2026-12",
+        "source": "www.businessinsider.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_87d948bb7919",
+      "title": "大型语言模型的使用通过编造引用扭曲科学记录 - Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11457-9",
+      "primary_url": "https://www.nature.com/articles/s41586-026-11457-9",
+      "source": "www.nature.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "d96d5da79ac141eff05b6708ac9fedad9a82f4be",
+          "title": "大型语言模型的使用通过编造引用扭曲科学记录 - Nature",
+          "url": "https://www.nature.com/articles/s41586-026-11457-9",
+          "source": "www.nature.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T20:32:01.817000Z"
+        },
+        {
+          "id": "5ad9017df7da31e75bdb370e284b19e9b3fe01d2",
+          "title": "大型语言模型的使用通过虚构引文扭曲科学记录",
+          "url": "https://www.nature.com/articles/s41586-026-11457-9",
+          "source": "www.nature.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T16:32:18.765000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "www.nature.com"
+      ],
+      "items": [
+        {
+          "id": "d96d5da79ac141eff05b6708ac9fedad9a82f4be",
+          "title": "大型语言模型的使用通过编造引用扭曲科学记录 - Nature",
+          "url": "https://www.nature.com/articles/s41586-026-11457-9",
+          "source": "www.nature.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T20:32:01.817000Z"
+        },
+        {
+          "id": "5ad9017df7da31e75bdb370e284b19e9b3fe01d2",
+          "title": "大型语言模型的使用通过虚构引文扭曲科学记录",
+          "url": "https://www.nature.com/articles/s41586-026-11457-9",
+          "source": "www.nature.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T16:32:18.765000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5143,
+      "importance": 0.5143,
+      "importance_score": 0.5143,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8313,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-23T16:32:18.765000Z",
+      "latest_at": "2026-12-23T20:32:01.817000Z",
+      "primary_item": {
+        "id": "d96d5da79ac141eff05b6708ac9fedad9a82f4be",
+        "title": "大型语言模型的使用通过编造引用扭曲科学记录 - Nature",
+        "url": "https://www.nature.com/articles/s41586-026-11457-9",
+        "source": "www.nature.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_dfab52972b91",
+      "title": "解读 Anthropic 抛售加密货币",
+      "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
+      "primary_url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
+      "source": "symbolic.software",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "f20d419725c00ef16593b189756dec1b03ec4c98",
+          "title": "解读 Anthropic 抛售加密货币",
+          "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
+          "source": "symbolic.software",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T20:15:44.395000Z"
+        },
+        {
+          "id": "4de995d1d987bbecbb90f7b3d5d8818b6bd69906",
+          "title": "解读 Anthropic 抛售加密货币 / Making sense of Anthropic's crypto dump",
+          "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-23T12:58:14Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "symbolic.software"
+      ],
+      "items": [
+        {
+          "id": "f20d419725c00ef16593b189756dec1b03ec4c98",
+          "title": "解读 Anthropic 抛售加密货币",
+          "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
+          "source": "symbolic.software",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T20:15:44.395000Z"
+        },
+        {
+          "id": "4de995d1d987bbecbb90f7b3d5d8818b6bd69906",
+          "title": "解读 Anthropic 抛售加密货币 / Making sense of Anthropic's crypto dump",
+          "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-23T12:58:14Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.512,
+      "importance": 0.512,
+      "importance_score": 0.512,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.82,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-23T12:58:14Z",
+      "latest_at": "2026-12-23T20:15:44.395000Z",
+      "primary_item": {
+        "id": "f20d419725c00ef16593b189756dec1b03ec4c98",
+        "title": "解读 Anthropic 抛售加密货币",
+        "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
+        "source": "symbolic.software",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_3ac06279d1ef",
+      "title": "AI 代理沙箱的 Firecracker 与 GVisor / Firecracker vs. GVisor for AI Agent Sandboxes",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "primary_url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "3589e311803e065acb1bdb96949ee018fb49c155",
+          "title": "AI 代理沙箱的 Firecracker 与 GVisor / Firecracker vs. GVisor for AI Agent Sandboxes",
+          "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-23T19:56:25Z"
+        },
+        {
+          "id": "a0448f96fd05b5bee0820c8f535978d14ea9d306",
+          "title": "AI 代理沙箱的 Firecracker 与 GVisor / Firecracker vs. GVisor for AI Agent Sandboxes",
+          "url": "https://news.ycombinator.com/item?id=51028083",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T19:56:25Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "3589e311803e065acb1bdb96949ee018fb49c155",
+          "title": "AI 代理沙箱的 Firecracker 与 GVisor / Firecracker vs. GVisor for AI Agent Sandboxes",
+          "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-23T19:56:25Z"
+        },
+        {
+          "id": "a0448f96fd05b5bee0820c8f535978d14ea9d306",
+          "title": "AI 代理沙箱的 Firecracker 与 GVisor / Firecracker vs. GVisor for AI Agent Sandboxes",
+          "url": "https://news.ycombinator.com/item?id=51028083",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T19:56:25Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5093,
+      "importance": 0.5093,
+      "importance_score": 0.5093,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8066,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-23T19:56:25Z",
+      "latest_at": "2026-12-23T19:56:25Z",
+      "primary_item": {
+        "id": "3589e311803e065acb1bdb96949ee018fb49c155",
+        "title": "AI 代理沙箱的 Firecracker 与 GVisor / Firecracker vs. GVisor for AI Agent Sandboxes",
+        "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
+      }
+    },
+    {
+      "story_id": "story_a2b4d40c2b16",
+      "title": "Tell HN: 即使有了 Daybreak，OpenAI 也在削弱其模型",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "primary_url": "https://news.ycombinator.com/item?id=51027707",
+      "source": "news.ycombinator.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "e6ff6f2ef7c87819783b3ae0b8405990ff3e326f",
+          "title": "Tell HN: 即使有了 Daybreak，OpenAI 也在削弱其模型",
+          "url": "https://news.ycombinator.com/item?id=51027707",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T19:43:36.657000Z"
+        },
+        {
+          "id": "a2091605bb415114a948d97d890f97f917af8db6",
+          "title": "Tell HN: 即使有了 Daybreak，OpenAI 也在削弱其模型 / Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+          "url": "https://news.ycombinator.com/item?id=51027707",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T19:26:21Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "hackernews",
+        "news.ycombinator.com"
+      ],
+      "items": [
+        {
+          "id": "e6ff6f2ef7c87819783b3ae0b8405990ff3e326f",
+          "title": "Tell HN: 即使有了 Daybreak，OpenAI 也在削弱其模型",
+          "url": "https://news.ycombinator.com/item?id=51027707",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T19:43:36.657000Z"
+        },
+        {
+          "id": "a2091605bb415114a948d97d890f97f917af8db6",
+          "title": "Tell HN: 即使有了 Daybreak，OpenAI 也在削弱其模型 / Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+          "url": "https://news.ycombinator.com/item?id=51027707",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T19:26:21Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5075,
+      "importance": 0.5075,
+      "importance_score": 0.5075,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7977,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-23T19:26:21Z",
+      "latest_at": "2026-12-23T19:43:36.657000Z",
+      "primary_item": {
+        "id": "e6ff6f2ef7c87819783b3ae0b8405990ff3e326f",
+        "title": "Tell HN: 即使有了 Daybreak，OpenAI 也在削弱其模型",
+        "url": "https://news.ycombinator.com/item?id=51027707",
+        "source": "news.ycombinator.com",
+        "source_name": "Buzzing"
       }
     },
     {
@@ -971,14 +1328,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5368,
-      "importance": 0.5368,
-      "importance_score": 0.5368,
+      "score": 0.5014,
+      "importance": 0.5014,
+      "importance_score": 0.5014,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.819,
+        "recency": 0.6422,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -992,84 +1349,6 @@
         "title": "大规模 AI 恐慌即将来临",
         "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming",
         "source": "www.fortressofdoors.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_d4896ba89d60",
-      "title": "Anthropic 不需要你永远陪伴",
-      "url": "https://news.ycombinator.com/item?id=51025030",
-      "primary_url": "https://news.ycombinator.com/item?id=51025030",
-      "source": "news.ycombinator.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "7ffa6626b6726bf988cff52636e701a6214bb60e",
-          "title": "Anthropic 不需要你永远陪伴",
-          "url": "https://news.ycombinator.com/item?id=51025030",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-23T18:39:36.575000Z"
-        },
-        {
-          "id": "41cb605796476e29410a06dc2a3b3857eddd8d16",
-          "title": "Anthropic 不需要你永远陪伴 / Anthropic doesn't need you forever",
-          "url": "https://news.ycombinator.com/item?id=51025030",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-23T16:13:27Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "news.ycombinator.com"
-      ],
-      "items": [
-        {
-          "id": "7ffa6626b6726bf988cff52636e701a6214bb60e",
-          "title": "Anthropic 不需要你永远陪伴",
-          "url": "https://news.ycombinator.com/item?id=51025030",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-23T18:39:36.575000Z"
-        },
-        {
-          "id": "41cb605796476e29410a06dc2a3b3857eddd8d16",
-          "title": "Anthropic 不需要你永远陪伴 / Anthropic doesn't need you forever",
-          "url": "https://news.ycombinator.com/item?id=51025030",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-23T16:13:27Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.534,
-      "importance": 0.534,
-      "importance_score": 0.534,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.93,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-23T16:13:27Z",
-      "latest_at": "2026-12-23T18:39:36.575000Z",
-      "primary_item": {
-        "id": "7ffa6626b6726bf988cff52636e701a6214bb60e",
-        "title": "Anthropic 不需要你永远陪伴",
-        "url": "https://news.ycombinator.com/item?id=51025030",
-        "source": "news.ycombinator.com",
         "source_name": "Buzzing"
       }
     },
@@ -1127,14 +1406,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.534,
-      "importance": 0.534,
-      "importance_score": 0.534,
+      "score": 0.4987,
+      "importance": 0.4987,
+      "importance_score": 0.4987,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.93,
+        "recency": 0.7533,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1148,278 +1427,6 @@
         "title": "“避免使用美式表达”：被AI投诉淹没的英国法官建议优化提示词",
         "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts",
         "source": "arstechnica.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_838522de5eff",
-      "title": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费",
-      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-      "primary_url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-      "source": "www.notebookcheck.net",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "307e8f5bf0d03418f639f81303a19a958fce718c",
-          "title": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费",
-          "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-          "source": "www.notebookcheck.net",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-23T15:12:42.045000Z"
-        },
-        {
-          "id": "6ed954dd6859b057725f2695cee8a16777cb9c33",
-          "title": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费 / Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-          "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-23T13:19:20Z"
-        },
-        {
-          "id": "6ddc80715bfe8125a7b273d19f70c7890af19c3a",
-          "title": "Claude 5.6 终止有保证的 JSON 输出，并在失败时向您收费 / Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-          "url": "https://news.ycombinator.com/item?id=51022703",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-23T13:19:20Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "www.notebookcheck.net"
-      ],
-      "items": [
-        {
-          "id": "307e8f5bf0d03418f639f81303a19a958fce718c",
-          "title": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费",
-          "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-          "source": "www.notebookcheck.net",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-23T15:12:42.045000Z"
-        },
-        {
-          "id": "6ed954dd6859b057725f2695cee8a16777cb9c33",
-          "title": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费 / Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-          "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-23T13:19:20Z"
-        },
-        {
-          "id": "6ddc80715bfe8125a7b273d19f70c7890af19c3a",
-          "title": "Claude 5.6 终止有保证的 JSON 输出，并在失败时向您收费 / Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-          "url": "https://news.ycombinator.com/item?id=51022703",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-23T13:19:20Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5303,
-      "importance": 0.5303,
-      "importance_score": 0.5303,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7863,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-23T13:19:20Z",
-      "latest_at": "2026-12-23T15:12:42.045000Z",
-      "primary_item": {
-        "id": "307e8f5bf0d03418f639f81303a19a958fce718c",
-        "title": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费",
-        "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-        "source": "www.notebookcheck.net",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_8ff9e693eae6",
-      "title": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE",
-      "url": "https://github.com/erfanzar/inferrex",
-      "primary_url": "https://github.com/erfanzar/inferrex",
-      "source": "github.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "9f2deda548dce4d54586b05673454c561a4d4547",
-          "title": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE",
-          "url": "https://github.com/erfanzar/inferrex",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-23T13:52:02.237000Z"
-        },
-        {
-          "id": "1f913b304f1bcb23320349b7761cf2f3ba8d88ed",
-          "title": "显示 HN：Inferrax – Rust and Metal 4.1 LLM 引擎，在 23 GiB 中运行 95B MoE / Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-          "url": "https://news.ycombinator.com/item?id=51022963",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-23T13:43:24Z"
-        },
-        {
-          "id": "d7824b37e5f907a811ccc703f6f282d02a346af3",
-          "title": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE / Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-          "url": "https://github.com/erfanzar/inferrex",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-23T13:43:24Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "github.com",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "9f2deda548dce4d54586b05673454c561a4d4547",
-          "title": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE",
-          "url": "https://github.com/erfanzar/inferrex",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-23T13:52:02.237000Z"
-        },
-        {
-          "id": "1f913b304f1bcb23320349b7761cf2f3ba8d88ed",
-          "title": "显示 HN：Inferrax – Rust and Metal 4.1 LLM 引擎，在 23 GiB 中运行 95B MoE / Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-          "url": "https://news.ycombinator.com/item?id=51022963",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-23T13:43:24Z"
-        },
-        {
-          "id": "d7824b37e5f907a811ccc703f6f282d02a346af3",
-          "title": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE / Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-          "url": "https://github.com/erfanzar/inferrex",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-23T13:43:24Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5191,
-      "importance": 0.5191,
-      "importance_score": 0.5191,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7303,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-23T13:43:24Z",
-      "latest_at": "2026-12-23T13:52:02.237000Z",
-      "primary_item": {
-        "id": "9f2deda548dce4d54586b05673454c561a4d4547",
-        "title": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE",
-        "url": "https://github.com/erfanzar/inferrex",
-        "source": "github.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_8d83c6f157ba",
-      "title": "GLM-5.4 权重已发布",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "primary_url": "https://huggingface.co/zai-org/GLM-5.4",
-      "source": "huggingface.co",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "29b6ad6524290d8ca8e4607e2ca63502ab0fd80e",
-          "title": "GLM-5.4 权重已发布",
-          "url": "https://huggingface.co/zai-org/GLM-5.4",
-          "source": "huggingface.co",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-23T15:59:42.479000Z"
-        },
-        {
-          "id": "ecf582808978ab68a4b4433c7155049b7f8ed019",
-          "title": "GLM-5.4 权重已发布 / GLM-5.4 Weights Released",
-          "url": "https://huggingface.co/zai-org/GLM-5.4",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-23T14:42:01Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "huggingface.co"
-      ],
-      "items": [
-        {
-          "id": "29b6ad6524290d8ca8e4607e2ca63502ab0fd80e",
-          "title": "GLM-5.4 权重已发布",
-          "url": "https://huggingface.co/zai-org/GLM-5.4",
-          "source": "huggingface.co",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-23T15:59:42.479000Z"
-        },
-        {
-          "id": "ecf582808978ab68a4b4433c7155049b7f8ed019",
-          "title": "GLM-5.4 权重已发布 / GLM-5.4 Weights Released",
-          "url": "https://huggingface.co/zai-org/GLM-5.4",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-23T14:42:01Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5118,
-      "importance": 0.5118,
-      "importance_score": 0.5118,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.819,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-23T14:42:01Z",
-      "latest_at": "2026-12-23T15:59:42.479000Z",
-      "primary_item": {
-        "id": "29b6ad6524290d8ca8e4607e2ca63502ab0fd80e",
-        "title": "GLM-5.4 权重已发布",
-        "url": "https://huggingface.co/zai-org/GLM-5.4",
-        "source": "huggingface.co",
         "source_name": "Buzzing"
       }
     }
