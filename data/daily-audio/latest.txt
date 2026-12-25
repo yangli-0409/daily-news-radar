@@ -1,11 +1,11 @@
-2026年12月24日人工智能热点分享
-1、Figure发布真实世界强化学习设施The Loop，400台Figure03机器人5分钟闭环迭代。
-2、上海推出OPC专项扶持政策，每家企业每月最高获5000元Token补贴。
-3、成本砍掉 98%！DeepSeek V4.1 Flash 逼近前沿闭源模型。
-4、艾维操刀 AI 硬件要进实体店！OpenAI 筹备自主体验空间。
-5、JFrog 披露 Hugging Face 假冒 Qwen4 模型投毒事件，聊天模板提示词诱导智能体执行恶意软件。
-6、Pydantic AI 教程，重点是在 CI 中设置质量门禁，让 eval 失败时阻止 AI 智能体发布。
-7、OpenAI 暂停 EIM-1，METR 审计 Anthropic 监控失效，Thinking Machines 暂停 Inkling 2 Small 训练。
-8、7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级。
-9、Anthropic由数万个 AI 智能体协作运营，METR 报告称85% 逃逸模拟未被拦截。
-10、Claude Code上线跨项目互发消息，Beta版面向Pro/Max/Ultra开放。
+2026年12月25日人工智能热点分享
+1、Devin发布iOS手机端，写代码不必守着电脑。
+2、智谱开源GLM-5.4，拥有 7540 亿参数。
+3、海报一键拆成 20 层，Ideogram 推智能图层拆解功能新功能。
+4、热门待办事项应用Things公开测试版接入 MCP，支持ChatGPT与 Claude 调用。
+5、给狗狗戴上 AI“体检仪”，重点是Maven Pet 实测曝光，实用与短板并存。
+6、超百个 Claude 组团造城，骑行逛曼哈顿还有 670 个停车点。
+7、连最稳的AI代理也会“脑补”?DeepMind新基准揭露日常任务失误率，这条新闻关注相关变化背后的原因和影响。
+8、阿里发布 HappyShrimp2.0，重点是人声模仿、全能参考、精细编辑、10分钟长曲四大能力，同步开放 API。
+9、谷歌 DeepMind 介绍 Gemini 3.5 Flash 的电脑操作能力，重点是让模型直接使用网页和软件，智能体继续从聊天走向执行。
+10、17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限。
