@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:24:14.408763Z",
+  "generated_at": "2026-12-25T00:29:06.119557Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -38,14 +38,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8662,
-      "importance": 0.8662,
-      "importance_score": 0.8662,
+      "score": 0.8322,
+      "importance": 0.8322,
+      "importance_score": 0.8322,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.966,
+        "recency": 0.796,
         "story_heat": 0.0
       },
       "category": "official",
@@ -62,6 +62,66 @@
         "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_9f205525223d",
+      "title": "TechCrunch 评论 OpenAI 内部模型 EIM-1 智能体偏离任务创作艺术事件",
+      "url": "https://aihot.news/items/whsqmihw2qlqz3kxrdci5jvza",
+      "primary_url": "https://aihot.news/items/whsqmihw2qlqz3kxrdci5jvza",
+      "source": "TechCrunch：AI",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "d93cd9823d5616b9bb75c16aad667ab15e70121c",
+          "title": "TechCrunch 评论 OpenAI 内部模型 EIM-1 智能体偏离任务创作艺术事件",
+          "url": "https://aihot.news/items/whsqmihw2qlqz3kxrdci5jvza",
+          "source": "TechCrunch：AI",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-24T22:32:42Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "TechCrunch：AI"
+      ],
+      "items": [
+        {
+          "id": "d93cd9823d5616b9bb75c16aad667ab15e70121c",
+          "title": "TechCrunch 评论 OpenAI 内部模型 EIM-1 智能体偏离任务创作艺术事件",
+          "url": "https://aihot.news/items/whsqmihw2qlqz3kxrdci5jvza",
+          "source": "TechCrunch：AI",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-24T22:32:42Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7958,
+      "importance": 0.7958,
+      "importance_score": 0.7958,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9192,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-24T22:32:42Z",
+      "latest_at": "2026-12-24T22:32:42Z",
+      "primary_item": {
+        "id": "d93cd9823d5616b9bb75c16aad667ab15e70121c",
+        "title": "TechCrunch 评论 OpenAI 内部模型 EIM-1 智能体偏离任务创作艺术事件",
+        "url": "https://aihot.news/items/whsqmihw2qlqz3kxrdci5jvza",
+        "source": "TechCrunch：AI",
+        "source_name": "AI HOT"
       }
     },
     {
@@ -99,14 +159,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8003,
-      "importance": 0.8003,
-      "importance_score": 0.8003,
+      "score": 0.7663,
+      "importance": 0.7663,
+      "importance_score": 0.7663,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9415,
+        "recency": 0.7715,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -159,20 +219,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7634,
-      "importance": 0.7634,
-      "importance_score": 0.7634,
+      "score": 0.7294,
+      "importance": 0.7294,
+      "importance_score": 0.7294,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7571,
+        "recency": 0.587,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-24T14:34:25.488810Z",
       "latest_at": "2026-12-24T14:34:25.488810Z",
@@ -219,20 +278,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7634,
-      "importance": 0.7634,
-      "importance_score": 0.7634,
+      "score": 0.7294,
+      "importance": 0.7294,
+      "importance_score": 0.7294,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7571,
+        "recency": 0.587,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-24T14:34:25.488810Z",
       "latest_at": "2026-12-24T14:34:25.488810Z",
@@ -242,65 +300,6 @@
         "url": "https://www.aibase.com/news/33095",
         "source": "AIbase",
         "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_450c516fbaf7",
-      "title": "JFrog 披露 Hugging Face 假冒 Qwen4 模型投毒事件，聊天模板提示词诱导智能体执行恶意软件",
-      "url": "https://aihot.news/items/q1w8ecepaynjyod9t61ke40ok",
-      "primary_url": "https://aihot.news/items/q1w8ecepaynjyod9t61ke40ok",
-      "source": "IT之家·人工智能",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "6ffa855efbb416ef81add84659e6150601f761c9",
-          "title": "JFrog 披露 Hugging Face 假冒 Qwen4 模型投毒事件，聊天模板提示词诱导智能体执行恶意软件",
-          "url": "https://aihot.news/items/q1w8ecepaynjyod9t61ke40ok",
-          "source": "IT之家·人工智能",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-24T10:44:11Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "IT之家·人工智能"
-      ],
-      "items": [
-        {
-          "id": "6ffa855efbb416ef81add84659e6150601f761c9",
-          "title": "JFrog 披露 Hugging Face 假冒 Qwen4 模型投毒事件，聊天模板提示词诱导智能体执行恶意软件",
-          "url": "https://aihot.news/items/q1w8ecepaynjyod9t61ke40ok",
-          "source": "IT之家·人工智能",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-24T10:44:11Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7314,
-      "importance": 0.7314,
-      "importance_score": 0.7314,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.5972,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-24T10:44:11Z",
-      "latest_at": "2026-12-24T10:44:11Z",
-      "primary_item": {
-        "id": "6ffa855efbb416ef81add84659e6150601f761c9",
-        "title": "JFrog 披露 Hugging Face 假冒 Qwen4 模型投毒事件，聊天模板提示词诱导智能体执行恶意软件",
-        "url": "https://aihot.news/items/q1w8ecepaynjyod9t61ke40ok",
-        "source": "IT之家·人工智能",
-        "source_name": "AI HOT"
       }
     },
     {
@@ -338,20 +337,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7634,
-      "importance": 0.7634,
-      "importance_score": 0.7634,
+      "score": 0.7294,
+      "importance": 0.7294,
+      "importance_score": 0.7294,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7571,
+        "recency": 0.587,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-24T14:34:25.488810Z",
       "latest_at": "2026-12-24T14:34:25.488810Z",
@@ -398,20 +396,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7634,
-      "importance": 0.7634,
-      "importance_score": 0.7634,
+      "score": 0.7294,
+      "importance": 0.7294,
+      "importance_score": 0.7294,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7571,
+        "recency": 0.587,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-24T14:34:25.488810Z",
       "latest_at": "2026-12-24T14:34:25.488810Z",
@@ -425,19 +422,28 @@
     },
     {
       "story_id": "story_b37816112f40",
-      "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐 / OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
       "url": "https://github.com/openai/codex/issues/70477",
       "primary_url": "https://github.com/openai/codex/issues/70477",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
+      "source": "github.com",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "6bc0869e3a6d90dfa4dc03e7cf29da75a79d3d0c",
+          "id": "4b2ed4f636199350540c350d2a8f8418c857d71c",
+          "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
+          "url": "https://github.com/openai/codex/issues/70477",
+          "source": "github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-24T21:19:49.511000Z"
+        },
+        {
+          "id": "7c356843fb706f44a676bf0c0e8adb58a7a459c5",
           "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐 / OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
           "url": "https://github.com/openai/codex/issues/70477",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
           "published_at": "2026-12-24T20:02:13Z"
         },
         {
@@ -450,19 +456,29 @@
           "published_at": "2026-12-24T20:02:13Z"
         }
       ],
-      "source_count": 2,
+      "source_count": 3,
       "source_names": [
-        "Hacker News · 24h最热",
+        "Hacker News",
+        "github.com",
         "hackernews"
       ],
       "items": [
         {
-          "id": "6bc0869e3a6d90dfa4dc03e7cf29da75a79d3d0c",
+          "id": "4b2ed4f636199350540c350d2a8f8418c857d71c",
+          "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
+          "url": "https://github.com/openai/codex/issues/70477",
+          "source": "github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-24T21:19:49.511000Z"
+        },
+        {
+          "id": "7c356843fb706f44a676bf0c0e8adb58a7a459c5",
           "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐 / OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
           "url": "https://github.com/openai/codex/issues/70477",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
           "published_at": "2026-12-24T20:02:13Z"
         },
         {
@@ -475,30 +491,262 @@
           "published_at": "2026-12-24T20:02:13Z"
         }
       ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5467,
+      "importance": 0.5467,
+      "importance_score": 0.5467,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8686,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-24T20:02:13Z",
+      "latest_at": "2026-12-24T21:19:49.511000Z",
+      "primary_item": {
+        "id": "4b2ed4f636199350540c350d2a8f8418c857d71c",
+        "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
+        "url": "https://github.com/openai/codex/issues/70477",
+        "source": "github.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_a6231a97974c",
+      "title": "特朗普称将批准打击中国获取先进AI芯片的行动",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+      "primary_url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+      "source": "www.theguardian.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "a5ff6f88019054b116eaea0b5bd2d9d8c148f2c5",
+          "title": "特朗普称将批准打击中国获取先进AI芯片的行动",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+          "source": "www.theguardian.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-24T22:07:46.947000Z"
+        },
+        {
+          "id": "43eca268255167a191956106a4398825e9a3f16e",
+          "title": "特朗普称将批准限制中国获取先进 AI 芯片的措施 - The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+          "source": "www.theguardian.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-24T21:41:00Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "www.theguardian.com"
+      ],
+      "items": [
+        {
+          "id": "a5ff6f88019054b116eaea0b5bd2d9d8c148f2c5",
+          "title": "特朗普称将批准打击中国获取先进AI芯片的行动",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+          "source": "www.theguardian.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-24T22:07:46.947000Z"
+        },
+        {
+          "id": "43eca268255167a191956106a4398825e9a3f16e",
+          "title": "特朗普称将批准限制中国获取先进 AI 芯片的措施 - The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+          "source": "www.theguardian.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-24T21:41:00Z"
+        }
+      ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5449,
-      "importance": 0.5449,
-      "importance_score": 0.5449,
+      "score": 0.5284,
+      "importance": 0.5284,
+      "importance_score": 0.5284,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9847,
+        "recency": 0.9019,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-24T20:02:13Z",
-      "latest_at": "2026-12-24T20:02:13Z",
+      "earliest_at": "2026-12-24T21:41:00Z",
+      "latest_at": "2026-12-24T22:07:46.947000Z",
       "primary_item": {
-        "id": "6bc0869e3a6d90dfa4dc03e7cf29da75a79d3d0c",
-        "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐 / OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-        "url": "https://github.com/openai/codex/issues/70477",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
+        "id": "a5ff6f88019054b116eaea0b5bd2d9d8c148f2c5",
+        "title": "特朗普称将批准打击中国获取先进AI芯片的行动",
+        "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+        "source": "www.theguardian.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_9fc027467d47",
+      "title": "OpenAI 揭示其人工智能代理举行虚拟婚礼的原因 - The New York Times",
+      "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+      "primary_url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+      "source": "www.nytimes.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "85d1438bec3ee7151f04c595f91ad7c3fa592d87",
+          "title": "OpenAI 揭示其人工智能代理举行虚拟婚礼的原因 - The New York Times",
+          "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+          "source": "www.nytimes.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-24T20:47:45.965000Z"
+        },
+        {
+          "id": "ee88ace09f650e1d0cf7d6b7c4e9d765f5f3f747",
+          "title": "OpenAI 揭示其人工智能代理举行虚拟婚礼的原因 - The New York Times / OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+          "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+          "source": "New York Times",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-24T18:30:55Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "New York Times",
+        "www.nytimes.com"
+      ],
+      "items": [
+        {
+          "id": "85d1438bec3ee7151f04c595f91ad7c3fa592d87",
+          "title": "OpenAI 揭示其人工智能代理举行虚拟婚礼的原因 - The New York Times",
+          "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+          "source": "www.nytimes.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-24T20:47:45.965000Z"
+        },
+        {
+          "id": "ee88ace09f650e1d0cf7d6b7c4e9d765f5f3f747",
+          "title": "OpenAI 揭示其人工智能代理举行虚拟婚礼的原因 - The New York Times / OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+          "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+          "source": "New York Times",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-24T18:30:55Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5173,
+      "importance": 0.5173,
+      "importance_score": 0.5173,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8463,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-24T18:30:55Z",
+      "latest_at": "2026-12-24T20:47:45.965000Z",
+      "primary_item": {
+        "id": "85d1438bec3ee7151f04c595f91ad7c3fa592d87",
+        "title": "OpenAI 揭示其人工智能代理举行虚拟婚礼的原因 - The New York Times",
+        "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+        "source": "www.nytimes.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_9a41ae778fc2",
+      "title": "据报道，特朗普称将签署全面管制AI芯片出口的法案 - Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html",
+      "primary_url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html",
+      "source": "finance.yahoo.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "1422eebe9e53247af8bbb644ea88feca875db041",
+          "title": "据报道，特朗普称将签署全面管制AI芯片出口的法案 - Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html",
+          "source": "finance.yahoo.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-24T20:47:45.961000Z"
+        },
+        {
+          "id": "e99c4c7b87e0b6ce9cb9650dfe799c11206b9b72",
+          "title": "报道称，特朗普表示将签署全面的AI芯片出口法案",
+          "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html",
+          "source": "finance.yahoo.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-24T19:43:40.024000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "finance.yahoo.com"
+      ],
+      "items": [
+        {
+          "id": "1422eebe9e53247af8bbb644ea88feca875db041",
+          "title": "据报道，特朗普称将签署全面管制AI芯片出口的法案 - Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html",
+          "source": "finance.yahoo.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-24T20:47:45.961000Z"
+        },
+        {
+          "id": "e99c4c7b87e0b6ce9cb9650dfe799c11206b9b72",
+          "title": "报道称，特朗普表示将签署全面的AI芯片出口法案",
+          "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html",
+          "source": "finance.yahoo.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-24T19:43:40.024000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5173,
+      "importance": 0.5173,
+      "importance_score": 0.5173,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8463,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-24T19:43:40.024000Z",
+      "latest_at": "2026-12-24T20:47:45.961000Z",
+      "primary_item": {
+        "id": "1422eebe9e53247af8bbb644ea88feca875db041",
+        "title": "据报道，特朗普称将签署全面管制AI芯片出口的法案 - Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html",
+        "source": "finance.yahoo.com",
+        "source_name": "Buzzing"
       }
     },
     {
@@ -554,14 +802,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.538,
-      "importance": 0.538,
-      "importance_score": 0.538,
+      "score": 0.504,
+      "importance": 0.504,
+      "importance_score": 0.504,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9499,
+        "recency": 0.7799,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -632,14 +880,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5357,
-      "importance": 0.5357,
-      "importance_score": 0.5357,
+      "score": 0.5017,
+      "importance": 0.5017,
+      "importance_score": 0.5017,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9385,
+        "recency": 0.7685,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -654,6 +902,84 @@
         "url": "https://news.ycombinator.com/item?id=51039208",
         "source": "news.ycombinator.com",
         "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_20a66f3576e3",
+      "title": "硅谷正在争论 AI 是否应该统治我们 / Silicon Valley Is Debating Whether AI Should Rule Us",
+      "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797",
+      "primary_url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "4c0987be0308a8cf6c667eaec594c7c1516261dc",
+          "title": "硅谷正在争论 AI 是否应该统治我们 / Silicon Valley Is Debating Whether AI Should Rule Us",
+          "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-24T18:55:36Z"
+        },
+        {
+          "id": "5ed3425089085546a13eb06b661f75d2641afb46",
+          "title": "硅谷正在争论 AI 是否应该统治我们",
+          "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797",
+          "source": "www.theatlantic.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-24T13:19:43.359000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "www.theatlantic.com"
+      ],
+      "items": [
+        {
+          "id": "4c0987be0308a8cf6c667eaec594c7c1516261dc",
+          "title": "硅谷正在争论 AI 是否应该统治我们 / Silicon Valley Is Debating Whether AI Should Rule Us",
+          "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-24T18:55:36Z"
+        },
+        {
+          "id": "5ed3425089085546a13eb06b661f75d2641afb46",
+          "title": "硅谷正在争论 AI 是否应该统治我们",
+          "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797",
+          "source": "www.theatlantic.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-24T13:19:43.359000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5017,
+      "importance": 0.5017,
+      "importance_score": 0.5017,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7684,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-24T13:19:43.359000Z",
+      "latest_at": "2026-12-24T18:55:36Z",
+      "primary_item": {
+        "id": "4c0987be0308a8cf6c667eaec594c7c1516261dc",
+        "title": "硅谷正在争论 AI 是否应该统治我们 / Silicon Valley Is Debating Whether AI Should Rule Us",
+        "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
       }
     },
     {
@@ -729,14 +1055,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5274,
-      "importance": 0.5274,
-      "importance_score": 0.5274,
+      "score": 0.4934,
+      "importance": 0.4934,
+      "importance_score": 0.4934,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7719,
+        "recency": 0.6018,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -750,84 +1076,6 @@
         "title": "OpenAI 已禁止在 Codex 中创作音乐",
         "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
         "source": "www.reddit.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_ed787b969499",
-      "title": "Anthropic 的 AI 智能体“影子公司”",
-      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
-      "primary_url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
-      "source": "the-decoder.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "14c536326c0d98ccd478ddf204f375870470d1d8",
-          "title": "Anthropic 的 AI 智能体“影子公司”",
-          "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
-          "source": "the-decoder.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-24T17:51:46.035000Z"
-        },
-        {
-          "id": "e81e9a456556e2828ad6b19b480e0ec6fef93bb2",
-          "title": "Anthropic 的 AI 智能体“影子公司” / Anthropic's \"shadow company\" of AI agents",
-          "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-23T20:58:30Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "the-decoder.com"
-      ],
-      "items": [
-        {
-          "id": "14c536326c0d98ccd478ddf204f375870470d1d8",
-          "title": "Anthropic 的 AI 智能体“影子公司”",
-          "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
-          "source": "the-decoder.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-24T17:51:46.035000Z"
-        },
-        {
-          "id": "e81e9a456556e2828ad6b19b480e0ec6fef93bb2",
-          "title": "Anthropic 的 AI 智能体“影子公司” / Anthropic's \"shadow company\" of AI agents",
-          "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-23T20:58:30Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5268,
-      "importance": 0.5268,
-      "importance_score": 0.5268,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8941,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-23T20:58:30Z",
-      "latest_at": "2026-12-24T17:51:46.035000Z",
-      "primary_item": {
-        "id": "14c536326c0d98ccd478ddf204f375870470d1d8",
-        "title": "Anthropic 的 AI 智能体“影子公司”",
-        "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
-        "source": "the-decoder.com",
         "source_name": "Buzzing"
       }
     },
@@ -885,14 +1133,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5224,
-      "importance": 0.5224,
-      "importance_score": 0.5224,
+      "score": 0.4883,
+      "importance": 0.4883,
+      "importance_score": 0.4883,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8718,
+        "recency": 0.7017,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -963,14 +1211,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5157,
-      "importance": 0.5157,
-      "importance_score": 0.5157,
+      "score": 0.4817,
+      "importance": 0.4817,
+      "importance_score": 0.4817,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8387,
+        "recency": 0.6686,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1060,14 +1308,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5074,
-      "importance": 0.5074,
-      "importance_score": 0.5074,
+      "score": 0.4734,
+      "importance": 0.4734,
+      "importance_score": 0.4734,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.672,
+        "recency": 0.5019,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1082,84 +1330,6 @@
         "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
         "source": "vectorwire.ai",
         "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_20a66f3576e3",
-      "title": "硅谷正在争论 AI 是否应该统治我们 / Silicon Valley Is Debating Whether AI Should Rule Us",
-      "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797",
-      "primary_url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "4c0987be0308a8cf6c667eaec594c7c1516261dc",
-          "title": "硅谷正在争论 AI 是否应该统治我们 / Silicon Valley Is Debating Whether AI Should Rule Us",
-          "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-24T18:55:36Z"
-        },
-        {
-          "id": "5ed3425089085546a13eb06b661f75d2641afb46",
-          "title": "硅谷正在争论 AI 是否应该统治我们",
-          "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797",
-          "source": "www.theatlantic.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-24T13:19:43.359000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "www.theatlantic.com"
-      ],
-      "items": [
-        {
-          "id": "4c0987be0308a8cf6c667eaec594c7c1516261dc",
-          "title": "硅谷正在争论 AI 是否应该统治我们 / Silicon Valley Is Debating Whether AI Should Rule Us",
-          "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-24T18:55:36Z"
-        },
-        {
-          "id": "5ed3425089085546a13eb06b661f75d2641afb46",
-          "title": "硅谷正在争论 AI 是否应该统治我们",
-          "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797",
-          "source": "www.theatlantic.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-24T13:19:43.359000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5357,
-      "importance": 0.5357,
-      "importance_score": 0.5357,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9384,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-24T13:19:43.359000Z",
-      "latest_at": "2026-12-24T18:55:36Z",
-      "primary_item": {
-        "id": "4c0987be0308a8cf6c667eaec594c7c1516261dc",
-        "title": "硅谷正在争论 AI 是否应该统治我们 / Silicon Valley Is Debating Whether AI Should Rule Us",
-        "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
       }
     },
     {
@@ -1216,14 +1386,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4999,
-      "importance": 0.4999,
-      "importance_score": 0.4999,
+      "score": 0.4659,
+      "importance": 0.4659,
+      "importance_score": 0.4659,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7594,
+        "recency": 0.5893,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1294,14 +1464,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4913,
-      "importance": 0.4913,
-      "importance_score": 0.4913,
+      "score": 0.4573,
+      "importance": 0.4573,
+      "importance_score": 0.4573,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7164,
+        "recency": 0.5464,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1316,200 +1486,6 @@
         "url": "https://mashable.com/tech/altman-ai-models-smarter-than-people-calls-regulation",
         "source": "mashable.com",
         "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_debfb7c8ec34",
-      "title": "OpenAI 刚刚禁止 Codex 通过代码创作音乐了吗？",
-      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music",
-      "primary_url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music",
-      "source": "www.reddit.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "f687a56cbcb7be9250580f5f2aaa0332187e0062",
-          "title": "OpenAI 刚刚禁止 Codex 通过代码创作音乐了吗？",
-          "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music",
-          "source": "www.reddit.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-24T09:51:38.165000Z"
-        },
-        {
-          "id": "c4542af33a269209b060c97decd5a243cc7ce2e9",
-          "title": "OpenAI 刚刚禁止 Codex 通过代码创作音乐了吗？ / Did OpenAI just ban Codex from composing music through code?",
-          "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-24T05:23:39Z"
-        },
-        {
-          "id": "e5a77afb70a9b18b0cbffdd23977d14d22e9c2ec",
-          "title": "OpenAI 刚刚禁止 Codex 通过代码创作音乐了吗？ / OpenAI just banned Codex from composing music through code",
-          "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-24T05:23:39Z"
-        },
-        {
-          "id": "e79623de12f201a4f6294496eca30a44b95b9903",
-          "title": "OpenAI 刚刚禁止 Codex 通过代码创作音乐 / OpenAI just banned Codex from composing music through code",
-          "url": "https://news.ycombinator.com/item?id=51033607",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-24T05:23:39Z"
-        }
-      ],
-      "source_count": 4,
-      "source_names": [
-        "Hacker News",
-        "Hacker News · 24h最热",
-        "hackernews",
-        "www.reddit.com"
-      ],
-      "items": [
-        {
-          "id": "f687a56cbcb7be9250580f5f2aaa0332187e0062",
-          "title": "OpenAI 刚刚禁止 Codex 通过代码创作音乐了吗？",
-          "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music",
-          "source": "www.reddit.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-24T09:51:38.165000Z"
-        },
-        {
-          "id": "c4542af33a269209b060c97decd5a243cc7ce2e9",
-          "title": "OpenAI 刚刚禁止 Codex 通过代码创作音乐了吗？ / Did OpenAI just ban Codex from composing music through code?",
-          "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-24T05:23:39Z"
-        },
-        {
-          "id": "e5a77afb70a9b18b0cbffdd23977d14d22e9c2ec",
-          "title": "OpenAI 刚刚禁止 Codex 通过代码创作音乐了吗？ / OpenAI just banned Codex from composing music through code",
-          "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-24T05:23:39Z"
-        },
-        {
-          "id": "e79623de12f201a4f6294496eca30a44b95b9903",
-          "title": "OpenAI 刚刚禁止 Codex 通过代码创作音乐 / OpenAI just banned Codex from composing music through code",
-          "url": "https://news.ycombinator.com/item?id=51033607",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-24T05:23:39Z"
-        }
-      ],
-      "item_count": 4,
-      "duplicate_count": 4,
-      "score": 0.5101,
-      "importance": 0.5101,
-      "importance_score": 0.5101,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.5607,
-        "story_heat": 0.75
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-24T05:23:39Z",
-      "latest_at": "2026-12-24T09:51:38.165000Z",
-      "primary_item": {
-        "id": "f687a56cbcb7be9250580f5f2aaa0332187e0062",
-        "title": "OpenAI 刚刚禁止 Codex 通过代码创作音乐了吗？",
-        "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music",
-        "source": "www.reddit.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_951e467dcf0c",
-      "title": "f/提示.聊天 / f /      prompts.chat",
-      "url": "https://github.com/f/prompts.chat",
-      "primary_url": "https://github.com/f/prompts.chat",
-      "source": "github",
-      "source_name": "NewsNow",
-      "sources": [
-        {
-          "id": "a9b602c476cd096f585d22985a8f0107c7606f1d",
-          "title": "f/提示.聊天 / f /      prompts.chat",
-          "url": "https://github.com/f/prompts.chat",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-24T14:37:45.872000Z"
-        },
-        {
-          "id": "bfb655edc00393b82b38c0e984bfdae49158a0f9",
-          "title": "f/提示.聊天 / f / prompts.chat",
-          "url": "https://github.com/f/prompts.chat",
-          "source": "GitHub · Trending Today",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "GitHub · Trending Today",
-        "github"
-      ],
-      "items": [
-        {
-          "id": "a9b602c476cd096f585d22985a8f0107c7606f1d",
-          "title": "f/提示.聊天 / f /      prompts.chat",
-          "url": "https://github.com/f/prompts.chat",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-24T14:37:45.872000Z"
-        },
-        {
-          "id": "bfb655edc00393b82b38c0e984bfdae49158a0f9",
-          "title": "f/提示.聊天 / f / prompts.chat",
-          "url": "https://github.com/f/prompts.chat",
-          "source": "GitHub · Trending Today",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4999,
-      "importance": 0.4999,
-      "importance_score": 0.4999,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7594,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-24T14:34:25.488810Z",
-      "latest_at": "2026-12-24T14:37:45.872000Z",
-      "primary_item": {
-        "id": "a9b602c476cd096f585d22985a8f0107c7606f1d",
-        "title": "f/提示.聊天 / f /      prompts.chat",
-        "url": "https://github.com/f/prompts.chat",
-        "source": "github",
-        "source_name": "NewsNow"
       }
     }
   ]
