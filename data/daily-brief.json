@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T19:59:21.397822Z",
+  "generated_at": "2026-12-25T23:46:17.891071Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -38,20 +38,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7689,
-      "importance": 0.7689,
-      "importance_score": 0.7689,
+      "score": 0.7374,
+      "importance": 0.7374,
+      "importance_score": 0.7374,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7847,
+        "recency": 0.6271,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-25T14:49:17Z",
       "latest_at": "2026-12-25T14:49:17Z",
@@ -98,20 +97,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7658,
-      "importance": 0.7658,
-      "importance_score": 0.7658,
+      "score": 0.7343,
+      "importance": 0.7343,
+      "importance_score": 0.7343,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7689,
+        "recency": 0.6113,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-25T14:26:34.985759Z",
       "latest_at": "2026-12-25T14:26:34.985759Z",
@@ -158,20 +156,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7658,
-      "importance": 0.7658,
-      "importance_score": 0.7658,
+      "score": 0.7343,
+      "importance": 0.7343,
+      "importance_score": 0.7343,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7689,
+        "recency": 0.6113,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-25T14:26:34.985759Z",
       "latest_at": "2026-12-25T14:26:34.985759Z",
@@ -218,20 +215,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7658,
-      "importance": 0.7658,
-      "importance_score": 0.7658,
+      "score": 0.7343,
+      "importance": 0.7343,
+      "importance_score": 0.7343,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7689,
+        "recency": 0.6113,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-25T14:26:34.985759Z",
       "latest_at": "2026-12-25T14:26:34.985759Z",
@@ -278,20 +274,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7658,
-      "importance": 0.7658,
-      "importance_score": 0.7658,
+      "score": 0.7343,
+      "importance": 0.7343,
+      "importance_score": 0.7343,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7689,
+        "recency": 0.6113,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-25T14:26:34.985759Z",
       "latest_at": "2026-12-25T14:26:34.985759Z",
@@ -338,20 +333,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7658,
-      "importance": 0.7658,
-      "importance_score": 0.7658,
+      "score": 0.7343,
+      "importance": 0.7343,
+      "importance_score": 0.7343,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7689,
+        "recency": 0.6113,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-25T14:26:34.985759Z",
       "latest_at": "2026-12-25T14:26:34.985759Z",
@@ -417,14 +411,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6203,
-      "importance": 0.6203,
-      "importance_score": 0.6203,
+      "score": 0.5888,
+      "importance": 0.5888,
+      "importance_score": 0.5888,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.5,
         "ai_relevance": 0.74,
-        "recency": 0.8664,
+        "recency": 0.7088,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -476,20 +470,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7658,
-      "importance": 0.7658,
-      "importance_score": 0.7658,
+      "score": 0.7343,
+      "importance": 0.7343,
+      "importance_score": 0.7343,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7689,
+        "recency": 0.6113,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-25T14:26:34.985759Z",
       "latest_at": "2026-12-25T14:26:34.985759Z",
@@ -499,6 +492,103 @@
         "url": "https://www.aibase.com/news/33117",
         "source": "AIbase",
         "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_ed76c0b96ecd",
+      "title": "Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "primary_url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "source": "twitter.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "e2b03ff6ea3170deb4d714db7a78f41d045ff05e",
+          "title": "Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执",
+          "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+          "source": "twitter.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-25T23:11:31.960000Z"
+        },
+        {
+          "id": "722cd3061ad95e3fe24a592aa692264959354fee",
+          "title": "Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执 / Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+          "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-25T19:58:31Z"
+        },
+        {
+          "id": "15b416ed9f90b57334cb17a7c11d30cf07845a59",
+          "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+          "url": "https://news.ycombinator.com/item?id=51053188",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-25T19:58:31Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "hackernews",
+        "twitter.com"
+      ],
+      "items": [
+        {
+          "id": "e2b03ff6ea3170deb4d714db7a78f41d045ff05e",
+          "title": "Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执",
+          "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+          "source": "twitter.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-25T23:11:31.960000Z"
+        },
+        {
+          "id": "722cd3061ad95e3fe24a592aa692264959354fee",
+          "title": "Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执 / Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+          "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-25T19:58:31Z"
+        },
+        {
+          "id": "15b416ed9f90b57334cb17a7c11d30cf07845a59",
+          "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+          "url": "https://news.ycombinator.com/item?id=51053188",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-25T19:58:31Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5682,
+      "importance": 0.5682,
+      "importance_score": 0.5682,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9759,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-25T19:58:31Z",
+      "latest_at": "2026-12-25T23:11:31.960000Z",
+      "primary_item": {
+        "id": "e2b03ff6ea3170deb4d714db7a78f41d045ff05e",
+        "title": "Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执",
+        "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+        "source": "twitter.com",
+        "source_name": "Buzzing"
       }
     },
     {
@@ -536,20 +626,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7658,
-      "importance": 0.7658,
-      "importance_score": 0.7658,
+      "score": 0.7343,
+      "importance": 0.7343,
+      "importance_score": 0.7343,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7689,
+        "recency": 0.6113,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-25T14:26:34.985759Z",
       "latest_at": "2026-12-25T14:26:34.985759Z",
@@ -579,6 +668,15 @@
           "published_at": "2026-12-25T18:23:38.526000Z"
         },
         {
+          "id": "59c712574d36e5fea0e713d9cffa90714b18ab4c",
+          "title": "Inference Cooperative 是由用户掌控的 AI / Inference Cooperative",
+          "url": "https://docs.inference.coop",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-25T15:49:54Z"
+        },
+        {
           "id": "c5392a289071433cb62eb79eedddd9f4c8537f7c",
           "title": "Inference Cooperative 是由用户掌控的 AI / Inference Cooperative is AI under users' control",
           "url": "https://docs.inference.coop",
@@ -597,7 +695,7 @@
           "published_at": "2026-12-25T15:49:54Z"
         }
       ],
-      "source_count": 3,
+      "source_count": 4,
       "source_names": [
         "Hacker News · 24h最热",
         "docs.inference.coop",
@@ -614,6 +712,15 @@
           "published_at": "2026-12-25T18:23:38.526000Z"
         },
         {
+          "id": "59c712574d36e5fea0e713d9cffa90714b18ab4c",
+          "title": "Inference Cooperative 是由用户掌控的 AI / Inference Cooperative",
+          "url": "https://docs.inference.coop",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-25T15:49:54Z"
+        },
+        {
           "id": "c5392a289071433cb62eb79eedddd9f4c8537f7c",
           "title": "Inference Cooperative 是由用户掌控的 AI / Inference Cooperative is AI under users' control",
           "url": "https://docs.inference.coop",
@@ -632,17 +739,17 @@
           "published_at": "2026-12-25T15:49:54Z"
         }
       ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5597,
-      "importance": 0.5597,
-      "importance_score": 0.5597,
+      "item_count": 4,
+      "duplicate_count": 4,
+      "score": 0.5532,
+      "importance": 0.5532,
+      "importance_score": 0.5532,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9335,
-        "story_heat": 0.5
+        "recency": 0.7759,
+        "story_heat": 0.75
       },
       "category": "multi_source",
       "reasons": [
@@ -655,6 +762,239 @@
         "title": "Inference Cooperative 是由用户掌控的 AI",
         "url": "https://docs.inference.coop",
         "source": "docs.inference.coop",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_0fea10b9acc2",
+      "title": "OpenAI发布AI智能体婚礼照片及调查结果 - Mashable",
+      "url": "https://mashable.com/tech/openai-ai-agents-wedding-photos",
+      "primary_url": "https://mashable.com/tech/openai-ai-agents-wedding-photos",
+      "source": "mashable.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "5571063bca48466ba502c06fcdf9756342db1b6b",
+          "title": "OpenAI发布AI智能体婚礼照片及调查结果 - Mashable",
+          "url": "https://mashable.com/tech/openai-ai-agents-wedding-photos",
+          "source": "mashable.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-25T23:27:36.964000Z"
+        },
+        {
+          "id": "764927740a117e52c25edda825961ac13d2ac74c",
+          "title": "OpenAI发布AI智能体婚礼照片及调查结果 - Mashable / Inside the bizarre virtual wedding of 17 OpenAI agents",
+          "url": "https://mashable.com/tech/openai-ai-agents-wedding-photos",
+          "source": "Mashable",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-25T16:54:36Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Mashable",
+        "mashable.com"
+      ],
+      "items": [
+        {
+          "id": "5571063bca48466ba502c06fcdf9756342db1b6b",
+          "title": "OpenAI发布AI智能体婚礼照片及调查结果 - Mashable",
+          "url": "https://mashable.com/tech/openai-ai-agents-wedding-photos",
+          "source": "mashable.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-25T23:27:36.964000Z"
+        },
+        {
+          "id": "764927740a117e52c25edda825961ac13d2ac74c",
+          "title": "OpenAI发布AI智能体婚礼照片及调查结果 - Mashable / Inside the bizarre virtual wedding of 17 OpenAI agents",
+          "url": "https://mashable.com/tech/openai-ai-agents-wedding-photos",
+          "source": "Mashable",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-25T16:54:36Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5454,
+      "importance": 0.5454,
+      "importance_score": 0.5454,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.987,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-25T16:54:36Z",
+      "latest_at": "2026-12-25T23:27:36.964000Z",
+      "primary_item": {
+        "id": "5571063bca48466ba502c06fcdf9756342db1b6b",
+        "title": "OpenAI发布AI智能体婚礼照片及调查结果 - Mashable",
+        "url": "https://mashable.com/tech/openai-ai-agents-wedding-photos",
+        "source": "mashable.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_df397f7f5b0a",
+      "title": "Jev 1.16",
+      "url": "https://typesafe.ai/blog/jev-1-16",
+      "primary_url": "https://typesafe.ai/blog/jev-1-16",
+      "source": "typesafe.ai",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "b100a1213724d67624c8c5c704a00dd4d1c47084",
+          "title": "Jev 1.16",
+          "url": "https://typesafe.ai/blog/jev-1-16",
+          "source": "typesafe.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-25T22:07:29.544000Z"
+        },
+        {
+          "id": "37c64c1af71c4bd4019d7b72470753888bc49628",
+          "title": "Jev 1.16 发布 / Jev 1.16 Released",
+          "url": "https://typesafe.ai/blog/jev-1-16",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-25T19:15:02Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "typesafe.ai"
+      ],
+      "items": [
+        {
+          "id": "b100a1213724d67624c8c5c704a00dd4d1c47084",
+          "title": "Jev 1.16",
+          "url": "https://typesafe.ai/blog/jev-1-16",
+          "source": "typesafe.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-25T22:07:29.544000Z"
+        },
+        {
+          "id": "37c64c1af71c4bd4019d7b72470753888bc49628",
+          "title": "Jev 1.16 发布 / Jev 1.16 Released",
+          "url": "https://typesafe.ai/blog/jev-1-16",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-25T19:15:02Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5343,
+      "importance": 0.5343,
+      "importance_score": 0.5343,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9314,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-25T19:15:02Z",
+      "latest_at": "2026-12-25T22:07:29.544000Z",
+      "primary_item": {
+        "id": "b100a1213724d67624c8c5c704a00dd4d1c47084",
+        "title": "Jev 1.16",
+        "url": "https://typesafe.ai/blog/jev-1-16",
+        "source": "typesafe.ai",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_dfb9cd850503",
+      "title": "教皇利奥在圣诞节致辞中敦促世界在战争频发、人工智能崛起之际为人的尊严“醒来” - CBS News",
+      "url": "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai",
+      "primary_url": "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai",
+      "source": "www.cbsnews.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "73283b4379b330c8a39f161eab82853d0a0bf920",
+          "title": "教皇利奥在圣诞节致辞中敦促世界在战争频发、人工智能崛起之际为人的尊严“醒来” - CBS News",
+          "url": "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai",
+          "source": "www.cbsnews.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-25T21:51:32.701000Z"
+        },
+        {
+          "id": "2dc408db9025766ab99c30e9c102b5efdd1daecb",
+          "title": "教皇利奥在圣诞节致辞中呼吁世界在战争和人工智能崛起之际，为维护人的尊严“醒来” - CBS News",
+          "url": "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai",
+          "source": "www.cbsnews.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-25T21:51:32.669000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "www.cbsnews.com"
+      ],
+      "items": [
+        {
+          "id": "73283b4379b330c8a39f161eab82853d0a0bf920",
+          "title": "教皇利奥在圣诞节致辞中敦促世界在战争频发、人工智能崛起之际为人的尊严“醒来” - CBS News",
+          "url": "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai",
+          "source": "www.cbsnews.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-25T21:51:32.701000Z"
+        },
+        {
+          "id": "2dc408db9025766ab99c30e9c102b5efdd1daecb",
+          "title": "教皇利奥在圣诞节致辞中呼吁世界在战争和人工智能崛起之际，为维护人的尊严“醒来” - CBS News",
+          "url": "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai",
+          "source": "www.cbsnews.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-25T21:51:32.669000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5321,
+      "importance": 0.5321,
+      "importance_score": 0.5321,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9203,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-25T21:51:32.669000Z",
+      "latest_at": "2026-12-25T21:51:32.701000Z",
+      "primary_item": {
+        "id": "73283b4379b330c8a39f161eab82853d0a0bf920",
+        "title": "教皇利奥在圣诞节致辞中敦促世界在战争频发、人工智能崛起之际为人的尊严“醒来” - CBS News",
+        "url": "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai",
+        "source": "www.cbsnews.com",
         "source_name": "Buzzing"
       }
     },
@@ -729,14 +1069,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5597,
-      "importance": 0.5597,
-      "importance_score": 0.5597,
+      "score": 0.5282,
+      "importance": 0.5282,
+      "importance_score": 0.5282,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9335,
+        "recency": 0.7759,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -788,20 +1128,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7658,
-      "importance": 0.7658,
-      "importance_score": 0.7658,
+      "score": 0.7343,
+      "importance": 0.7343,
+      "importance_score": 0.7343,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7689,
+        "recency": 0.6113,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-25T14:26:34.985759Z",
       "latest_at": "2026-12-25T14:26:34.985759Z",
@@ -886,14 +1225,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5508,
-      "importance": 0.5508,
-      "importance_score": 0.5508,
+      "score": 0.5193,
+      "importance": 0.5193,
+      "importance_score": 0.5193,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8892,
+        "recency": 0.7316,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -908,6 +1247,83 @@
         "url": "https://microsprite.com",
         "source": "microsprite.com",
         "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_32346b4cda59",
+      "title": "Freenet 1.0：Freenet 是万维网的去中心化替代方案 / Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0",
+      "primary_url": "https://freenet.org/about/news/freenet-1-0",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "2e9304a1edaa6a94eff97ccbe566cd3bb300d8f6",
+          "title": "Freenet 1.0：Freenet 是万维网的去中心化替代方案 / Freenet 1.0",
+          "url": "https://freenet.org/about/news/freenet-1-0",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-25T18:01:56Z"
+        },
+        {
+          "id": "d2298f888f0f50c45c6d81d69dd926aaa99b54a6",
+          "title": "Freenet 1.0：Freenet 是万维网的去中心化替代方案 / Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web",
+          "url": "https://freenet.org/about/news/freenet-1-0",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-25T18:01:56Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热"
+      ],
+      "items": [
+        {
+          "id": "2e9304a1edaa6a94eff97ccbe566cd3bb300d8f6",
+          "title": "Freenet 1.0：Freenet 是万维网的去中心化替代方案 / Freenet 1.0",
+          "url": "https://freenet.org/about/news/freenet-1-0",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-25T18:01:56Z"
+        },
+        {
+          "id": "d2298f888f0f50c45c6d81d69dd926aaa99b54a6",
+          "title": "Freenet 1.0：Freenet 是万维网的去中心化替代方案 / Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web",
+          "url": "https://freenet.org/about/news/freenet-1-0",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-25T18:01:56Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5002,
+      "importance": 0.5002,
+      "importance_score": 0.5002,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7609,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-25T18:01:56Z",
+      "latest_at": "2026-12-25T18:01:56Z",
+      "primary_item": {
+        "id": "2e9304a1edaa6a94eff97ccbe566cd3bb300d8f6",
+        "title": "Freenet 1.0：Freenet 是万维网的去中心化替代方案 / Freenet 1.0",
+        "url": "https://freenet.org/about/news/freenet-1-0",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
       }
     },
     {
@@ -964,14 +1380,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5303,
-      "importance": 0.5303,
-      "importance_score": 0.5303,
+      "score": 0.4988,
+      "importance": 0.4988,
+      "importance_score": 0.4988,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9114,
+        "recency": 0.7538,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -986,84 +1402,6 @@
         "url": "https://github.com/italianconcerto/roguelm",
         "source": "github.com",
         "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_9148e31342dd",
-      "title": "Google 如何利用 ADK 和 MCP 构建数据中心供应链 AI 平台 / How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
-      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
-      "primary_url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "1d2b94e9da1b630576e552db08d50f48d05353d4",
-          "title": "Google 如何利用 ADK 和 MCP 构建数据中心供应链 AI 平台 / How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
-          "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T17:35:19Z"
-        },
-        {
-          "id": "d2d200783e653c15b3f69f9cdb041235d27661a8",
-          "title": "Google 如何利用 ADK 和 MCP 构建数据中心供应链 AI 平台 / How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
-          "url": "https://news.ycombinator.com/item?id=51051727",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-25T17:35:19Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "1d2b94e9da1b630576e552db08d50f48d05353d4",
-          "title": "Google 如何利用 ADK 和 MCP 构建数据中心供应链 AI 平台 / How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
-          "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T17:35:19Z"
-        },
-        {
-          "id": "d2d200783e653c15b3f69f9cdb041235d27661a8",
-          "title": "Google 如何利用 ADK 和 MCP 构建数据中心供应链 AI 平台 / How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
-          "url": "https://news.ycombinator.com/item?id=51051727",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-25T17:35:19Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.528,
-      "importance": 0.528,
-      "importance_score": 0.528,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-25T17:35:19Z",
-      "latest_at": "2026-12-25T17:35:19Z",
-      "primary_item": {
-        "id": "1d2b94e9da1b630576e552db08d50f48d05353d4",
-        "title": "Google 如何利用 ADK 和 MCP 构建数据中心供应链 AI 平台 / How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
-        "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
       }
     },
     {
@@ -1120,14 +1458,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5125,
-      "importance": 0.5125,
-      "importance_score": 0.5125,
+      "score": 0.481,
+      "importance": 0.481,
+      "importance_score": 0.481,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8225,
+        "recency": 0.6649,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1141,317 +1479,6 @@
         "title": "Ask HN: Anthropic 是否使用选择退出的 Claude 轨迹来构建强化学习环境？",
         "url": "https://news.ycombinator.com/item?id=51050528",
         "source": "news.ycombinator.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_2f7888b38015",
-      "title": "《Grug 大脑 AI 开发者：大型语言模型附录》",
-      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-      "primary_url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-      "source": "blog.remote-mcp.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "3651c90dffd683f55280979bef491ed07ba66847",
-          "title": "《Grug 大脑 AI 开发者：大型语言模型附录》",
-          "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-          "source": "blog.remote-mcp.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T15:27:39.255000Z"
-        },
-        {
-          "id": "57fbb02b71c3e3b09ec61802e3e390c7ba68f862",
-          "title": "《Grug 大脑 AI 开发者：大型语言模型附录》 / The Grug Brained AI-Developer: An LLM Appendix (2025)",
-          "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-25T14:59:14Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "blog.remote-mcp.com"
-      ],
-      "items": [
-        {
-          "id": "3651c90dffd683f55280979bef491ed07ba66847",
-          "title": "《Grug 大脑 AI 开发者：大型语言模型附录》",
-          "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-          "source": "blog.remote-mcp.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T15:27:39.255000Z"
-        },
-        {
-          "id": "57fbb02b71c3e3b09ec61802e3e390c7ba68f862",
-          "title": "《Grug 大脑 AI 开发者：大型语言模型附录》 / The Grug Brained AI-Developer: An LLM Appendix (2025)",
-          "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-25T14:59:14Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5103,
-      "importance": 0.5103,
-      "importance_score": 0.5103,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8113,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-25T14:59:14Z",
-      "latest_at": "2026-12-25T15:27:39.255000Z",
-      "primary_item": {
-        "id": "3651c90dffd683f55280979bef491ed07ba66847",
-        "title": "《Grug 大脑 AI 开发者：大型语言模型附录》",
-        "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-        "source": "blog.remote-mcp.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_5f1b22720305",
-      "title": "ChatGPT 和 Codex 中的声音生成 / Sound Generation in ChatGPT and Codex",
-      "url": "https://www.producthunt.com/products/chatgpt",
-      "primary_url": "https://www.producthunt.com/products/chatgpt",
-      "source": "producthunt",
-      "source_name": "NewsNow",
-      "sources": [
-        {
-          "id": "016e32f8959eb9faaf067e69d71b452cf7884941",
-          "title": "ChatGPT 和 Codex 中的声音生成 / Sound Generation in ChatGPT and Codex",
-          "url": "https://www.producthunt.com/products/chatgpt",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-25T14:29:55.835000Z"
-        },
-        {
-          "id": "98b52a679f900da40f5a5c1a7e4a8c9d6c0dc9b5",
-          "title": "ChatGPT 会议点 / ChatGPT Dot for Meetings",
-          "url": "https://www.producthunt.com/products/chatgpt",
-          "source": "Product Hunt · 今日新产品",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt · 今日新产品",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "016e32f8959eb9faaf067e69d71b452cf7884941",
-          "title": "ChatGPT 和 Codex 中的声音生成 / Sound Generation in ChatGPT and Codex",
-          "url": "https://www.producthunt.com/products/chatgpt",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-25T14:29:55.835000Z"
-        },
-        {
-          "id": "98b52a679f900da40f5a5c1a7e4a8c9d6c0dc9b5",
-          "title": "ChatGPT 会议点 / ChatGPT Dot for Meetings",
-          "url": "https://www.producthunt.com/products/chatgpt",
-          "source": "Product Hunt · 今日新产品",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5022,
-      "importance": 0.5022,
-      "importance_score": 0.5022,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7712,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-25T14:26:34.985759Z",
-      "latest_at": "2026-12-25T14:29:55.835000Z",
-      "primary_item": {
-        "id": "016e32f8959eb9faaf067e69d71b452cf7884941",
-        "title": "ChatGPT 和 Codex 中的声音生成 / Sound Generation in ChatGPT and Codex",
-        "url": "https://www.producthunt.com/products/chatgpt",
-        "source": "producthunt",
-        "source_name": "NewsNow"
-      }
-    },
-    {
-      "story_id": "story_576d73184ea2",
-      "title": "格鲁格脑开发者 / The Grug Brained Developer",
-      "url": "https://grugbrain.dev",
-      "primary_url": "https://grugbrain.dev",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "db43c99d2efcbcf1358cf9fe773a3464c862db3d",
-          "title": "格鲁格脑开发者 / The Grug Brained Developer",
-          "url": "https://grugbrain.dev",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-25T13:35:44Z"
-        },
-        {
-          "id": "5fbd929c00a59c91200cfa7e3463a9a96676fa98",
-          "title": "格鲁格脑开发者 / The Grug Brained Developer (2022)",
-          "url": "https://grugbrain.dev",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-25T13:35:44Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "items": [
-        {
-          "id": "db43c99d2efcbcf1358cf9fe773a3464c862db3d",
-          "title": "格鲁格脑开发者 / The Grug Brained Developer",
-          "url": "https://grugbrain.dev",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-25T13:35:44Z"
-        },
-        {
-          "id": "5fbd929c00a59c91200cfa7e3463a9a96676fa98",
-          "title": "格鲁格脑开发者 / The Grug Brained Developer (2022)",
-          "url": "https://grugbrain.dev",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-25T13:35:44Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4947,
-      "importance": 0.4947,
-      "importance_score": 0.4947,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7336,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-25T13:35:44Z",
-      "latest_at": "2026-12-25T13:35:44Z",
-      "primary_item": {
-        "id": "db43c99d2efcbcf1358cf9fe773a3464c862db3d",
-        "title": "格鲁格脑开发者 / The Grug Brained Developer",
-        "url": "https://grugbrain.dev",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      }
-    },
-    {
-      "story_id": "story_e47902908768",
-      "title": "法庭文件显示，Meta 每年花费“超过 1 亿美元”，为 AI 授权新闻内容 - Business Insider",
-      "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
-      "primary_url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
-      "source": "www.businessinsider.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "82026f3c7834abb42423f91eb735ef6f6faa07ec",
-          "title": "法庭文件显示，Meta 每年花费“超过 1 亿美元”，为 AI 授权新闻内容 - Business Insider",
-          "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T13:35:42.791000Z"
-        },
-        {
-          "id": "e6a495a1a3fd6b3ada9830201fea6aa62fb68bd6",
-          "title": "法庭文件显示，Meta 每年花费“超过 1 亿美元”，为 AI 授权新闻内容 - Business Insider / Meta is spending ‘somewhere north of $100 million’ a year to license news content for AI, court filing says",
-          "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T11:23:20Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Business Insider",
-        "www.businessinsider.com"
-      ],
-      "items": [
-        {
-          "id": "82026f3c7834abb42423f91eb735ef6f6faa07ec",
-          "title": "法庭文件显示，Meta 每年花费“超过 1 亿美元”，为 AI 授权新闻内容 - Business Insider",
-          "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T13:35:42.791000Z"
-        },
-        {
-          "id": "e6a495a1a3fd6b3ada9830201fea6aa62fb68bd6",
-          "title": "法庭文件显示，Meta 每年花费“超过 1 亿美元”，为 AI 授权新闻内容 - Business Insider / Meta is spending ‘somewhere north of $100 million’ a year to license news content for AI, court filing says",
-          "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T11:23:20Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4947,
-      "importance": 0.4947,
-      "importance_score": 0.4947,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7336,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-25T11:23:20Z",
-      "latest_at": "2026-12-25T13:35:42.791000Z",
-      "primary_item": {
-        "id": "82026f3c7834abb42423f91eb735ef6f6faa07ec",
-        "title": "法庭文件显示，Meta 每年花费“超过 1 亿美元”，为 AI 授权新闻内容 - Business Insider",
-        "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
-        "source": "www.businessinsider.com",
         "source_name": "Buzzing"
       }
     }
