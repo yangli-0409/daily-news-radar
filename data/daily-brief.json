@@ -1,51 +1,51 @@
 {
-  "generated_at": "2026-12-26T03:58:02.713218Z",
+  "generated_at": "2026-12-26T10:49:38.639297Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_a3e92247a1be",
-      "title": "《科学》研究：13 款 AI 模型问诊遭患者质疑后超八成对话放弃安全建议",
-      "url": "https://aihot.news/items/n2ykfidncdixvhfih9hubqv8u",
-      "primary_url": "https://aihot.news/items/n2ykfidncdixvhfih9hubqv8u",
-      "source": "IT之家·人工智能",
+      "story_id": "story_47500a9d193b",
+      "title": "Addy Osmani 分享让 Claude Code 承接更大任务的 12 条技巧",
+      "url": "https://aihot.news/items/nczv80kvj37s3kd3smmzp4cq9",
+      "primary_url": "https://aihot.news/items/nczv80kvj37s3kd3smmzp4cq9",
+      "source": "Addy Osmani",
       "source_name": "AI HOT",
       "sources": [
         {
-          "id": "90a88b9e748b65edc8de49d554f73ee94f970157",
-          "title": "《科学》研究：13 款 AI 模型问诊遭患者质疑后超八成对话放弃安全建议",
-          "url": "https://aihot.news/items/n2ykfidncdixvhfih9hubqv8u",
-          "source": "IT之家·人工智能",
+          "id": "d3b385f4081bb7d4f661f81ead369c1d5d2597e8",
+          "title": "Addy Osmani 分享让 Claude Code 承接更大任务的 12 条技巧",
+          "url": "https://aihot.news/items/nczv80kvj37s3kd3smmzp4cq9",
+          "source": "Addy Osmani",
           "source_name": "AI HOT",
           "site_id": "aihot",
-          "published_at": "2026-12-25T23:40:43Z"
+          "published_at": "2026-12-26T07:18:29Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "IT之家·人工智能"
+        "Addy Osmani"
       ],
       "items": [
         {
-          "id": "90a88b9e748b65edc8de49d554f73ee94f970157",
-          "title": "《科学》研究：13 款 AI 模型问诊遭患者质疑后超八成对话放弃安全建议",
-          "url": "https://aihot.news/items/n2ykfidncdixvhfih9hubqv8u",
-          "source": "IT之家·人工智能",
+          "id": "d3b385f4081bb7d4f661f81ead369c1d5d2597e8",
+          "title": "Addy Osmani 分享让 Claude Code 承接更大任务的 12 条技巧",
+          "url": "https://aihot.news/items/nczv80kvj37s3kd3smmzp4cq9",
+          "source": "Addy Osmani",
           "source_name": "AI HOT",
           "site_id": "aihot",
-          "published_at": "2026-12-25T23:40:43Z"
+          "published_at": "2026-12-26T07:18:29Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7763,
-      "importance": 0.7763,
-      "importance_score": 0.7763,
+      "score": 0.7827,
+      "importance": 0.7827,
+      "importance_score": 0.7827,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8213,
+        "recency": 0.8534,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -53,13 +53,13 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-25T23:40:43Z",
-      "latest_at": "2026-12-25T23:40:43Z",
+      "earliest_at": "2026-12-26T07:18:29Z",
+      "latest_at": "2026-12-26T07:18:29Z",
       "primary_item": {
-        "id": "90a88b9e748b65edc8de49d554f73ee94f970157",
-        "title": "《科学》研究：13 款 AI 模型问诊遭患者质疑后超八成对话放弃安全建议",
-        "url": "https://aihot.news/items/n2ykfidncdixvhfih9hubqv8u",
-        "source": "IT之家·人工智能",
+        "id": "d3b385f4081bb7d4f661f81ead369c1d5d2597e8",
+        "title": "Addy Osmani 分享让 Claude Code 承接更大任务的 12 条技巧",
+        "url": "https://aihot.news/items/nczv80kvj37s3kd3smmzp4cq9",
+        "source": "Addy Osmani",
         "source_name": "AI HOT"
       }
     },
@@ -117,14 +117,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.626,
-      "importance": 0.626,
-      "importance_score": 0.626,
+      "score": 0.6191,
+      "importance": 0.6191,
+      "importance_score": 0.6191,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.5,
         "ai_relevance": 0.67,
-        "recency": 1.0,
+        "recency": 0.9655,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -139,6 +139,84 @@
         "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K",
         "source": "InfoQ CN",
         "source_name": "OPML RSS"
+      }
+    },
+    {
+      "story_id": "story_7773ad411618",
+      "title": "人类学 / 克劳德代码行动 / anthropics /      claude-code-action",
+      "url": "https://github.com/anthropics/claude-code-action",
+      "primary_url": "https://github.com/anthropics/claude-code-action",
+      "source": "github",
+      "source_name": "NewsNow",
+      "sources": [
+        {
+          "id": "e028310be3b6b9b7099c61447ea90248615766d2",
+          "title": "人类学 / 克劳德代码行动 / anthropics /      claude-code-action",
+          "url": "https://github.com/anthropics/claude-code-action",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T10:52:56.574000Z"
+        },
+        {
+          "id": "b4389dce753704ca7a2c90bc4850ba4e6c0dd99a",
+          "title": "人类学 / 克劳德代码行动 / anthropics / claude-code-action",
+          "url": "https://github.com/anthropics/claude-code-action",
+          "source": "GitHub · Trending Today",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "GitHub · Trending Today",
+        "github"
+      ],
+      "items": [
+        {
+          "id": "e028310be3b6b9b7099c61447ea90248615766d2",
+          "title": "人类学 / 克劳德代码行动 / anthropics /      claude-code-action",
+          "url": "https://github.com/anthropics/claude-code-action",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T10:52:56.574000Z"
+        },
+        {
+          "id": "b4389dce753704ca7a2c90bc4850ba4e6c0dd99a",
+          "title": "人类学 / 克劳德代码行动 / anthropics / claude-code-action",
+          "url": "https://github.com/anthropics/claude-code-action",
+          "source": "GitHub · Trending Today",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.548,
+      "importance": 0.548,
+      "importance_score": 0.548,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T10:49:38.639297Z",
+      "latest_at": "2026-12-26T10:52:56.574000Z",
+      "primary_item": {
+        "id": "e028310be3b6b9b7099c61447ea90248615766d2",
+        "title": "人类学 / 克劳德代码行动 / anthropics /      claude-code-action",
+        "url": "https://github.com/anthropics/claude-code-action",
+        "source": "github",
+        "source_name": "NewsNow"
       }
     },
     {
@@ -214,14 +292,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5688,
-      "importance": 0.5688,
-      "importance_score": 0.5688,
+      "score": 0.5116,
+      "importance": 0.5116,
+      "importance_score": 0.5116,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9789,
+        "recency": 0.693,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -235,6 +313,161 @@
         "title": "LLM 中的邪恶吸引子状态",
         "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
         "source": "www.lesswrong.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_bb4a0dfcbf9b",
+      "title": "法学硕士在患者抵制下放弃安全医疗建议 / Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "primary_url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "51f88330eb8a85078d2695fc73fc0b4e966bbb21",
+          "title": "法学硕士在患者抵制下放弃安全医疗建议 / Abandonment of safe medical advice by LLMs under patient resistance",
+          "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-26T06:21:09Z"
+        },
+        {
+          "id": "148fec9b907bdad962a6bac9afba179f66642f13",
+          "title": "患者抗拒时，大语言模型放弃安全的医疗建议 - Science | AAAS",
+          "url": "https://www.science.org/doi/10.1126/science.ael6556",
+          "source": "www.science.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T00:31:53.062000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "www.science.org"
+      ],
+      "items": [
+        {
+          "id": "51f88330eb8a85078d2695fc73fc0b4e966bbb21",
+          "title": "法学硕士在患者抵制下放弃安全医疗建议 / Abandonment of safe medical advice by LLMs under patient resistance",
+          "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-26T06:21:09Z"
+        },
+        {
+          "id": "148fec9b907bdad962a6bac9afba179f66642f13",
+          "title": "患者抗拒时，大语言模型放弃安全的医疗建议 - Science | AAAS",
+          "url": "https://www.science.org/doi/10.1126/science.ael6556",
+          "source": "www.science.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T00:31:53.062000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5107,
+      "importance": 0.5107,
+      "importance_score": 0.5107,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8135,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T00:31:53.062000Z",
+      "latest_at": "2026-12-26T06:21:09Z",
+      "primary_item": {
+        "id": "51f88330eb8a85078d2695fc73fc0b4e966bbb21",
+        "title": "法学硕士在患者抵制下放弃安全医疗建议 / Abandonment of safe medical advice by LLMs under patient resistance",
+        "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
+      }
+    },
+    {
+      "story_id": "story_9f8dc1b12a8c",
+      "title": "据央视报道，中国将加快出台数据规则以支持人工智能训练",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+      "primary_url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+      "source": "www.bloomberg.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "6b03a3891fcf63c3e42ec30530ed7a5c58b4ea9a",
+          "title": "据央视报道，中国将加快出台数据规则以支持人工智能训练",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T04:15:52.191000Z"
+        },
+        {
+          "id": "0ce2512fc13f8cfef373b21dbb0797ef949442bd",
+          "title": "据央视报道，中国将加快数据规则制定以支持人工智能训练 - Bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T03:58:00Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "www.bloomberg.com"
+      ],
+      "items": [
+        {
+          "id": "6b03a3891fcf63c3e42ec30530ed7a5c58b4ea9a",
+          "title": "据央视报道，中国将加快出台数据规则以支持人工智能训练",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T04:15:52.191000Z"
+        },
+        {
+          "id": "0ce2512fc13f8cfef373b21dbb0797ef949442bd",
+          "title": "据央视报道，中国将加快数据规则制定以支持人工智能训练 - Bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T03:58:00Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.4933,
+      "importance": 0.4933,
+      "importance_score": 0.4933,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7265,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T03:58:00Z",
+      "latest_at": "2026-12-26T04:15:52.191000Z",
+      "primary_item": {
+        "id": "6b03a3891fcf63c3e42ec30530ed7a5c58b4ea9a",
+        "title": "据央视报道，中国将加快出台数据规则以支持人工智能训练",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+        "source": "www.bloomberg.com",
         "source_name": "Buzzing"
       }
     },
@@ -311,14 +544,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5332,
-      "importance": 0.5332,
-      "importance_score": 0.5332,
+      "score": 0.476,
+      "importance": 0.476,
+      "importance_score": 0.476,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.801,
+        "recency": 0.5152,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -336,79 +569,79 @@
       }
     },
     {
-      "story_id": "story_fd1532bd72be",
-      "title": "Claude Opus 5.6 在人工智能分析智能指数中排名第一 / Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-      "primary_url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "story_id": "story_bb89c164f006",
+      "title": "再见，独立黑客 / Goodbye, Indie Hacking",
+      "url": "https://www.coryzue.com/writing/the-end-of-an-era",
+      "primary_url": "https://www.coryzue.com/writing/the-end-of-an-era",
       "source": "Hacker News · 24h最热",
       "source_name": "Zeli",
       "sources": [
         {
-          "id": "f516dfc7d95806a5450f78d0c9b2b52fbd43d1b1",
-          "title": "Claude Opus 5.6 在人工智能分析智能指数中排名第一 / Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-          "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+          "id": "50ec6f7fdb7f736e5a3cc96b1021ace6b5acd5e0",
+          "title": "再见，独立黑客 / Goodbye, Indie Hacking",
+          "url": "https://www.coryzue.com/writing/the-end-of-an-era",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-26T01:55:21Z"
+          "published_at": "2026-12-26T04:40:48Z"
         },
         {
-          "id": "ad68e25a45bffc518d7aadd64fe90873a532f31a",
-          "title": "Claude Opus 5.6 在人工智能分析智能指数中排名第一 / Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-          "url": "https://news.ycombinator.com/item?id=51056347",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T01:55:21Z"
+          "id": "83b2bf3f94bc8c5553e775479e3e6d0f131e9023",
+          "title": "十年独立黑客，被人工智能杀死 / Ten years of indie hacking, killed by AI",
+          "url": "https://www.coryzue.com/writing/the-end-of-an-era",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T04:40:48Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
+        "Hacker News",
+        "Hacker News · 24h最热"
       ],
       "items": [
         {
-          "id": "f516dfc7d95806a5450f78d0c9b2b52fbd43d1b1",
-          "title": "Claude Opus 5.6 在人工智能分析智能指数中排名第一 / Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-          "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+          "id": "50ec6f7fdb7f736e5a3cc96b1021ace6b5acd5e0",
+          "title": "再见，独立黑客 / Goodbye, Indie Hacking",
+          "url": "https://www.coryzue.com/writing/the-end-of-an-era",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-26T01:55:21Z"
+          "published_at": "2026-12-26T04:40:48Z"
         },
         {
-          "id": "ad68e25a45bffc518d7aadd64fe90873a532f31a",
-          "title": "Claude Opus 5.6 在人工智能分析智能指数中排名第一 / Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-          "url": "https://news.ycombinator.com/item?id=51056347",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T01:55:21Z"
+          "id": "83b2bf3f94bc8c5553e775479e3e6d0f131e9023",
+          "title": "十年独立黑客，被人工智能杀死 / Ten years of indie hacking, killed by AI",
+          "url": "https://www.coryzue.com/writing/the-end-of-an-era",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T04:40:48Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.531,
-      "importance": 0.531,
-      "importance_score": 0.531,
+      "score": 0.4968,
+      "importance": 0.4968,
+      "importance_score": 0.4968,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9148,
+        "recency": 0.7439,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-26T01:55:21Z",
-      "latest_at": "2026-12-26T01:55:21Z",
+      "earliest_at": "2026-12-26T04:40:48Z",
+      "latest_at": "2026-12-26T04:40:48Z",
       "primary_item": {
-        "id": "f516dfc7d95806a5450f78d0c9b2b52fbd43d1b1",
-        "title": "Claude Opus 5.6 在人工智能分析智能指数中排名第一 / Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-        "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+        "id": "50ec6f7fdb7f736e5a3cc96b1021ace6b5acd5e0",
+        "title": "再见，独立黑客 / Goodbye, Indie Hacking",
+        "url": "https://www.coryzue.com/writing/the-end-of-an-era",
         "source": "Hacker News · 24h最热",
         "source_name": "Zeli"
       }
@@ -467,14 +700,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5538,
-      "importance": 0.5538,
-      "importance_score": 0.5538,
+      "score": 0.4966,
+      "importance": 0.4966,
+      "importance_score": 0.4966,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.5,
         "ai_relevance": 0.74,
-        "recency": 0.534,
+        "recency": 0.2481,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -545,14 +778,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5104,
-      "importance": 0.5104,
-      "importance_score": 0.5104,
+      "score": 0.4533,
+      "importance": 0.4533,
+      "importance_score": 0.4533,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8122,
+        "recency": 0.5264,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -623,14 +856,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4993,
-      "importance": 0.4993,
-      "importance_score": 0.4993,
+      "score": 0.4421,
+      "importance": 0.4421,
+      "importance_score": 0.4421,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7566,
+        "recency": 0.4707,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -700,14 +933,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4971,
-      "importance": 0.4971,
-      "importance_score": 0.4971,
+      "score": 0.4399,
+      "importance": 0.4399,
+      "importance_score": 0.4399,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7455,
+        "recency": 0.4597,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -796,14 +1029,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.4932,
-      "importance": 0.4932,
-      "importance_score": 0.4932,
+      "score": 0.4361,
+      "importance": 0.4361,
+      "importance_score": 0.4361,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.6011,
+        "recency": 0.3153,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -891,14 +1124,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.4932,
-      "importance": 0.4932,
-      "importance_score": 0.4932,
+      "score": 0.4361,
+      "importance": 0.4361,
+      "importance_score": 0.4361,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.6011,
+        "recency": 0.3153,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -988,14 +1221,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.4844,
-      "importance": 0.4844,
-      "importance_score": 0.4844,
+      "score": 0.4272,
+      "importance": 0.4272,
+      "importance_score": 0.4272,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.5568,
+        "recency": 0.271,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1010,6 +1243,84 @@
         "url": "https://microsprite.com",
         "source": "microsprite.com",
         "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_fd1532bd72be",
+      "title": "Claude Opus 5.6 在人工智能分析智能指数中排名第一 / Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "primary_url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "f516dfc7d95806a5450f78d0c9b2b52fbd43d1b1",
+          "title": "Claude Opus 5.6 在人工智能分析智能指数中排名第一 / Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+          "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-26T01:55:21Z"
+        },
+        {
+          "id": "ad68e25a45bffc518d7aadd64fe90873a532f31a",
+          "title": "Claude Opus 5.6 在人工智能分析智能指数中排名第一 / Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+          "url": "https://news.ycombinator.com/item?id=51056347",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T01:55:21Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "f516dfc7d95806a5450f78d0c9b2b52fbd43d1b1",
+          "title": "Claude Opus 5.6 在人工智能分析智能指数中排名第一 / Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+          "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-26T01:55:21Z"
+        },
+        {
+          "id": "ad68e25a45bffc518d7aadd64fe90873a532f31a",
+          "title": "Claude Opus 5.6 在人工智能分析智能指数中排名第一 / Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+          "url": "https://news.ycombinator.com/item?id=51056347",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T01:55:21Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.4738,
+      "importance": 0.4738,
+      "importance_score": 0.4738,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.629,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T01:55:21Z",
+      "latest_at": "2026-12-26T01:55:21Z",
+      "primary_item": {
+        "id": "f516dfc7d95806a5450f78d0c9b2b52fbd43d1b1",
+        "title": "Claude Opus 5.6 在人工智能分析智能指数中排名第一 / Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+        "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
       }
     },
     {
@@ -1066,14 +1377,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4638,
-      "importance": 0.4638,
-      "importance_score": 0.4638,
+      "score": 0.4066,
+      "importance": 0.4066,
+      "importance_score": 0.4066,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.579,
+        "recency": 0.2931,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1144,14 +1455,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4615,
-      "importance": 0.4615,
-      "importance_score": 0.4615,
+      "score": 0.4043,
+      "importance": 0.4043,
+      "importance_score": 0.4043,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.5675,
+        "recency": 0.2817,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1222,14 +1533,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.446,
-      "importance": 0.446,
-      "importance_score": 0.446,
+      "score": 0.3888,
+      "importance": 0.3888,
+      "importance_score": 0.3888,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.4901,
+        "recency": 0.2042,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1300,14 +1611,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4438,
-      "importance": 0.4438,
-      "importance_score": 0.4438,
+      "score": 0.3866,
+      "importance": 0.3866,
+      "importance_score": 0.3866,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.4789,
+        "recency": 0.1931,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1321,317 +1632,6 @@
         "title": "《Grug 大脑 AI 开发者：大型语言模型附录》",
         "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
         "source": "blog.remote-mcp.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_5f1b22720305",
-      "title": "ChatGPT 和 Codex 中的声音生成 / Sound Generation in ChatGPT and Codex",
-      "url": "https://www.producthunt.com/products/chatgpt",
-      "primary_url": "https://www.producthunt.com/products/chatgpt",
-      "source": "producthunt",
-      "source_name": "NewsNow",
-      "sources": [
-        {
-          "id": "016e32f8959eb9faaf067e69d71b452cf7884941",
-          "title": "ChatGPT 和 Codex 中的声音生成 / Sound Generation in ChatGPT and Codex",
-          "url": "https://www.producthunt.com/products/chatgpt",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-25T14:29:55.835000Z"
-        },
-        {
-          "id": "98b52a679f900da40f5a5c1a7e4a8c9d6c0dc9b5",
-          "title": "ChatGPT 会议点 / ChatGPT Dot for Meetings",
-          "url": "https://www.producthunt.com/products/chatgpt",
-          "source": "Product Hunt · 今日新产品",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt · 今日新产品",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "016e32f8959eb9faaf067e69d71b452cf7884941",
-          "title": "ChatGPT 和 Codex 中的声音生成 / Sound Generation in ChatGPT and Codex",
-          "url": "https://www.producthunt.com/products/chatgpt",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-25T14:29:55.835000Z"
-        },
-        {
-          "id": "98b52a679f900da40f5a5c1a7e4a8c9d6c0dc9b5",
-          "title": "ChatGPT 会议点 / ChatGPT Dot for Meetings",
-          "url": "https://www.producthunt.com/products/chatgpt",
-          "source": "Product Hunt · 今日新产品",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4358,
-      "importance": 0.4358,
-      "importance_score": 0.4358,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.4388,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-25T14:26:34.985759Z",
-      "latest_at": "2026-12-25T14:29:55.835000Z",
-      "primary_item": {
-        "id": "016e32f8959eb9faaf067e69d71b452cf7884941",
-        "title": "ChatGPT 和 Codex 中的声音生成 / Sound Generation in ChatGPT and Codex",
-        "url": "https://www.producthunt.com/products/chatgpt",
-        "source": "producthunt",
-        "source_name": "NewsNow"
-      }
-    },
-    {
-      "story_id": "story_32346b4cda59",
-      "title": "Freenet 1.0：Freenet 是万维网的去中心化替代方案 / Freenet 1.0",
-      "url": "https://freenet.org/about/news/freenet-1-0",
-      "primary_url": "https://freenet.org/about/news/freenet-1-0",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "2e9304a1edaa6a94eff97ccbe566cd3bb300d8f6",
-          "title": "Freenet 1.0：Freenet 是万维网的去中心化替代方案 / Freenet 1.0",
-          "url": "https://freenet.org/about/news/freenet-1-0",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-25T18:01:56Z"
-        },
-        {
-          "id": "d2298f888f0f50c45c6d81d69dd926aaa99b54a6",
-          "title": "Freenet 1.0：Freenet 是万维网的去中心化替代方案 / Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web",
-          "url": "https://freenet.org/about/news/freenet-1-0",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-25T18:01:56Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "items": [
-        {
-          "id": "2e9304a1edaa6a94eff97ccbe566cd3bb300d8f6",
-          "title": "Freenet 1.0：Freenet 是万维网的去中心化替代方案 / Freenet 1.0",
-          "url": "https://freenet.org/about/news/freenet-1-0",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-25T18:01:56Z"
-        },
-        {
-          "id": "d2298f888f0f50c45c6d81d69dd926aaa99b54a6",
-          "title": "Freenet 1.0：Freenet 是万维网的去中心化替代方案 / Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web",
-          "url": "https://freenet.org/about/news/freenet-1-0",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-25T18:01:56Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4652,
-      "importance": 0.4652,
-      "importance_score": 0.4652,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.586,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-25T18:01:56Z",
-      "latest_at": "2026-12-25T18:01:56Z",
-      "primary_item": {
-        "id": "2e9304a1edaa6a94eff97ccbe566cd3bb300d8f6",
-        "title": "Freenet 1.0：Freenet 是万维网的去中心化替代方案 / Freenet 1.0",
-        "url": "https://freenet.org/about/news/freenet-1-0",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      }
-    },
-    {
-      "story_id": "story_e47902908768",
-      "title": "法庭文件显示，Meta 每年花费“超过 1 亿美元”，为 AI 授权新闻内容 - Business Insider",
-      "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
-      "primary_url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
-      "source": "www.businessinsider.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "82026f3c7834abb42423f91eb735ef6f6faa07ec",
-          "title": "法庭文件显示，Meta 每年花费“超过 1 亿美元”，为 AI 授权新闻内容 - Business Insider",
-          "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T13:35:42.791000Z"
-        },
-        {
-          "id": "e6a495a1a3fd6b3ada9830201fea6aa62fb68bd6",
-          "title": "法庭文件显示，Meta 每年花费“超过 1 亿美元”，为 AI 授权新闻内容 - Business Insider / Meta is spending ‘somewhere north of $100 million’ a year to license news content for AI, court filing says",
-          "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T11:23:20Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Business Insider",
-        "www.businessinsider.com"
-      ],
-      "items": [
-        {
-          "id": "82026f3c7834abb42423f91eb735ef6f6faa07ec",
-          "title": "法庭文件显示，Meta 每年花费“超过 1 亿美元”，为 AI 授权新闻内容 - Business Insider",
-          "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T13:35:42.791000Z"
-        },
-        {
-          "id": "e6a495a1a3fd6b3ada9830201fea6aa62fb68bd6",
-          "title": "法庭文件显示，Meta 每年花费“超过 1 亿美元”，为 AI 授权新闻内容 - Business Insider / Meta is spending ‘somewhere north of $100 million’ a year to license news content for AI, court filing says",
-          "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T11:23:20Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4282,
-      "importance": 0.4282,
-      "importance_score": 0.4282,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.4012,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-25T11:23:20Z",
-      "latest_at": "2026-12-25T13:35:42.791000Z",
-      "primary_item": {
-        "id": "82026f3c7834abb42423f91eb735ef6f6faa07ec",
-        "title": "法庭文件显示，Meta 每年花费“超过 1 亿美元”，为 AI 授权新闻内容 - Business Insider",
-        "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
-        "source": "www.businessinsider.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_b8553593681e",
-      "title": "Show HN: “完整权重” DeepSeek v4.1 Flash，2x M5 Ultra 256GB，张量并行",
-      "url": "https://github.com/cr0sh/leo-public",
-      "primary_url": "https://github.com/cr0sh/leo-public",
-      "source": "github.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "da1d215b5d130669ed18cf9c8f5022d4e880a5aa",
-          "title": "Show HN: “完整权重” DeepSeek v4.1 Flash，2x M5 Ultra 256GB，张量并行",
-          "url": "https://github.com/cr0sh/leo-public",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T16:32:04.586000Z"
-        },
-        {
-          "id": "04664602a16cfd7d4c487af23128e23d9a170289",
-          "title": "Show HN: “完整权重” DeepSeek v4.1 Flash，2x M5 Ultra 256GB，张量并行 / Show HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",
-          "url": "https://github.com/cr0sh/leo-public",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-25T16:15:17Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "github.com"
-      ],
-      "items": [
-        {
-          "id": "da1d215b5d130669ed18cf9c8f5022d4e880a5aa",
-          "title": "Show HN: “完整权重” DeepSeek v4.1 Flash，2x M5 Ultra 256GB，张量并行",
-          "url": "https://github.com/cr0sh/leo-public",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T16:32:04.586000Z"
-        },
-        {
-          "id": "04664602a16cfd7d4c487af23128e23d9a170289",
-          "title": "Show HN: “完整权重” DeepSeek v4.1 Flash，2x M5 Ultra 256GB，张量并行 / Show HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",
-          "url": "https://github.com/cr0sh/leo-public",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-25T16:15:17Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4527,
-      "importance": 0.4527,
-      "importance_score": 0.4527,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.5236,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-25T16:15:17Z",
-      "latest_at": "2026-12-25T16:32:04.586000Z",
-      "primary_item": {
-        "id": "da1d215b5d130669ed18cf9c8f5022d4e880a5aa",
-        "title": "Show HN: “完整权重” DeepSeek v4.1 Flash，2x M5 Ultra 256GB，张量并行",
-        "url": "https://github.com/cr0sh/leo-public",
-        "source": "github.com",
         "source_name": "Buzzing"
       }
     }
