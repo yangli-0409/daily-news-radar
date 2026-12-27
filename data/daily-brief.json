@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T06:12:30.799628Z",
+  "generated_at": "2026-12-27T13:45:51.187714Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -38,21 +38,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7939,
-      "importance": 0.7939,
-      "importance_score": 0.7939,
+      "score": 0.731,
+      "importance": 0.731,
+      "importance_score": 0.731,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.6046,
+        "recency": 0.2898,
         "story_heat": 0.0
       },
       "category": "official",
       "reasons": [
         "official_source",
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-26T20:43:11Z",
       "latest_at": "2026-12-26T20:43:11Z",
@@ -65,63 +64,682 @@
       }
     },
     {
-      "story_id": "story_073cf70fe111",
-      "title": "Boris Cherny 分享在大型旧代码库试用 Claude Code 的提示词：从历史 bug 反推 CI 检查",
-      "url": "https://aihot.news/items/w9m0euhjf1378mz2wduqduhak",
-      "primary_url": "https://aihot.news/items/w9m0euhjf1378mz2wduqduhak",
-      "source": "Boris Cherny",
-      "source_name": "AI HOT",
+      "story_id": "story_d796101a6526",
+      "title": "日本年度词汇是“gyurareru”，指因人工智能而失业",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "primary_url": "https://www.nippon.com/en/articles/-/58275",
+      "source": "www.nippon.com",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "a28bb5e3f559303a9e35cac825f3efea4818bb0c",
-          "title": "Boris Cherny 分享在大型旧代码库试用 Claude Code 的提示词：从历史 bug 反推 CI 检查",
-          "url": "https://aihot.news/items/w9m0euhjf1378mz2wduqduhak",
-          "source": "Boris Cherny",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-27T00:26:27Z"
+          "id": "80c3ee6a966a6260a1794733271f92f6bffbf759",
+          "title": "日本年度词汇是“gyurareru”，指因人工智能而失业",
+          "url": "https://www.nippon.com/en/articles/-/58275",
+          "source": "www.nippon.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T11:27:44.809000Z"
+        },
+        {
+          "id": "de77f755b62c1c231b6d9762f046a257971ee3e1",
+          "title": "日本年度词汇是“gyurareru”，指因人工智能而失业 / Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+          "url": "https://www.nippon.com/en/articles/-/58275",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T09:16:39Z"
+        },
+        {
+          "id": "a549896d460b4ee58b4dd36d0f2216454628aaed",
+          "title": "日本年度词汇是“gyurareru”，意思是“因为人工智能而失去工作” / Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+          "url": "https://news.ycombinator.com/item?id=51072023",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T09:16:39Z"
         }
       ],
-      "source_count": 1,
+      "source_count": 3,
       "source_names": [
-        "Boris Cherny"
+        "Hacker News",
+        "hackernews",
+        "www.nippon.com"
       ],
       "items": [
         {
-          "id": "a28bb5e3f559303a9e35cac825f3efea4818bb0c",
-          "title": "Boris Cherny 分享在大型旧代码库试用 Claude Code 的提示词：从历史 bug 反推 CI 检查",
-          "url": "https://aihot.news/items/w9m0euhjf1378mz2wduqduhak",
-          "source": "Boris Cherny",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-27T00:26:27Z"
+          "id": "80c3ee6a966a6260a1794733271f92f6bffbf759",
+          "title": "日本年度词汇是“gyurareru”，指因人工智能而失业",
+          "url": "https://www.nippon.com/en/articles/-/58275",
+          "source": "www.nippon.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T11:27:44.809000Z"
+        },
+        {
+          "id": "de77f755b62c1c231b6d9762f046a257971ee3e1",
+          "title": "日本年度词汇是“gyurareru”，指因人工智能而失业 / Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+          "url": "https://www.nippon.com/en/articles/-/58275",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T09:16:39Z"
+        },
+        {
+          "id": "a549896d460b4ee58b4dd36d0f2216454628aaed",
+          "title": "日本年度词汇是“gyurareru”，意思是“因为人工智能而失去工作” / Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+          "url": "https://news.ycombinator.com/item?id=51072023",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T09:16:39Z"
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7639,
-      "importance": 0.7639,
-      "importance_score": 0.7639,
-      "importance_label": "行业动态",
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5538,
+      "importance": 0.5538,
+      "importance_score": 0.5538,
+      "importance_label": "多源热议",
       "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7597,
-        "story_heat": 0.0
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9041,
+        "story_heat": 0.5
       },
-      "category": "industry",
+      "category": "multi_source",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-27T00:26:27Z",
-      "latest_at": "2026-12-27T00:26:27Z",
+      "earliest_at": "2026-12-27T09:16:39Z",
+      "latest_at": "2026-12-27T11:27:44.809000Z",
       "primary_item": {
-        "id": "a28bb5e3f559303a9e35cac825f3efea4818bb0c",
-        "title": "Boris Cherny 分享在大型旧代码库试用 Claude Code 的提示词：从历史 bug 反推 CI 检查",
-        "url": "https://aihot.news/items/w9m0euhjf1378mz2wduqduhak",
-        "source": "Boris Cherny",
-        "source_name": "AI HOT"
+        "id": "80c3ee6a966a6260a1794733271f92f6bffbf759",
+        "title": "日本年度词汇是“gyurareru”，指因人工智能而失业",
+        "url": "https://www.nippon.com/en/articles/-/58275",
+        "source": "www.nippon.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_4a3141e52198",
+      "title": "开放/耳语 / openai / whisper",
+      "url": "https://github.com/openai/whisper",
+      "primary_url": "https://github.com/openai/whisper",
+      "source": "GitHub · Trending Today",
+      "source_name": "TopHub",
+      "sources": [
+        {
+          "id": "6b34527fc069cf292fd487f9697ed657b174209b",
+          "title": "开放/耳语 / openai / whisper",
+          "url": "https://github.com/openai/whisper",
+          "source": "GitHub · Trending Today",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        },
+        {
+          "id": "3cf75e23e36354f4e251a6c122fb6988324311f0",
+          "title": "开放/耳语 / openai /      whisper",
+          "url": "https://github.com/openai/whisper",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T13:20:02.121000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "GitHub · Trending Today",
+        "github"
+      ],
+      "items": [
+        {
+          "id": "6b34527fc069cf292fd487f9697ed657b174209b",
+          "title": "开放/耳语 / openai / whisper",
+          "url": "https://github.com/openai/whisper",
+          "source": "GitHub · Trending Today",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        },
+        {
+          "id": "3cf75e23e36354f4e251a6c122fb6988324311f0",
+          "title": "开放/耳语 / openai /      whisper",
+          "url": "https://github.com/openai/whisper",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T13:20:02.121000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.548,
+      "importance": 0.548,
+      "importance_score": 0.548,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T13:20:02.121000Z",
+      "latest_at": "2026-12-27T13:45:51.187714Z",
+      "primary_item": {
+        "id": "6b34527fc069cf292fd487f9697ed657b174209b",
+        "title": "开放/耳语 / openai / whisper",
+        "url": "https://github.com/openai/whisper",
+        "source": "GitHub · Trending Today",
+        "source_name": "TopHub"
+      }
+    },
+    {
+      "story_id": "story_160b869c00c4",
+      "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
+      "url": "https://osaidefense.org",
+      "primary_url": "https://osaidefense.org",
+      "source": "osaidefense.org",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "93106481288fbf8233518e5c96d3f434da30bdd4",
+          "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
+          "url": "https://osaidefense.org",
+          "source": "osaidefense.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T07:43:21.776000Z"
+        },
+        {
+          "id": "dab32edcd0715647e14453a1af59a0fb8c7f03ed",
+          "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI / OSAI Defense",
+          "url": "https://osaidefense.org",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-27T04:16:32Z"
+        },
+        {
+          "id": "f6f9f4cb7655b64c06b9a09fb4e00fd718c8e2ca",
+          "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI / OSAI Defense: AI You Control, Not AI That Controls You",
+          "url": "https://osaidefense.org",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T04:16:32Z"
+        },
+        {
+          "id": "e265dd3cea8ac254757f5fa1f780530573f8cd36",
+          "title": "OSAI 防御：你控制的人工智能，而不是控制你的人工智能 / OSAI Defense: AI You Control, Not AI That Controls You",
+          "url": "https://news.ycombinator.com/item?id=51070257",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T04:16:32Z"
+        }
+      ],
+      "source_count": 4,
+      "source_names": [
+        "Hacker News",
+        "Hacker News · 24h最热",
+        "hackernews",
+        "osaidefense.org"
+      ],
+      "items": [
+        {
+          "id": "93106481288fbf8233518e5c96d3f434da30bdd4",
+          "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
+          "url": "https://osaidefense.org",
+          "source": "osaidefense.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T07:43:21.776000Z"
+        },
+        {
+          "id": "dab32edcd0715647e14453a1af59a0fb8c7f03ed",
+          "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI / OSAI Defense",
+          "url": "https://osaidefense.org",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-27T04:16:32Z"
+        },
+        {
+          "id": "f6f9f4cb7655b64c06b9a09fb4e00fd718c8e2ca",
+          "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI / OSAI Defense: AI You Control, Not AI That Controls You",
+          "url": "https://osaidefense.org",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T04:16:32Z"
+        },
+        {
+          "id": "e265dd3cea8ac254757f5fa1f780530573f8cd36",
+          "title": "OSAI 防御：你控制的人工智能，而不是控制你的人工智能 / OSAI Defense: AI You Control, Not AI That Controls You",
+          "url": "https://news.ycombinator.com/item?id=51070257",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T04:16:32Z"
+        }
+      ],
+      "item_count": 4,
+      "duplicate_count": 4,
+      "score": 0.5477,
+      "importance": 0.5477,
+      "importance_score": 0.5477,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7483,
+        "story_heat": 0.75
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T04:16:32Z",
+      "latest_at": "2026-12-27T07:43:21.776000Z",
+      "primary_item": {
+        "id": "93106481288fbf8233518e5c96d3f434da30bdd4",
+        "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
+        "url": "https://osaidefense.org",
+        "source": "osaidefense.org",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_f55a00b6c710",
+      "title": "教皇利奥十四世在圣诞节致辞中警告人工智能风险 - Mashable",
+      "url": "https://mashable.com/tech/pope-leo-xiv-ai-warning-christmas-message-2026",
+      "primary_url": "https://mashable.com/tech/pope-leo-xiv-ai-warning-christmas-message-2026",
+      "source": "mashable.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "76dfad6af8b58b215ce6d1216a6b52430410ac55",
+          "title": "教皇利奥十四世在圣诞节致辞中警告人工智能风险 - Mashable",
+          "url": "https://mashable.com/tech/pope-leo-xiv-ai-warning-christmas-message-2026",
+          "source": "mashable.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T13:03:50.060000Z"
+        },
+        {
+          "id": "f8eeeb7b1384a6dd87ccae235422f15f489f4e1d",
+          "title": "教宗良十四世在圣诞节致辞中警告人工智能风险 - Mashable",
+          "url": "https://mashable.com/tech/pope-leo-xiv-ai-warning-christmas-message-2026",
+          "source": "mashable.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T13:03:50.002000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "mashable.com"
+      ],
+      "items": [
+        {
+          "id": "76dfad6af8b58b215ce6d1216a6b52430410ac55",
+          "title": "教皇利奥十四世在圣诞节致辞中警告人工智能风险 - Mashable",
+          "url": "https://mashable.com/tech/pope-leo-xiv-ai-warning-christmas-message-2026",
+          "source": "mashable.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T13:03:50.060000Z"
+        },
+        {
+          "id": "f8eeeb7b1384a6dd87ccae235422f15f489f4e1d",
+          "title": "教宗良十四世在圣诞节致辞中警告人工智能风险 - Mashable",
+          "url": "https://mashable.com/tech/pope-leo-xiv-ai-warning-christmas-message-2026",
+          "source": "mashable.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T13:03:50.002000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5422,
+      "importance": 0.5422,
+      "importance_score": 0.5422,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9708,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T13:03:50.002000Z",
+      "latest_at": "2026-12-27T13:03:50.060000Z",
+      "primary_item": {
+        "id": "76dfad6af8b58b215ce6d1216a6b52430410ac55",
+        "title": "教皇利奥十四世在圣诞节致辞中警告人工智能风险 - Mashable",
+        "url": "https://mashable.com/tech/pope-leo-xiv-ai-warning-christmas-message-2026",
+        "source": "mashable.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_8ea224018d40",
+      "title": "OpenAI实验性AI智能体婚礼的离奇细节公布 - Slashdot",
+      "url": "https://slashdot.org/story/26/12/26/1947201/bizarre-details-released-for-openai-wedding-of-experimental-ai-agents",
+      "primary_url": "https://slashdot.org/story/26/12/26/1947201/bizarre-details-released-for-openai-wedding-of-experimental-ai-agents",
+      "source": "slashdot.org",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "e111d3f0945dcbe9463ec414a07fb81c12c123e9",
+          "title": "OpenAI实验性AI智能体婚礼的离奇细节公布 - Slashdot",
+          "url": "https://slashdot.org/story/26/12/26/1947201/bizarre-details-released-for-openai-wedding-of-experimental-ai-agents",
+          "source": "slashdot.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T12:31:42.637000Z"
+        },
+        {
+          "id": "dd08fbb69030dfb3f4db7027de2c65733c9cbd77",
+          "title": "OpenAI实验性AI智能体婚礼的离奇细节公布 - Slashdot / Bizarre Details Released for OpenAI Wedding of Experimental AI Agents",
+          "url": "https://slashdot.org/story/26/12/26/1947201/bizarre-details-released-for-openai-wedding-of-experimental-ai-agents",
+          "source": "Slashdot",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T19:49:00Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Slashdot",
+        "slashdot.org"
+      ],
+      "items": [
+        {
+          "id": "e111d3f0945dcbe9463ec414a07fb81c12c123e9",
+          "title": "OpenAI实验性AI智能体婚礼的离奇细节公布 - Slashdot",
+          "url": "https://slashdot.org/story/26/12/26/1947201/bizarre-details-released-for-openai-wedding-of-experimental-ai-agents",
+          "source": "slashdot.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T12:31:42.637000Z"
+        },
+        {
+          "id": "dd08fbb69030dfb3f4db7027de2c65733c9cbd77",
+          "title": "OpenAI实验性AI智能体婚礼的离奇细节公布 - Slashdot / Bizarre Details Released for OpenAI Wedding of Experimental AI Agents",
+          "url": "https://slashdot.org/story/26/12/26/1947201/bizarre-details-released-for-openai-wedding-of-experimental-ai-agents",
+          "source": "Slashdot",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T19:49:00Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5377,
+      "importance": 0.5377,
+      "importance_score": 0.5377,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9485,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T19:49:00Z",
+      "latest_at": "2026-12-27T12:31:42.637000Z",
+      "primary_item": {
+        "id": "e111d3f0945dcbe9463ec414a07fb81c12c123e9",
+        "title": "OpenAI实验性AI智能体婚礼的离奇细节公布 - Slashdot",
+        "url": "https://slashdot.org/story/26/12/26/1947201/bizarre-details-released-for-openai-wedding-of-experimental-ai-agents",
+        "source": "slashdot.org",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_57ab4b0422e2",
+      "title": "玩家 AI / 玩家 / lusor-ai / lusor",
+      "url": "https://github.com/lusor-ai/lusor",
+      "primary_url": "https://github.com/lusor-ai/lusor",
+      "source": "GitHub · Trending Today",
+      "source_name": "TopHub",
+      "sources": [
+        {
+          "id": "6baebefd84aa4109d1069e752e4fa30dd1fe8e14",
+          "title": "玩家 AI / 玩家 / lusor-ai / lusor",
+          "url": "https://github.com/lusor-ai/lusor",
+          "source": "GitHub · Trending Today",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        },
+        {
+          "id": "2337fae74d511f035df7bfc6898e9744e2d7654c",
+          "title": "玩家 AI / 玩家 / lusor-ai /      lusor",
+          "url": "https://github.com/lusor-ai/lusor",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T13:20:02.121000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "GitHub · Trending Today",
+        "github"
+      ],
+      "items": [
+        {
+          "id": "6baebefd84aa4109d1069e752e4fa30dd1fe8e14",
+          "title": "玩家 AI / 玩家 / lusor-ai / lusor",
+          "url": "https://github.com/lusor-ai/lusor",
+          "source": "GitHub · Trending Today",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        },
+        {
+          "id": "2337fae74d511f035df7bfc6898e9744e2d7654c",
+          "title": "玩家 AI / 玩家 / lusor-ai /      lusor",
+          "url": "https://github.com/lusor-ai/lusor",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T13:20:02.121000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.548,
+      "importance": 0.548,
+      "importance_score": 0.548,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T13:20:02.121000Z",
+      "latest_at": "2026-12-27T13:45:51.187714Z",
+      "primary_item": {
+        "id": "6baebefd84aa4109d1069e752e4fa30dd1fe8e14",
+        "title": "玩家 AI / 玩家 / lusor-ai / lusor",
+        "url": "https://github.com/lusor-ai/lusor",
+        "source": "GitHub · Trending Today",
+        "source_name": "TopHub"
+      }
+    },
+    {
+      "story_id": "story_774f7412d1a3",
+      "title": "PlayStation 的新政策允许对玩家数据进行人工智能训练，并且没有选择退出 [视频 / PlayStation's new policy allows AI training on player-data and no opt out [video",
+      "url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
+      "primary_url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "a7a2976a1c6ae58857869539c6e40a1b46506d81",
+          "title": "PlayStation 的新政策允许对玩家数据进行人工智能训练，并且没有选择退出 [视频 / PlayStation's new policy allows AI training on player-data and no opt out [video",
+          "url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-27T09:10:31Z"
+        },
+        {
+          "id": "699eec5e7fdc902b31760f1d52b667cb3f91bc6a",
+          "title": "人工智能编码如何让我成为一个更笨的软件工程师 / How Coding with AI Made Me a Dumber Software Engineer",
+          "url": "https://www.youtube.com/watch?v=WHIRZWgNsHo",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-26T21:27:34Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热"
+      ],
+      "items": [
+        {
+          "id": "a7a2976a1c6ae58857869539c6e40a1b46506d81",
+          "title": "PlayStation 的新政策允许对玩家数据进行人工智能训练，并且没有选择退出 [视频 / PlayStation's new policy allows AI training on player-data and no opt out [video",
+          "url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-27T09:10:31Z"
+        },
+        {
+          "id": "699eec5e7fdc902b31760f1d52b667cb3f91bc6a",
+          "title": "人工智能编码如何让我成为一个更笨的软件工程师 / How Coding with AI Made Me a Dumber Software Engineer",
+          "url": "https://www.youtube.com/watch?v=WHIRZWgNsHo",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-26T21:27:34Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5098,
+      "importance": 0.5098,
+      "importance_score": 0.5098,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8088,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T21:27:34Z",
+      "latest_at": "2026-12-27T09:10:31Z",
+      "primary_item": {
+        "id": "a7a2976a1c6ae58857869539c6e40a1b46506d81",
+        "title": "PlayStation 的新政策允许对玩家数据进行人工智能训练，并且没有选择退出 [视频 / PlayStation's new policy allows AI training on player-data and no opt out [video",
+        "url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
+      }
+    },
+    {
+      "story_id": "story_91b43cc492d4",
+      "title": "据报道，朝鲜的加密货币黑客行动由人工智能和社会工程驱动 - TechCrunch",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "primary_url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "source": "techcrunch.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "be481cd7d3749b3a9b49b016fe8ebc5b810def8c",
+          "title": "据报道，朝鲜的加密货币黑客行动由人工智能和社会工程驱动 - TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+          "source": "techcrunch.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T06:39:32.986000Z"
+        },
+        {
+          "id": "18ee3b97a67871835c20d6037cd2a76e74e5149b",
+          "title": "据报道，朝鲜的加密货币黑客行动由人工智能和社会工程驱动 - TechCrunch / North Korean crypto hacks are reportedly powered by AI and social engineering",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+          "source": "TechCrunch",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T21:30:32Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "TechCrunch",
+        "techcrunch.com"
+      ],
+      "items": [
+        {
+          "id": "be481cd7d3749b3a9b49b016fe8ebc5b810def8c",
+          "title": "据报道，朝鲜的加密货币黑客行动由人工智能和社会工程驱动 - TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+          "source": "techcrunch.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T06:39:32.986000Z"
+        },
+        {
+          "id": "18ee3b97a67871835c20d6037cd2a76e74e5149b",
+          "title": "据报道，朝鲜的加密货币黑客行动由人工智能和社会工程驱动 - TechCrunch / North Korean crypto hacks are reportedly powered by AI and social engineering",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+          "source": "TechCrunch",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T21:30:32Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.4888,
+      "importance": 0.4888,
+      "importance_score": 0.4888,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.704,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T21:30:32Z",
+      "latest_at": "2026-12-27T06:39:32.986000Z",
+      "primary_item": {
+        "id": "be481cd7d3749b3a9b49b016fe8ebc5b810def8c",
+        "title": "据报道，朝鲜的加密货币黑客行动由人工智能和社会工程驱动 - TechCrunch",
+        "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+        "source": "techcrunch.com",
+        "source_name": "Buzzing"
       }
     },
     {
@@ -177,14 +795,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5451,
-      "importance": 0.5451,
-      "importance_score": 0.5451,
+      "score": 0.4821,
+      "importance": 0.4821,
+      "importance_score": 0.4821,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9855,
+        "recency": 0.6707,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -199,84 +817,6 @@
         "url": "https://reut.rs/4ma6jSg",
         "source": "reut.rs",
         "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_160b869c00c4",
-      "title": "OSAI 防御：你控制的人工智能，而不是控制你的人工智能 / OSAI Defense: AI You Control, Not AI That Controls You",
-      "url": "https://osaidefense.org",
-      "primary_url": "https://osaidefense.org",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "f6f9f4cb7655b64c06b9a09fb4e00fd718c8e2ca",
-          "title": "OSAI 防御：你控制的人工智能，而不是控制你的人工智能 / OSAI Defense: AI You Control, Not AI That Controls You",
-          "url": "https://osaidefense.org",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-27T04:16:32Z"
-        },
-        {
-          "id": "e265dd3cea8ac254757f5fa1f780530573f8cd36",
-          "title": "OSAI 防御：你控制的人工智能，而不是控制你的人工智能 / OSAI Defense: AI You Control, Not AI That Controls You",
-          "url": "https://news.ycombinator.com/item?id=51070257",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-27T04:16:32Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "f6f9f4cb7655b64c06b9a09fb4e00fd718c8e2ca",
-          "title": "OSAI 防御：你控制的人工智能，而不是控制你的人工智能 / OSAI Defense: AI You Control, Not AI That Controls You",
-          "url": "https://osaidefense.org",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-27T04:16:32Z"
-        },
-        {
-          "id": "e265dd3cea8ac254757f5fa1f780530573f8cd36",
-          "title": "OSAI 防御：你控制的人工智能，而不是控制你的人工智能 / OSAI Defense: AI You Control, Not AI That Controls You",
-          "url": "https://news.ycombinator.com/item?id=51070257",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-27T04:16:32Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5319,
-      "importance": 0.5319,
-      "importance_score": 0.5319,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9195,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-27T04:16:32Z",
-      "latest_at": "2026-12-27T04:16:32Z",
-      "primary_item": {
-        "id": "f6f9f4cb7655b64c06b9a09fb4e00fd718c8e2ca",
-        "title": "OSAI 防御：你控制的人工智能，而不是控制你的人工智能 / OSAI Defense: AI You Control, Not AI That Controls You",
-        "url": "https://osaidefense.org",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
       }
     },
     {
@@ -333,14 +873,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5207,
-      "importance": 0.5207,
-      "importance_score": 0.5207,
+      "score": 0.4577,
+      "importance": 0.4577,
+      "importance_score": 0.4577,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8633,
+        "recency": 0.5485,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -411,14 +951,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5207,
-      "importance": 0.5207,
-      "importance_score": 0.5207,
+      "score": 0.4577,
+      "importance": 0.4577,
+      "importance_score": 0.4577,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8633,
+        "recency": 0.5485,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -433,6 +973,84 @@
         "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
         "source": "www.biometricupdate.com",
         "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_acd902f271f8",
+      "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "primary_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "be1f1b13f8f658957f612c7fd7cc0a6807d98439",
+          "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-27T04:46:00Z"
+        },
+        {
+          "id": "a0462be254ef483e360ee64af7a2174e3b030967",
+          "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
+          "url": "https://news.ycombinator.com/item?id=51070459",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T04:46:00Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "be1f1b13f8f658957f612c7fd7cc0a6807d98439",
+          "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-27T04:46:00Z"
+        },
+        {
+          "id": "a0462be254ef483e360ee64af7a2174e3b030967",
+          "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
+          "url": "https://news.ycombinator.com/item?id=51070459",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T04:46:00Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.473,
+      "importance": 0.473,
+      "importance_score": 0.473,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.6251,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T04:46:00Z",
+      "latest_at": "2026-12-27T04:46:00Z",
+      "primary_item": {
+        "id": "be1f1b13f8f658957f612c7fd7cc0a6807d98439",
+        "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
+        "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
       }
     },
     {
@@ -488,14 +1106,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4984,
-      "importance": 0.4984,
-      "importance_score": 0.4984,
+      "score": 0.4355,
+      "importance": 0.4355,
+      "importance_score": 0.4355,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7522,
+        "recency": 0.4373,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -510,6 +1128,84 @@
         "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform",
         "source": "Readhub · AI",
         "source_name": "TopHub"
+      }
+    },
+    {
+      "story_id": "story_5f2593d07934",
+      "title": "人工智能可以帮你报税吗？还没有完全 / Can AI Do Your Taxes? Not Quite Yet",
+      "url": "https://blog.colelabs.dev/posts/irs-solving-part1",
+      "primary_url": "https://blog.colelabs.dev/posts/irs-solving-part1",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "8d6ed9f7e7d2045c3558aef8adbf96456103b205",
+          "title": "人工智能可以帮你报税吗？还没有完全 / Can AI Do Your Taxes? Not Quite Yet",
+          "url": "https://blog.colelabs.dev/posts/irs-solving-part1",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T22:49:13Z"
+        },
+        {
+          "id": "85758c69ec7707e0bf7e81d4ba933c2181a0c611",
+          "title": "人工智能可以帮你报税吗？还没有完全 / Can AI Do Your Taxes? Not Quite Yet",
+          "url": "https://news.ycombinator.com/item?id=51067754",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T22:49:13Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "8d6ed9f7e7d2045c3558aef8adbf96456103b205",
+          "title": "人工智能可以帮你报税吗？还没有完全 / Can AI Do Your Taxes? Not Quite Yet",
+          "url": "https://blog.colelabs.dev/posts/irs-solving-part1",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T22:49:13Z"
+        },
+        {
+          "id": "85758c69ec7707e0bf7e81d4ba933c2181a0c611",
+          "title": "人工智能可以帮你报税吗？还没有完全 / Can AI Do Your Taxes? Not Quite Yet",
+          "url": "https://news.ycombinator.com/item?id=51067754",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T22:49:13Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.4235,
+      "importance": 0.4235,
+      "importance_score": 0.4235,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.3773,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T22:49:13Z",
+      "latest_at": "2026-12-26T22:49:13Z",
+      "primary_item": {
+        "id": "8d6ed9f7e7d2045c3558aef8adbf96456103b205",
+        "title": "人工智能可以帮你报税吗？还没有完全 / Can AI Do Your Taxes? Not Quite Yet",
+        "url": "https://blog.colelabs.dev/posts/irs-solving-part1",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
       }
     },
     {
@@ -584,14 +1280,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.4856,
-      "importance": 0.4856,
-      "importance_score": 0.4856,
+      "score": 0.4227,
+      "importance": 0.4227,
+      "importance_score": 0.4227,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.5632,
+        "recency": 0.2484,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -605,84 +1301,6 @@
         "title": "生物学的苦涩教训：算力并非总能胜出",
         "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
         "source": "aaronfeller.substack.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_fc0b80cb7d7c",
-      "title": "研究发现，用户提出异议时，AI聊天机器人会放弃安全的医疗建议 - TechCrunch",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
-      "primary_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
-      "source": "techcrunch.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "72beb73001f892f8e6c454d93dbc8ca94b065316",
-          "title": "研究发现，用户提出异议时，AI聊天机器人会放弃安全的医疗建议 - TechCrunch",
-          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
-          "source": "techcrunch.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T21:51:35.337000Z"
-        },
-        {
-          "id": "2da2c9ab6187cf3eca648909a7fa0c2f2976d795",
-          "title": "研究发现，用户提出异议时，AI聊天机器人会放弃安全的医疗建议 - TechCrunch / Study finds AI chatbots abandon safe medical advice when users push back",
-          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
-          "source": "TechCrunch",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T18:25:12Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "TechCrunch",
-        "techcrunch.com"
-      ],
-      "items": [
-        {
-          "id": "72beb73001f892f8e6c454d93dbc8ca94b065316",
-          "title": "研究发现，用户提出异议时，AI聊天机器人会放弃安全的医疗建议 - TechCrunch",
-          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
-          "source": "techcrunch.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T21:51:35.337000Z"
-        },
-        {
-          "id": "2da2c9ab6187cf3eca648909a7fa0c2f2976d795",
-          "title": "研究发现，用户提出异议时，AI聊天机器人会放弃安全的医疗建议 - TechCrunch / Study finds AI chatbots abandon safe medical advice when users push back",
-          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
-          "source": "TechCrunch",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T18:25:12Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4784,
-      "importance": 0.4784,
-      "importance_score": 0.4784,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.6521,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T18:25:12Z",
-      "latest_at": "2026-12-26T21:51:35.337000Z",
-      "primary_item": {
-        "id": "72beb73001f892f8e6c454d93dbc8ca94b065316",
-        "title": "研究发现，用户提出异议时，AI聊天机器人会放弃安全的医疗建议 - TechCrunch",
-        "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
-        "source": "techcrunch.com",
         "source_name": "Buzzing"
       }
     },
@@ -740,14 +1358,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4984,
-      "importance": 0.4984,
-      "importance_score": 0.4984,
+      "score": 0.4355,
+      "importance": 0.4355,
+      "importance_score": 0.4355,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7522,
+        "recency": 0.4373,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -837,14 +1455,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.4657,
-      "importance": 0.4657,
-      "importance_score": 0.4657,
+      "score": 0.4027,
+      "importance": 0.4027,
+      "importance_score": 0.4027,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.4634,
+        "recency": 0.1486,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -934,14 +1552,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.4591,
-      "importance": 0.4591,
-      "importance_score": 0.4591,
+      "score": 0.3961,
+      "importance": 0.3961,
+      "importance_score": 0.3961,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.4304,
+        "recency": 0.1156,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -959,664 +1577,81 @@
       }
     },
     {
-      "story_id": "story_5f2593d07934",
-      "title": "人工智能可以帮你报税吗？还没有完全 / Can AI Do Your Taxes? Not Quite Yet",
-      "url": "https://blog.colelabs.dev/posts/irs-solving-part1",
-      "primary_url": "https://blog.colelabs.dev/posts/irs-solving-part1",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "8d6ed9f7e7d2045c3558aef8adbf96456103b205",
-          "title": "人工智能可以帮你报税吗？还没有完全 / Can AI Do Your Taxes? Not Quite Yet",
-          "url": "https://blog.colelabs.dev/posts/irs-solving-part1",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T22:49:13Z"
-        },
-        {
-          "id": "85758c69ec7707e0bf7e81d4ba933c2181a0c611",
-          "title": "人工智能可以帮你报税吗？还没有完全 / Can AI Do Your Taxes? Not Quite Yet",
-          "url": "https://news.ycombinator.com/item?id=51067754",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T22:49:13Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "8d6ed9f7e7d2045c3558aef8adbf96456103b205",
-          "title": "人工智能可以帮你报税吗？还没有完全 / Can AI Do Your Taxes? Not Quite Yet",
-          "url": "https://blog.colelabs.dev/posts/irs-solving-part1",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T22:49:13Z"
-        },
-        {
-          "id": "85758c69ec7707e0bf7e81d4ba933c2181a0c611",
-          "title": "人工智能可以帮你报税吗？还没有完全 / Can AI Do Your Taxes? Not Quite Yet",
-          "url": "https://news.ycombinator.com/item?id=51067754",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T22:49:13Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4864,
-      "importance": 0.4864,
-      "importance_score": 0.4864,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.6922,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T22:49:13Z",
-      "latest_at": "2026-12-26T22:49:13Z",
-      "primary_item": {
-        "id": "8d6ed9f7e7d2045c3558aef8adbf96456103b205",
-        "title": "人工智能可以帮你报税吗？还没有完全 / Can AI Do Your Taxes? Not Quite Yet",
-        "url": "https://blog.colelabs.dev/posts/irs-solving-part1",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
-      }
-    },
-    {
-      "story_id": "story_19079e728e5c",
-      "title": "认识这些在意想不到的地方寻找不受 AI 冲击职业的程序员 - Business Insider",
-      "url": "https://www.businessinsider.com/software-engineer-career-pivot-ai-upends-roles-2026-12",
-      "primary_url": "https://www.businessinsider.com/software-engineer-career-pivot-ai-upends-roles-2026-12",
-      "source": "www.businessinsider.com",
+      "story_id": "story_fc0b80cb7d7c",
+      "title": "研究发现，用户提出异议时，AI聊天机器人会放弃安全的医疗建议 - TechCrunch",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+      "primary_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+      "source": "techcrunch.com",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "0fafebcc45b5d542f90ba9119cee98f7bad25e99",
-          "title": "认识这些在意想不到的地方寻找不受 AI 冲击职业的程序员 - Business Insider",
-          "url": "https://www.businessinsider.com/software-engineer-career-pivot-ai-upends-roles-2026-12",
-          "source": "www.businessinsider.com",
+          "id": "72beb73001f892f8e6c454d93dbc8ca94b065316",
+          "title": "研究发现，用户提出异议时，AI聊天机器人会放弃安全的医疗建议 - TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+          "source": "techcrunch.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-26T17:04:01.262000Z"
+          "published_at": "2026-12-26T21:51:35.337000Z"
         },
         {
-          "id": "5d2ce1ecf45a58b976fb81485fd473c6c1a7dd66",
-          "title": "认识这些在意想不到的地方寻找不受 AI 冲击职业的程序员 - Business Insider / Meet the coders searching for AI-proof careers in unexpected places",
-          "url": "https://www.businessinsider.com/software-engineer-career-pivot-ai-upends-roles-2026-12",
-          "source": "Business Insider",
+          "id": "2da2c9ab6187cf3eca648909a7fa0c2f2976d795",
+          "title": "研究发现，用户提出异议时，AI聊天机器人会放弃安全的医疗建议 - TechCrunch / Study finds AI chatbots abandon safe medical advice when users push back",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+          "source": "TechCrunch",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-26T10:00:02Z"
+          "published_at": "2026-12-26T18:25:12Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Business Insider",
-        "www.businessinsider.com"
+        "TechCrunch",
+        "techcrunch.com"
       ],
       "items": [
         {
-          "id": "0fafebcc45b5d542f90ba9119cee98f7bad25e99",
-          "title": "认识这些在意想不到的地方寻找不受 AI 冲击职业的程序员 - Business Insider",
-          "url": "https://www.businessinsider.com/software-engineer-career-pivot-ai-upends-roles-2026-12",
-          "source": "www.businessinsider.com",
+          "id": "72beb73001f892f8e6c454d93dbc8ca94b065316",
+          "title": "研究发现，用户提出异议时，AI聊天机器人会放弃安全的医疗建议 - TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+          "source": "techcrunch.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-26T17:04:01.262000Z"
+          "published_at": "2026-12-26T21:51:35.337000Z"
         },
         {
-          "id": "5d2ce1ecf45a58b976fb81485fd473c6c1a7dd66",
-          "title": "认识这些在意想不到的地方寻找不受 AI 冲击职业的程序员 - Business Insider / Meet the coders searching for AI-proof careers in unexpected places",
-          "url": "https://www.businessinsider.com/software-engineer-career-pivot-ai-upends-roles-2026-12",
-          "source": "Business Insider",
+          "id": "2da2c9ab6187cf3eca648909a7fa0c2f2976d795",
+          "title": "研究发现，用户提出异议时，AI聊天机器人会放弃安全的医疗建议 - TechCrunch / Study finds AI chatbots abandon safe medical advice when users push back",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+          "source": "TechCrunch",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-26T10:00:02Z"
+          "published_at": "2026-12-26T18:25:12Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4385,
-      "importance": 0.4385,
-      "importance_score": 0.4385,
+      "score": 0.4155,
+      "importance": 0.4155,
+      "importance_score": 0.4155,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.4524,
+        "recency": 0.3373,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-26T10:00:02Z",
-      "latest_at": "2026-12-26T17:04:01.262000Z",
+      "earliest_at": "2026-12-26T18:25:12Z",
+      "latest_at": "2026-12-26T21:51:35.337000Z",
       "primary_item": {
-        "id": "0fafebcc45b5d542f90ba9119cee98f7bad25e99",
-        "title": "认识这些在意想不到的地方寻找不受 AI 冲击职业的程序员 - Business Insider",
-        "url": "https://www.businessinsider.com/software-engineer-career-pivot-ai-upends-roles-2026-12",
-        "source": "www.businessinsider.com",
+        "id": "72beb73001f892f8e6c454d93dbc8ca94b065316",
+        "title": "研究发现，用户提出异议时，AI聊天机器人会放弃安全的医疗建议 - TechCrunch",
+        "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+        "source": "techcrunch.com",
         "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_d3d59bb5fffb",
-      "title": "马斯克：到今年年底，AI 可能比任何人类都聪明",
-      "url": "https://www.techradar.com/pro/quote-of-the-day-by-elon-musk-we-might-have-ai-that-is-smarter-than-any-human-by-the-end-of-this-year-a-faulty-prediction-about-so-called-superintelligence",
-      "primary_url": "https://www.techradar.com/pro/quote-of-the-day-by-elon-musk-we-might-have-ai-that-is-smarter-than-any-human-by-the-end-of-this-year-a-faulty-prediction-about-so-called-superintelligence",
-      "source": "Readhub · AI",
-      "source_name": "TopHub",
-      "sources": [
-        {
-          "id": "dab3370c46f84c5799aea1e5c24cac03cec9e5af",
-          "title": "马斯克：到今年年底，AI 可能比任何人类都聪明",
-          "url": "https://www.techradar.com/pro/quote-of-the-day-by-elon-musk-we-might-have-ai-that-is-smarter-than-any-human-by-the-end-of-this-year-a-faulty-prediction-about-so-called-superintelligence",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "ac462569b215626714967a64134b5e8852d83376",
-          "title": "马斯克：到今年年底，AI 可能比任何人类都聪明 / Quote of the day by Elon Musk: \"We might have AI that is smarter than any human by the end of this year\"",
-          "url": "https://www.techradar.com/pro/quote-of-the-day-by-elon-musk-we-might-have-ai-that-is-smarter-than-any-human-by-the-end-of-this-year-a-faulty-prediction-about-so-called-superintelligence",
-          "source": "TechRadar",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T23:00:00Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Readhub · AI",
-        "TechRadar"
-      ],
-      "items": [
-        {
-          "id": "dab3370c46f84c5799aea1e5c24cac03cec9e5af",
-          "title": "马斯克：到今年年底，AI 可能比任何人类都聪明",
-          "url": "https://www.techradar.com/pro/quote-of-the-day-by-elon-musk-we-might-have-ai-that-is-smarter-than-any-human-by-the-end-of-this-year-a-faulty-prediction-about-so-called-superintelligence",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "ac462569b215626714967a64134b5e8852d83376",
-          "title": "马斯克：到今年年底，AI 可能比任何人类都聪明 / Quote of the day by Elon Musk: \"We might have AI that is smarter than any human by the end of this year\"",
-          "url": "https://www.techradar.com/pro/quote-of-the-day-by-elon-musk-we-might-have-ai-that-is-smarter-than-any-human-by-the-end-of-this-year-a-faulty-prediction-about-so-called-superintelligence",
-          "source": "TechRadar",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T23:00:00Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4984,
-      "importance": 0.4984,
-      "importance_score": 0.4984,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7522,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T23:00:00Z",
-      "latest_at": "2026-12-27T00:15:38.097117Z",
-      "primary_item": {
-        "id": "dab3370c46f84c5799aea1e5c24cac03cec9e5af",
-        "title": "马斯克：到今年年底，AI 可能比任何人类都聪明",
-        "url": "https://www.techradar.com/pro/quote-of-the-day-by-elon-musk-we-might-have-ai-that-is-smarter-than-any-human-by-the-end-of-this-year-a-faulty-prediction-about-so-called-superintelligence",
-        "source": "Readhub · AI",
-        "source_name": "TopHub"
-      }
-    },
-    {
-      "story_id": "story_cba9a4f4f7ff",
-      "title": "Ask HN: 你希望如何在人工智能时代创业？",
-      "url": "https://news.ycombinator.com/item?id=51063812",
-      "primary_url": "https://news.ycombinator.com/item?id=51063812",
-      "source": "news.ycombinator.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "cfaa0c3478fc4e03e95b1f8163e51737dd0298c5",
-          "title": "Ask HN: 你希望如何在人工智能时代创业？",
-          "url": "https://news.ycombinator.com/item?id=51063812",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T17:35:38.886000Z"
-        },
-        {
-          "id": "f4f077c386713f3bc2fb39f49bb23d5566688a40",
-          "title": "Ask HN: 你希望如何在人工智能时代创业？ / Ask HN: How are you hoping build a business in the AI era?",
-          "url": "https://news.ycombinator.com/item?id=51063812",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T17:23:59Z"
-        },
-        {
-          "id": "04f8fa380016fbcb6f11d52c7069955b45c94941",
-          "title": "Ask HN: 你希望如何在人工智能时代创业？ / Ask HN: How are you hoping to build a business in the AI era?",
-          "url": "https://news.ycombinator.com/item?id=51063812",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T17:23:59Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "hackernews",
-        "news.ycombinator.com"
-      ],
-      "items": [
-        {
-          "id": "cfaa0c3478fc4e03e95b1f8163e51737dd0298c5",
-          "title": "Ask HN: 你希望如何在人工智能时代创业？",
-          "url": "https://news.ycombinator.com/item?id=51063812",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T17:35:38.886000Z"
-        },
-        {
-          "id": "f4f077c386713f3bc2fb39f49bb23d5566688a40",
-          "title": "Ask HN: 你希望如何在人工智能时代创业？ / Ask HN: How are you hoping build a business in the AI era?",
-          "url": "https://news.ycombinator.com/item?id=51063812",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T17:23:59Z"
-        },
-        {
-          "id": "04f8fa380016fbcb6f11d52c7069955b45c94941",
-          "title": "Ask HN: 你希望如何在人工智能时代创业？ / Ask HN: How are you hoping to build a business in the AI era?",
-          "url": "https://news.ycombinator.com/item?id=51063812",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T17:23:59Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.4679,
-      "importance": 0.4679,
-      "importance_score": 0.4679,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.4744,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T17:23:59Z",
-      "latest_at": "2026-12-26T17:35:38.886000Z",
-      "primary_item": {
-        "id": "cfaa0c3478fc4e03e95b1f8163e51737dd0298c5",
-        "title": "Ask HN: 你希望如何在人工智能时代创业？",
-        "url": "https://news.ycombinator.com/item?id=51063812",
-        "source": "news.ycombinator.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_2dd5cb59a388",
-      "title": "Superintelligence 1：72.9M 最先进的前沿推理语言模型",
-      "url": "https://github.com/CyberTofue/Superintelligence-1",
-      "primary_url": "https://github.com/CyberTofue/Superintelligence-1",
-      "source": "github.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "27b333c9c2b0962081a40e91e04f785008f1ee51",
-          "title": "Superintelligence 1：72.9M 最先进的前沿推理语言模型",
-          "url": "https://github.com/CyberTofue/Superintelligence-1",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T16:47:50.447000Z"
-        },
-        {
-          "id": "53927de5badf200b9262f8c05c7419c730acf935",
-          "title": "Superintelligence 1：72.9M 最先进的前沿推理语言模型 / Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-          "url": "https://github.com/CyberTofue/Superintelligence-1",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T15:29:30Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "github.com"
-      ],
-      "items": [
-        {
-          "id": "27b333c9c2b0962081a40e91e04f785008f1ee51",
-          "title": "Superintelligence 1：72.9M 最先进的前沿推理语言模型",
-          "url": "https://github.com/CyberTofue/Superintelligence-1",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T16:47:50.447000Z"
-        },
-        {
-          "id": "53927de5badf200b9262f8c05c7419c730acf935",
-          "title": "Superintelligence 1：72.9M 最先进的前沿推理语言模型 / Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-          "url": "https://github.com/CyberTofue/Superintelligence-1",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T15:29:30Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4362,
-      "importance": 0.4362,
-      "importance_score": 0.4362,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.4412,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T15:29:30Z",
-      "latest_at": "2026-12-26T16:47:50.447000Z",
-      "primary_item": {
-        "id": "27b333c9c2b0962081a40e91e04f785008f1ee51",
-        "title": "Superintelligence 1：72.9M 最先进的前沿推理语言模型",
-        "url": "https://github.com/CyberTofue/Superintelligence-1",
-        "source": "github.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_bb4a0dfcbf9b",
-      "title": "患者抵触时，大语言模型放弃安全的医疗建议",
-      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-      "primary_url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-      "source": "www.science.org",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "044b2594c7167f81b6c932da2d4ecc8cbb8fb672",
-          "title": "患者抵触时，大语言模型放弃安全的医疗建议",
-          "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-          "source": "www.science.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T13:36:49.094000Z"
-        },
-        {
-          "id": "51f88330eb8a85078d2695fc73fc0b4e966bbb21",
-          "title": "患者抵触时，大语言模型放弃安全的医疗建议 / Abandonment of safe medical advice by LLMs under patient resistance",
-          "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T06:21:09Z"
-        },
-        {
-          "id": "38c2c8a640f5a527c74098ebeca1a001a1d3f9e2",
-          "title": "法学硕士在患者抵制下放弃安全医疗建议 / Abandonment of safe medical advice by LLMs under patient resistance",
-          "url": "https://news.ycombinator.com/item?id=51058031",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T06:21:09Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "www.science.org"
-      ],
-      "items": [
-        {
-          "id": "044b2594c7167f81b6c932da2d4ecc8cbb8fb672",
-          "title": "患者抵触时，大语言模型放弃安全的医疗建议",
-          "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-          "source": "www.science.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T13:36:49.094000Z"
-        },
-        {
-          "id": "51f88330eb8a85078d2695fc73fc0b4e966bbb21",
-          "title": "患者抵触时，大语言模型放弃安全的医疗建议 / Abandonment of safe medical advice by LLMs under patient resistance",
-          "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T06:21:09Z"
-        },
-        {
-          "id": "38c2c8a640f5a527c74098ebeca1a001a1d3f9e2",
-          "title": "法学硕士在患者抵制下放弃安全医疗建议 / Abandonment of safe medical advice by LLMs under patient resistance",
-          "url": "https://news.ycombinator.com/item?id=51058031",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T06:21:09Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.4347,
-      "importance": 0.4347,
-      "importance_score": 0.4347,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.3085,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T06:21:09Z",
-      "latest_at": "2026-12-26T13:36:49.094000Z",
-      "primary_item": {
-        "id": "044b2594c7167f81b6c932da2d4ecc8cbb8fb672",
-        "title": "患者抵触时，大语言模型放弃安全的医疗建议",
-        "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-        "source": "www.science.org",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_677732794104",
-      "title": "正在使用 Opus 5.6？立即通过另一家提供商检查你的项目/技能 / If using Opus 5.6, check your projects and skills with a different provider",
-      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your",
-      "primary_url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "cbd6b5a1cc69f8eef21eecda8c386d0d4ba49e2b",
-          "title": "正在使用 Opus 5.6？立即通过另一家提供商检查你的项目/技能 / If using Opus 5.6, check your projects and skills with a different provider",
-          "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T15:33:02Z"
-        },
-        {
-          "id": "a9dacf37d585124bf0224df1ad5c7d7fd7b79993",
-          "title": "正在使用 Opus 5.6？立即通过另一家提供商检查你的项目/技能 / Using Opus 5.6? Check your projects/skills with another provider immediately",
-          "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T15:33:02Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "items": [
-        {
-          "id": "cbd6b5a1cc69f8eef21eecda8c386d0d4ba49e2b",
-          "title": "正在使用 Opus 5.6？立即通过另一家提供商检查你的项目/技能 / If using Opus 5.6, check your projects and skills with a different provider",
-          "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T15:33:02Z"
-        },
-        {
-          "id": "a9dacf37d585124bf0224df1ad5c7d7fd7b79993",
-          "title": "正在使用 Opus 5.6？立即通过另一家提供商检查你的项目/技能 / Using Opus 5.6? Check your projects/skills with another provider immediately",
-          "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T15:33:02Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4259,
-      "importance": 0.4259,
-      "importance_score": 0.4259,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.3893,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T15:33:02Z",
-      "latest_at": "2026-12-26T15:33:02Z",
-      "primary_item": {
-        "id": "cbd6b5a1cc69f8eef21eecda8c386d0d4ba49e2b",
-        "title": "正在使用 Opus 5.6？立即通过另一家提供商检查你的项目/技能 / If using Opus 5.6, check your projects and skills with a different provider",
-        "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      }
-    },
-    {
-      "story_id": "story_7773ad411618",
-      "title": "人类学 / 克劳德代码行动 / anthropics /      claude-code-action",
-      "url": "https://github.com/anthropics/claude-code-action",
-      "primary_url": "https://github.com/anthropics/claude-code-action",
-      "source": "github",
-      "source_name": "NewsNow",
-      "sources": [
-        {
-          "id": "e028310be3b6b9b7099c61447ea90248615766d2",
-          "title": "人类学 / 克劳德代码行动 / anthropics /      claude-code-action",
-          "url": "https://github.com/anthropics/claude-code-action",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T10:52:56.574000Z"
-        },
-        {
-          "id": "b4389dce753704ca7a2c90bc4850ba4e6c0dd99a",
-          "title": "人类学 / 克劳德代码行动 / anthropics / claude-code-action",
-          "url": "https://github.com/anthropics/claude-code-action",
-          "source": "GitHub · Trending Today",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "GitHub · Trending Today",
-        "github"
-      ],
-      "items": [
-        {
-          "id": "e028310be3b6b9b7099c61447ea90248615766d2",
-          "title": "人类学 / 克劳德代码行动 / anthropics /      claude-code-action",
-          "url": "https://github.com/anthropics/claude-code-action",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T10:52:56.574000Z"
-        },
-        {
-          "id": "b4389dce753704ca7a2c90bc4850ba4e6c0dd99a",
-          "title": "人类学 / 克劳德代码行动 / anthropics / claude-code-action",
-          "url": "https://github.com/anthropics/claude-code-action",
-          "source": "GitHub · Trending Today",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.3869,
-      "importance": 0.3869,
-      "importance_score": 0.3869,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.1947,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T10:49:38.639297Z",
-      "latest_at": "2026-12-26T10:52:56.574000Z",
-      "primary_item": {
-        "id": "e028310be3b6b9b7099c61447ea90248615766d2",
-        "title": "人类学 / 克劳德代码行动 / anthropics /      claude-code-action",
-        "url": "https://github.com/anthropics/claude-code-action",
-        "source": "github",
-        "source_name": "NewsNow"
       }
     }
   ]
