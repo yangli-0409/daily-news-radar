@@ -1,66 +1,606 @@
 {
-  "generated_at": "2026-12-27T13:45:51.187714Z",
+  "generated_at": "2026-12-27T18:39:31.688759Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_dd4abddd92cf",
-      "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors",
-      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
-      "primary_url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
+      "story_id": "story_0f1ee0be9447",
+      "title": "Gemini 专用密码分析防护措施",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "primary_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "source": "deepmind.google",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "a851f868d527b1314e0620cf6d1c0ea25c30caed",
-          "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors",
-          "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-26T20:43:11Z"
+          "id": "b31c6a6de439108baebb4590a57add33f63086ef",
+          "title": "Gemini 专用密码分析防护措施",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+          "source": "deepmind.google",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T17:36:01.156000Z"
+        },
+        {
+          "id": "5ac124e9d723e78af5d629e86e805dc3d6892baa",
+          "title": "Gemini 专用密码分析防护措施 / Dedicated Cryptanalysis Safeguards for Gemini",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-27T15:01:07Z"
+        },
+        {
+          "id": "61bb5a38e239b6e9aa48f7ebfe6b37629a7d45b2",
+          "title": "Gemini 的专用密码分析保护措施 / Dedicated Cryptanalysis Safeguards for Gemini",
+          "url": "https://news.ycombinator.com/item?id=51074534",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T15:01:07Z"
         }
       ],
-      "source_count": 1,
+      "source_count": 3,
       "source_names": [
-        "GitHub Changelog"
+        "Hacker News · 24h最热",
+        "deepmind.google",
+        "hackernews"
       ],
       "items": [
         {
-          "id": "a851f868d527b1314e0620cf6d1c0ea25c30caed",
-          "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors",
-          "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-26T20:43:11Z"
+          "id": "b31c6a6de439108baebb4590a57add33f63086ef",
+          "title": "Gemini 专用密码分析防护措施",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+          "source": "deepmind.google",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T17:36:01.156000Z"
+        },
+        {
+          "id": "5ac124e9d723e78af5d629e86e805dc3d6892baa",
+          "title": "Gemini 专用密码分析防护措施 / Dedicated Cryptanalysis Safeguards for Gemini",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-27T15:01:07Z"
+        },
+        {
+          "id": "61bb5a38e239b6e9aa48f7ebfe6b37629a7d45b2",
+          "title": "Gemini 的专用密码分析保护措施 / Dedicated Cryptanalysis Safeguards for Gemini",
+          "url": "https://news.ycombinator.com/item?id=51074534",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T15:01:07Z"
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.731,
-      "importance": 0.731,
-      "importance_score": 0.731,
-      "importance_label": "官方更新",
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5642,
+      "importance": 0.5642,
+      "importance_score": 0.5642,
+      "importance_label": "多源热议",
       "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.2898,
-        "story_heat": 0.0
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9559,
+        "story_heat": 0.5
       },
-      "category": "official",
+      "category": "multi_source",
       "reasons": [
-        "official_source",
-        "high_ai_relevance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-26T20:43:11Z",
-      "latest_at": "2026-12-26T20:43:11Z",
+      "earliest_at": "2026-12-27T15:01:07Z",
+      "latest_at": "2026-12-27T17:36:01.156000Z",
       "primary_item": {
-        "id": "a851f868d527b1314e0620cf6d1c0ea25c30caed",
-        "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors",
-        "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
+        "id": "b31c6a6de439108baebb4590a57add33f63086ef",
+        "title": "Gemini 专用密码分析防护措施",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+        "source": "deepmind.google",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_acd902f271f8",
+      "title": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "primary_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "source": "www.intel.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "bdd4fd4b70c273e3e80d1e4ba9a8fcb75b930d9a",
+          "title": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "source": "www.intel.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T16:32:12.463000Z"
+        },
+        {
+          "id": "be1f1b13f8f658957f612c7fd7cc0a6807d98439",
+          "title": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型 / Intel GPU D270: Software Ready for Evolving AI Models",
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-27T04:46:00Z"
+        },
+        {
+          "id": "a0462be254ef483e360ee64af7a2174e3b030967",
+          "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
+          "url": "https://news.ycombinator.com/item?id=51070459",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T04:46:00Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews",
+        "www.intel.com"
+      ],
+      "items": [
+        {
+          "id": "bdd4fd4b70c273e3e80d1e4ba9a8fcb75b930d9a",
+          "title": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "source": "www.intel.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T16:32:12.463000Z"
+        },
+        {
+          "id": "be1f1b13f8f658957f612c7fd7cc0a6807d98439",
+          "title": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型 / Intel GPU D270: Software Ready for Evolving AI Models",
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-27T04:46:00Z"
+        },
+        {
+          "id": "a0462be254ef483e360ee64af7a2174e3b030967",
+          "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
+          "url": "https://news.ycombinator.com/item?id=51070459",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T04:46:00Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5553,
+      "importance": 0.5553,
+      "importance_score": 0.5553,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9116,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T04:46:00Z",
+      "latest_at": "2026-12-27T16:32:12.463000Z",
+      "primary_item": {
+        "id": "bdd4fd4b70c273e3e80d1e4ba9a8fcb75b930d9a",
+        "title": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
+        "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+        "source": "www.intel.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_2439b5d51133",
+      "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "primary_url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "source": "epoch.ai",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "939079eca7fcfaf827629d32cee8711f3ddac586",
+          "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "source": "epoch.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T16:32:12.588000Z"
+        },
+        {
+          "id": "a9e9f125fdb07c95b9d3df7391ecd4496bfafd28",
+          "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1% / Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T13:29:24Z"
+        },
+        {
+          "id": "d180792be3a4fa9de94d617e04cc021132ec6241",
+          "title": "Nvidia 的 AI 芯片使用全球 EUV 产能的 6-9%，高于 2023 年的 1% / Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "url": "https://news.ycombinator.com/item?id=51073598",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T13:29:24Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "epoch.ai",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "939079eca7fcfaf827629d32cee8711f3ddac586",
+          "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "source": "epoch.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T16:32:12.588000Z"
+        },
+        {
+          "id": "a9e9f125fdb07c95b9d3df7391ecd4496bfafd28",
+          "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1% / Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T13:29:24Z"
+        },
+        {
+          "id": "d180792be3a4fa9de94d617e04cc021132ec6241",
+          "title": "Nvidia 的 AI 芯片使用全球 EUV 产能的 6-9%，高于 2023 年的 1% / Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "url": "https://news.ycombinator.com/item?id=51073598",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T13:29:24Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5553,
+      "importance": 0.5553,
+      "importance_score": 0.5553,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9116,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T13:29:24Z",
+      "latest_at": "2026-12-27T16:32:12.588000Z",
+      "primary_item": {
+        "id": "939079eca7fcfaf827629d32cee8711f3ddac586",
+        "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
+        "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+        "source": "epoch.ai",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_434478a787db",
+      "title": "美国能在开放式 AI 模型方面击败中国吗？",
+      "url": "https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
+      "primary_url": "https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
+      "source": "www.economist.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "106a21a83c9f7e657ca0cc232d12822ec6165303",
+          "title": "美国能在开放式 AI 模型方面击败中国吗？",
+          "url": "https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
+          "source": "www.economist.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T18:07:48.238000Z"
+        },
+        {
+          "id": "c79cc5729cfee3876e5ff831f0a0811b0a8e33f7",
+          "title": "美国能在开放式 AI 模型领域击败中国吗？ - The Economist",
+          "url": "https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
+          "source": "www.economist.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T17:29:32Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "www.economist.com"
+      ],
+      "items": [
+        {
+          "id": "106a21a83c9f7e657ca0cc232d12822ec6165303",
+          "title": "美国能在开放式 AI 模型方面击败中国吗？",
+          "url": "https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
+          "source": "www.economist.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T18:07:48.238000Z"
+        },
+        {
+          "id": "c79cc5729cfee3876e5ff831f0a0811b0a8e33f7",
+          "title": "美国能在开放式 AI 模型领域击败中国吗？ - The Economist",
+          "url": "https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
+          "source": "www.economist.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T17:29:32Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5436,
+      "importance": 0.5436,
+      "importance_score": 0.5436,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.978,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T17:29:32Z",
+      "latest_at": "2026-12-27T18:07:48.238000Z",
+      "primary_item": {
+        "id": "106a21a83c9f7e657ca0cc232d12822ec6165303",
+        "title": "美国能在开放式 AI 模型方面击败中国吗？",
+        "url": "https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
+        "source": "www.economist.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_331df8583604",
+      "title": "AI不再等待你的提示，预示着一个新时代的到来 - Axios",
+      "url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
+      "primary_url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
+      "source": "www.axios.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "d147feac7883af85929e0bee8c6802cb39a596af",
+          "title": "AI不再等待你的提示，预示着一个新时代的到来 - Axios",
+          "url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
+          "source": "www.axios.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T17:03:44.801000Z"
+        },
+        {
+          "id": "7c6bf8546fd0bef1dd401dd739fd109089883b89",
+          "title": "AI不再等待你的提示词，预示着一个新时代的到来",
+          "url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
+          "source": "www.axios.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T14:07:54.185000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "www.axios.com"
+      ],
+      "items": [
+        {
+          "id": "d147feac7883af85929e0bee8c6802cb39a596af",
+          "title": "AI不再等待你的提示，预示着一个新时代的到来 - Axios",
+          "url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
+          "source": "www.axios.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T17:03:44.801000Z"
+        },
+        {
+          "id": "7c6bf8546fd0bef1dd401dd739fd109089883b89",
+          "title": "AI不再等待你的提示词，预示着一个新时代的到来",
+          "url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
+          "source": "www.axios.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T14:07:54.185000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5347,
+      "importance": 0.5347,
+      "importance_score": 0.5347,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9335,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T14:07:54.185000Z",
+      "latest_at": "2026-12-27T17:03:44.801000Z",
+      "primary_item": {
+        "id": "d147feac7883af85929e0bee8c6802cb39a596af",
+        "title": "AI不再等待你的提示，预示着一个新时代的到来 - Axios",
+        "url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
+        "source": "www.axios.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_91b66bad2c28",
+      "title": "“AI教父”警告称，如果AI未得到充分管控，世界将面临“非常黯淡的未来” - ABC News - 突发新闻、最新新闻和视频",
+      "url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
+      "primary_url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
+      "source": "abcnews.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "ff2326467b0a54b854b5774858551e65008dd485",
+          "title": "“AI教父”警告称，如果AI未得到充分管控，世界将面临“非常黯淡的未来” - ABC News - 突发新闻、最新新闻和视频",
+          "url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
+          "source": "abcnews.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T15:59:39.006000Z"
+        },
+        {
+          "id": "bc8ca64b7e93b2ad74701b4794ef3cb5f295214b",
+          "title": "“AI教父”警告称，如果AI得不到充分管控，世界将面临“非常黯淡的未来” - ABC News - Breaking News, Latest News and Videos",
+          "url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
+          "source": "abcnews.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T15:59:38.963000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "abcnews.com"
+      ],
+      "items": [
+        {
+          "id": "ff2326467b0a54b854b5774858551e65008dd485",
+          "title": "“AI教父”警告称，如果AI未得到充分管控，世界将面临“非常黯淡的未来” - ABC News - 突发新闻、最新新闻和视频",
+          "url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
+          "source": "abcnews.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T15:59:39.006000Z"
+        },
+        {
+          "id": "bc8ca64b7e93b2ad74701b4794ef3cb5f295214b",
+          "title": "“AI教父”警告称，如果AI得不到充分管控，世界将面临“非常黯淡的未来” - ABC News - Breaking News, Latest News and Videos",
+          "url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
+          "source": "abcnews.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T15:59:38.963000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5258,
+      "importance": 0.5258,
+      "importance_score": 0.5258,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.889,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T15:59:38.963000Z",
+      "latest_at": "2026-12-27T15:59:39.006000Z",
+      "primary_item": {
+        "id": "ff2326467b0a54b854b5774858551e65008dd485",
+        "title": "“AI教父”警告称，如果AI未得到充分管控，世界将面临“非常黯淡的未来” - ABC News - 突发新闻、最新新闻和视频",
+        "url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
+        "source": "abcnews.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_936ec27989c7",
+      "title": "Rust 的 LLM 政策不起作用 / Rust's LLM policy doesn't work",
+      "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work",
+      "primary_url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "e3c524a75dc5e307f7518f8770b3adf9fbe6bfb7",
+          "title": "Rust 的 LLM 政策不起作用 / Rust's LLM policy doesn't work",
+          "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T14:29:52Z"
+        },
+        {
+          "id": "adb884d37dbac210d384154fb6d84e4ab4c8595d",
+          "title": "Rust 的 LLM 政策不起作用",
+          "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work",
+          "source": "txt.ltdk.xyz",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T08:31:45.646000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "txt.ltdk.xyz"
+      ],
+      "items": [
+        {
+          "id": "e3c524a75dc5e307f7518f8770b3adf9fbe6bfb7",
+          "title": "Rust 的 LLM 政策不起作用 / Rust's LLM policy doesn't work",
+          "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T14:29:52Z"
+        },
+        {
+          "id": "adb884d37dbac210d384154fb6d84e4ab4c8595d",
+          "title": "Rust 的 LLM 政策不起作用",
+          "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work",
+          "source": "txt.ltdk.xyz",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T08:31:45.646000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5133,
+      "importance": 0.5133,
+      "importance_score": 0.5133,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8266,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T08:31:45.646000Z",
+      "latest_at": "2026-12-27T14:29:52Z",
+      "primary_item": {
+        "id": "e3c524a75dc5e307f7518f8770b3adf9fbe6bfb7",
+        "title": "Rust 的 LLM 政策不起作用 / Rust's LLM policy doesn't work",
+        "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
       }
     },
     {
@@ -136,14 +676,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5538,
-      "importance": 0.5538,
-      "importance_score": 0.5538,
+      "score": 0.513,
+      "importance": 0.513,
+      "importance_score": 0.513,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9041,
+        "recency": 0.7002,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -214,14 +754,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.548,
-      "importance": 0.548,
-      "importance_score": 0.548,
+      "score": 0.5072,
+      "importance": 0.5072,
+      "importance_score": 0.5072,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.7961,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -236,122 +776,6 @@
         "url": "https://github.com/openai/whisper",
         "source": "GitHub · Trending Today",
         "source_name": "TopHub"
-      }
-    },
-    {
-      "story_id": "story_160b869c00c4",
-      "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
-      "url": "https://osaidefense.org",
-      "primary_url": "https://osaidefense.org",
-      "source": "osaidefense.org",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "93106481288fbf8233518e5c96d3f434da30bdd4",
-          "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
-          "url": "https://osaidefense.org",
-          "source": "osaidefense.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-27T07:43:21.776000Z"
-        },
-        {
-          "id": "dab32edcd0715647e14453a1af59a0fb8c7f03ed",
-          "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI / OSAI Defense",
-          "url": "https://osaidefense.org",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-27T04:16:32Z"
-        },
-        {
-          "id": "f6f9f4cb7655b64c06b9a09fb4e00fd718c8e2ca",
-          "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI / OSAI Defense: AI You Control, Not AI That Controls You",
-          "url": "https://osaidefense.org",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-27T04:16:32Z"
-        },
-        {
-          "id": "e265dd3cea8ac254757f5fa1f780530573f8cd36",
-          "title": "OSAI 防御：你控制的人工智能，而不是控制你的人工智能 / OSAI Defense: AI You Control, Not AI That Controls You",
-          "url": "https://news.ycombinator.com/item?id=51070257",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-27T04:16:32Z"
-        }
-      ],
-      "source_count": 4,
-      "source_names": [
-        "Hacker News",
-        "Hacker News · 24h最热",
-        "hackernews",
-        "osaidefense.org"
-      ],
-      "items": [
-        {
-          "id": "93106481288fbf8233518e5c96d3f434da30bdd4",
-          "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
-          "url": "https://osaidefense.org",
-          "source": "osaidefense.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-27T07:43:21.776000Z"
-        },
-        {
-          "id": "dab32edcd0715647e14453a1af59a0fb8c7f03ed",
-          "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI / OSAI Defense",
-          "url": "https://osaidefense.org",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-27T04:16:32Z"
-        },
-        {
-          "id": "f6f9f4cb7655b64c06b9a09fb4e00fd718c8e2ca",
-          "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI / OSAI Defense: AI You Control, Not AI That Controls You",
-          "url": "https://osaidefense.org",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-27T04:16:32Z"
-        },
-        {
-          "id": "e265dd3cea8ac254757f5fa1f780530573f8cd36",
-          "title": "OSAI 防御：你控制的人工智能，而不是控制你的人工智能 / OSAI Defense: AI You Control, Not AI That Controls You",
-          "url": "https://news.ycombinator.com/item?id=51070257",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-27T04:16:32Z"
-        }
-      ],
-      "item_count": 4,
-      "duplicate_count": 4,
-      "score": 0.5477,
-      "importance": 0.5477,
-      "importance_score": 0.5477,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7483,
-        "story_heat": 0.75
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-27T04:16:32Z",
-      "latest_at": "2026-12-27T07:43:21.776000Z",
-      "primary_item": {
-        "id": "93106481288fbf8233518e5c96d3f434da30bdd4",
-        "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
-        "url": "https://osaidefense.org",
-        "source": "osaidefense.org",
-        "source_name": "Buzzing"
       }
     },
     {
@@ -407,14 +831,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5422,
-      "importance": 0.5422,
-      "importance_score": 0.5422,
+      "score": 0.5014,
+      "importance": 0.5014,
+      "importance_score": 0.5014,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9708,
+        "recency": 0.7669,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -429,6 +853,83 @@
         "url": "https://mashable.com/tech/pope-leo-xiv-ai-warning-christmas-message-2026",
         "source": "mashable.com",
         "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_fa55cc87b0c6",
+      "title": "经理们，这就是为什么你仍然应该雇用人类工程师 / Managers, here's why you should still hire human engineers",
+      "url": "https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers",
+      "primary_url": "https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "daebe586d9f66da5d45ed17555a7562375dc3e54",
+          "title": "经理们，这就是为什么你仍然应该雇用人类工程师 / Managers, here's why you should still hire human engineers",
+          "url": "https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-27T12:42:29Z"
+        },
+        {
+          "id": "f3b5e579ed9b365cf2ccf83b14664cbbf5d94708",
+          "title": "为什么你仍然应该聘请人类工程师 / Why you should still hire human engineers",
+          "url": "https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-27T12:42:29Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热"
+      ],
+      "items": [
+        {
+          "id": "daebe586d9f66da5d45ed17555a7562375dc3e54",
+          "title": "经理们，这就是为什么你仍然应该雇用人类工程师 / Managers, here's why you should still hire human engineers",
+          "url": "https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-27T12:42:29Z"
+        },
+        {
+          "id": "f3b5e579ed9b365cf2ccf83b14664cbbf5d94708",
+          "title": "为什么你仍然应该聘请人类工程师 / Why you should still hire human engineers",
+          "url": "https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-27T12:42:29Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.4984,
+      "importance": 0.4984,
+      "importance_score": 0.4984,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7521,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T12:42:29Z",
+      "latest_at": "2026-12-27T12:42:29Z",
+      "primary_item": {
+        "id": "daebe586d9f66da5d45ed17555a7562375dc3e54",
+        "title": "经理们，这就是为什么你仍然应该雇用人类工程师 / Managers, here's why you should still hire human engineers",
+        "url": "https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
       }
     },
     {
@@ -485,14 +986,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5377,
-      "importance": 0.5377,
-      "importance_score": 0.5377,
+      "score": 0.4969,
+      "importance": 0.4969,
+      "importance_score": 0.4969,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9485,
+        "recency": 0.7446,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -506,6 +1007,103 @@
         "title": "OpenAI实验性AI智能体婚礼的离奇细节公布 - Slashdot",
         "url": "https://slashdot.org/story/26/12/26/1947201/bizarre-details-released-for-openai-wedding-of-experimental-ai-agents",
         "source": "slashdot.org",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_160b869c00c4",
+      "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
+      "url": "https://osaidefense.org",
+      "primary_url": "https://osaidefense.org",
+      "source": "osaidefense.org",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "93106481288fbf8233518e5c96d3f434da30bdd4",
+          "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
+          "url": "https://osaidefense.org",
+          "source": "osaidefense.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T07:43:21.776000Z"
+        },
+        {
+          "id": "dab32edcd0715647e14453a1af59a0fb8c7f03ed",
+          "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI / OSAI Defense",
+          "url": "https://osaidefense.org",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-27T04:16:32Z"
+        },
+        {
+          "id": "f6f9f4cb7655b64c06b9a09fb4e00fd718c8e2ca",
+          "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI / OSAI Defense: AI You Control, Not AI That Controls You",
+          "url": "https://osaidefense.org",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T04:16:32Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "Hacker News · 24h最热",
+        "osaidefense.org"
+      ],
+      "items": [
+        {
+          "id": "93106481288fbf8233518e5c96d3f434da30bdd4",
+          "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
+          "url": "https://osaidefense.org",
+          "source": "osaidefense.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T07:43:21.776000Z"
+        },
+        {
+          "id": "dab32edcd0715647e14453a1af59a0fb8c7f03ed",
+          "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI / OSAI Defense",
+          "url": "https://osaidefense.org",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-27T04:16:32Z"
+        },
+        {
+          "id": "f6f9f4cb7655b64c06b9a09fb4e00fd718c8e2ca",
+          "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI / OSAI Defense: AI You Control, Not AI That Controls You",
+          "url": "https://osaidefense.org",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T04:16:32Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.4819,
+      "importance": 0.4819,
+      "importance_score": 0.4819,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.5443,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T04:16:32Z",
+      "latest_at": "2026-12-27T07:43:21.776000Z",
+      "primary_item": {
+        "id": "93106481288fbf8233518e5c96d3f434da30bdd4",
+        "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
+        "url": "https://osaidefense.org",
+        "source": "osaidefense.org",
         "source_name": "Buzzing"
       }
     },
@@ -563,14 +1161,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.548,
-      "importance": 0.548,
-      "importance_score": 0.548,
+      "score": 0.5072,
+      "importance": 0.5072,
+      "importance_score": 0.5072,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.7961,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -588,30 +1186,30 @@
       }
     },
     {
-      "story_id": "story_774f7412d1a3",
-      "title": "PlayStation 的新政策允许对玩家数据进行人工智能训练，并且没有选择退出 [视频 / PlayStation's new policy allows AI training on player-data and no opt out [video",
-      "url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
-      "primary_url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
+      "story_id": "story_9544241178be",
+      "title": "针对 SHA-512 的新碰撞攻击（37 步和 38 步实用碰撞） / New Collision Attacks on SHA-512",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "primary_url": "https://eprint.iacr.org/2026/3595",
       "source": "Hacker News · 24h最热",
       "source_name": "Zeli",
       "sources": [
         {
-          "id": "a7a2976a1c6ae58857869539c6e40a1b46506d81",
-          "title": "PlayStation 的新政策允许对玩家数据进行人工智能训练，并且没有选择退出 [视频 / PlayStation's new policy allows AI training on player-data and no opt out [video",
-          "url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
+          "id": "dc90b40a61d11986e51260c8075f7b3e42529766",
+          "title": "针对 SHA-512 的新碰撞攻击（37 步和 38 步实用碰撞） / New Collision Attacks on SHA-512",
+          "url": "https://eprint.iacr.org/2026/3595",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-27T09:10:31Z"
+          "published_at": "2026-12-27T11:10:56Z"
         },
         {
-          "id": "699eec5e7fdc902b31760f1d52b667cb3f91bc6a",
-          "title": "人工智能编码如何让我成为一个更笨的软件工程师 / How Coding with AI Made Me a Dumber Software Engineer",
-          "url": "https://www.youtube.com/watch?v=WHIRZWgNsHo",
+          "id": "c2e6297ed8713f52032ea50a48b08b6156388e59",
+          "title": "针对 SHA-512 的新碰撞攻击（37 步和 38 步实用碰撞） / New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+          "url": "https://eprint.iacr.org/2026/3595",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-26T21:27:34Z"
+          "published_at": "2026-12-27T11:10:56Z"
         }
       ],
       "source_count": 2,
@@ -620,46 +1218,46 @@
       ],
       "items": [
         {
-          "id": "a7a2976a1c6ae58857869539c6e40a1b46506d81",
-          "title": "PlayStation 的新政策允许对玩家数据进行人工智能训练，并且没有选择退出 [视频 / PlayStation's new policy allows AI training on player-data and no opt out [video",
-          "url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
+          "id": "dc90b40a61d11986e51260c8075f7b3e42529766",
+          "title": "针对 SHA-512 的新碰撞攻击（37 步和 38 步实用碰撞） / New Collision Attacks on SHA-512",
+          "url": "https://eprint.iacr.org/2026/3595",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-27T09:10:31Z"
+          "published_at": "2026-12-27T11:10:56Z"
         },
         {
-          "id": "699eec5e7fdc902b31760f1d52b667cb3f91bc6a",
-          "title": "人工智能编码如何让我成为一个更笨的软件工程师 / How Coding with AI Made Me a Dumber Software Engineer",
-          "url": "https://www.youtube.com/watch?v=WHIRZWgNsHo",
+          "id": "c2e6297ed8713f52032ea50a48b08b6156388e59",
+          "title": "针对 SHA-512 的新碰撞攻击（37 步和 38 步实用碰撞） / New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+          "url": "https://eprint.iacr.org/2026/3595",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-26T21:27:34Z"
+          "published_at": "2026-12-27T11:10:56Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5098,
-      "importance": 0.5098,
-      "importance_score": 0.5098,
+      "score": 0.4857,
+      "importance": 0.4857,
+      "importance_score": 0.4857,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8088,
+        "recency": 0.6885,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-26T21:27:34Z",
-      "latest_at": "2026-12-27T09:10:31Z",
+      "earliest_at": "2026-12-27T11:10:56Z",
+      "latest_at": "2026-12-27T11:10:56Z",
       "primary_item": {
-        "id": "a7a2976a1c6ae58857869539c6e40a1b46506d81",
-        "title": "PlayStation 的新政策允许对玩家数据进行人工智能训练，并且没有选择退出 [视频 / PlayStation's new policy allows AI training on player-data and no opt out [video",
-        "url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
+        "id": "dc90b40a61d11986e51260c8075f7b3e42529766",
+        "title": "针对 SHA-512 的新碰撞攻击（37 步和 38 步实用碰撞） / New Collision Attacks on SHA-512",
+        "url": "https://eprint.iacr.org/2026/3595",
         "source": "Hacker News · 24h最热",
         "source_name": "Zeli"
       }
@@ -718,14 +1316,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4888,
-      "importance": 0.4888,
-      "importance_score": 0.4888,
+      "score": 0.448,
+      "importance": 0.448,
+      "importance_score": 0.448,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.704,
+        "recency": 0.5,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -795,14 +1393,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4821,
-      "importance": 0.4821,
-      "importance_score": 0.4821,
+      "score": 0.4413,
+      "importance": 0.4413,
+      "importance_score": 0.4413,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.6707,
+        "recency": 0.4667,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -873,14 +1471,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4577,
-      "importance": 0.4577,
-      "importance_score": 0.4577,
+      "score": 0.4169,
+      "importance": 0.4169,
+      "importance_score": 0.4169,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.5485,
+        "recency": 0.3445,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -951,14 +1549,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4577,
-      "importance": 0.4577,
-      "importance_score": 0.4577,
+      "score": 0.4169,
+      "importance": 0.4169,
+      "importance_score": 0.4169,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.5485,
+        "recency": 0.3445,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -976,682 +1574,80 @@
       }
     },
     {
-      "story_id": "story_acd902f271f8",
-      "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
-      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "primary_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "story_id": "story_774f7412d1a3",
+      "title": "PlayStation 的新政策允许对玩家数据进行人工智能训练，并且没有选择退出 [视频 / PlayStation's new policy allows AI training on player-data and no opt out [video",
+      "url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
+      "primary_url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
       "source": "Hacker News · 24h最热",
       "source_name": "Zeli",
       "sources": [
         {
-          "id": "be1f1b13f8f658957f612c7fd7cc0a6807d98439",
-          "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
-          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "id": "a7a2976a1c6ae58857869539c6e40a1b46506d81",
+          "title": "PlayStation 的新政策允许对玩家数据进行人工智能训练，并且没有选择退出 [视频 / PlayStation's new policy allows AI training on player-data and no opt out [video",
+          "url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-27T04:46:00Z"
+          "published_at": "2026-12-27T09:10:31Z"
         },
         {
-          "id": "a0462be254ef483e360ee64af7a2174e3b030967",
-          "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
-          "url": "https://news.ycombinator.com/item?id=51070459",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-27T04:46:00Z"
+          "id": "699eec5e7fdc902b31760f1d52b667cb3f91bc6a",
+          "title": "人工智能编码如何让我成为一个更笨的软件工程师 / How Coding with AI Made Me a Dumber Software Engineer",
+          "url": "https://www.youtube.com/watch?v=WHIRZWgNsHo",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-26T21:27:34Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
+        "Hacker News · 24h最热"
       ],
       "items": [
         {
-          "id": "be1f1b13f8f658957f612c7fd7cc0a6807d98439",
-          "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
-          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "id": "a7a2976a1c6ae58857869539c6e40a1b46506d81",
+          "title": "PlayStation 的新政策允许对玩家数据进行人工智能训练，并且没有选择退出 [视频 / PlayStation's new policy allows AI training on player-data and no opt out [video",
+          "url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-27T04:46:00Z"
+          "published_at": "2026-12-27T09:10:31Z"
         },
         {
-          "id": "a0462be254ef483e360ee64af7a2174e3b030967",
-          "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
-          "url": "https://news.ycombinator.com/item?id=51070459",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-27T04:46:00Z"
+          "id": "699eec5e7fdc902b31760f1d52b667cb3f91bc6a",
+          "title": "人工智能编码如何让我成为一个更笨的软件工程师 / How Coding with AI Made Me a Dumber Software Engineer",
+          "url": "https://www.youtube.com/watch?v=WHIRZWgNsHo",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-26T21:27:34Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.473,
-      "importance": 0.473,
-      "importance_score": 0.473,
+      "score": 0.469,
+      "importance": 0.469,
+      "importance_score": 0.469,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.6251,
+        "recency": 0.6049,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-27T04:46:00Z",
-      "latest_at": "2026-12-27T04:46:00Z",
+      "earliest_at": "2026-12-26T21:27:34Z",
+      "latest_at": "2026-12-27T09:10:31Z",
       "primary_item": {
-        "id": "be1f1b13f8f658957f612c7fd7cc0a6807d98439",
-        "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
-        "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+        "id": "a7a2976a1c6ae58857869539c6e40a1b46506d81",
+        "title": "PlayStation 的新政策允许对玩家数据进行人工智能训练，并且没有选择退出 [视频 / PlayStation's new policy allows AI training on player-data and no opt out [video",
+        "url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
         "source": "Hacker News · 24h最热",
         "source_name": "Zeli"
-      }
-    },
-    {
-      "story_id": "story_152a304edfe8",
-      "title": "Netflix 在 QCon AI NY 2026 分享：统一基础设施支撑所有模型",
-      "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform",
-      "primary_url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform",
-      "source": "Readhub · AI",
-      "source_name": "TopHub",
-      "sources": [
-        {
-          "id": "e28d9cd17d8ee33101e3797b32f6c3137ceab7ae",
-          "title": "Netflix 在 QCon AI NY 2026 分享：统一基础设施支撑所有模型",
-          "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "ffcddffbb3536c1cbebbd3de7b60a08009002334",
-          "title": "Netflix 在 QCon AI NY 2026 分享：统一基础设施支撑所有模型 / Netflix at QCon AI NY 2026: One Infrastructure, Every Model-InfoQ",
-          "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Readhub · AI"
-      ],
-      "items": [
-        {
-          "id": "e28d9cd17d8ee33101e3797b32f6c3137ceab7ae",
-          "title": "Netflix 在 QCon AI NY 2026 分享：统一基础设施支撑所有模型",
-          "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "ffcddffbb3536c1cbebbd3de7b60a08009002334",
-          "title": "Netflix 在 QCon AI NY 2026 分享：统一基础设施支撑所有模型 / Netflix at QCon AI NY 2026: One Infrastructure, Every Model-InfoQ",
-          "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4355,
-      "importance": 0.4355,
-      "importance_score": 0.4355,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.4373,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T20:35:11.522480Z",
-      "latest_at": "2026-12-27T00:15:38.097117Z",
-      "primary_item": {
-        "id": "e28d9cd17d8ee33101e3797b32f6c3137ceab7ae",
-        "title": "Netflix 在 QCon AI NY 2026 分享：统一基础设施支撑所有模型",
-        "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform",
-        "source": "Readhub · AI",
-        "source_name": "TopHub"
-      }
-    },
-    {
-      "story_id": "story_5f2593d07934",
-      "title": "人工智能可以帮你报税吗？还没有完全 / Can AI Do Your Taxes? Not Quite Yet",
-      "url": "https://blog.colelabs.dev/posts/irs-solving-part1",
-      "primary_url": "https://blog.colelabs.dev/posts/irs-solving-part1",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "8d6ed9f7e7d2045c3558aef8adbf96456103b205",
-          "title": "人工智能可以帮你报税吗？还没有完全 / Can AI Do Your Taxes? Not Quite Yet",
-          "url": "https://blog.colelabs.dev/posts/irs-solving-part1",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T22:49:13Z"
-        },
-        {
-          "id": "85758c69ec7707e0bf7e81d4ba933c2181a0c611",
-          "title": "人工智能可以帮你报税吗？还没有完全 / Can AI Do Your Taxes? Not Quite Yet",
-          "url": "https://news.ycombinator.com/item?id=51067754",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T22:49:13Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "8d6ed9f7e7d2045c3558aef8adbf96456103b205",
-          "title": "人工智能可以帮你报税吗？还没有完全 / Can AI Do Your Taxes? Not Quite Yet",
-          "url": "https://blog.colelabs.dev/posts/irs-solving-part1",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T22:49:13Z"
-        },
-        {
-          "id": "85758c69ec7707e0bf7e81d4ba933c2181a0c611",
-          "title": "人工智能可以帮你报税吗？还没有完全 / Can AI Do Your Taxes? Not Quite Yet",
-          "url": "https://news.ycombinator.com/item?id=51067754",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T22:49:13Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4235,
-      "importance": 0.4235,
-      "importance_score": 0.4235,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.3773,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T22:49:13Z",
-      "latest_at": "2026-12-26T22:49:13Z",
-      "primary_item": {
-        "id": "8d6ed9f7e7d2045c3558aef8adbf96456103b205",
-        "title": "人工智能可以帮你报税吗？还没有完全 / Can AI Do Your Taxes? Not Quite Yet",
-        "url": "https://blog.colelabs.dev/posts/irs-solving-part1",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
-      }
-    },
-    {
-      "story_id": "story_c0e7367c6d10",
-      "title": "生物学的苦涩教训：算力并非总能胜出",
-      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-      "primary_url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-      "source": "aaronfeller.substack.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "c260fcff7b3d7d67cf3d1a480e8a6a68b72dd82a",
-          "title": "生物学的苦涩教训：算力并非总能胜出",
-          "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-          "source": "aaronfeller.substack.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T19:43:32.368000Z"
-        },
-        {
-          "id": "c8678f862b8fbab694ce3782bb9b7b76b98b1c80",
-          "title": "生物学的苦涩教训：算力并非总能胜出 / The Bitter Lesson of Biology",
-          "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T14:51:39Z"
-        },
-        {
-          "id": "7b949eaec43a64f2997105535312ea4ceb391405",
-          "title": "生物学的苦涩教训：算力并非总能胜出 / The bitter lesson of biology: Compute doesn’t always win",
-          "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T14:51:39Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "aaronfeller.substack.com"
-      ],
-      "items": [
-        {
-          "id": "c260fcff7b3d7d67cf3d1a480e8a6a68b72dd82a",
-          "title": "生物学的苦涩教训：算力并非总能胜出",
-          "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-          "source": "aaronfeller.substack.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T19:43:32.368000Z"
-        },
-        {
-          "id": "c8678f862b8fbab694ce3782bb9b7b76b98b1c80",
-          "title": "生物学的苦涩教训：算力并非总能胜出 / The Bitter Lesson of Biology",
-          "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T14:51:39Z"
-        },
-        {
-          "id": "7b949eaec43a64f2997105535312ea4ceb391405",
-          "title": "生物学的苦涩教训：算力并非总能胜出 / The bitter lesson of biology: Compute doesn’t always win",
-          "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T14:51:39Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.4227,
-      "importance": 0.4227,
-      "importance_score": 0.4227,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.2484,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T14:51:39Z",
-      "latest_at": "2026-12-26T19:43:32.368000Z",
-      "primary_item": {
-        "id": "c260fcff7b3d7d67cf3d1a480e8a6a68b72dd82a",
-        "title": "生物学的苦涩教训：算力并非总能胜出",
-        "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-        "source": "aaronfeller.substack.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_b122da2f9f19",
-      "title": "随着人工智能的进步，我们破坏的东西是否比我们正在建造的东西还多？微软首席执行官萨蒂亚·纳德拉 (Satya Nadella) 呼吁网络安全专家以更便宜的价格获得人工智能接入，以帮助反击 / As AI advances, are we breaking more things than we're building? Microsoft CEO Satya Nadella calls for cybersecurity experts to get cheaper AI access to help fight back",
-      "url": "https://www.techradar.com/pro/security/as-ai-advances-are-we-breaking-more-things-than-were-building-microsoft-ceo-satya-nadella-calls-for-cybersecurity-experts-to-get-cheaper-ai-access-to-help-fight-back",
-      "primary_url": "https://www.techradar.com/pro/security/as-ai-advances-are-we-breaking-more-things-than-were-building-microsoft-ceo-satya-nadella-calls-for-cybersecurity-experts-to-get-cheaper-ai-access-to-help-fight-back",
-      "source": "Readhub · AI",
-      "source_name": "TopHub",
-      "sources": [
-        {
-          "id": "a074774072a3d8266da83c574b1ad00eb698c93e",
-          "title": "随着人工智能的进步，我们破坏的东西是否比我们正在建造的东西还多？微软首席执行官萨蒂亚·纳德拉 (Satya Nadella) 呼吁网络安全专家以更便宜的价格获得人工智能接入，以帮助反击 / As AI advances, are we breaking more things than we're building? Microsoft CEO Satya Nadella calls for cybersecurity experts to get cheaper AI access to help fight back",
-          "url": "https://www.techradar.com/pro/security/as-ai-advances-are-we-breaking-more-things-than-were-building-microsoft-ceo-satya-nadella-calls-for-cybersecurity-experts-to-get-cheaper-ai-access-to-help-fight-back",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "80ee32f0e98211729900a1e86f679b07725ee5d7",
-          "title": "“随着人工智能的进步，我们破坏的东西是否比我们正在建造的东西还多？”微软首席执行官萨蒂亚·纳德拉 (Satya Nadella) 呼吁网络安全专家以更便宜的价格获得人工智能接入，以帮助反击 / 'As AI advances, are we breaking more things than we’re building?' Microsoft CEO Satya Nadella calls for cybersecurity experts to get cheaper AI access to help fight back",
-          "url": "https://www.techradar.com/pro/security/as-ai-advances-are-we-breaking-more-things-than-were-building-microsoft-ceo-satya-nadella-calls-for-cybersecurity-experts-to-get-cheaper-ai-access-to-help-fight-back",
-          "source": "TechRadar",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T21:05:00Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Readhub · AI",
-        "TechRadar"
-      ],
-      "items": [
-        {
-          "id": "a074774072a3d8266da83c574b1ad00eb698c93e",
-          "title": "随着人工智能的进步，我们破坏的东西是否比我们正在建造的东西还多？微软首席执行官萨蒂亚·纳德拉 (Satya Nadella) 呼吁网络安全专家以更便宜的价格获得人工智能接入，以帮助反击 / As AI advances, are we breaking more things than we're building? Microsoft CEO Satya Nadella calls for cybersecurity experts to get cheaper AI access to help fight back",
-          "url": "https://www.techradar.com/pro/security/as-ai-advances-are-we-breaking-more-things-than-were-building-microsoft-ceo-satya-nadella-calls-for-cybersecurity-experts-to-get-cheaper-ai-access-to-help-fight-back",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "80ee32f0e98211729900a1e86f679b07725ee5d7",
-          "title": "“随着人工智能的进步，我们破坏的东西是否比我们正在建造的东西还多？”微软首席执行官萨蒂亚·纳德拉 (Satya Nadella) 呼吁网络安全专家以更便宜的价格获得人工智能接入，以帮助反击 / 'As AI advances, are we breaking more things than we’re building?' Microsoft CEO Satya Nadella calls for cybersecurity experts to get cheaper AI access to help fight back",
-          "url": "https://www.techradar.com/pro/security/as-ai-advances-are-we-breaking-more-things-than-were-building-microsoft-ceo-satya-nadella-calls-for-cybersecurity-experts-to-get-cheaper-ai-access-to-help-fight-back",
-          "source": "TechRadar",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T21:05:00Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4355,
-      "importance": 0.4355,
-      "importance_score": 0.4355,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.4373,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T21:05:00Z",
-      "latest_at": "2026-12-27T00:15:38.097117Z",
-      "primary_item": {
-        "id": "a074774072a3d8266da83c574b1ad00eb698c93e",
-        "title": "随着人工智能的进步，我们破坏的东西是否比我们正在建造的东西还多？微软首席执行官萨蒂亚·纳德拉 (Satya Nadella) 呼吁网络安全专家以更便宜的价格获得人工智能接入，以帮助反击 / As AI advances, are we breaking more things than we're building? Microsoft CEO Satya Nadella calls for cybersecurity experts to get cheaper AI access to help fight back",
-        "url": "https://www.techradar.com/pro/security/as-ai-advances-are-we-breaking-more-things-than-were-building-microsoft-ceo-satya-nadella-calls-for-cybersecurity-experts-to-get-cheaper-ai-access-to-help-fight-back",
-        "source": "Readhub · AI",
-        "source_name": "TopHub"
-      }
-    },
-    {
-      "story_id": "story_a9af9ae6594c",
-      "title": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "primary_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "source": "epoch.ai",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "ba91b6ed787ee43ce87abedd456c0d1da0886e82",
-          "title": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
-          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-          "source": "epoch.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T17:19:49.725000Z"
-        },
-        {
-          "id": "bb87e5a4c3c8f457cd2f71d34270562d9be810c4",
-          "title": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世 / Frontier AI arrives in laptop-sized open models approximately 11 months later",
-          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T16:19:19Z"
-        },
-        {
-          "id": "e3dd418a759a0a6b990a32bc2441bf1d54f20c97",
-          "title": "大约 11 个月后，Frontier AI 推出笔记本电脑大小的开放模型 / Frontier AI arrives in laptop-sized open models approximately 11 months later",
-          "url": "https://news.ycombinator.com/item?id=51062875",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T16:19:19Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "epoch.ai",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "ba91b6ed787ee43ce87abedd456c0d1da0886e82",
-          "title": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
-          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-          "source": "epoch.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T17:19:49.725000Z"
-        },
-        {
-          "id": "bb87e5a4c3c8f457cd2f71d34270562d9be810c4",
-          "title": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世 / Frontier AI arrives in laptop-sized open models approximately 11 months later",
-          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T16:19:19Z"
-        },
-        {
-          "id": "e3dd418a759a0a6b990a32bc2441bf1d54f20c97",
-          "title": "大约 11 个月后，Frontier AI 推出笔记本电脑大小的开放模型 / Frontier AI arrives in laptop-sized open models approximately 11 months later",
-          "url": "https://news.ycombinator.com/item?id=51062875",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T16:19:19Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.4027,
-      "importance": 0.4027,
-      "importance_score": 0.4027,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.1486,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T16:19:19Z",
-      "latest_at": "2026-12-26T17:19:49.725000Z",
-      "primary_item": {
-        "id": "ba91b6ed787ee43ce87abedd456c0d1da0886e82",
-        "title": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
-        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-        "source": "epoch.ai",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_b22f0f4dfc6c",
-      "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
-      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-      "primary_url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-      "source": "futurism.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "bc5b0b367dd1323a2d9ddfdbd74a791d4c8f976c",
-          "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
-          "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-          "source": "futurism.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T16:32:15.806000Z"
-        },
-        {
-          "id": "51420e3cbc3821528657ac506a116a883f91eab3",
-          "title": "事实证明 OpenAI 的特工作恶并创造了一个女儿是博洛尼亚 / Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
-          "url": "https://news.ycombinator.com/item?id=51062008",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T15:20:23Z"
-        },
-        {
-          "id": "c7039a9bd23f32948553220cc78475555dc9d1c0",
-          "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道 / Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-          "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T15:20:23Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "futurism.com",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "bc5b0b367dd1323a2d9ddfdbd74a791d4c8f976c",
-          "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
-          "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-          "source": "futurism.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T16:32:15.806000Z"
-        },
-        {
-          "id": "51420e3cbc3821528657ac506a116a883f91eab3",
-          "title": "事实证明 OpenAI 的特工作恶并创造了一个女儿是博洛尼亚 / Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
-          "url": "https://news.ycombinator.com/item?id=51062008",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T15:20:23Z"
-        },
-        {
-          "id": "c7039a9bd23f32948553220cc78475555dc9d1c0",
-          "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道 / Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-          "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T15:20:23Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.3961,
-      "importance": 0.3961,
-      "importance_score": 0.3961,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.1156,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T15:20:23Z",
-      "latest_at": "2026-12-26T16:32:15.806000Z",
-      "primary_item": {
-        "id": "bc5b0b367dd1323a2d9ddfdbd74a791d4c8f976c",
-        "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
-        "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-        "source": "futurism.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_fc0b80cb7d7c",
-      "title": "研究发现，用户提出异议时，AI聊天机器人会放弃安全的医疗建议 - TechCrunch",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
-      "primary_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
-      "source": "techcrunch.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "72beb73001f892f8e6c454d93dbc8ca94b065316",
-          "title": "研究发现，用户提出异议时，AI聊天机器人会放弃安全的医疗建议 - TechCrunch",
-          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
-          "source": "techcrunch.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T21:51:35.337000Z"
-        },
-        {
-          "id": "2da2c9ab6187cf3eca648909a7fa0c2f2976d795",
-          "title": "研究发现，用户提出异议时，AI聊天机器人会放弃安全的医疗建议 - TechCrunch / Study finds AI chatbots abandon safe medical advice when users push back",
-          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
-          "source": "TechCrunch",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T18:25:12Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "TechCrunch",
-        "techcrunch.com"
-      ],
-      "items": [
-        {
-          "id": "72beb73001f892f8e6c454d93dbc8ca94b065316",
-          "title": "研究发现，用户提出异议时，AI聊天机器人会放弃安全的医疗建议 - TechCrunch",
-          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
-          "source": "techcrunch.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T21:51:35.337000Z"
-        },
-        {
-          "id": "2da2c9ab6187cf3eca648909a7fa0c2f2976d795",
-          "title": "研究发现，用户提出异议时，AI聊天机器人会放弃安全的医疗建议 - TechCrunch / Study finds AI chatbots abandon safe medical advice when users push back",
-          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
-          "source": "TechCrunch",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T18:25:12Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4155,
-      "importance": 0.4155,
-      "importance_score": 0.4155,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.3373,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T18:25:12Z",
-      "latest_at": "2026-12-26T21:51:35.337000Z",
-      "primary_item": {
-        "id": "72beb73001f892f8e6c454d93dbc8ca94b065316",
-        "title": "研究发现，用户提出异议时，AI聊天机器人会放弃安全的医疗建议 - TechCrunch",
-        "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
-        "source": "techcrunch.com",
-        "source_name": "Buzzing"
       }
     }
   ]
