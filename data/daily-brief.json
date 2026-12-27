@@ -1,8 +1,181 @@
 {
-  "generated_at": "2026-12-27T18:39:31.688759Z",
+  "generated_at": "2026-12-27T22:43:45.147067Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
+    {
+      "story_id": "story_1aaf3cbed4e5",
+      "title": "AI债务保险成本飙升至创纪录水平",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "primary_url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "source": "www.ft.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "f02133ad46d3a9019630cf93779a7ffa148d820e",
+          "title": "AI债务保险成本飙升至创纪录水平",
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+          "source": "www.ft.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T22:23:42.031000Z"
+        },
+        {
+          "id": "fd87df8ab8a232ea0c3f9e48a9cb5e667e393cd2",
+          "title": "AI债务保险成本飙升至创纪录水平 / AI debt insurance cost surges to record level",
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T19:28:49Z"
+        },
+        {
+          "id": "953f85a80988ede319a13131d063880d34e33d47",
+          "title": "AI债务保险飙升至创纪录水平",
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+          "source": "www.ft.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T17:36:01.539000Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "www.ft.com"
+      ],
+      "items": [
+        {
+          "id": "f02133ad46d3a9019630cf93779a7ffa148d820e",
+          "title": "AI债务保险成本飙升至创纪录水平",
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+          "source": "www.ft.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T22:23:42.031000Z"
+        },
+        {
+          "id": "fd87df8ab8a232ea0c3f9e48a9cb5e667e393cd2",
+          "title": "AI债务保险成本飙升至创纪录水平 / AI debt insurance cost surges to record level",
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T19:28:49Z"
+        },
+        {
+          "id": "953f85a80988ede319a13131d063880d34e33d47",
+          "title": "AI债务保险飙升至创纪录水平",
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+          "source": "www.ft.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T17:36:01.539000Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5702,
+      "importance": 0.5702,
+      "importance_score": 0.5702,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9861,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T17:36:01.539000Z",
+      "latest_at": "2026-12-27T22:23:42.031000Z",
+      "primary_item": {
+        "id": "f02133ad46d3a9019630cf93779a7ffa148d820e",
+        "title": "AI债务保险成本飙升至创纪录水平",
+        "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+        "source": "www.ft.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_472a0604c663",
+      "title": "“AI教父”警告称，AI几乎没有动力“让我们继续存在” - The Hill",
+      "url": "https://thehill.com/policy/technology/6302995-hinton-warns-ai-disaster",
+      "primary_url": "https://thehill.com/policy/technology/6302995-hinton-warns-ai-disaster",
+      "source": "thehill.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "de1bade2563e7ed871a4e74a1bee1f8f7c91875d",
+          "title": "“AI教父”警告称，AI几乎没有动力“让我们继续存在” - The Hill",
+          "url": "https://thehill.com/policy/technology/6302995-hinton-warns-ai-disaster",
+          "source": "thehill.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T21:51:40.750000Z"
+        },
+        {
+          "id": "abea56685d8203cb0f83d065568d248cc5a35d78",
+          "title": "“AI教父”警告称，AI几乎没有“让我们继续存在下去”的动力 - The Hill",
+          "url": "https://thehill.com/policy/technology/6302995-hinton-warns-ai-disaster",
+          "source": "thehill.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T21:51:40.604000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "thehill.com"
+      ],
+      "items": [
+        {
+          "id": "de1bade2563e7ed871a4e74a1bee1f8f7c91875d",
+          "title": "“AI教父”警告称，AI几乎没有动力“让我们继续存在” - The Hill",
+          "url": "https://thehill.com/policy/technology/6302995-hinton-warns-ai-disaster",
+          "source": "thehill.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T21:51:40.750000Z"
+        },
+        {
+          "id": "abea56685d8203cb0f83d065568d248cc5a35d78",
+          "title": "“AI教父”警告称，AI几乎没有“让我们继续存在下去”的动力 - The Hill",
+          "url": "https://thehill.com/policy/technology/6302995-hinton-warns-ai-disaster",
+          "source": "thehill.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T21:51:40.604000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5408,
+      "importance": 0.5408,
+      "importance_score": 0.5408,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9638,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T21:51:40.604000Z",
+      "latest_at": "2026-12-27T21:51:40.750000Z",
+      "primary_item": {
+        "id": "de1bade2563e7ed871a4e74a1bee1f8f7c91875d",
+        "title": "“AI教父”警告称，AI几乎没有动力“让我们继续存在” - The Hill",
+        "url": "https://thehill.com/policy/technology/6302995-hinton-warns-ai-disaster",
+        "source": "thehill.com",
+        "source_name": "Buzzing"
+      }
+    },
     {
       "story_id": "story_0f1ee0be9447",
       "title": "Gemini 专用密码分析防护措施",
@@ -76,14 +249,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5642,
-      "importance": 0.5642,
-      "importance_score": 0.5642,
+      "score": 0.5303,
+      "importance": 0.5303,
+      "importance_score": 0.5303,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9559,
+        "recency": 0.7863,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -173,14 +346,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5553,
-      "importance": 0.5553,
-      "importance_score": 0.5553,
+      "score": 0.5214,
+      "importance": 0.5214,
+      "importance_score": 0.5214,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9116,
+        "recency": 0.742,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -270,14 +443,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5553,
-      "importance": 0.5553,
-      "importance_score": 0.5553,
+      "score": 0.5214,
+      "importance": 0.5214,
+      "importance_score": 0.5214,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9116,
+        "recency": 0.742,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -347,14 +520,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5436,
-      "importance": 0.5436,
-      "importance_score": 0.5436,
+      "score": 0.5097,
+      "importance": 0.5097,
+      "importance_score": 0.5097,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.978,
+        "recency": 0.8084,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -424,14 +597,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5347,
-      "importance": 0.5347,
-      "importance_score": 0.5347,
+      "score": 0.5008,
+      "importance": 0.5008,
+      "importance_score": 0.5008,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9335,
+        "recency": 0.7639,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -501,14 +674,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5258,
-      "importance": 0.5258,
-      "importance_score": 0.5258,
+      "score": 0.4919,
+      "importance": 0.4919,
+      "importance_score": 0.4919,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.889,
+        "recency": 0.7194,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -579,14 +752,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5133,
-      "importance": 0.5133,
-      "importance_score": 0.5133,
+      "score": 0.4794,
+      "importance": 0.4794,
+      "importance_score": 0.4794,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8266,
+        "recency": 0.657,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -676,14 +849,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.513,
-      "importance": 0.513,
-      "importance_score": 0.513,
+      "score": 0.4791,
+      "importance": 0.4791,
+      "importance_score": 0.4791,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7002,
+        "recency": 0.5306,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -754,14 +927,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5072,
-      "importance": 0.5072,
-      "importance_score": 0.5072,
+      "score": 0.4733,
+      "importance": 0.4733,
+      "importance_score": 0.4733,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7961,
+        "recency": 0.6265,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -831,14 +1004,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5014,
-      "importance": 0.5014,
-      "importance_score": 0.5014,
+      "score": 0.4675,
+      "importance": 0.4675,
+      "importance_score": 0.4675,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7669,
+        "recency": 0.5973,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -908,14 +1081,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4984,
-      "importance": 0.4984,
-      "importance_score": 0.4984,
+      "score": 0.4645,
+      "importance": 0.4645,
+      "importance_score": 0.4645,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7521,
+        "recency": 0.5825,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -930,84 +1103,6 @@
         "url": "https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers",
         "source": "Hacker News · 24h最热",
         "source_name": "Zeli"
-      }
-    },
-    {
-      "story_id": "story_8ea224018d40",
-      "title": "OpenAI实验性AI智能体婚礼的离奇细节公布 - Slashdot",
-      "url": "https://slashdot.org/story/26/12/26/1947201/bizarre-details-released-for-openai-wedding-of-experimental-ai-agents",
-      "primary_url": "https://slashdot.org/story/26/12/26/1947201/bizarre-details-released-for-openai-wedding-of-experimental-ai-agents",
-      "source": "slashdot.org",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "e111d3f0945dcbe9463ec414a07fb81c12c123e9",
-          "title": "OpenAI实验性AI智能体婚礼的离奇细节公布 - Slashdot",
-          "url": "https://slashdot.org/story/26/12/26/1947201/bizarre-details-released-for-openai-wedding-of-experimental-ai-agents",
-          "source": "slashdot.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-27T12:31:42.637000Z"
-        },
-        {
-          "id": "dd08fbb69030dfb3f4db7027de2c65733c9cbd77",
-          "title": "OpenAI实验性AI智能体婚礼的离奇细节公布 - Slashdot / Bizarre Details Released for OpenAI Wedding of Experimental AI Agents",
-          "url": "https://slashdot.org/story/26/12/26/1947201/bizarre-details-released-for-openai-wedding-of-experimental-ai-agents",
-          "source": "Slashdot",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T19:49:00Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Slashdot",
-        "slashdot.org"
-      ],
-      "items": [
-        {
-          "id": "e111d3f0945dcbe9463ec414a07fb81c12c123e9",
-          "title": "OpenAI实验性AI智能体婚礼的离奇细节公布 - Slashdot",
-          "url": "https://slashdot.org/story/26/12/26/1947201/bizarre-details-released-for-openai-wedding-of-experimental-ai-agents",
-          "source": "slashdot.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-27T12:31:42.637000Z"
-        },
-        {
-          "id": "dd08fbb69030dfb3f4db7027de2c65733c9cbd77",
-          "title": "OpenAI实验性AI智能体婚礼的离奇细节公布 - Slashdot / Bizarre Details Released for OpenAI Wedding of Experimental AI Agents",
-          "url": "https://slashdot.org/story/26/12/26/1947201/bizarre-details-released-for-openai-wedding-of-experimental-ai-agents",
-          "source": "Slashdot",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T19:49:00Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4969,
-      "importance": 0.4969,
-      "importance_score": 0.4969,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7446,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T19:49:00Z",
-      "latest_at": "2026-12-27T12:31:42.637000Z",
-      "primary_item": {
-        "id": "e111d3f0945dcbe9463ec414a07fb81c12c123e9",
-        "title": "OpenAI实验性AI智能体婚礼的离奇细节公布 - Slashdot",
-        "url": "https://slashdot.org/story/26/12/26/1947201/bizarre-details-released-for-openai-wedding-of-experimental-ai-agents",
-        "source": "slashdot.org",
-        "source_name": "Buzzing"
       }
     },
     {
@@ -1083,14 +1178,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.4819,
-      "importance": 0.4819,
-      "importance_score": 0.4819,
+      "score": 0.4479,
+      "importance": 0.4479,
+      "importance_score": 0.4479,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.5443,
+        "recency": 0.3747,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1161,14 +1256,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5072,
-      "importance": 0.5072,
-      "importance_score": 0.5072,
+      "score": 0.4733,
+      "importance": 0.4733,
+      "importance_score": 0.4733,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7961,
+        "recency": 0.6265,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1238,14 +1333,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4857,
-      "importance": 0.4857,
-      "importance_score": 0.4857,
+      "score": 0.4518,
+      "importance": 0.4518,
+      "importance_score": 0.4518,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.6885,
+        "recency": 0.5189,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1260,84 +1355,6 @@
         "url": "https://eprint.iacr.org/2026/3595",
         "source": "Hacker News · 24h最热",
         "source_name": "Zeli"
-      }
-    },
-    {
-      "story_id": "story_91b43cc492d4",
-      "title": "据报道，朝鲜的加密货币黑客行动由人工智能和社会工程驱动 - TechCrunch",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
-      "primary_url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
-      "source": "techcrunch.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "be481cd7d3749b3a9b49b016fe8ebc5b810def8c",
-          "title": "据报道，朝鲜的加密货币黑客行动由人工智能和社会工程驱动 - TechCrunch",
-          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
-          "source": "techcrunch.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-27T06:39:32.986000Z"
-        },
-        {
-          "id": "18ee3b97a67871835c20d6037cd2a76e74e5149b",
-          "title": "据报道，朝鲜的加密货币黑客行动由人工智能和社会工程驱动 - TechCrunch / North Korean crypto hacks are reportedly powered by AI and social engineering",
-          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
-          "source": "TechCrunch",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T21:30:32Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "TechCrunch",
-        "techcrunch.com"
-      ],
-      "items": [
-        {
-          "id": "be481cd7d3749b3a9b49b016fe8ebc5b810def8c",
-          "title": "据报道，朝鲜的加密货币黑客行动由人工智能和社会工程驱动 - TechCrunch",
-          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
-          "source": "techcrunch.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-27T06:39:32.986000Z"
-        },
-        {
-          "id": "18ee3b97a67871835c20d6037cd2a76e74e5149b",
-          "title": "据报道，朝鲜的加密货币黑客行动由人工智能和社会工程驱动 - TechCrunch / North Korean crypto hacks are reportedly powered by AI and social engineering",
-          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
-          "source": "TechCrunch",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T21:30:32Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.448,
-      "importance": 0.448,
-      "importance_score": 0.448,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.5,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T21:30:32Z",
-      "latest_at": "2026-12-27T06:39:32.986000Z",
-      "primary_item": {
-        "id": "be481cd7d3749b3a9b49b016fe8ebc5b810def8c",
-        "title": "据报道，朝鲜的加密货币黑客行动由人工智能和社会工程驱动 - TechCrunch",
-        "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
-        "source": "techcrunch.com",
-        "source_name": "Buzzing"
       }
     },
     {
@@ -1393,14 +1410,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4413,
-      "importance": 0.4413,
-      "importance_score": 0.4413,
+      "score": 0.4074,
+      "importance": 0.4074,
+      "importance_score": 0.4074,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.4667,
+        "recency": 0.2971,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1471,14 +1488,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4169,
-      "importance": 0.4169,
-      "importance_score": 0.4169,
+      "score": 0.383,
+      "importance": 0.383,
+      "importance_score": 0.383,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.3445,
+        "recency": 0.1749,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1549,14 +1566,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4169,
-      "importance": 0.4169,
-      "importance_score": 0.4169,
+      "score": 0.383,
+      "importance": 0.383,
+      "importance_score": 0.383,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.3445,
+        "recency": 0.1749,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1574,80 +1591,81 @@
       }
     },
     {
-      "story_id": "story_774f7412d1a3",
-      "title": "PlayStation 的新政策允许对玩家数据进行人工智能训练，并且没有选择退出 [视频 / PlayStation's new policy allows AI training on player-data and no opt out [video",
-      "url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
-      "primary_url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
+      "story_id": "story_d3d59bb5fffb",
+      "title": "马斯克：到今年年底，AI 可能比任何人类都聪明",
+      "url": "https://www.techradar.com/pro/quote-of-the-day-by-elon-musk-we-might-have-ai-that-is-smarter-than-any-human-by-the-end-of-this-year-a-faulty-prediction-about-so-called-superintelligence",
+      "primary_url": "https://www.techradar.com/pro/quote-of-the-day-by-elon-musk-we-might-have-ai-that-is-smarter-than-any-human-by-the-end-of-this-year-a-faulty-prediction-about-so-called-superintelligence",
+      "source": "Readhub · AI",
+      "source_name": "TopHub",
       "sources": [
         {
-          "id": "a7a2976a1c6ae58857869539c6e40a1b46506d81",
-          "title": "PlayStation 的新政策允许对玩家数据进行人工智能训练，并且没有选择退出 [视频 / PlayStation's new policy allows AI training on player-data and no opt out [video",
-          "url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-27T09:10:31Z"
+          "id": "dab3370c46f84c5799aea1e5c24cac03cec9e5af",
+          "title": "马斯克：到今年年底，AI 可能比任何人类都聪明",
+          "url": "https://www.techradar.com/pro/quote-of-the-day-by-elon-musk-we-might-have-ai-that-is-smarter-than-any-human-by-the-end-of-this-year-a-faulty-prediction-about-so-called-superintelligence",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
         },
         {
-          "id": "699eec5e7fdc902b31760f1d52b667cb3f91bc6a",
-          "title": "人工智能编码如何让我成为一个更笨的软件工程师 / How Coding with AI Made Me a Dumber Software Engineer",
-          "url": "https://www.youtube.com/watch?v=WHIRZWgNsHo",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T21:27:34Z"
+          "id": "ac462569b215626714967a64134b5e8852d83376",
+          "title": "马斯克：到今年年底，AI 可能比任何人类都聪明 / Quote of the day by Elon Musk: \"We might have AI that is smarter than any human by the end of this year\"",
+          "url": "https://www.techradar.com/pro/quote-of-the-day-by-elon-musk-we-might-have-ai-that-is-smarter-than-any-human-by-the-end-of-this-year-a-faulty-prediction-about-so-called-superintelligence",
+          "source": "TechRadar",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T23:00:00Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News · 24h最热"
+        "Readhub · AI",
+        "TechRadar"
       ],
       "items": [
         {
-          "id": "a7a2976a1c6ae58857869539c6e40a1b46506d81",
-          "title": "PlayStation 的新政策允许对玩家数据进行人工智能训练，并且没有选择退出 [视频 / PlayStation's new policy allows AI training on player-data and no opt out [video",
-          "url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-27T09:10:31Z"
+          "id": "dab3370c46f84c5799aea1e5c24cac03cec9e5af",
+          "title": "马斯克：到今年年底，AI 可能比任何人类都聪明",
+          "url": "https://www.techradar.com/pro/quote-of-the-day-by-elon-musk-we-might-have-ai-that-is-smarter-than-any-human-by-the-end-of-this-year-a-faulty-prediction-about-so-called-superintelligence",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
         },
         {
-          "id": "699eec5e7fdc902b31760f1d52b667cb3f91bc6a",
-          "title": "人工智能编码如何让我成为一个更笨的软件工程师 / How Coding with AI Made Me a Dumber Software Engineer",
-          "url": "https://www.youtube.com/watch?v=WHIRZWgNsHo",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T21:27:34Z"
+          "id": "ac462569b215626714967a64134b5e8852d83376",
+          "title": "马斯克：到今年年底，AI 可能比任何人类都聪明 / Quote of the day by Elon Musk: \"We might have AI that is smarter than any human by the end of this year\"",
+          "url": "https://www.techradar.com/pro/quote-of-the-day-by-elon-musk-we-might-have-ai-that-is-smarter-than-any-human-by-the-end-of-this-year-a-faulty-prediction-about-so-called-superintelligence",
+          "source": "TechRadar",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T23:00:00Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.469,
-      "importance": 0.469,
-      "importance_score": 0.469,
+      "score": 0.3608,
+      "importance": 0.3608,
+      "importance_score": 0.3608,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.6049,
+        "recency": 0.0638,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-26T21:27:34Z",
-      "latest_at": "2026-12-27T09:10:31Z",
+      "earliest_at": "2026-12-26T23:00:00Z",
+      "latest_at": "2026-12-27T00:15:38.097117Z",
       "primary_item": {
-        "id": "a7a2976a1c6ae58857869539c6e40a1b46506d81",
-        "title": "PlayStation 的新政策允许对玩家数据进行人工智能训练，并且没有选择退出 [视频 / PlayStation's new policy allows AI training on player-data and no opt out [video",
-        "url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
+        "id": "dab3370c46f84c5799aea1e5c24cac03cec9e5af",
+        "title": "马斯克：到今年年底，AI 可能比任何人类都聪明",
+        "url": "https://www.techradar.com/pro/quote-of-the-day-by-elon-musk-we-might-have-ai-that-is-smarter-than-any-human-by-the-end-of-this-year-a-faulty-prediction-about-so-called-superintelligence",
+        "source": "Readhub · AI",
+        "source_name": "TopHub"
       }
     }
   ]
