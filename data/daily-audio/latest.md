@@ -2,26 +2,26 @@
 
 ## 播报稿
 
-2026年12月27日人工智能热点分享
-1、日本年度词汇是“gyurareru”，指因人工智能而失业。
-2、OSAI Defense，重点是由你掌控的 AI，而不是掌控你的 AI。
-3、教皇利奥十四世在圣诞节致辞中警告人工智能风险 - Mashable。
-4、OpenAI实验性AI智能体婚礼的离奇细节公布 - Slashdot。
-5、PlayStation 的新政策允许对玩家数据进行人工智能训练，并且没有选择退出 [视频。
-6、据报道，朝鲜的加密货币黑客行动由人工智能和社会工程驱动 - TechCrunch。
-7、财新报道，重点是AI驱动的黑客攻击波及50多家中国支付公司。
-8、英特尔 GPU D270，重点是为不断发展的 AI 模型做好软件准备。
-9、Ask HN，重点是AI会是什么气味？。
-10、美国法案拟要求下载某些AI模型时进行身份核验。
+2026年12月28日人工智能热点分享
+1、重新架构 GitHub 的 DNS，重点是构建更简单、更具弹性的堆栈。
+2、17 个 AI 智能体写情书、办婚礼，OpenAI 复盘意外行为。
+3、AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据。
+4、Claude 桌面版被曝内置检测模块，官方称系反滥用测试。
+5、Google 应用 v17.86.10现 Gemini 恐龙跑酷小游戏，翼龙提前至250分登场。
+6、一张插画交给 AI 编程助手，Kanadeus 让角色动起来还能逐帧批注。
+7、不到100克的AI新物种，重点是魅族AI小方块亮相，主打跨智能体协同。
+8、从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌。
+9、告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒。
+10、布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人。
 
 ## 原始链接
-1. 日本年度词汇是“gyurareru”，指因人工智能而失业（www.nippon.com） - https://www.nippon.com/en/articles/-/58275
-2. OSAI Defense：由你掌控的 AI，而不是掌控你的 AI（osaidefense.org） - https://osaidefense.org
-3. 教皇利奥十四世在圣诞节致辞中警告人工智能风险 - Mashable（mashable.com） - https://mashable.com/tech/pope-leo-xiv-ai-warning-christmas-message-2026
-4. OpenAI实验性AI智能体婚礼的离奇细节公布 - Slashdot（slashdot.org） - https://slashdot.org/story/26/12/26/1947201/bizarre-details-released-for-openai-wedding-of-experimental-ai-agents
-5. PlayStation 的新政策允许对玩家数据进行人工智能训练，并且没有选择退出 [视频（Hacker News · 24h最热） - https://www.youtube.com/watch?v=ILOnf8ZRgcY
-6. 据报道，朝鲜的加密货币黑客行动由人工智能和社会工程驱动 - TechCrunch（techcrunch.com） - https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering
-7. 财新报道：AI驱动的黑客攻击波及50多家中国支付公司（reut.rs） - https://reut.rs/4ma6jSg
-8. 英特尔 GPU D270：为不断发展的 AI 模型做好软件准备（Hacker News · 24h最热） - https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html
-9. Ask HN: AI会是什么气味？（news.ycombinator.com） - https://news.ycombinator.com/item?id=51069669
-10. 美国法案拟要求下载某些AI模型时进行身份核验（www.biometricupdate.com） - https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models
+1. 重新架构 GitHub 的 DNS：构建更简单、更具弹性的堆栈（GitHub AI & ML） - https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack
+2. 17 个 AI 智能体写情书、办婚礼，OpenAI 复盘意外行为（AIbase） - https://www.aibase.com/news/43142
+3. AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据（AIbase） - https://www.aibase.com/news/43134
+4. Claude 桌面版被曝内置检测模块，官方称系反滥用测试（AIbase） - https://www.aibase.com/news/43143
+5. Google 应用 v17.86.10现 Gemini 恐龙跑酷小游戏，翼龙提前至250分登场（AIbase） - https://www.aibase.com/news/43141
+6. 一张插画交给 AI 编程助手，Kanadeus 让角色动起来还能逐帧批注（AIbase） - https://www.aibase.com/news/43139
+7. 不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同（AIbase） - https://www.aibase.com/news/43136
+8. 从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌（AIbase） - https://www.aibase.com/news/43131
+9. 告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒（AIbase） - https://www.aibase.com/news/43135
+10. 布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人（AIbase） - https://www.aibase.com/news/43137
