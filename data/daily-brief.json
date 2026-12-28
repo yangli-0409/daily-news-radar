@@ -1,8 +1,69 @@
 {
-  "generated_at": "2026-12-28T10:40:23.337462Z",
+  "generated_at": "2026-12-28T21:16:41.035816Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
+    {
+      "story_id": "story_fd9c32f41659",
+      "title": "重新架构 GitHub 的 DNS：构建更简单、更具弹性的堆栈 / Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+      "primary_url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+      "source": "GitHub AI & ML",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "8a133c01ac3255ae06ab294974b0580d0d51ce12",
+          "title": "重新架构 GitHub 的 DNS：构建更简单、更具弹性的堆栈 / Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+          "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-28T16:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub AI & ML"
+      ],
+      "items": [
+        {
+          "id": "8a133c01ac3255ae06ab294974b0580d0d51ce12",
+          "title": "重新架构 GitHub 的 DNS：构建更简单、更具弹性的堆栈 / Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+          "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-28T16:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.817,
+      "importance": 0.817,
+      "importance_score": 0.817,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.7801,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T16:00:00Z",
+      "latest_at": "2026-12-28T16:00:00Z",
+      "primary_item": {
+        "id": "8a133c01ac3255ae06ab294974b0580d0d51ce12",
+        "title": "重新架构 GitHub 的 DNS：构建更简单、更具弹性的堆栈 / Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+        "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+        "source": "GitHub AI & ML",
+        "source_name": "Official AI Updates"
+      }
+    },
     {
       "story_id": "story_037f096d8d43",
       "title": "17 个 AI 智能体写情书、办婚礼，OpenAI 复盘意外行为",
@@ -38,20 +99,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
+      "score": 0.7236,
+      "importance": 0.7236,
+      "importance_score": 0.7236,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.5581,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-28T10:40:23.337462Z",
       "latest_at": "2026-12-28T10:40:23.337462Z",
@@ -98,20 +158,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
+      "score": 0.7236,
+      "importance": 0.7236,
+      "importance_score": 0.7236,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.5581,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-28T10:40:23.337462Z",
       "latest_at": "2026-12-28T10:40:23.337462Z",
@@ -158,20 +217,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
+      "score": 0.7236,
+      "importance": 0.7236,
+      "importance_score": 0.7236,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.5581,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-28T10:40:23.337462Z",
       "latest_at": "2026-12-28T10:40:23.337462Z",
@@ -218,20 +276,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
+      "score": 0.7236,
+      "importance": 0.7236,
+      "importance_score": 0.7236,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.5581,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-28T10:40:23.337462Z",
       "latest_at": "2026-12-28T10:40:23.337462Z",
@@ -278,20 +335,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
+      "score": 0.7236,
+      "importance": 0.7236,
+      "importance_score": 0.7236,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.5581,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-28T10:40:23.337462Z",
       "latest_at": "2026-12-28T10:40:23.337462Z",
@@ -338,20 +394,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
+      "score": 0.7236,
+      "importance": 0.7236,
+      "importance_score": 0.7236,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.5581,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-28T10:40:23.337462Z",
       "latest_at": "2026-12-28T10:40:23.337462Z",
@@ -361,6 +416,84 @@
         "url": "https://www.aibase.com/news/43136",
         "source": "AIbase",
         "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_799d7395d3f7",
+      "title": "克劳德跨项目消息传递 / Claude Cross-Project Messaging",
+      "url": "https://www.producthunt.com/products/claude",
+      "primary_url": "https://www.producthunt.com/products/claude",
+      "source": "producthunt",
+      "source_name": "NewsNow",
+      "sources": [
+        {
+          "id": "a569fcd17f0b761aa849dcdab4656fd9f9f83ba6",
+          "title": "克劳德跨项目消息传递 / Claude Cross-Project Messaging",
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-28T21:00:42.474000Z"
+        },
+        {
+          "id": "858759d504c0711161333d23db8b9c12555df718",
+          "title": "克劳德保存的登录信息 / Claude Saved Logins",
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "Product Hunt · 今日新产品",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt · 今日新产品",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "a569fcd17f0b761aa849dcdab4656fd9f9f83ba6",
+          "title": "克劳德跨项目消息传递 / Claude Cross-Project Messaging",
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-28T21:00:42.474000Z"
+        },
+        {
+          "id": "858759d504c0711161333d23db8b9c12555df718",
+          "title": "克劳德保存的登录信息 / Claude Saved Logins",
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "Product Hunt · 今日新产品",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5458,
+      "importance": 0.5458,
+      "importance_score": 0.5458,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9889,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-28T10:40:23.337462Z",
+      "latest_at": "2026-12-28T21:00:42.474000Z",
+      "primary_item": {
+        "id": "a569fcd17f0b761aa849dcdab4656fd9f9f83ba6",
+        "title": "克劳德跨项目消息传递 / Claude Cross-Project Messaging",
+        "url": "https://www.producthunt.com/products/claude",
+        "source": "producthunt",
+        "source_name": "NewsNow"
       }
     },
     {
@@ -398,20 +531,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
+      "score": 0.7236,
+      "importance": 0.7236,
+      "importance_score": 0.7236,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.5581,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-28T10:40:23.337462Z",
       "latest_at": "2026-12-28T10:40:23.337462Z",
@@ -421,6 +553,606 @@
         "url": "https://www.aibase.com/news/43131",
         "source": "AIbase",
         "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_6d30b833ec75",
+      "title": "检查您的设备上是否运行了克劳德木马 / Check if Claude's trojan ran on your device",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "primary_url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "b5ecd475c4bf37d6005f19098c85f14768798107",
+          "title": "检查您的设备上是否运行了克劳德木马 / Check if Claude's trojan ran on your device",
+          "url": "https://github.com/LayoutXML/Umber-Finch-check",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-28T20:36:56Z"
+        },
+        {
+          "id": "f99985ebb59604590eb6b10b0e7add420c0bf017",
+          "title": "检查您的设备上是否运行了克劳德木马 / Check if Claude's trojan ran on your device",
+          "url": "https://news.ycombinator.com/item?id=51093851",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-28T20:36:56Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "b5ecd475c4bf37d6005f19098c85f14768798107",
+          "title": "检查您的设备上是否运行了克劳德木马 / Check if Claude's trojan ran on your device",
+          "url": "https://github.com/LayoutXML/Umber-Finch-check",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-28T20:36:56Z"
+        },
+        {
+          "id": "f99985ebb59604590eb6b10b0e7add420c0bf017",
+          "title": "检查您的设备上是否运行了克劳德木马 / Check if Claude's trojan ran on your device",
+          "url": "https://news.ycombinator.com/item?id=51093851",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-28T20:36:56Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5425,
+      "importance": 0.5425,
+      "importance_score": 0.5425,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9724,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-28T20:36:56Z",
+      "latest_at": "2026-12-28T20:36:56Z",
+      "primary_item": {
+        "id": "b5ecd475c4bf37d6005f19098c85f14768798107",
+        "title": "检查您的设备上是否运行了克劳德木马 / Check if Claude's trojan ran on your device",
+        "url": "https://github.com/LayoutXML/Umber-Finch-check",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
+      }
+    },
+    {
+      "story_id": "story_c31255950974",
+      "title": "2026年是人工智能永远改变安全领域的一年 - Ars Technica",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
+      "primary_url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
+      "source": "arstechnica.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "16494af7381bd5aaee9e6c29d80bba741623f809",
+          "title": "2026年是人工智能永远改变安全领域的一年 - Ars Technica",
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
+          "source": "arstechnica.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T17:20:02.666000Z"
+        },
+        {
+          "id": "8834769a0212b6d39a40c6a1dd96227a926e24b0",
+          "title": "2026年是人工智能永远改变安全格局的一年",
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
+          "source": "arstechnica.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T13:19:41.755000Z"
+        },
+        {
+          "id": "7f4300d6a349c771d8ec6fca00731c0d381e27bc",
+          "title": "2026年是人工智能永远改变安全格局的一年 / 2026 was the year that AI changed security forever",
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
+          "source": "Ars Technica",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-28T13:00:38Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Ars Technica",
+        "arstechnica.com"
+      ],
+      "items": [
+        {
+          "id": "16494af7381bd5aaee9e6c29d80bba741623f809",
+          "title": "2026年是人工智能永远改变安全领域的一年 - Ars Technica",
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
+          "source": "arstechnica.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T17:20:02.666000Z"
+        },
+        {
+          "id": "8834769a0212b6d39a40c6a1dd96227a926e24b0",
+          "title": "2026年是人工智能永远改变安全格局的一年",
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
+          "source": "arstechnica.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T13:19:41.755000Z"
+        },
+        {
+          "id": "7f4300d6a349c771d8ec6fca00731c0d381e27bc",
+          "title": "2026年是人工智能永远改变安全格局的一年 / 2026 was the year that AI changed security forever",
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
+          "source": "Ars Technica",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-28T13:00:38Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5401,
+      "importance": 0.5401,
+      "importance_score": 0.5401,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8357,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-28T13:00:38Z",
+      "latest_at": "2026-12-28T17:20:02.666000Z",
+      "primary_item": {
+        "id": "16494af7381bd5aaee9e6c29d80bba741623f809",
+        "title": "2026年是人工智能永远改变安全领域的一年 - Ars Technica",
+        "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
+        "source": "arstechnica.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_014f70315948",
+      "title": "FastAPI 现已支持 MCP（由 FastMCP 提供支持）",
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp",
+      "primary_url": "https://fastapi.tiangolo.com/tutorial/mcp",
+      "source": "fastapi.tiangolo.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "6244e9f912aeda52609fb936eec628a5f9918943",
+          "title": "FastAPI 现已支持 MCP（由 FastMCP 提供支持）",
+          "url": "https://fastapi.tiangolo.com/tutorial/mcp",
+          "source": "fastapi.tiangolo.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T17:20:00.336000Z"
+        },
+        {
+          "id": "402ee972babd431e5217a1f8a30d89e343a9083e",
+          "title": "FastAPI 现已支持 MCP（由 FastMCP 提供支持） / FastAPI now supports MCP (powered by FastMCP)",
+          "url": "https://fastapi.tiangolo.com/tutorial/mcp",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-28T12:43:26Z"
+        },
+        {
+          "id": "79e01c505c08fc650c88f78daa675f0af81a52a4",
+          "title": "FastAPI 现在支持 MCP（由 FastMCP 提供支持） / FastAPI now supports MCP (powered by FastMCP)",
+          "url": "https://news.ycombinator.com/item?id=51086720",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-28T12:43:26Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "fastapi.tiangolo.com",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "6244e9f912aeda52609fb936eec628a5f9918943",
+          "title": "FastAPI 现已支持 MCP（由 FastMCP 提供支持）",
+          "url": "https://fastapi.tiangolo.com/tutorial/mcp",
+          "source": "fastapi.tiangolo.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T17:20:00.336000Z"
+        },
+        {
+          "id": "402ee972babd431e5217a1f8a30d89e343a9083e",
+          "title": "FastAPI 现已支持 MCP（由 FastMCP 提供支持） / FastAPI now supports MCP (powered by FastMCP)",
+          "url": "https://fastapi.tiangolo.com/tutorial/mcp",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-28T12:43:26Z"
+        },
+        {
+          "id": "79e01c505c08fc650c88f78daa675f0af81a52a4",
+          "title": "FastAPI 现在支持 MCP（由 FastMCP 提供支持） / FastAPI now supports MCP (powered by FastMCP)",
+          "url": "https://news.ycombinator.com/item?id=51086720",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-28T12:43:26Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5401,
+      "importance": 0.5401,
+      "importance_score": 0.5401,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8356,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-28T12:43:26Z",
+      "latest_at": "2026-12-28T17:20:00.336000Z",
+      "primary_item": {
+        "id": "6244e9f912aeda52609fb936eec628a5f9918943",
+        "title": "FastAPI 现已支持 MCP（由 FastMCP 提供支持）",
+        "url": "https://fastapi.tiangolo.com/tutorial/mcp",
+        "source": "fastapi.tiangolo.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_7c7c0c7eb2a0",
+      "title": "中国如何反击美国对AI芯片实施的新限制",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/how-china-can-hit-back-at-us-over-new-ai-chip-curbs",
+      "primary_url": "https://www.bloomberg.com/news/articles/2026-12-28/how-china-can-hit-back-at-us-over-new-ai-chip-curbs",
+      "source": "www.bloomberg.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "971051d40f4dfabc2e3817c819947730c0b6456c",
+          "title": "中国如何反击美国对AI芯片实施的新限制",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-28/how-china-can-hit-back-at-us-over-new-ai-chip-curbs",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T18:55:40.510000Z"
+        },
+        {
+          "id": "3c26a036de9a18079fdafa98284c716f1ee7951d",
+          "title": "中国如何反击美国对AI芯片实施的新限制 - Bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-28/how-china-can-hit-back-at-us-over-new-ai-chip-curbs",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T18:44:05Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "www.bloomberg.com"
+      ],
+      "items": [
+        {
+          "id": "971051d40f4dfabc2e3817c819947730c0b6456c",
+          "title": "中国如何反击美国对AI芯片实施的新限制",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-28/how-china-can-hit-back-at-us-over-new-ai-chip-curbs",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T18:55:40.510000Z"
+        },
+        {
+          "id": "3c26a036de9a18079fdafa98284c716f1ee7951d",
+          "title": "中国如何反击美国对AI芯片实施的新限制 - Bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-28/how-china-can-hit-back-at-us-over-new-ai-chip-curbs",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T18:44:05Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5284,
+      "importance": 0.5284,
+      "importance_score": 0.5284,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9021,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-28T18:44:05Z",
+      "latest_at": "2026-12-28T18:55:40.510000Z",
+      "primary_item": {
+        "id": "971051d40f4dfabc2e3817c819947730c0b6456c",
+        "title": "中国如何反击美国对AI芯片实施的新限制",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/how-china-can-hit-back-at-us-over-new-ai-chip-curbs",
+        "source": "www.bloomberg.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_014e712bbd3e",
+      "title": "新加坡指控 Megaspeed 非法转运 Nvidia AI 芯片 - AP News",
+      "url": "https://apnews.com/article/singapore-megaspeed-charges-nvidia-chips-transfers-98d10c6a918aaebd940a7efabb7768c2",
+      "primary_url": "https://apnews.com/article/singapore-megaspeed-charges-nvidia-chips-transfers-98d10c6a918aaebd940a7efabb7768c2",
+      "source": "apnews.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "5efc3fdad38151f22f20f5dd4fb375f91f8e64e6",
+          "title": "新加坡指控 Megaspeed 非法转运 Nvidia AI 芯片 - AP News",
+          "url": "https://apnews.com/article/singapore-megaspeed-charges-nvidia-chips-transfers-98d10c6a918aaebd940a7efabb7768c2",
+          "source": "apnews.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T18:55:40.452000Z"
+        },
+        {
+          "id": "8ca27347a42b1464724ed46c4c3f719681996c44",
+          "title": "新加坡指控 Megaspeed 非法转运 Nvidia AI 芯片",
+          "url": "https://www.politico.com/news/2026/12/28/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips-01228223",
+          "source": "www.politico.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T13:19:41.648000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "apnews.com",
+        "www.politico.com"
+      ],
+      "items": [
+        {
+          "id": "5efc3fdad38151f22f20f5dd4fb375f91f8e64e6",
+          "title": "新加坡指控 Megaspeed 非法转运 Nvidia AI 芯片 - AP News",
+          "url": "https://apnews.com/article/singapore-megaspeed-charges-nvidia-chips-transfers-98d10c6a918aaebd940a7efabb7768c2",
+          "source": "apnews.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T18:55:40.452000Z"
+        },
+        {
+          "id": "8ca27347a42b1464724ed46c4c3f719681996c44",
+          "title": "新加坡指控 Megaspeed 非法转运 Nvidia AI 芯片",
+          "url": "https://www.politico.com/news/2026/12/28/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips-01228223",
+          "source": "www.politico.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T13:19:41.648000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5284,
+      "importance": 0.5284,
+      "importance_score": 0.5284,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9021,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-28T13:19:41.648000Z",
+      "latest_at": "2026-12-28T18:55:40.452000Z",
+      "primary_item": {
+        "id": "5efc3fdad38151f22f20f5dd4fb375f91f8e64e6",
+        "title": "新加坡指控 Megaspeed 非法转运 Nvidia AI 芯片 - AP News",
+        "url": "https://apnews.com/article/singapore-megaspeed-charges-nvidia-chips-transfers-98d10c6a918aaebd940a7efabb7768c2",
+        "source": "apnews.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_3f0783c622f9",
+      "title": "消息人士称，TIM放弃对意大利申办欧盟支持的AI超级工厂进行董事会审议",
+      "url": "https://reut.rs/3Y2pRy4",
+      "primary_url": "https://reut.rs/3Y2pRy4",
+      "source": "reut.rs",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "9b2e8b1df924ac4514639fd3783f2f61f4782969",
+          "title": "消息人士称，TIM放弃对意大利申办欧盟支持的AI超级工厂进行董事会审议",
+          "url": "https://reut.rs/3Y2pRy4",
+          "source": "reut.rs",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T18:07:43.751000Z"
+        },
+        {
+          "id": "7af4d4549ed8e95fbc99abe539cf91f73075ff60",
+          "title": "消息人士称，TIM放弃董事会对意大利竞标欧盟支持的AI超级工厂一事的审议",
+          "url": "https://reut.rs/3Y2pRy4",
+          "source": "reut.rs",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T17:35:35.987000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "reut.rs"
+      ],
+      "items": [
+        {
+          "id": "9b2e8b1df924ac4514639fd3783f2f61f4782969",
+          "title": "消息人士称，TIM放弃对意大利申办欧盟支持的AI超级工厂进行董事会审议",
+          "url": "https://reut.rs/3Y2pRy4",
+          "source": "reut.rs",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T18:07:43.751000Z"
+        },
+        {
+          "id": "7af4d4549ed8e95fbc99abe539cf91f73075ff60",
+          "title": "消息人士称，TIM放弃董事会对意大利竞标欧盟支持的AI超级工厂一事的审议",
+          "url": "https://reut.rs/3Y2pRy4",
+          "source": "reut.rs",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T17:35:35.987000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5218,
+      "importance": 0.5218,
+      "importance_score": 0.5218,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8688,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-28T17:35:35.987000Z",
+      "latest_at": "2026-12-28T18:07:43.751000Z",
+      "primary_item": {
+        "id": "9b2e8b1df924ac4514639fd3783f2f61f4782969",
+        "title": "消息人士称，TIM放弃对意大利申办欧盟支持的AI超级工厂进行董事会审议",
+        "url": "https://reut.rs/3Y2pRy4",
+        "source": "reut.rs",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_b5ded3646b57",
+      "title": "Anthropic 正在全球范围内窃取研究人员的成果，并封禁他们的账户",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "primary_url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "source": "twitter.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "471500a53827cc89d760aeba913af300eb1e607d",
+          "title": "Anthropic 正在全球范围内窃取研究人员的成果，并封禁他们的账户",
+          "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+          "source": "twitter.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T14:39:53.428000Z"
+        },
+        {
+          "id": "36175c0c899f076cf263228d897b840ae778d667",
+          "title": "Anthropic 正在全球范围内窃取研究人员的成果，并封禁他们的账户 / Anthropic is stealing researchers' work and banning their accounts?",
+          "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-28T12:36:17Z"
+        },
+        {
+          "id": "85d404e03c3b851c5f442c9414699058a71a5cca",
+          "title": "Anthropic 正在窃取研究人员的工作并禁止他们的帐户？ / Anthropic is stealing researchers' work and banning their accounts?",
+          "url": "https://news.ycombinator.com/item?id=51086611",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-28T12:36:17Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews",
+        "twitter.com"
+      ],
+      "items": [
+        {
+          "id": "471500a53827cc89d760aeba913af300eb1e607d",
+          "title": "Anthropic 正在全球范围内窃取研究人员的成果，并封禁他们的账户",
+          "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+          "source": "twitter.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T14:39:53.428000Z"
+        },
+        {
+          "id": "36175c0c899f076cf263228d897b840ae778d667",
+          "title": "Anthropic 正在全球范围内窃取研究人员的成果，并封禁他们的账户 / Anthropic is stealing researchers' work and banning their accounts?",
+          "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-28T12:36:17Z"
+        },
+        {
+          "id": "85d404e03c3b851c5f442c9414699058a71a5cca",
+          "title": "Anthropic 正在窃取研究人员的工作并禁止他们的帐户？ / Anthropic is stealing researchers' work and banning their accounts?",
+          "url": "https://news.ycombinator.com/item?id=51086611",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-28T12:36:17Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5179,
+      "importance": 0.5179,
+      "importance_score": 0.5179,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7244,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-28T12:36:17Z",
+      "latest_at": "2026-12-28T14:39:53.428000Z",
+      "primary_item": {
+        "id": "471500a53827cc89d760aeba913af300eb1e607d",
+        "title": "Anthropic 正在全球范围内窃取研究人员的成果，并封禁他们的账户",
+        "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+        "source": "twitter.com",
+        "source_name": "Buzzing"
       }
     },
     {
@@ -458,20 +1190,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
+      "score": 0.7236,
+      "importance": 0.7236,
+      "importance_score": 0.7236,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.5581,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-28T10:40:23.337462Z",
       "latest_at": "2026-12-28T10:40:23.337462Z",
@@ -481,6 +1212,162 @@
         "url": "https://www.aibase.com/news/43135",
         "source": "AIbase",
         "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_3afe6d22ea6d",
+      "title": "SomebodyGPT——人类取代AI",
+      "url": "https://somebodygpt.com",
+      "primary_url": "https://somebodygpt.com",
+      "source": "somebodygpt.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "e7ffcfab24821e66b6b418f394b5003e0361b598",
+          "title": "SomebodyGPT——人类取代AI",
+          "url": "https://somebodygpt.com",
+          "source": "somebodygpt.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T14:39:53.508000Z"
+        },
+        {
+          "id": "63a723a78f083ebe8f7d82da2a649b3e6c1b49f7",
+          "title": "SomebodyGPT——人类取代AI / SomebodyGPT – Humans Replace AI",
+          "url": "https://somebodygpt.com",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-28T12:39:41Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "somebodygpt.com"
+      ],
+      "items": [
+        {
+          "id": "e7ffcfab24821e66b6b418f394b5003e0361b598",
+          "title": "SomebodyGPT——人类取代AI",
+          "url": "https://somebodygpt.com",
+          "source": "somebodygpt.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T14:39:53.508000Z"
+        },
+        {
+          "id": "63a723a78f083ebe8f7d82da2a649b3e6c1b49f7",
+          "title": "SomebodyGPT——人类取代AI / SomebodyGPT – Humans Replace AI",
+          "url": "https://somebodygpt.com",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-28T12:39:41Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.4929,
+      "importance": 0.4929,
+      "importance_score": 0.4929,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7244,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-28T12:39:41Z",
+      "latest_at": "2026-12-28T14:39:53.508000Z",
+      "primary_item": {
+        "id": "e7ffcfab24821e66b6b418f394b5003e0361b598",
+        "title": "SomebodyGPT——人类取代AI",
+        "url": "https://somebodygpt.com",
+        "source": "somebodygpt.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_56bbb72aef67",
+      "title": "Mistral AI 披露违规行为，要求用户轮换凭证 / Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+      "primary_url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "f390c0d3abccd7a132f545db62b6183a04bd5469",
+          "title": "Mistral AI 披露违规行为，要求用户轮换凭证 / Mistral AI discloses breach, asks users to rotate credentials",
+          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-28T18:06:20Z"
+        },
+        {
+          "id": "ff41640d0791c27a39ca08d8dfdb806a700587fb",
+          "title": "Mistral AI 披露违规行为，要求用户轮换凭证 / Mistral AI discloses breach, asks users to rotate credentials",
+          "url": "https://news.ycombinator.com/item?id=51091536",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-28T18:06:20Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "f390c0d3abccd7a132f545db62b6183a04bd5469",
+          "title": "Mistral AI 披露违规行为，要求用户轮换凭证 / Mistral AI discloses breach, asks users to rotate credentials",
+          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-28T18:06:20Z"
+        },
+        {
+          "id": "ff41640d0791c27a39ca08d8dfdb806a700587fb",
+          "title": "Mistral AI 披露违规行为，要求用户轮换凭证 / Mistral AI discloses breach, asks users to rotate credentials",
+          "url": "https://news.ycombinator.com/item?id=51091536",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-28T18:06:20Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5216,
+      "importance": 0.5216,
+      "importance_score": 0.5216,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8678,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-28T18:06:20Z",
+      "latest_at": "2026-12-28T18:06:20Z",
+      "primary_item": {
+        "id": "f390c0d3abccd7a132f545db62b6183a04bd5469",
+        "title": "Mistral AI 披露违规行为，要求用户轮换凭证 / Mistral AI discloses breach, asks users to rotate credentials",
+        "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
       }
     },
     {
@@ -518,20 +1405,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
+      "score": 0.7236,
+      "importance": 0.7236,
+      "importance_score": 0.7236,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.5581,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-28T10:40:23.337462Z",
       "latest_at": "2026-12-28T10:40:23.337462Z",
@@ -541,880 +1427,6 @@
         "url": "https://www.aibase.com/news/43137",
         "source": "AIbase",
         "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_799d7395d3f7",
-      "title": "克劳德跨项目消息传递 / Claude Cross-Project Messaging",
-      "url": "https://www.producthunt.com/products/claude",
-      "primary_url": "https://www.producthunt.com/products/claude",
-      "source": "Product Hunt · 今日新产品",
-      "source_name": "TopHub",
-      "sources": [
-        {
-          "id": "a9b96e935eea9ff282b22943cffae7dec33bc115",
-          "title": "克劳德跨项目消息传递 / Claude Cross-Project Messaging",
-          "url": "https://www.producthunt.com/products/claude",
-          "source": "Product Hunt · 今日新产品",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "858759d504c0711161333d23db8b9c12555df718",
-          "title": "克劳德保存的登录信息 / Claude Saved Logins",
-          "url": "https://www.producthunt.com/products/claude",
-          "source": "Product Hunt · 今日新产品",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt · 今日新产品"
-      ],
-      "items": [
-        {
-          "id": "a9b96e935eea9ff282b22943cffae7dec33bc115",
-          "title": "克劳德跨项目消息传递 / Claude Cross-Project Messaging",
-          "url": "https://www.producthunt.com/products/claude",
-          "source": "Product Hunt · 今日新产品",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "858759d504c0711161333d23db8b9c12555df718",
-          "title": "克劳德保存的登录信息 / Claude Saved Logins",
-          "url": "https://www.producthunt.com/products/claude",
-          "source": "Product Hunt · 今日新产品",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.548,
-      "importance": 0.548,
-      "importance_score": 0.548,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-28T10:40:23.337462Z",
-      "latest_at": "2026-12-28T10:40:23.337462Z",
-      "primary_item": {
-        "id": "a9b96e935eea9ff282b22943cffae7dec33bc115",
-        "title": "克劳德跨项目消息传递 / Claude Cross-Project Messaging",
-        "url": "https://www.producthunt.com/products/claude",
-        "source": "Product Hunt · 今日新产品",
-        "source_name": "TopHub"
-      }
-    },
-    {
-      "story_id": "story_789c6d30cd4a",
-      "title": "让 AI 真正查到 A 股数据：DFShare MCP 与 Skills 接入实战",
-      "url": "https://juejin.cn/post/7723429937797120027",
-      "primary_url": "https://juejin.cn/post/7723429937797120027",
-      "source": "juejin",
-      "source_name": "NewsNow",
-      "sources": [
-        {
-          "id": "bb949c37771a74ad5b6d4761dc0984f18926ecbe",
-          "title": "让 AI 真正查到 A 股数据：DFShare MCP 与 Skills 接入实战",
-          "url": "https://juejin.cn/post/7723429937797120027",
-          "source": "juejin",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-28T10:29:21.023000Z"
-        },
-        {
-          "id": "baa85095ac02ea47bbf5b14077952f78b6828799",
-          "title": "让 AI 真正查到 A 股数据：MCP 与 Skills 接入实战",
-          "url": "https://juejin.cn/post/7723429937797120027",
-          "source": "juejin",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-27T18:43:13.478000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "juejin"
-      ],
-      "items": [
-        {
-          "id": "bb949c37771a74ad5b6d4761dc0984f18926ecbe",
-          "title": "让 AI 真正查到 A 股数据：DFShare MCP 与 Skills 接入实战",
-          "url": "https://juejin.cn/post/7723429937797120027",
-          "source": "juejin",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-28T10:29:21.023000Z"
-        },
-        {
-          "id": "baa85095ac02ea47bbf5b14077952f78b6828799",
-          "title": "让 AI 真正查到 A 股数据：MCP 与 Skills 接入实战",
-          "url": "https://juejin.cn/post/7723429937797120027",
-          "source": "juejin",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-27T18:43:13.478000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5465,
-      "importance": 0.5465,
-      "importance_score": 0.5465,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9923,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-27T18:43:13.478000Z",
-      "latest_at": "2026-12-28T10:29:21.023000Z",
-      "primary_item": {
-        "id": "bb949c37771a74ad5b6d4761dc0984f18926ecbe",
-        "title": "让 AI 真正查到 A 股数据：DFShare MCP 与 Skills 接入实战",
-        "url": "https://juejin.cn/post/7723429937797120027",
-        "source": "juejin",
-        "source_name": "NewsNow"
-      }
-    },
-    {
-      "story_id": "story_effff0143920",
-      "title": "我国人工智能法草案今日提请审议",
-      "url": "https://www.aibase.com/news/43132",
-      "primary_url": "https://www.aibase.com/news/43132",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "400e1172a476238c2a8b8c53d78d165cc3a7139e",
-          "title": "我国人工智能法草案今日提请审议",
-          "url": "https://www.aibase.com/news/43132",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-28T10:40:23.337462Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "400e1172a476238c2a8b8c53d78d165cc3a7139e",
-          "title": "我国人工智能法草案今日提请审议",
-          "url": "https://www.aibase.com/news/43132",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-28T10:40:23.337462Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-28T10:40:23.337462Z",
-      "latest_at": "2026-12-28T10:40:23.337462Z",
-      "primary_item": {
-        "id": "400e1172a476238c2a8b8c53d78d165cc3a7139e",
-        "title": "我国人工智能法草案今日提请审议",
-        "url": "https://www.aibase.com/news/43132",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_3ad82c17e831",
-      "title": "2050年的AI：三大执念与一个乌托邦",
-      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
-      "primary_url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
-      "source": "royalsociety.org",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "1e1df8b56b65504e621b50331cc7a73304c68edc",
-          "title": "2050年的AI：三大执念与一个乌托邦",
-          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
-          "source": "royalsociety.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-28T06:55:25.521000Z"
-        },
-        {
-          "id": "eacebaffbf026f05d70337c7c93f35cbaf233ed3",
-          "title": "2050年的AI：三大执念与一个乌托邦 / AI in 2050: Three obsessions and a utopia",
-          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-28T00:19:36Z"
-        },
-        {
-          "id": "21980076477ef220209db36a814eb93a73a5d40e",
-          "title": "2050 年的人工智能：三个痴迷和一个乌托邦 / AI in 2050: Three obsessions and a utopia",
-          "url": "https://news.ycombinator.com/item?id=51079804",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-28T00:19:36Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "hackernews",
-        "royalsociety.org"
-      ],
-      "items": [
-        {
-          "id": "1e1df8b56b65504e621b50331cc7a73304c68edc",
-          "title": "2050年的AI：三大执念与一个乌托邦",
-          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
-          "source": "royalsociety.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-28T06:55:25.521000Z"
-        },
-        {
-          "id": "eacebaffbf026f05d70337c7c93f35cbaf233ed3",
-          "title": "2050年的AI：三大执念与一个乌托邦 / AI in 2050: Three obsessions and a utopia",
-          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-28T00:19:36Z"
-        },
-        {
-          "id": "21980076477ef220209db36a814eb93a73a5d40e",
-          "title": "2050 年的人工智能：三个痴迷和一个乌托邦 / AI in 2050: Three obsessions and a utopia",
-          "url": "https://news.ycombinator.com/item?id=51079804",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-28T00:19:36Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5418,
-      "importance": 0.5418,
-      "importance_score": 0.5418,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8438,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-28T00:19:36Z",
-      "latest_at": "2026-12-28T06:55:25.521000Z",
-      "primary_item": {
-        "id": "1e1df8b56b65504e621b50331cc7a73304c68edc",
-        "title": "2050年的AI：三大执念与一个乌托邦",
-        "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
-        "source": "royalsociety.org",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_04d682f3a696",
-      "title": "特朗普称，他不会签署严格限制人工智能芯片出口的法案 - BBC",
-      "url": "https://www.bbc.com/news/articles/cr4ggw79p2qvo",
-      "primary_url": "https://www.bbc.com/news/articles/cr4ggw79p2qvo",
-      "source": "www.bbc.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "28ca679e3ec1ca7f93d711669d1bcbf918858401",
-          "title": "特朗普称，他不会签署严格限制人工智能芯片出口的法案 - BBC",
-          "url": "https://www.bbc.com/news/articles/cr4ggw79p2qvo",
-          "source": "www.bbc.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-28T08:29:23Z"
-        },
-        {
-          "id": "ce8f47f5f26dcc99dfdd7294b2ad53c70d04889b",
-          "title": "特朗普称不会签署对 AI 芯片出口施加严格限制的法案 - BBC",
-          "url": "https://www.bbc.com/news/articles/cr4ggw79p2qvo",
-          "source": "www.bbc.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-27T22:23:42.102000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "www.bbc.com"
-      ],
-      "items": [
-        {
-          "id": "28ca679e3ec1ca7f93d711669d1bcbf918858401",
-          "title": "特朗普称，他不会签署严格限制人工智能芯片出口的法案 - BBC",
-          "url": "https://www.bbc.com/news/articles/cr4ggw79p2qvo",
-          "source": "www.bbc.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-28T08:29:23Z"
-        },
-        {
-          "id": "ce8f47f5f26dcc99dfdd7294b2ad53c70d04889b",
-          "title": "特朗普称不会签署对 AI 芯片出口施加严格限制的法案 - BBC",
-          "url": "https://www.bbc.com/news/articles/cr4ggw79p2qvo",
-          "source": "www.bbc.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-27T22:23:42.102000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5298,
-      "importance": 0.5298,
-      "importance_score": 0.5298,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.909,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-27T22:23:42.102000Z",
-      "latest_at": "2026-12-28T08:29:23Z",
-      "primary_item": {
-        "id": "28ca679e3ec1ca7f93d711669d1bcbf918858401",
-        "title": "特朗普称，他不会签署严格限制人工智能芯片出口的法案 - BBC",
-        "url": "https://www.bbc.com/news/articles/cr4ggw79p2qvo",
-        "source": "www.bbc.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_5837efec41d7",
-      "title": "Anthropic 工程师确认在 Claude Desktop 中植入木马",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "primary_url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "source": "twitter.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "32822cc42040697873571e69856b824661c694d9",
-          "title": "Anthropic 工程师确认在 Claude Desktop 中植入木马",
-          "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-          "source": "twitter.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-28T03:27:32.863000Z"
-        },
-        {
-          "id": "10046c90e8e6275794f18f8d951588f3e2c68b08",
-          "title": "Anthropic 工程师确认在 Claude Desktop 中植入木马 / Anthropic engineer confirms putting a trojan in Claude Desktop",
-          "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-28T02:32:15Z"
-        },
-        {
-          "id": "9cbd471152fcbf8b9de9a4b7706d4694934fc13b",
-          "title": "人类工程师确认在 Claude Desktop 中放置了木马 / Anthropic engineer confirms putting a trojan in Claude Desktop",
-          "url": "https://news.ycombinator.com/item?id=51080837",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-28T02:32:15Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "twitter.com"
-      ],
-      "items": [
-        {
-          "id": "32822cc42040697873571e69856b824661c694d9",
-          "title": "Anthropic 工程师确认在 Claude Desktop 中植入木马",
-          "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-          "source": "twitter.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-28T03:27:32.863000Z"
-        },
-        {
-          "id": "10046c90e8e6275794f18f8d951588f3e2c68b08",
-          "title": "Anthropic 工程师确认在 Claude Desktop 中植入木马 / Anthropic engineer confirms putting a trojan in Claude Desktop",
-          "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-28T02:32:15Z"
-        },
-        {
-          "id": "9cbd471152fcbf8b9de9a4b7706d4694934fc13b",
-          "title": "人类工程师确认在 Claude Desktop 中放置了木马 / Anthropic engineer confirms putting a trojan in Claude Desktop",
-          "url": "https://news.ycombinator.com/item?id=51080837",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-28T02:32:15Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5129,
-      "importance": 0.5129,
-      "importance_score": 0.5129,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.6994,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-28T02:32:15Z",
-      "latest_at": "2026-12-28T03:27:32.863000Z",
-      "primary_item": {
-        "id": "32822cc42040697873571e69856b824661c694d9",
-        "title": "Anthropic 工程师确认在 Claude Desktop 中植入木马",
-        "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-        "source": "twitter.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_7b3747a295c4",
-      "title": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
-      "url": "https://www.aibase.com/news/43138",
-      "primary_url": "https://www.aibase.com/news/43138",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "389f30346d6a64401d8955a1a7c430e5525915c4",
-          "title": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
-          "url": "https://www.aibase.com/news/43138",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-28T10:40:23.337462Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "389f30346d6a64401d8955a1a7c430e5525915c4",
-          "title": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
-          "url": "https://www.aibase.com/news/43138",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-28T10:40:23.337462Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-28T10:40:23.337462Z",
-      "latest_at": "2026-12-28T10:40:23.337462Z",
-      "primary_item": {
-        "id": "389f30346d6a64401d8955a1a7c430e5525915c4",
-        "title": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
-        "url": "https://www.aibase.com/news/43138",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_b04ce91f667f",
-      "title": "“AI教父”称，该行业可能在2027年迎来自己的切尔诺贝利时刻 - Business Insider",
-      "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
-      "primary_url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
-      "source": "www.businessinsider.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "a1195c5a3cee3a7e91934261e36f38639cc80298",
-          "title": "“AI教父”称，该行业可能在2027年迎来自己的切尔诺贝利时刻 - Business Insider",
-          "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-28T01:35:35.686000Z"
-        },
-        {
-          "id": "ab63d3452e617fac104bf905eff191932749d745",
-          "title": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
-          "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-28T01:35:35.643000Z"
-        },
-        {
-          "id": "dad880b73a992afc20e3a6c6c4edcce873afac0f",
-          "title": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider / The ‘Godfather of AI’ says the industry could face its Chernobyl moment in 2027",
-          "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-27T16:54:40Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Business Insider",
-        "www.businessinsider.com"
-      ],
-      "items": [
-        {
-          "id": "a1195c5a3cee3a7e91934261e36f38639cc80298",
-          "title": "“AI教父”称，该行业可能在2027年迎来自己的切尔诺贝利时刻 - Business Insider",
-          "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-28T01:35:35.686000Z"
-        },
-        {
-          "id": "ab63d3452e617fac104bf905eff191932749d745",
-          "title": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
-          "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-28T01:35:35.643000Z"
-        },
-        {
-          "id": "dad880b73a992afc20e3a6c6c4edcce873afac0f",
-          "title": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider / The ‘Godfather of AI’ says the industry could face its Chernobyl moment in 2027",
-          "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-27T16:54:40Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.4973,
-      "importance": 0.4973,
-      "importance_score": 0.4973,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.6217,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-27T16:54:40Z",
-      "latest_at": "2026-12-28T01:35:35.686000Z",
-      "primary_item": {
-        "id": "a1195c5a3cee3a7e91934261e36f38639cc80298",
-        "title": "“AI教父”称，该行业可能在2027年迎来自己的切尔诺贝利时刻 - Business Insider",
-        "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
-        "source": "www.businessinsider.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_73b3b05399e7",
-      "title": "Anthropic 员工：Claude“在某些情况下应被允许杀人”",
-      "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
-      "primary_url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
-      "source": "kotaku.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "8126d3d6ef0f2e34679b5cdb30a2aa3099b80472",
-          "title": "Anthropic 员工：Claude“在某些情况下应被允许杀人”",
-          "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
-          "source": "kotaku.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-28T03:11:52.263000Z"
-        },
-        {
-          "id": "f247b7ea01cb49d1fd23edcec5fcbae03c42d950",
-          "title": "Anthropic 员工称，Claude“在某些情况下应该被允许杀人” - Kotaku",
-          "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
-          "source": "kotaku.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-28T01:51:31.879000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "kotaku.com"
-      ],
-      "items": [
-        {
-          "id": "8126d3d6ef0f2e34679b5cdb30a2aa3099b80472",
-          "title": "Anthropic 员工：Claude“在某些情况下应被允许杀人”",
-          "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
-          "source": "kotaku.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-28T03:11:52.263000Z"
-        },
-        {
-          "id": "f247b7ea01cb49d1fd23edcec5fcbae03c42d950",
-          "title": "Anthropic 员工称，Claude“在某些情况下应该被允许杀人” - Kotaku",
-          "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
-          "source": "kotaku.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-28T01:51:31.879000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4857,
-      "importance": 0.4857,
-      "importance_score": 0.4857,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.6885,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-28T01:51:31.879000Z",
-      "latest_at": "2026-12-28T03:11:52.263000Z",
-      "primary_item": {
-        "id": "8126d3d6ef0f2e34679b5cdb30a2aa3099b80472",
-        "title": "Anthropic 员工：Claude“在某些情况下应被允许杀人”",
-        "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
-        "source": "kotaku.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_2004935c3fac",
-      "title": "Anthropic 工程师主张 Claude 应拥有有条件的致命授权",
-      "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
-      "primary_url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
-      "source": "www.zerohedge.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "b693aa5339e65cf0b06262d41e08ed474da04afb",
-          "title": "Anthropic 工程师主张 Claude 应拥有有条件的致命授权",
-          "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
-          "source": "www.zerohedge.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-28T03:11:51.849000Z"
-        },
-        {
-          "id": "66223106485d26d23cfda24c6d28443ee3211db7",
-          "title": "Anthropic 工程师主张 Claude 应拥有有条件的致命授权 / Anthropic engineer argues Claude should have conditional lethal authority",
-          "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-28T00:07:54Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "www.zerohedge.com"
-      ],
-      "items": [
-        {
-          "id": "b693aa5339e65cf0b06262d41e08ed474da04afb",
-          "title": "Anthropic 工程师主张 Claude 应拥有有条件的致命授权",
-          "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
-          "source": "www.zerohedge.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-28T03:11:51.849000Z"
-        },
-        {
-          "id": "66223106485d26d23cfda24c6d28443ee3211db7",
-          "title": "Anthropic 工程师主张 Claude 应拥有有条件的致命授权 / Anthropic engineer argues Claude should have conditional lethal authority",
-          "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-28T00:07:54Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4857,
-      "importance": 0.4857,
-      "importance_score": 0.4857,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.6885,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-28T00:07:54Z",
-      "latest_at": "2026-12-28T03:11:51.849000Z",
-      "primary_item": {
-        "id": "b693aa5339e65cf0b06262d41e08ed474da04afb",
-        "title": "Anthropic 工程师主张 Claude 应拥有有条件的致命授权",
-        "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
-        "source": "www.zerohedge.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_522784e822cb",
-      "title": "Anthropic 试图隐藏其在 HN 上关于取消 Claude 终止权限的提交",
-      "url": "https://news.ycombinator.com/item?id=51080871",
-      "primary_url": "https://news.ycombinator.com/item?id=51080871",
-      "source": "news.ycombinator.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "d1e7447ed7c20e952dd8cfd494acef58966fcd55",
-          "title": "Anthropic 试图隐藏其在 HN 上关于取消 Claude 终止权限的提交",
-          "url": "https://news.ycombinator.com/item?id=51080871",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-28T03:11:52.435000Z"
-        },
-        {
-          "id": "4c0450da76e5352580be0d7dbbce2a950aef4008",
-          "title": "Anthropic 试图隐藏其在 HN 上关于取消 Claude 终止权限的提交 / Anthropic trying to hide submissions on HN wrt kill authority for Claude",
-          "url": "https://news.ycombinator.com/item?id=51080871",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-28T02:37:09Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "news.ycombinator.com"
-      ],
-      "items": [
-        {
-          "id": "d1e7447ed7c20e952dd8cfd494acef58966fcd55",
-          "title": "Anthropic 试图隐藏其在 HN 上关于取消 Claude 终止权限的提交",
-          "url": "https://news.ycombinator.com/item?id=51080871",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-28T03:11:52.435000Z"
-        },
-        {
-          "id": "4c0450da76e5352580be0d7dbbce2a950aef4008",
-          "title": "Anthropic 试图隐藏其在 HN 上关于取消 Claude 终止权限的提交 / Anthropic trying to hide submissions on HN wrt kill authority for Claude",
-          "url": "https://news.ycombinator.com/item?id=51080871",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-28T02:37:09Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4857,
-      "importance": 0.4857,
-      "importance_score": 0.4857,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.6885,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-28T02:37:09Z",
-      "latest_at": "2026-12-28T03:11:52.435000Z",
-      "primary_item": {
-        "id": "d1e7447ed7c20e952dd8cfd494acef58966fcd55",
-        "title": "Anthropic 试图隐藏其在 HN 上关于取消 Claude 终止权限的提交",
-        "url": "https://news.ycombinator.com/item?id=51080871",
-        "source": "news.ycombinator.com",
-        "source_name": "Buzzing"
       }
     }
   ]
