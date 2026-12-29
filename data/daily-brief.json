@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-29T03:50:12.144335Z",
+  "generated_at": "2026-12-29T11:52:51.945932Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_ca36a8edb9ea",
-      "title": "2026年漏洞激增超10.7万个，2027年AI或推高安全修补需求",
-      "url": "https://www.aibase.com/news/43149",
-      "primary_url": "https://www.aibase.com/news/43149",
+      "story_id": "story_264cb833c043",
+      "title": "2026办公Agent用户行为报告：DeepSeek Flash与GLM 5.3 Flash成最热门模型搭配",
+      "url": "https://www.aibase.com/news/43170",
+      "primary_url": "https://www.aibase.com/news/43170",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "88b461033e4730ec0c758759f1fceaab2e98ddc4",
-          "title": "2026年漏洞激增超10.7万个，2027年AI或推高安全修补需求",
-          "url": "https://www.aibase.com/news/43149",
+          "id": "0b41c3e704dc555b7901954ab69ba88e7805de28",
+          "title": "2026办公Agent用户行为报告：DeepSeek Flash与GLM 5.3 Flash成最热门模型搭配",
+          "url": "https://www.aibase.com/news/43170",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-29T03:50:12.144335Z"
+          "published_at": "2026-12-29T11:52:51.945932Z"
         }
       ],
       "source_count": 1,
@@ -27,13 +27,13 @@
       ],
       "items": [
         {
-          "id": "88b461033e4730ec0c758759f1fceaab2e98ddc4",
-          "title": "2026年漏洞激增超10.7万个，2027年AI或推高安全修补需求",
-          "url": "https://www.aibase.com/news/43149",
+          "id": "0b41c3e704dc555b7901954ab69ba88e7805de28",
+          "title": "2026办公Agent用户行为报告：DeepSeek Flash与GLM 5.3 Flash成最热门模型搭配",
+          "url": "https://www.aibase.com/news/43170",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-29T03:50:12.144335Z"
+          "published_at": "2026-12-29T11:52:51.945932Z"
         }
       ],
       "item_count": 1,
@@ -53,32 +53,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-29T03:50:12.144335Z",
-      "latest_at": "2026-12-29T03:50:12.144335Z",
+      "earliest_at": "2026-12-29T11:52:51.945932Z",
+      "latest_at": "2026-12-29T11:52:51.945932Z",
       "primary_item": {
-        "id": "88b461033e4730ec0c758759f1fceaab2e98ddc4",
-        "title": "2026年漏洞激增超10.7万个，2027年AI或推高安全修补需求",
-        "url": "https://www.aibase.com/news/43149",
+        "id": "0b41c3e704dc555b7901954ab69ba88e7805de28",
+        "title": "2026办公Agent用户行为报告：DeepSeek Flash与GLM 5.3 Flash成最热门模型搭配",
+        "url": "https://www.aibase.com/news/43170",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_c4b261f9c991",
-      "title": "AI 数据中心遭抵制，AI巨头砸近 30 万美元年薪招“灭火队长”",
-      "url": "https://www.aibase.com/news/43150",
-      "primary_url": "https://www.aibase.com/news/43150",
+      "story_id": "story_09f144786b50",
+      "title": "DeepSeek又崩了？官方称已定位原因并推进修复",
+      "url": "https://www.aibase.com/news/43171",
+      "primary_url": "https://www.aibase.com/news/43171",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "216fdd887dcf592681dc5c20b2eb649cedf935cb",
-          "title": "AI 数据中心遭抵制，AI巨头砸近 30 万美元年薪招“灭火队长”",
-          "url": "https://www.aibase.com/news/43150",
+          "id": "c8deebf2de56508f3dc7ad2c9de18acbe413b4e4",
+          "title": "DeepSeek又崩了？官方称已定位原因并推进修复",
+          "url": "https://www.aibase.com/news/43171",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-29T03:50:12.144335Z"
+          "published_at": "2026-12-29T11:52:51.945932Z"
         }
       ],
       "source_count": 1,
@@ -87,13 +87,13 @@
       ],
       "items": [
         {
-          "id": "216fdd887dcf592681dc5c20b2eb649cedf935cb",
-          "title": "AI 数据中心遭抵制，AI巨头砸近 30 万美元年薪招“灭火队长”",
-          "url": "https://www.aibase.com/news/43150",
+          "id": "c8deebf2de56508f3dc7ad2c9de18acbe413b4e4",
+          "title": "DeepSeek又崩了？官方称已定位原因并推进修复",
+          "url": "https://www.aibase.com/news/43171",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-29T03:50:12.144335Z"
+          "published_at": "2026-12-29T11:52:51.945932Z"
         }
       ],
       "item_count": 1,
@@ -113,93 +113,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-29T03:50:12.144335Z",
-      "latest_at": "2026-12-29T03:50:12.144335Z",
+      "earliest_at": "2026-12-29T11:52:51.945932Z",
+      "latest_at": "2026-12-29T11:52:51.945932Z",
       "primary_item": {
-        "id": "216fdd887dcf592681dc5c20b2eb649cedf935cb",
-        "title": "AI 数据中心遭抵制，AI巨头砸近 30 万美元年薪招“灭火队长”",
-        "url": "https://www.aibase.com/news/43150",
+        "id": "c8deebf2de56508f3dc7ad2c9de18acbe413b4e4",
+        "title": "DeepSeek又崩了？官方称已定位原因并推进修复",
+        "url": "https://www.aibase.com/news/43171",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_fd9c32f41659",
-      "title": "重新架构 GitHub 的 DNS：构建更简单、更具弹性的堆栈 / Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
-      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
-      "primary_url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
-      "source": "GitHub AI & ML",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "8a133c01ac3255ae06ab294974b0580d0d51ce12",
-          "title": "重新架构 GitHub 的 DNS：构建更简单、更具弹性的堆栈 / Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
-          "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-28T16:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub AI & ML"
-      ],
-      "items": [
-        {
-          "id": "8a133c01ac3255ae06ab294974b0580d0d51ce12",
-          "title": "重新架构 GitHub 的 DNS：构建更简单、更具弹性的堆栈 / Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
-          "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-28T16:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7624,
-      "importance": 0.7624,
-      "importance_score": 0.7624,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.5068,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-28T16:00:00Z",
-      "latest_at": "2026-12-28T16:00:00Z",
-      "primary_item": {
-        "id": "8a133c01ac3255ae06ab294974b0580d0d51ce12",
-        "title": "重新架构 GitHub 的 DNS：构建更简单、更具弹性的堆栈 / Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
-        "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
-        "source": "GitHub AI & ML",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_aeb76649b633",
-      "title": "Claude 被曝暗中检测电脑！连键鼠次数都统计，官方称已关闭",
-      "url": "https://www.aibase.com/news/43151",
-      "primary_url": "https://www.aibase.com/news/43151",
+      "story_id": "story_58e054a27f13",
+      "title": "MiniMax推出企业级网络安全解决方案，披露攻防实践与治理成效",
+      "url": "https://www.aibase.com/news/43165",
+      "primary_url": "https://www.aibase.com/news/43165",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "54474d6f84e0f81539cfe3343830b459c556f847",
-          "title": "Claude 被曝暗中检测电脑！连键鼠次数都统计，官方称已关闭",
-          "url": "https://www.aibase.com/news/43151",
+          "id": "d92d5071a3686344aff470529eb7c06a986f8c69",
+          "title": "MiniMax推出企业级网络安全解决方案，披露攻防实践与治理成效",
+          "url": "https://www.aibase.com/news/43165",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-29T03:50:12.144335Z"
+          "published_at": "2026-12-29T11:52:51.945932Z"
         }
       ],
       "source_count": 1,
@@ -208,13 +147,13 @@
       ],
       "items": [
         {
-          "id": "54474d6f84e0f81539cfe3343830b459c556f847",
-          "title": "Claude 被曝暗中检测电脑！连键鼠次数都统计，官方称已关闭",
-          "url": "https://www.aibase.com/news/43151",
+          "id": "d92d5071a3686344aff470529eb7c06a986f8c69",
+          "title": "MiniMax推出企业级网络安全解决方案，披露攻防实践与治理成效",
+          "url": "https://www.aibase.com/news/43165",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-29T03:50:12.144335Z"
+          "published_at": "2026-12-29T11:52:51.945932Z"
         }
       ],
       "item_count": 1,
@@ -234,32 +173,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-29T03:50:12.144335Z",
-      "latest_at": "2026-12-29T03:50:12.144335Z",
+      "earliest_at": "2026-12-29T11:52:51.945932Z",
+      "latest_at": "2026-12-29T11:52:51.945932Z",
       "primary_item": {
-        "id": "54474d6f84e0f81539cfe3343830b459c556f847",
-        "title": "Claude 被曝暗中检测电脑！连键鼠次数都统计，官方称已关闭",
-        "url": "https://www.aibase.com/news/43151",
+        "id": "d92d5071a3686344aff470529eb7c06a986f8c69",
+        "title": "MiniMax推出企业级网络安全解决方案，披露攻防实践与治理成效",
+        "url": "https://www.aibase.com/news/43165",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_e4629754ac14",
-      "title": "Kimi K3.2Flash API上线:支持5档推理强度，每百万Token输入2元、输出8元",
-      "url": "https://www.aibase.com/news/43146",
-      "primary_url": "https://www.aibase.com/news/43146",
+      "story_id": "story_2cbfb2d774ca",
+      "title": "好莱坞拍片调侃奥尔特曼！还点名喊 OpenAI 员工组团看",
+      "url": "https://www.aibase.com/news/43164",
+      "primary_url": "https://www.aibase.com/news/43164",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "11cebca6b99c4d04c7c3641064a93f9b14c138bf",
-          "title": "Kimi K3.2Flash API上线:支持5档推理强度，每百万Token输入2元、输出8元",
-          "url": "https://www.aibase.com/news/43146",
+          "id": "e5c80c571973c100a19e4d15e2656ed354258494",
+          "title": "好莱坞拍片调侃奥尔特曼！还点名喊 OpenAI 员工组团看",
+          "url": "https://www.aibase.com/news/43164",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-29T03:50:12.144335Z"
+          "published_at": "2026-12-29T11:52:51.945932Z"
         }
       ],
       "source_count": 1,
@@ -268,13 +207,13 @@
       ],
       "items": [
         {
-          "id": "11cebca6b99c4d04c7c3641064a93f9b14c138bf",
-          "title": "Kimi K3.2Flash API上线:支持5档推理强度，每百万Token输入2元、输出8元",
-          "url": "https://www.aibase.com/news/43146",
+          "id": "e5c80c571973c100a19e4d15e2656ed354258494",
+          "title": "好莱坞拍片调侃奥尔特曼！还点名喊 OpenAI 员工组团看",
+          "url": "https://www.aibase.com/news/43164",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-29T03:50:12.144335Z"
+          "published_at": "2026-12-29T11:52:51.945932Z"
         }
       ],
       "item_count": 1,
@@ -294,32 +233,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-29T03:50:12.144335Z",
-      "latest_at": "2026-12-29T03:50:12.144335Z",
+      "earliest_at": "2026-12-29T11:52:51.945932Z",
+      "latest_at": "2026-12-29T11:52:51.945932Z",
       "primary_item": {
-        "id": "11cebca6b99c4d04c7c3641064a93f9b14c138bf",
-        "title": "Kimi K3.2Flash API上线:支持5档推理强度，每百万Token输入2元、输出8元",
-        "url": "https://www.aibase.com/news/43146",
+        "id": "e5c80c571973c100a19e4d15e2656ed354258494",
+        "title": "好莱坞拍片调侃奥尔特曼！还点名喊 OpenAI 员工组团看",
+        "url": "https://www.aibase.com/news/43164",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_7083ca12cdd4",
-      "title": "OpenAI为Codex Cloud推出iOS应用实时预览功能，支持对话开发与交互试玩",
-      "url": "https://www.aibase.com/news/43153",
-      "primary_url": "https://www.aibase.com/news/43153",
+      "story_id": "story_f26555502316",
+      "title": "宇树科技开源Dex5-S两项灵巧手技能，覆盖转笔操作与视觉遥操",
+      "url": "https://www.aibase.com/news/43158",
+      "primary_url": "https://www.aibase.com/news/43158",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "a9a85cbba213dad24b4c0456d8153c9a438f1080",
-          "title": "OpenAI为Codex Cloud推出iOS应用实时预览功能，支持对话开发与交互试玩",
-          "url": "https://www.aibase.com/news/43153",
+          "id": "c1385663c1f61e03895098cf3622733fb29085ab",
+          "title": "宇树科技开源Dex5-S两项灵巧手技能，覆盖转笔操作与视觉遥操",
+          "url": "https://www.aibase.com/news/43158",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-29T03:50:12.144335Z"
+          "published_at": "2026-12-29T11:52:51.945932Z"
         }
       ],
       "source_count": 1,
@@ -328,13 +267,13 @@
       ],
       "items": [
         {
-          "id": "a9a85cbba213dad24b4c0456d8153c9a438f1080",
-          "title": "OpenAI为Codex Cloud推出iOS应用实时预览功能，支持对话开发与交互试玩",
-          "url": "https://www.aibase.com/news/43153",
+          "id": "c1385663c1f61e03895098cf3622733fb29085ab",
+          "title": "宇树科技开源Dex5-S两项灵巧手技能，覆盖转笔操作与视觉遥操",
+          "url": "https://www.aibase.com/news/43158",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-29T03:50:12.144335Z"
+          "published_at": "2026-12-29T11:52:51.945932Z"
         }
       ],
       "item_count": 1,
@@ -354,32 +293,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-29T03:50:12.144335Z",
-      "latest_at": "2026-12-29T03:50:12.144335Z",
+      "earliest_at": "2026-12-29T11:52:51.945932Z",
+      "latest_at": "2026-12-29T11:52:51.945932Z",
       "primary_item": {
-        "id": "a9a85cbba213dad24b4c0456d8153c9a438f1080",
-        "title": "OpenAI为Codex Cloud推出iOS应用实时预览功能，支持对话开发与交互试玩",
-        "url": "https://www.aibase.com/news/43153",
+        "id": "c1385663c1f61e03895098cf3622733fb29085ab",
+        "title": "宇树科技开源Dex5-S两项灵巧手技能，覆盖转笔操作与视觉遥操",
+        "url": "https://www.aibase.com/news/43158",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_b6625aa0f54c",
-      "title": "Senior SWE-bench 基准发布:提示词具体度对 AI 编码正确率影响显著",
-      "url": "https://www.aibase.com/news/43152",
-      "primary_url": "https://www.aibase.com/news/43152",
+      "story_id": "story_32e700e2d08b",
+      "title": "智元发布超拟人机器人NORA，全身自由度达103个",
+      "url": "https://www.aibase.com/news/43166",
+      "primary_url": "https://www.aibase.com/news/43166",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "020ab71365ed812d00c5f4afb92610e93fbe0711",
-          "title": "Senior SWE-bench 基准发布:提示词具体度对 AI 编码正确率影响显著",
-          "url": "https://www.aibase.com/news/43152",
+          "id": "c470b7995fd73e3f9592bcb45bc52cf8a2c27470",
+          "title": "智元发布超拟人机器人NORA，全身自由度达103个",
+          "url": "https://www.aibase.com/news/43166",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-29T03:50:12.144335Z"
+          "published_at": "2026-12-29T11:52:51.945932Z"
         }
       ],
       "source_count": 1,
@@ -388,13 +327,13 @@
       ],
       "items": [
         {
-          "id": "020ab71365ed812d00c5f4afb92610e93fbe0711",
-          "title": "Senior SWE-bench 基准发布:提示词具体度对 AI 编码正确率影响显著",
-          "url": "https://www.aibase.com/news/43152",
+          "id": "c470b7995fd73e3f9592bcb45bc52cf8a2c27470",
+          "title": "智元发布超拟人机器人NORA，全身自由度达103个",
+          "url": "https://www.aibase.com/news/43166",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-29T03:50:12.144335Z"
+          "published_at": "2026-12-29T11:52:51.945932Z"
         }
       ],
       "item_count": 1,
@@ -414,32 +353,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-29T03:50:12.144335Z",
-      "latest_at": "2026-12-29T03:50:12.144335Z",
+      "earliest_at": "2026-12-29T11:52:51.945932Z",
+      "latest_at": "2026-12-29T11:52:51.945932Z",
       "primary_item": {
-        "id": "020ab71365ed812d00c5f4afb92610e93fbe0711",
-        "title": "Senior SWE-bench 基准发布:提示词具体度对 AI 编码正确率影响显著",
-        "url": "https://www.aibase.com/news/43152",
+        "id": "c470b7995fd73e3f9592bcb45bc52cf8a2c27470",
+        "title": "智元发布超拟人机器人NORA，全身自由度达103个",
+        "url": "https://www.aibase.com/news/43166",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_bdd99a804312",
-      "title": "SpaceXSI旗下Grok4.8曝周二发布，循环架构版本AA指数瞄准60分",
-      "url": "https://www.aibase.com/news/43157",
-      "primary_url": "https://www.aibase.com/news/43157",
+      "story_id": "story_be25f2b95b77",
+      "title": "每卖 10 部就有 9 部带 AI！韩国生成式 AI 手机占比飙至 90%",
+      "url": "https://www.aibase.com/news/43161",
+      "primary_url": "https://www.aibase.com/news/43161",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "6257fb9935659ba79ae1b70fda36e70d91d3a995",
-          "title": "SpaceXSI旗下Grok4.8曝周二发布，循环架构版本AA指数瞄准60分",
-          "url": "https://www.aibase.com/news/43157",
+          "id": "902baac55e452284b67bfef92ad8d2bf87bb3be9",
+          "title": "每卖 10 部就有 9 部带 AI！韩国生成式 AI 手机占比飙至 90%",
+          "url": "https://www.aibase.com/news/43161",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-29T03:50:12.144335Z"
+          "published_at": "2026-12-29T11:52:51.945932Z"
         }
       ],
       "source_count": 1,
@@ -448,13 +387,13 @@
       ],
       "items": [
         {
-          "id": "6257fb9935659ba79ae1b70fda36e70d91d3a995",
-          "title": "SpaceXSI旗下Grok4.8曝周二发布，循环架构版本AA指数瞄准60分",
-          "url": "https://www.aibase.com/news/43157",
+          "id": "902baac55e452284b67bfef92ad8d2bf87bb3be9",
+          "title": "每卖 10 部就有 9 部带 AI！韩国生成式 AI 手机占比飙至 90%",
+          "url": "https://www.aibase.com/news/43161",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-29T03:50:12.144335Z"
+          "published_at": "2026-12-29T11:52:51.945932Z"
         }
       ],
       "item_count": 1,
@@ -474,32 +413,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-29T03:50:12.144335Z",
-      "latest_at": "2026-12-29T03:50:12.144335Z",
+      "earliest_at": "2026-12-29T11:52:51.945932Z",
+      "latest_at": "2026-12-29T11:52:51.945932Z",
       "primary_item": {
-        "id": "6257fb9935659ba79ae1b70fda36e70d91d3a995",
-        "title": "SpaceXSI旗下Grok4.8曝周二发布，循环架构版本AA指数瞄准60分",
-        "url": "https://www.aibase.com/news/43157",
+        "id": "902baac55e452284b67bfef92ad8d2bf87bb3be9",
+        "title": "每卖 10 部就有 9 部带 AI！韩国生成式 AI 手机占比飙至 90%",
+        "url": "https://www.aibase.com/news/43161",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_5743d20c2933",
-      "title": "​灵光事务托管量突破1000万，个人AI助理从对话走向持续服务",
-      "url": "https://www.aibase.com/news/43155",
-      "primary_url": "https://www.aibase.com/news/43155",
+      "story_id": "story_6b42a4710a33",
+      "title": "算账别让 AI 瞎猜！谷歌用 ADK 和 MCP 管住数据中心供应链",
+      "url": "https://www.aibase.com/news/43162",
+      "primary_url": "https://www.aibase.com/news/43162",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "5b35da1cdb60feafa19e45e0b4660a377b3395a8",
-          "title": "​灵光事务托管量突破1000万，个人AI助理从对话走向持续服务",
-          "url": "https://www.aibase.com/news/43155",
+          "id": "e2c8e2e20a6a20a1247085780470a76f8055a23e",
+          "title": "算账别让 AI 瞎猜！谷歌用 ADK 和 MCP 管住数据中心供应链",
+          "url": "https://www.aibase.com/news/43162",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-29T03:50:12.144335Z"
+          "published_at": "2026-12-29T11:52:51.945932Z"
         }
       ],
       "source_count": 1,
@@ -508,13 +447,13 @@
       ],
       "items": [
         {
-          "id": "5b35da1cdb60feafa19e45e0b4660a377b3395a8",
-          "title": "​灵光事务托管量突破1000万，个人AI助理从对话走向持续服务",
-          "url": "https://www.aibase.com/news/43155",
+          "id": "e2c8e2e20a6a20a1247085780470a76f8055a23e",
+          "title": "算账别让 AI 瞎猜！谷歌用 ADK 和 MCP 管住数据中心供应链",
+          "url": "https://www.aibase.com/news/43162",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-29T03:50:12.144335Z"
+          "published_at": "2026-12-29T11:52:51.945932Z"
         }
       ],
       "item_count": 1,
@@ -534,32 +473,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-29T03:50:12.144335Z",
-      "latest_at": "2026-12-29T03:50:12.144335Z",
+      "earliest_at": "2026-12-29T11:52:51.945932Z",
+      "latest_at": "2026-12-29T11:52:51.945932Z",
       "primary_item": {
-        "id": "5b35da1cdb60feafa19e45e0b4660a377b3395a8",
-        "title": "​灵光事务托管量突破1000万，个人AI助理从对话走向持续服务",
-        "url": "https://www.aibase.com/news/43155",
+        "id": "e2c8e2e20a6a20a1247085780470a76f8055a23e",
+        "title": "算账别让 AI 瞎猜！谷歌用 ADK 和 MCP 管住数据中心供应链",
+        "url": "https://www.aibase.com/news/43162",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_3dcd653da8e6",
-      "title": "三星“安卓本”再曝新料！Bixby 代码暗示锁屏 AI 键唤醒与文本拖放",
-      "url": "https://www.aibase.com/news/43156",
-      "primary_url": "https://www.aibase.com/news/43156",
+      "story_id": "story_8c9b0fb08390",
+      "title": "腾讯 AI 语音助手 Chatterfly 登顶鸿蒙！跨端版图再补关键拼图",
+      "url": "https://www.aibase.com/news/43160",
+      "primary_url": "https://www.aibase.com/news/43160",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "9533699bf4d8d0230fb0adc4bf9129231556ed20",
-          "title": "三星“安卓本”再曝新料！Bixby 代码暗示锁屏 AI 键唤醒与文本拖放",
-          "url": "https://www.aibase.com/news/43156",
+          "id": "c149c9672bf8c92116494f073aca935fe6ba31dc",
+          "title": "腾讯 AI 语音助手 Chatterfly 登顶鸿蒙！跨端版图再补关键拼图",
+          "url": "https://www.aibase.com/news/43160",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-29T03:50:12.144335Z"
+          "published_at": "2026-12-29T11:52:51.945932Z"
         }
       ],
       "source_count": 1,
@@ -568,13 +507,13 @@
       ],
       "items": [
         {
-          "id": "9533699bf4d8d0230fb0adc4bf9129231556ed20",
-          "title": "三星“安卓本”再曝新料！Bixby 代码暗示锁屏 AI 键唤醒与文本拖放",
-          "url": "https://www.aibase.com/news/43156",
+          "id": "c149c9672bf8c92116494f073aca935fe6ba31dc",
+          "title": "腾讯 AI 语音助手 Chatterfly 登顶鸿蒙！跨端版图再补关键拼图",
+          "url": "https://www.aibase.com/news/43160",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-29T03:50:12.144335Z"
+          "published_at": "2026-12-29T11:52:51.945932Z"
         }
       ],
       "item_count": 1,
@@ -594,12 +533,559 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-29T03:50:12.144335Z",
-      "latest_at": "2026-12-29T03:50:12.144335Z",
+      "earliest_at": "2026-12-29T11:52:51.945932Z",
+      "latest_at": "2026-12-29T11:52:51.945932Z",
       "primary_item": {
-        "id": "9533699bf4d8d0230fb0adc4bf9129231556ed20",
-        "title": "三星“安卓本”再曝新料！Bixby 代码暗示锁屏 AI 键唤醒与文本拖放",
-        "url": "https://www.aibase.com/news/43156",
+        "id": "c149c9672bf8c92116494f073aca935fe6ba31dc",
+        "title": "腾讯 AI 语音助手 Chatterfly 登顶鸿蒙！跨端版图再补关键拼图",
+        "url": "https://www.aibase.com/news/43160",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_24ef65fa53ee",
+      "title": "Reed招聘公司负责人称，英国就业岗位正被AI“吞噬”",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+      "primary_url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+      "source": "www.theguardian.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "df1b4fd0821a2e1fc78f1d983a53df4bd6f65ffa",
+          "title": "Reed招聘公司负责人称，英国就业岗位正被AI“吞噬”",
+          "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+          "source": "www.theguardian.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T11:11:45.380000Z"
+        },
+        {
+          "id": "6d95b1a8caded5480a61ae4aa74578b9e6ae56fb",
+          "title": "Reed招聘公司负责人称，英国就业岗位正被AI“吞噬” / UK jobs being 'devoured' by AI",
+          "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-29T10:41:16Z"
+        },
+        {
+          "id": "efa1a2d9ef535b916708635d6fe78baa997b03ef",
+          "title": "英国工作岗位正被人工智能“吞噬” / UK jobs being 'devoured' by AI",
+          "url": "https://news.ycombinator.com/item?id=51101734",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-29T10:41:16Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews",
+        "www.theguardian.com"
+      ],
+      "items": [
+        {
+          "id": "df1b4fd0821a2e1fc78f1d983a53df4bd6f65ffa",
+          "title": "Reed招聘公司负责人称，英国就业岗位正被AI“吞噬”",
+          "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+          "source": "www.theguardian.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T11:11:45.380000Z"
+        },
+        {
+          "id": "6d95b1a8caded5480a61ae4aa74578b9e6ae56fb",
+          "title": "Reed招聘公司负责人称，英国就业岗位正被AI“吞噬” / UK jobs being 'devoured' by AI",
+          "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-29T10:41:16Z"
+        },
+        {
+          "id": "efa1a2d9ef535b916708635d6fe78baa997b03ef",
+          "title": "英国工作岗位正被人工智能“吞噬” / UK jobs being 'devoured' by AI",
+          "url": "https://news.ycombinator.com/item?id=51101734",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-29T10:41:16Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5673,
+      "importance": 0.5673,
+      "importance_score": 0.5673,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9715,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-29T10:41:16Z",
+      "latest_at": "2026-12-29T11:11:45.380000Z",
+      "primary_item": {
+        "id": "df1b4fd0821a2e1fc78f1d983a53df4bd6f65ffa",
+        "title": "Reed招聘公司负责人称，英国就业岗位正被AI“吞噬”",
+        "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+        "source": "www.theguardian.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_611b42ae6095",
+      "title": "DrawerLLM：为闲置在抽屉里的平板提供始终在线的本地 AI 服务器",
+      "url": "https://yazlabs.com/case-studies/drawerllm",
+      "primary_url": "https://yazlabs.com/case-studies/drawerllm",
+      "source": "yazlabs.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "fae56cfd36bdeca85ba0698c8feb0aba455edeb3",
+          "title": "DrawerLLM：为闲置在抽屉里的平板提供始终在线的本地 AI 服务器",
+          "url": "https://yazlabs.com/case-studies/drawerllm",
+          "source": "yazlabs.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T11:11:45.275000Z"
+        },
+        {
+          "id": "d0201bea69739876916992a48e6b0acb10655580",
+          "title": "Show HN: DrawerLLM – 适用于 Android 的常驻本地 OpenAI 兼容 LLM 服务器",
+          "url": "https://yazlabs.com/case-studies/drawerllm",
+          "source": "yazlabs.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T11:11:44.914000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "yazlabs.com"
+      ],
+      "items": [
+        {
+          "id": "fae56cfd36bdeca85ba0698c8feb0aba455edeb3",
+          "title": "DrawerLLM：为闲置在抽屉里的平板提供始终在线的本地 AI 服务器",
+          "url": "https://yazlabs.com/case-studies/drawerllm",
+          "source": "yazlabs.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T11:11:45.275000Z"
+        },
+        {
+          "id": "d0201bea69739876916992a48e6b0acb10655580",
+          "title": "Show HN: DrawerLLM – 适用于 Android 的常驻本地 OpenAI 兼容 LLM 服务器",
+          "url": "https://yazlabs.com/case-studies/drawerllm",
+          "source": "yazlabs.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T11:11:44.914000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5423,
+      "importance": 0.5423,
+      "importance_score": 0.5423,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9715,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-29T11:11:44.914000Z",
+      "latest_at": "2026-12-29T11:11:45.275000Z",
+      "primary_item": {
+        "id": "fae56cfd36bdeca85ba0698c8feb0aba455edeb3",
+        "title": "DrawerLLM：为闲置在抽屉里的平板提供始终在线的本地 AI 服务器",
+        "url": "https://yazlabs.com/case-studies/drawerllm",
+        "source": "yazlabs.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_860ccc34821d",
+      "title": "蚂蚁灵波完成60亿元A轮融资，押注具身原生基础模型与商业化",
+      "url": "https://www.aibase.com/news/43159",
+      "primary_url": "https://www.aibase.com/news/43159",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "b90eec55a159523d4c0c10975cd09c7cf7cffe1d",
+          "title": "蚂蚁灵波完成60亿元A轮融资，押注具身原生基础模型与商业化",
+          "url": "https://www.aibase.com/news/43159",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-29T11:52:51.945932Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "b90eec55a159523d4c0c10975cd09c7cf7cffe1d",
+          "title": "蚂蚁灵波完成60亿元A轮融资，押注具身原生基础模型与商业化",
+          "url": "https://www.aibase.com/news/43159",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-29T11:52:51.945932Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-29T11:52:51.945932Z",
+      "latest_at": "2026-12-29T11:52:51.945932Z",
+      "primary_item": {
+        "id": "b90eec55a159523d4c0c10975cd09c7cf7cffe1d",
+        "title": "蚂蚁灵波完成60亿元A轮融资，押注具身原生基础模型与商业化",
+        "url": "https://www.aibase.com/news/43159",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_c9f18b4d6afc",
+      "title": "AI在2027年送给员工的礼物，可能是更多需要修补的安全漏洞 - TechCrunch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+      "primary_url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+      "source": "techcrunch.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "ee735aca77556afde4ddb43605f490e9cf6d2c1b",
+          "title": "AI在2027年送给员工的礼物，可能是更多需要修补的安全漏洞 - TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+          "source": "techcrunch.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T10:39:37.366000Z"
+        },
+        {
+          "id": "a719b244ad8a04ebeca0c36f3c1d873990ae8f7d",
+          "title": "AI在2027年送给员工的礼物，可能是更多需要修补的安全漏洞 - TechCrunch / AI’s gift to workers in 2027 could be more security holes to patch",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+          "source": "TechCrunch",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-28T22:30:28Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "TechCrunch",
+        "techcrunch.com"
+      ],
+      "items": [
+        {
+          "id": "ee735aca77556afde4ddb43605f490e9cf6d2c1b",
+          "title": "AI在2027年送给员工的礼物，可能是更多需要修补的安全漏洞 - TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+          "source": "techcrunch.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T10:39:37.366000Z"
+        },
+        {
+          "id": "a719b244ad8a04ebeca0c36f3c1d873990ae8f7d",
+          "title": "AI在2027年送给员工的礼物，可能是更多需要修补的安全漏洞 - TechCrunch / AI’s gift to workers in 2027 could be more security holes to patch",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+          "source": "TechCrunch",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-28T22:30:28Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5378,
+      "importance": 0.5378,
+      "importance_score": 0.5378,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9491,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-28T22:30:28Z",
+      "latest_at": "2026-12-29T10:39:37.366000Z",
+      "primary_item": {
+        "id": "ee735aca77556afde4ddb43605f490e9cf6d2c1b",
+        "title": "AI在2027年送给员工的礼物，可能是更多需要修补的安全漏洞 - TechCrunch",
+        "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+        "source": "techcrunch.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_93f2632c36eb",
+      "title": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
+      "url": "https://emeraldbook.org/news/dec-2526-2",
+      "primary_url": "https://emeraldbook.org/news/dec-2526-2",
+      "source": "emeraldbook.org",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "4d2c872b2e96bfc998165cc74e4df1e5ee3e3055",
+          "title": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
+          "url": "https://emeraldbook.org/news/dec-2526-2",
+          "source": "emeraldbook.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T05:35:41.277000Z"
+        },
+        {
+          "id": "0a8a0fcd1012fd7ff9254c80bda8ef2621e5ca69",
+          "title": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的 / Every \"rogue AI\" incident was prompted to go rogue",
+          "url": "https://emeraldbook.org/news/dec-2526-2",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-29T04:13:21Z"
+        },
+        {
+          "id": "23181a51799ea3b335d918d59f9d9cdaf3f768a9",
+          "title": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的 / Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+          "url": "https://emeraldbook.org/news/dec-2526-2",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-29T04:13:21Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "Hacker News · 24h最热",
+        "emeraldbook.org"
+      ],
+      "items": [
+        {
+          "id": "4d2c872b2e96bfc998165cc74e4df1e5ee3e3055",
+          "title": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
+          "url": "https://emeraldbook.org/news/dec-2526-2",
+          "source": "emeraldbook.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T05:35:41.277000Z"
+        },
+        {
+          "id": "0a8a0fcd1012fd7ff9254c80bda8ef2621e5ca69",
+          "title": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的 / Every \"rogue AI\" incident was prompted to go rogue",
+          "url": "https://emeraldbook.org/news/dec-2526-2",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-29T04:13:21Z"
+        },
+        {
+          "id": "23181a51799ea3b335d918d59f9d9cdaf3f768a9",
+          "title": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的 / Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+          "url": "https://emeraldbook.org/news/dec-2526-2",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-29T04:13:21Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5206,
+      "importance": 0.5206,
+      "importance_score": 0.5206,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7381,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-29T04:13:21Z",
+      "latest_at": "2026-12-29T05:35:41.277000Z",
+      "primary_item": {
+        "id": "4d2c872b2e96bfc998165cc74e4df1e5ee3e3055",
+        "title": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
+        "url": "https://emeraldbook.org/news/dec-2526-2",
+        "source": "emeraldbook.org",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_8618b92c0e47",
+      "title": "AI 正让一切听起来都一样",
+      "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same",
+      "primary_url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same",
+      "source": "thereader.mitpress.mit.edu",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "be18fbe508c5638d5cf59d87030ac744d1bda6e4",
+          "title": "AI 正让一切听起来都一样",
+          "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same",
+          "source": "thereader.mitpress.mit.edu",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T08:01:13.812000Z"
+        },
+        {
+          "id": "b3a3bd199dd457f416bcff7d94f4edc641c30614",
+          "title": "AI 正让一切听起来都一样 / AI Is Making Everything Sound the Same",
+          "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-29T05:47:47Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "thereader.mitpress.mit.edu"
+      ],
+      "items": [
+        {
+          "id": "be18fbe508c5638d5cf59d87030ac744d1bda6e4",
+          "title": "AI 正让一切听起来都一样",
+          "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same",
+          "source": "thereader.mitpress.mit.edu",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T08:01:13.812000Z"
+        },
+        {
+          "id": "b3a3bd199dd457f416bcff7d94f4edc641c30614",
+          "title": "AI 正让一切听起来都一样 / AI Is Making Everything Sound the Same",
+          "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-29T05:47:47Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5158,
+      "importance": 0.5158,
+      "importance_score": 0.5158,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8391,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-29T05:47:47Z",
+      "latest_at": "2026-12-29T08:01:13.812000Z",
+      "primary_item": {
+        "id": "be18fbe508c5638d5cf59d87030ac744d1bda6e4",
+        "title": "AI 正让一切听起来都一样",
+        "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same",
+        "source": "thereader.mitpress.mit.edu",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_63d9d497cc78",
+      "title": "采购300万台机器人却要保住一线岗位:刘强东启动“涅槃计划”，京东签约超120所学校转训员工",
+      "url": "https://www.aibase.com/news/43169",
+      "primary_url": "https://www.aibase.com/news/43169",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "abd047e3944434221dd6fede0ba99f45218e8ac0",
+          "title": "采购300万台机器人却要保住一线岗位:刘强东启动“涅槃计划”，京东签约超120所学校转训员工",
+          "url": "https://www.aibase.com/news/43169",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-29T11:52:51.945932Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "abd047e3944434221dd6fede0ba99f45218e8ac0",
+          "title": "采购300万台机器人却要保住一线岗位:刘强东启动“涅槃计划”，京东签约超120所学校转训员工",
+          "url": "https://www.aibase.com/news/43169",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-29T11:52:51.945932Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-29T11:52:51.945932Z",
+      "latest_at": "2026-12-29T11:52:51.945932Z",
+      "primary_item": {
+        "id": "abd047e3944434221dd6fede0ba99f45218e8ac0",
+        "title": "采购300万台机器人却要保住一线岗位:刘强东启动“涅槃计划”，京东签约超120所学校转训员工",
+        "url": "https://www.aibase.com/news/43169",
         "source": "AIbase",
         "source_name": "AIbase"
       }
@@ -713,14 +1199,14 @@
       ],
       "item_count": 5,
       "duplicate_count": 5,
-      "score": 0.5687,
-      "importance": 0.5687,
-      "importance_score": 0.5687,
+      "score": 0.5017,
+      "importance": 0.5017,
+      "importance_score": 0.5017,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7287,
+        "recency": 0.3935,
         "story_heat": 1.0
       },
       "category": "multi_source",
@@ -810,14 +1296,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5677,
-      "importance": 0.5677,
-      "importance_score": 0.5677,
+      "score": 0.5006,
+      "importance": 0.5006,
+      "importance_score": 0.5006,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9733,
+        "recency": 0.6381,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -835,21 +1321,21 @@
       }
     },
     {
-      "story_id": "story_894680814c27",
-      "title": "不用电脑也能做 iOS 应用？Codex Cloud 上线手机端实时预览",
-      "url": "https://www.aibase.com/news/43148",
-      "primary_url": "https://www.aibase.com/news/43148",
+      "story_id": "story_a5e16548cac5",
+      "title": "防 AI 破密！谷歌给 Gemini 上密码学护栏，科研误伤引担忧",
+      "url": "https://www.aibase.com/news/43167",
+      "primary_url": "https://www.aibase.com/news/43167",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "a2b8e1dbc08d147d2274b1b6c62473e74428585c",
-          "title": "不用电脑也能做 iOS 应用？Codex Cloud 上线手机端实时预览",
-          "url": "https://www.aibase.com/news/43148",
+          "id": "d09536479b6ef998316badf17b3be1259e618206",
+          "title": "防 AI 破密！谷歌给 Gemini 上密码学护栏，科研误伤引担忧",
+          "url": "https://www.aibase.com/news/43167",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-29T03:50:12.144335Z"
+          "published_at": "2026-12-29T11:52:51.945932Z"
         }
       ],
       "source_count": 1,
@@ -858,13 +1344,13 @@
       ],
       "items": [
         {
-          "id": "a2b8e1dbc08d147d2274b1b6c62473e74428585c",
-          "title": "不用电脑也能做 iOS 应用？Codex Cloud 上线手机端实时预览",
-          "url": "https://www.aibase.com/news/43148",
+          "id": "d09536479b6ef998316badf17b3be1259e618206",
+          "title": "防 AI 破密！谷歌给 Gemini 上密码学护栏，科研误伤引担忧",
+          "url": "https://www.aibase.com/news/43167",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-29T03:50:12.144335Z"
+          "published_at": "2026-12-29T11:52:51.945932Z"
         }
       ],
       "item_count": 1,
@@ -884,12 +1370,12 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-29T03:50:12.144335Z",
-      "latest_at": "2026-12-29T03:50:12.144335Z",
+      "earliest_at": "2026-12-29T11:52:51.945932Z",
+      "latest_at": "2026-12-29T11:52:51.945932Z",
       "primary_item": {
-        "id": "a2b8e1dbc08d147d2274b1b6c62473e74428585c",
-        "title": "不用电脑也能做 iOS 应用？Codex Cloud 上线手机端实时预览",
-        "url": "https://www.aibase.com/news/43148",
+        "id": "d09536479b6ef998316badf17b3be1259e618206",
+        "title": "防 AI 破密！谷歌给 Gemini 上密码学护栏，科研误伤引担忧",
+        "url": "https://www.aibase.com/news/43167",
         "source": "AIbase",
         "source_name": "AIbase"
       }
@@ -967,14 +1453,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5344,
-      "importance": 0.5344,
-      "importance_score": 0.5344,
+      "score": 0.4673,
+      "importance": 0.4673,
+      "importance_score": 0.4673,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8068,
+        "recency": 0.4716,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -988,474 +1474,6 @@
         "title": "欺诈——Anthropic 耻辱墙",
         "url": "https://edison-land.github.io/fraude/?lang=en",
         "source": "edison-land.github.io",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_fe5519906ba7",
-      "title": "Show HN: Uncraq：在浏览器中用 AI 将 Humpty Dumpty 重新拼好",
-      "url": "https://omalled.com/projects/apps/uncraq",
-      "primary_url": "https://omalled.com/projects/apps/uncraq",
-      "source": "omalled.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "88656c529009bcef97b60d5b01a189deab5cf42f",
-          "title": "Show HN: Uncraq：在浏览器中用 AI 将 Humpty Dumpty 重新拼好",
-          "url": "https://omalled.com/projects/apps/uncraq",
-          "source": "omalled.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-29T00:32:11.673000Z"
-        },
-        {
-          "id": "feb6f2c1a91736b7118cf73312178046dd19ea98",
-          "title": "Show HN: Uncraq：在浏览器中用 AI 将 Humpty Dumpty 重新拼好 / Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-          "url": "https://omalled.com/projects/apps/uncraq",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-29T00:28:19Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "omalled.com"
-      ],
-      "items": [
-        {
-          "id": "88656c529009bcef97b60d5b01a189deab5cf42f",
-          "title": "Show HN: Uncraq：在浏览器中用 AI 将 Humpty Dumpty 重新拼好",
-          "url": "https://omalled.com/projects/apps/uncraq",
-          "source": "omalled.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-29T00:32:11.673000Z"
-        },
-        {
-          "id": "feb6f2c1a91736b7118cf73312178046dd19ea98",
-          "title": "Show HN: Uncraq：在浏览器中用 AI 将 Humpty Dumpty 重新拼好 / Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-          "url": "https://omalled.com/projects/apps/uncraq",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-29T00:28:19Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5205,
-      "importance": 0.5205,
-      "importance_score": 0.5205,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8625,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-29T00:28:19Z",
-      "latest_at": "2026-12-29T00:32:11.673000Z",
-      "primary_item": {
-        "id": "88656c529009bcef97b60d5b01a189deab5cf42f",
-        "title": "Show HN: Uncraq：在浏览器中用 AI 将 Humpty Dumpty 重新拼好",
-        "url": "https://omalled.com/projects/apps/uncraq",
-        "source": "omalled.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_56bbb72aef67",
-      "title": "Mistral AI披露数据泄露事件，要求用户更换凭证",
-      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
-      "primary_url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
-      "source": "www.bleepingcomputer.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "caba77e9692b98e60e378f92e6a78cd4b1c3b55d",
-          "title": "Mistral AI披露数据泄露事件，要求用户更换凭证",
-          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
-          "source": "www.bleepingcomputer.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-28T21:19:31.767000Z"
-        },
-        {
-          "id": "f390c0d3abccd7a132f545db62b6183a04bd5469",
-          "title": "Mistral AI披露数据泄露事件，要求用户更换凭证 / Mistral AI discloses breach, asks users to rotate credentials",
-          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-28T18:06:20Z"
-        },
-        {
-          "id": "ff41640d0791c27a39ca08d8dfdb806a700587fb",
-          "title": "Mistral AI 披露违规行为，要求用户轮换凭证 / Mistral AI discloses breach, asks users to rotate credentials",
-          "url": "https://news.ycombinator.com/item?id=51091536",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-28T18:06:20Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "www.bleepingcomputer.com"
-      ],
-      "items": [
-        {
-          "id": "caba77e9692b98e60e378f92e6a78cd4b1c3b55d",
-          "title": "Mistral AI披露数据泄露事件，要求用户更换凭证",
-          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
-          "source": "www.bleepingcomputer.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-28T21:19:31.767000Z"
-        },
-        {
-          "id": "f390c0d3abccd7a132f545db62b6183a04bd5469",
-          "title": "Mistral AI披露数据泄露事件，要求用户更换凭证 / Mistral AI discloses breach, asks users to rotate credentials",
-          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-28T18:06:20Z"
-        },
-        {
-          "id": "ff41640d0791c27a39ca08d8dfdb806a700587fb",
-          "title": "Mistral AI 披露违规行为，要求用户轮换凭证 / Mistral AI discloses breach, asks users to rotate credentials",
-          "url": "https://news.ycombinator.com/item?id=51091536",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-28T18:06:20Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5187,
-      "importance": 0.5187,
-      "importance_score": 0.5187,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7287,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-28T18:06:20Z",
-      "latest_at": "2026-12-28T21:19:31.767000Z",
-      "primary_item": {
-        "id": "caba77e9692b98e60e378f92e6a78cd4b1c3b55d",
-        "title": "Mistral AI披露数据泄露事件，要求用户更换凭证",
-        "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
-        "source": "www.bleepingcomputer.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_104e45c0381c",
-      "title": "英国监管机构提醒消费者不要向 AI 代理分享银行账户信息",
-      "url": "https://reut.rs/4md1fMZ",
-      "primary_url": "https://reut.rs/4md1fMZ",
-      "source": "reut.rs",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "89a26e70aa72f5e26cb505bfc4d707cd9cbdf1ab",
-          "title": "英国监管机构提醒消费者不要向 AI 代理分享银行账户信息",
-          "url": "https://reut.rs/4md1fMZ",
-          "source": "reut.rs",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-29T00:15:57.801000Z"
-        },
-        {
-          "id": "e8a567bc40a12f32b03e0c4d76f8a52b20343778",
-          "title": "英国监管机构提醒消费者不要向 AI 代理提供银行信息",
-          "url": "https://reut.rs/4md1fMZ",
-          "source": "reut.rs",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-29T00:15:57.226000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "reut.rs"
-      ],
-      "items": [
-        {
-          "id": "89a26e70aa72f5e26cb505bfc4d707cd9cbdf1ab",
-          "title": "英国监管机构提醒消费者不要向 AI 代理分享银行账户信息",
-          "url": "https://reut.rs/4md1fMZ",
-          "source": "reut.rs",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-29T00:15:57.801000Z"
-        },
-        {
-          "id": "e8a567bc40a12f32b03e0c4d76f8a52b20343778",
-          "title": "英国监管机构提醒消费者不要向 AI 代理提供银行信息",
-          "url": "https://reut.rs/4md1fMZ",
-          "source": "reut.rs",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-29T00:15:57.226000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5182,
-      "importance": 0.5182,
-      "importance_score": 0.5182,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8512,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-29T00:15:57.226000Z",
-      "latest_at": "2026-12-29T00:15:57.801000Z",
-      "primary_item": {
-        "id": "89a26e70aa72f5e26cb505bfc4d707cd9cbdf1ab",
-        "title": "英国监管机构提醒消费者不要向 AI 代理分享银行账户信息",
-        "url": "https://reut.rs/4md1fMZ",
-        "source": "reut.rs",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_b5370b29243f",
-      "title": "Claude Desktop 悄悄对用户电脑进行隐藏系统检查 / Claude Desktop Quietly Ran Hidden System Checks On Users' PCs",
-      "url": "https://yro.slashdot.org/story/26/12/28/2224211/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs",
-      "primary_url": "https://yro.slashdot.org/story/26/12/28/2224211/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs",
-      "source": "Slashdot",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "15528c97ed205a4cebfb1c9cd01db2c71da49b1c",
-          "title": "Claude Desktop 悄悄对用户电脑进行隐藏系统检查 / Claude Desktop Quietly Ran Hidden System Checks On Users' PCs",
-          "url": "https://yro.slashdot.org/story/26/12/28/2224211/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs",
-          "source": "Slashdot",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-29T00:00:00Z"
-        },
-        {
-          "id": "94e2b6d9de83e2b7f1c67962cbf0c88a5548818f",
-          "title": "Claude Desktop 对用户的电脑运行隐藏的系统检查 / Claude Desktop ran hidden system checks on users' PCs",
-          "url": "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-28T18:51:26Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "Slashdot"
-      ],
-      "items": [
-        {
-          "id": "15528c97ed205a4cebfb1c9cd01db2c71da49b1c",
-          "title": "Claude Desktop 悄悄对用户电脑进行隐藏系统检查 / Claude Desktop Quietly Ran Hidden System Checks On Users' PCs",
-          "url": "https://yro.slashdot.org/story/26/12/28/2224211/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs",
-          "source": "Slashdot",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-29T00:00:00Z"
-        },
-        {
-          "id": "94e2b6d9de83e2b7f1c67962cbf0c88a5548818f",
-          "title": "Claude Desktop 对用户的电脑运行隐藏的系统检查 / Claude Desktop ran hidden system checks on users' PCs",
-          "url": "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-28T18:51:26Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.516,
-      "importance": 0.516,
-      "importance_score": 0.516,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8401,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-28T18:51:26Z",
-      "latest_at": "2026-12-29T00:00:00Z",
-      "primary_item": {
-        "id": "15528c97ed205a4cebfb1c9cd01db2c71da49b1c",
-        "title": "Claude Desktop 悄悄对用户电脑进行隐藏系统检查 / Claude Desktop Quietly Ran Hidden System Checks On Users' PCs",
-        "url": "https://yro.slashdot.org/story/26/12/28/2224211/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs",
-        "source": "Slashdot",
-        "source_name": "TechURLs"
-      }
-    },
-    {
-      "story_id": "story_d859f99cd610",
-      "title": "烧钱巨兽冲击万亿 IPO？投资者警告 OpenAI 必须先赚够钱",
-      "url": "https://www.aibase.com/news/43147",
-      "primary_url": "https://www.aibase.com/news/43147",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "bf81d4508e43e3e66a12a255b74026b974c2a9c7",
-          "title": "烧钱巨兽冲击万亿 IPO？投资者警告 OpenAI 必须先赚够钱",
-          "url": "https://www.aibase.com/news/43147",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T03:50:12.144335Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "bf81d4508e43e3e66a12a255b74026b974c2a9c7",
-          "title": "烧钱巨兽冲击万亿 IPO？投资者警告 OpenAI 必须先赚够钱",
-          "url": "https://www.aibase.com/news/43147",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T03:50:12.144335Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-29T03:50:12.144335Z",
-      "latest_at": "2026-12-29T03:50:12.144335Z",
-      "primary_item": {
-        "id": "bf81d4508e43e3e66a12a255b74026b974c2a9c7",
-        "title": "烧钱巨兽冲击万亿 IPO？投资者警告 OpenAI 必须先赚够钱",
-        "url": "https://www.aibase.com/news/43147",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_e2333778a880",
-      "title": "一位 DeepSeek 工程师的内心世界",
-      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "primary_url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "source": "www.fredgao.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "a91981fc50735b31cd0d3d79e487e0602c55ac0e",
-          "title": "一位 DeepSeek 工程师的内心世界",
-          "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-          "source": "www.fredgao.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-28T22:07:45.344000Z"
-        },
-        {
-          "id": "d1c414e1e28e220c18151524973799c07be5a7eb",
-          "title": "一位 DeepSeek 工程师的内心世界 / The Mind of a DeepSeek Engineer",
-          "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-28T19:51:59Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "www.fredgao.com"
-      ],
-      "items": [
-        {
-          "id": "a91981fc50735b31cd0d3d79e487e0602c55ac0e",
-          "title": "一位 DeepSeek 工程师的内心世界",
-          "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-          "source": "www.fredgao.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-28T22:07:45.344000Z"
-        },
-        {
-          "id": "d1c414e1e28e220c18151524973799c07be5a7eb",
-          "title": "一位 DeepSeek 工程师的内心世界 / The Mind of a DeepSeek Engineer",
-          "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-28T19:51:59Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5004,
-      "importance": 0.5004,
-      "importance_score": 0.5004,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7622,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-28T19:51:59Z",
-      "latest_at": "2026-12-28T22:07:45.344000Z",
-      "primary_item": {
-        "id": "a91981fc50735b31cd0d3d79e487e0602c55ac0e",
-        "title": "一位 DeepSeek 工程师的内心世界",
-        "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-        "source": "www.fredgao.com",
         "source_name": "Buzzing"
       }
     }
