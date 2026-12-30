@@ -1,8 +1,68 @@
 {
-  "generated_at": "2026-12-29T19:27:27.722416Z",
+  "generated_at": "2026-12-30T00:55:06.818576Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
+    {
+      "story_id": "story_bd4a30926dd0",
+      "title": "小鹏汽车CEO何小鹏称人形机器人利润有望3至4年内超汽车",
+      "url": "https://www.aibase.com/news/43172",
+      "primary_url": "https://www.aibase.com/news/43172",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "7728a9b7af0b20c2fe8e7a31a4cfc0afdcbc783b",
+          "title": "小鹏汽车CEO何小鹏称人形机器人利润有望3至4年内超汽车",
+          "url": "https://www.aibase.com/news/43172",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-30T00:55:06.818576Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "7728a9b7af0b20c2fe8e7a31a4cfc0afdcbc783b",
+          "title": "小鹏汽车CEO何小鹏称人形机器人利润有望3至4年内超汽车",
+          "url": "https://www.aibase.com/news/43172",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-30T00:55:06.818576Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-30T00:55:06.818576Z",
+      "latest_at": "2026-12-30T00:55:06.818576Z",
+      "primary_item": {
+        "id": "7728a9b7af0b20c2fe8e7a31a4cfc0afdcbc783b",
+        "title": "小鹏汽车CEO何小鹏称人形机器人利润有望3至4年内超汽车",
+        "url": "https://www.aibase.com/news/43172",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
     {
       "story_id": "story_0a64d9598dfb",
       "title": "2026 年我们发布的 60 项重大公告 / 60 of our biggest announcements in 2026",
@@ -38,14 +98,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8239,
-      "importance": 0.8239,
-      "importance_score": 0.8239,
+      "score": 0.7783,
+      "importance": 0.7783,
+      "importance_score": 0.7783,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8143,
+        "recency": 0.5867,
         "story_heat": 0.0
       },
       "category": "official",
@@ -99,14 +159,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8239,
-      "importance": 0.8239,
-      "importance_score": 0.8239,
+      "score": 0.7783,
+      "importance": 0.7783,
+      "importance_score": 0.7783,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8143,
+        "recency": 0.5867,
         "story_heat": 0.0
       },
       "category": "official",
@@ -126,416 +186,118 @@
       }
     },
     {
-      "story_id": "story_264cb833c043",
-      "title": "2026办公Agent用户行为报告：DeepSeek Flash与GLM 5.3 Flash成最热门模型搭配",
-      "url": "https://www.aibase.com/news/43170",
-      "primary_url": "https://www.aibase.com/news/43170",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_316265e313d8",
+      "title": "Anthropic：糟糕透顶、一无是处的坏公司",
+      "url": "https://osano.ai/words/anthropic-is-evil",
+      "primary_url": "https://osano.ai/words/anthropic-is-evil",
+      "source": "osano.ai",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "0b41c3e704dc555b7901954ab69ba88e7805de28",
-          "title": "2026办公Agent用户行为报告：DeepSeek Flash与GLM 5.3 Flash成最热门模型搭配",
-          "url": "https://www.aibase.com/news/43170",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T11:52:51.945932Z"
+          "id": "1fe5d9b22ff2013a74e1482c248ae878b9b86703",
+          "title": "Anthropic：糟糕透顶、一无是处的坏公司",
+          "url": "https://osano.ai/words/anthropic-is-evil",
+          "source": "osano.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T19:27:42.999000Z"
+        },
+        {
+          "id": "ce4529d53569fcf747d2e1f895b4aed1ed591675",
+          "title": "Anthropic：糟糕透顶、一无是处的坏公司 / Anthropic: The Terrible, Horrible, No Good, Bad Company",
+          "url": "https://osano.ai/words/anthropic-is-evil",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-29T18:35:08Z"
+        },
+        {
+          "id": "5c73d792aced80f76eecc983fc6b67eaf67b6b05",
+          "title": "人择：可怕、可怕、不好、坏的公司 / Anthropic: The Terrible, Horrible, No Good, Bad Company",
+          "url": "https://news.ycombinator.com/item?id=51107845",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-29T18:35:08Z"
+        },
+        {
+          "id": "9ffb473b2283d9a89aee158fee2fc29f176fc270",
+          "title": "Anthropic：糟糕透顶、一无是处的坏公司 / Why Anthropic is a bad company",
+          "url": "https://osano.ai/words/anthropic-is-evil",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-29T18:35:08Z"
         }
       ],
-      "source_count": 1,
+      "source_count": 4,
       "source_names": [
-        "AIbase"
+        "Hacker News · 24h最热",
+        "hackernews",
+        "osano.ai"
       ],
       "items": [
         {
-          "id": "0b41c3e704dc555b7901954ab69ba88e7805de28",
-          "title": "2026办公Agent用户行为报告：DeepSeek Flash与GLM 5.3 Flash成最热门模型搭配",
-          "url": "https://www.aibase.com/news/43170",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T11:52:51.945932Z"
+          "id": "1fe5d9b22ff2013a74e1482c248ae878b9b86703",
+          "title": "Anthropic：糟糕透顶、一无是处的坏公司",
+          "url": "https://osano.ai/words/anthropic-is-evil",
+          "source": "osano.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T19:27:42.999000Z"
+        },
+        {
+          "id": "ce4529d53569fcf747d2e1f895b4aed1ed591675",
+          "title": "Anthropic：糟糕透顶、一无是处的坏公司 / Anthropic: The Terrible, Horrible, No Good, Bad Company",
+          "url": "https://osano.ai/words/anthropic-is-evil",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-29T18:35:08Z"
+        },
+        {
+          "id": "5c73d792aced80f76eecc983fc6b67eaf67b6b05",
+          "title": "人择：可怕、可怕、不好、坏的公司 / Anthropic: The Terrible, Horrible, No Good, Bad Company",
+          "url": "https://news.ycombinator.com/item?id=51107845",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-29T18:35:08Z"
+        },
+        {
+          "id": "9ffb473b2283d9a89aee158fee2fc29f176fc270",
+          "title": "Anthropic：糟糕透顶、一无是处的坏公司 / Why Anthropic is a bad company",
+          "url": "https://osano.ai/words/anthropic-is-evil",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-29T18:35:08Z"
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7489,
-      "importance": 0.7489,
-      "importance_score": 0.7489,
-      "importance_label": "行业动态",
+      "item_count": 4,
+      "duplicate_count": 4,
+      "score": 0.5525,
+      "importance": 0.5525,
+      "importance_score": 0.5525,
+      "importance_label": "多源热议",
       "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.6843,
-        "story_heat": 0.0
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7726,
+        "story_heat": 0.75
       },
-      "category": "industry",
+      "category": "multi_source",
       "reasons": [
-        "high_ai_relevance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-29T11:52:51.945932Z",
-      "latest_at": "2026-12-29T11:52:51.945932Z",
+      "earliest_at": "2026-12-29T18:35:08Z",
+      "latest_at": "2026-12-29T19:27:42.999000Z",
       "primary_item": {
-        "id": "0b41c3e704dc555b7901954ab69ba88e7805de28",
-        "title": "2026办公Agent用户行为报告：DeepSeek Flash与GLM 5.3 Flash成最热门模型搭配",
-        "url": "https://www.aibase.com/news/43170",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_09f144786b50",
-      "title": "DeepSeek又崩了？官方称已定位原因并推进修复",
-      "url": "https://www.aibase.com/news/43171",
-      "primary_url": "https://www.aibase.com/news/43171",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "c8deebf2de56508f3dc7ad2c9de18acbe413b4e4",
-          "title": "DeepSeek又崩了？官方称已定位原因并推进修复",
-          "url": "https://www.aibase.com/news/43171",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T11:52:51.945932Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "c8deebf2de56508f3dc7ad2c9de18acbe413b4e4",
-          "title": "DeepSeek又崩了？官方称已定位原因并推进修复",
-          "url": "https://www.aibase.com/news/43171",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T11:52:51.945932Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7489,
-      "importance": 0.7489,
-      "importance_score": 0.7489,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.6843,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-29T11:52:51.945932Z",
-      "latest_at": "2026-12-29T11:52:51.945932Z",
-      "primary_item": {
-        "id": "c8deebf2de56508f3dc7ad2c9de18acbe413b4e4",
-        "title": "DeepSeek又崩了？官方称已定位原因并推进修复",
-        "url": "https://www.aibase.com/news/43171",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_58e054a27f13",
-      "title": "MiniMax推出企业级网络安全解决方案，披露攻防实践与治理成效",
-      "url": "https://www.aibase.com/news/43165",
-      "primary_url": "https://www.aibase.com/news/43165",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "d92d5071a3686344aff470529eb7c06a986f8c69",
-          "title": "MiniMax推出企业级网络安全解决方案，披露攻防实践与治理成效",
-          "url": "https://www.aibase.com/news/43165",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T11:52:51.945932Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "d92d5071a3686344aff470529eb7c06a986f8c69",
-          "title": "MiniMax推出企业级网络安全解决方案，披露攻防实践与治理成效",
-          "url": "https://www.aibase.com/news/43165",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T11:52:51.945932Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7489,
-      "importance": 0.7489,
-      "importance_score": 0.7489,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.6843,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-29T11:52:51.945932Z",
-      "latest_at": "2026-12-29T11:52:51.945932Z",
-      "primary_item": {
-        "id": "d92d5071a3686344aff470529eb7c06a986f8c69",
-        "title": "MiniMax推出企业级网络安全解决方案，披露攻防实践与治理成效",
-        "url": "https://www.aibase.com/news/43165",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_2cbfb2d774ca",
-      "title": "好莱坞拍片调侃奥尔特曼！还点名喊 OpenAI 员工组团看",
-      "url": "https://www.aibase.com/news/43164",
-      "primary_url": "https://www.aibase.com/news/43164",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "e5c80c571973c100a19e4d15e2656ed354258494",
-          "title": "好莱坞拍片调侃奥尔特曼！还点名喊 OpenAI 员工组团看",
-          "url": "https://www.aibase.com/news/43164",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T11:52:51.945932Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "e5c80c571973c100a19e4d15e2656ed354258494",
-          "title": "好莱坞拍片调侃奥尔特曼！还点名喊 OpenAI 员工组团看",
-          "url": "https://www.aibase.com/news/43164",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T11:52:51.945932Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7489,
-      "importance": 0.7489,
-      "importance_score": 0.7489,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.6843,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-29T11:52:51.945932Z",
-      "latest_at": "2026-12-29T11:52:51.945932Z",
-      "primary_item": {
-        "id": "e5c80c571973c100a19e4d15e2656ed354258494",
-        "title": "好莱坞拍片调侃奥尔特曼！还点名喊 OpenAI 员工组团看",
-        "url": "https://www.aibase.com/news/43164",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_f26555502316",
-      "title": "宇树科技开源Dex5-S两项灵巧手技能，覆盖转笔操作与视觉遥操",
-      "url": "https://www.aibase.com/news/43158",
-      "primary_url": "https://www.aibase.com/news/43158",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "c1385663c1f61e03895098cf3622733fb29085ab",
-          "title": "宇树科技开源Dex5-S两项灵巧手技能，覆盖转笔操作与视觉遥操",
-          "url": "https://www.aibase.com/news/43158",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T11:52:51.945932Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "c1385663c1f61e03895098cf3622733fb29085ab",
-          "title": "宇树科技开源Dex5-S两项灵巧手技能，覆盖转笔操作与视觉遥操",
-          "url": "https://www.aibase.com/news/43158",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T11:52:51.945932Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7489,
-      "importance": 0.7489,
-      "importance_score": 0.7489,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.6843,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-29T11:52:51.945932Z",
-      "latest_at": "2026-12-29T11:52:51.945932Z",
-      "primary_item": {
-        "id": "c1385663c1f61e03895098cf3622733fb29085ab",
-        "title": "宇树科技开源Dex5-S两项灵巧手技能，覆盖转笔操作与视觉遥操",
-        "url": "https://www.aibase.com/news/43158",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_32e700e2d08b",
-      "title": "智元发布超拟人机器人NORA，全身自由度达103个",
-      "url": "https://www.aibase.com/news/43166",
-      "primary_url": "https://www.aibase.com/news/43166",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "c470b7995fd73e3f9592bcb45bc52cf8a2c27470",
-          "title": "智元发布超拟人机器人NORA，全身自由度达103个",
-          "url": "https://www.aibase.com/news/43166",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T11:52:51.945932Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "c470b7995fd73e3f9592bcb45bc52cf8a2c27470",
-          "title": "智元发布超拟人机器人NORA，全身自由度达103个",
-          "url": "https://www.aibase.com/news/43166",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T11:52:51.945932Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7489,
-      "importance": 0.7489,
-      "importance_score": 0.7489,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.6843,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-29T11:52:51.945932Z",
-      "latest_at": "2026-12-29T11:52:51.945932Z",
-      "primary_item": {
-        "id": "c470b7995fd73e3f9592bcb45bc52cf8a2c27470",
-        "title": "智元发布超拟人机器人NORA，全身自由度达103个",
-        "url": "https://www.aibase.com/news/43166",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_be25f2b95b77",
-      "title": "每卖 10 部就有 9 部带 AI！韩国生成式 AI 手机占比飙至 90%",
-      "url": "https://www.aibase.com/news/43161",
-      "primary_url": "https://www.aibase.com/news/43161",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "902baac55e452284b67bfef92ad8d2bf87bb3be9",
-          "title": "每卖 10 部就有 9 部带 AI！韩国生成式 AI 手机占比飙至 90%",
-          "url": "https://www.aibase.com/news/43161",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T11:52:51.945932Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "902baac55e452284b67bfef92ad8d2bf87bb3be9",
-          "title": "每卖 10 部就有 9 部带 AI！韩国生成式 AI 手机占比飙至 90%",
-          "url": "https://www.aibase.com/news/43161",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T11:52:51.945932Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7489,
-      "importance": 0.7489,
-      "importance_score": 0.7489,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.6843,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-29T11:52:51.945932Z",
-      "latest_at": "2026-12-29T11:52:51.945932Z",
-      "primary_item": {
-        "id": "902baac55e452284b67bfef92ad8d2bf87bb3be9",
-        "title": "每卖 10 部就有 9 部带 AI！韩国生成式 AI 手机占比飙至 90%",
-        "url": "https://www.aibase.com/news/43161",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "id": "1fe5d9b22ff2013a74e1482c248ae878b9b86703",
+        "title": "Anthropic：糟糕透顶、一无是处的坏公司",
+        "url": "https://osano.ai/words/anthropic-is-evil",
+        "source": "osano.ai",
+        "source_name": "Buzzing"
       }
     },
     {
@@ -572,9 +334,18 @@
           "source_name": "Zeli",
           "site_id": "zeli",
           "published_at": "2026-12-29T16:30:26Z"
+        },
+        {
+          "id": "530a1b353107664a50a97bb0ef181981e118afa1",
+          "title": "小巧、古怪、需求多：从零开始构建语言模型（CCC 演讲） / Small, quirky, needy: building language models from scratch [video]",
+          "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-29T16:30:26Z"
         }
       ],
-      "source_count": 3,
+      "source_count": 4,
       "source_names": [
         "Hacker News · 24h最热",
         "media.ccc.de"
@@ -606,19 +377,28 @@
           "source_name": "Zeli",
           "site_id": "zeli",
           "published_at": "2026-12-29T16:30:26Z"
+        },
+        {
+          "id": "530a1b353107664a50a97bb0ef181981e118afa1",
+          "title": "小巧、古怪、需求多：从零开始构建语言模型（CCC 演讲） / Small, quirky, needy: building language models from scratch [video]",
+          "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-29T16:30:26Z"
         }
       ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5686,
-      "importance": 0.5686,
-      "importance_score": 0.5686,
+      "item_count": 4,
+      "duplicate_count": 4,
+      "score": 0.5481,
+      "importance": 0.5481,
+      "importance_score": 0.5481,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.978,
-        "story_heat": 0.5
+        "recency": 0.7505,
+        "story_heat": 0.75
       },
       "category": "multi_source",
       "reasons": [
@@ -631,6 +411,103 @@
         "title": "从零开始构建语言模型 [视频]",
         "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
         "source": "media.ccc.de",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_e7d9c14ef883",
+      "title": "在私人静修会上，Meta人工智能主管称人类是人工智能将取而代之的“智障” - The New York Times",
+      "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+      "primary_url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+      "source": "www.nytimes.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "fc828ea0ccac17c29df6ed460e521f7696eeee38",
+          "title": "在私人静修会上，Meta人工智能主管称人类是人工智能将取而代之的“智障” - The New York Times",
+          "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+          "source": "www.nytimes.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T21:19:43.786000Z"
+        },
+        {
+          "id": "739012422c916ee78b79fbed0e4f5c65567db267",
+          "title": "在私人静修会上，Meta人工智能主管称人类是人工智能将取而代之的“智障” - The New York Times / At Private Retreat, Meta A.I. Head Calls Humans 'Retards' Who A.I. Will Supplant",
+          "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-29T20:48:02Z"
+        },
+        {
+          "id": "dbaa5046d22163029c51e82ea6f90a81b2cf9b10",
+          "title": "在私人静修会上，Meta人工智能主管称人类是人工智能将取而代之的“智障” - The New York Times / At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+          "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+          "source": "New York Times",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-29T20:43:48Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "New York Times",
+        "www.nytimes.com"
+      ],
+      "items": [
+        {
+          "id": "fc828ea0ccac17c29df6ed460e521f7696eeee38",
+          "title": "在私人静修会上，Meta人工智能主管称人类是人工智能将取而代之的“智障” - The New York Times",
+          "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+          "source": "www.nytimes.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T21:19:43.786000Z"
+        },
+        {
+          "id": "739012422c916ee78b79fbed0e4f5c65567db267",
+          "title": "在私人静修会上，Meta人工智能主管称人类是人工智能将取而代之的“智障” - The New York Times / At Private Retreat, Meta A.I. Head Calls Humans 'Retards' Who A.I. Will Supplant",
+          "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-29T20:48:02Z"
+        },
+        {
+          "id": "dbaa5046d22163029c51e82ea6f90a81b2cf9b10",
+          "title": "在私人静修会上，Meta人工智能主管称人类是人工智能将取而代之的“智障” - The New York Times / At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+          "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+          "source": "New York Times",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-29T20:43:48Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5431,
+      "importance": 0.5431,
+      "importance_score": 0.5431,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8504,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-29T20:43:48Z",
+      "latest_at": "2026-12-29T21:19:43.786000Z",
+      "primary_item": {
+        "id": "fc828ea0ccac17c29df6ed460e521f7696eeee38",
+        "title": "在私人静修会上，Meta人工智能主管称人类是人工智能将取而代之的“智障” - The New York Times",
+        "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+        "source": "www.nytimes.com",
         "source_name": "Buzzing"
       }
     },
@@ -677,9 +554,18 @@
           "source_name": "NewsNow",
           "site_id": "newsnow",
           "published_at": "2026-12-29T14:16:35Z"
+        },
+        {
+          "id": "7b02e404ed5f54a80dfe56cf456b2ec0aa3e5c1d",
+          "title": "Google称攻击者复制了Gemini 4 Hydrogen和Carbon代码 / Unauthorized exfiltration from a testing environment",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-29T14:16:35Z"
         }
       ],
-      "source_count": 4,
+      "source_count": 5,
       "source_names": [
         "Hacker News · 24h最热",
         "blog.google",
@@ -721,19 +607,28 @@
           "source_name": "NewsNow",
           "site_id": "newsnow",
           "published_at": "2026-12-29T14:16:35Z"
+        },
+        {
+          "id": "7b02e404ed5f54a80dfe56cf456b2ec0aa3e5c1d",
+          "title": "Google称攻击者复制了Gemini 4 Hydrogen和Carbon代码 / Unauthorized exfiltration from a testing environment",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-29T14:16:35Z"
         }
       ],
-      "item_count": 4,
-      "duplicate_count": 4,
-      "score": 0.5627,
-      "importance": 0.5627,
-      "importance_score": 0.5627,
+      "item_count": 5,
+      "duplicate_count": 5,
+      "score": 0.5422,
+      "importance": 0.5422,
+      "importance_score": 0.5422,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8237,
-        "story_heat": 0.75
+        "recency": 0.5962,
+        "story_heat": 1.0
       },
       "category": "multi_source",
       "reasons": [
@@ -746,6 +641,160 @@
         "title": "谷歌称攻击者复制了 Gemini 4 Hydrogen 和 Carbon 的代码",
         "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
         "source": "blog.google",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_552ae6e7ac23",
+      "title": "黑客窃取 AI 模型代码，入侵 Google 系统",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
+      "primary_url": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
+      "source": "www.bloomberg.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "1d39e57330eae25cd3657691775352f6cf14ea48",
+          "title": "黑客窃取 AI 模型代码，入侵 Google 系统",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T23:11:41.493000Z"
+        },
+        {
+          "id": "5f7973187d154614f18a615e535b0d999df26565",
+          "title": "Google 系统遭黑客入侵，Gemini AI 模型代码被盗 - Bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T18:55:48.864000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "www.bloomberg.com"
+      ],
+      "items": [
+        {
+          "id": "1d39e57330eae25cd3657691775352f6cf14ea48",
+          "title": "黑客窃取 AI 模型代码，入侵 Google 系统",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T23:11:41.493000Z"
+        },
+        {
+          "id": "5f7973187d154614f18a615e535b0d999df26565",
+          "title": "Google 系统遭黑客入侵，Gemini AI 模型代码被盗 - Bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T18:55:48.864000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5336,
+      "importance": 0.5336,
+      "importance_score": 0.5336,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9282,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-29T18:55:48.864000Z",
+      "latest_at": "2026-12-29T23:11:41.493000Z",
+      "primary_item": {
+        "id": "1d39e57330eae25cd3657691775352f6cf14ea48",
+        "title": "黑客窃取 AI 模型代码，入侵 Google 系统",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
+        "source": "www.bloomberg.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_d9cebe1d8a4e",
+      "title": "Amodei、Altman、Musk和Zuckerberg将于2月9日出席国会AI听证会作证 - Axios",
+      "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
+      "primary_url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
+      "source": "www.axios.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "836cb9fd50520cfc14580d7b503d15b23d1ec0da",
+          "title": "Amodei、Altman、Musk和Zuckerberg将于2月9日出席国会AI听证会作证 - Axios",
+          "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
+          "source": "www.axios.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T22:23:53.797000Z"
+        },
+        {
+          "id": "76ab49c335a4b996c35f24d8166d5d07bbc7e7e4",
+          "title": "Amodei、Altman、Musk和Zuckerberg将于2月9日在国会举行的AI听证会上作证",
+          "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
+          "source": "www.axios.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T16:15:51.952000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "www.axios.com"
+      ],
+      "items": [
+        {
+          "id": "836cb9fd50520cfc14580d7b503d15b23d1ec0da",
+          "title": "Amodei、Altman、Musk和Zuckerberg将于2月9日出席国会AI听证会作证 - Axios",
+          "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
+          "source": "www.axios.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T22:23:53.797000Z"
+        },
+        {
+          "id": "76ab49c335a4b996c35f24d8166d5d07bbc7e7e4",
+          "title": "Amodei、Altman、Musk和Zuckerberg将于2月9日在国会举行的AI听证会上作证",
+          "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
+          "source": "www.axios.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T16:15:51.952000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.527,
+      "importance": 0.527,
+      "importance_score": 0.527,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.895,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-29T16:15:51.952000Z",
+      "latest_at": "2026-12-29T22:23:53.797000Z",
+      "primary_item": {
+        "id": "836cb9fd50520cfc14580d7b503d15b23d1ec0da",
+        "title": "Amodei、Altman、Musk和Zuckerberg将于2月9日出席国会AI听证会作证 - Axios",
+        "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
+        "source": "www.axios.com",
         "source_name": "Buzzing"
       }
     },
@@ -822,14 +871,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5619,
-      "importance": 0.5619,
-      "importance_score": 0.5619,
+      "score": 0.5164,
+      "importance": 0.5164,
+      "importance_score": 0.5164,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9447,
+        "recency": 0.7172,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -919,14 +968,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5598,
-      "importance": 0.5598,
-      "importance_score": 0.5598,
+      "score": 0.5143,
+      "importance": 0.5143,
+      "importance_score": 0.5143,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9339,
+        "recency": 0.7064,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -944,80 +993,81 @@
       }
     },
     {
-      "story_id": "story_799d7395d3f7",
-      "title": "克劳德保存的登录信息 / Claude Saved Logins",
-      "url": "https://www.producthunt.com/products/claude",
-      "primary_url": "https://www.producthunt.com/products/claude",
-      "source": "producthunt",
-      "source_name": "NewsNow",
+      "story_id": "story_123f8b6c96a2",
+      "title": "AI主导 Hacker News：所有头条故事都与AI有关，其中6条涉及Anthropic",
+      "url": "https://news.ycombinator.com/item?id=51109643",
+      "primary_url": "https://news.ycombinator.com/item?id=51109643",
+      "source": "news.ycombinator.com",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "e82e55106956e1e8109b1c813ddaf30fe943f487",
-          "title": "克劳德保存的登录信息 / Claude Saved Logins",
-          "url": "https://www.producthunt.com/products/claude",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-29T19:16:02.425000Z"
+          "id": "b6c3538fc5109e901d1c141e545e5a662db9d8b9",
+          "title": "AI主导 Hacker News：所有头条故事都与AI有关，其中6条涉及Anthropic",
+          "url": "https://news.ycombinator.com/item?id=51109643",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T20:47:41.288000Z"
         },
         {
-          "id": "a569fcd17f0b761aa849dcdab4656fd9f9f83ba6",
-          "title": "克劳德跨项目消息传递 / Claude Cross-Project Messaging",
-          "url": "https://www.producthunt.com/products/claude",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-28T21:00:42.474000Z"
+          "id": "2bc554fd0c19fb4907498fc8ed1c02cc11dd72b3",
+          "title": "AI主导 Hacker News：所有头条故事都与AI有关，其中6条涉及Anthropic / AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+          "url": "https://news.ycombinator.com/item?id=51109643",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-29T20:40:52Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "producthunt"
+        "Hacker News",
+        "news.ycombinator.com"
       ],
       "items": [
         {
-          "id": "e82e55106956e1e8109b1c813ddaf30fe943f487",
-          "title": "克劳德保存的登录信息 / Claude Saved Logins",
-          "url": "https://www.producthunt.com/products/claude",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-29T19:16:02.425000Z"
+          "id": "b6c3538fc5109e901d1c141e545e5a662db9d8b9",
+          "title": "AI主导 Hacker News：所有头条故事都与AI有关，其中6条涉及Anthropic",
+          "url": "https://news.ycombinator.com/item?id=51109643",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T20:47:41.288000Z"
         },
         {
-          "id": "a569fcd17f0b761aa849dcdab4656fd9f9f83ba6",
-          "title": "克劳德跨项目消息传递 / Claude Cross-Project Messaging",
-          "url": "https://www.producthunt.com/products/claude",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-28T21:00:42.474000Z"
+          "id": "2bc554fd0c19fb4907498fc8ed1c02cc11dd72b3",
+          "title": "AI主导 Hacker News：所有头条故事都与AI有关，其中6条涉及Anthropic / AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+          "url": "https://news.ycombinator.com/item?id=51109643",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-29T20:40:52Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5464,
-      "importance": 0.5464,
-      "importance_score": 0.5464,
+      "score": 0.5136,
+      "importance": 0.5136,
+      "importance_score": 0.5136,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9921,
+        "recency": 0.8282,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-28T21:00:42.474000Z",
-      "latest_at": "2026-12-29T19:16:02.425000Z",
+      "earliest_at": "2026-12-29T20:40:52Z",
+      "latest_at": "2026-12-29T20:47:41.288000Z",
       "primary_item": {
-        "id": "e82e55106956e1e8109b1c813ddaf30fe943f487",
-        "title": "克劳德保存的登录信息 / Claude Saved Logins",
-        "url": "https://www.producthunt.com/products/claude",
-        "source": "producthunt",
-        "source_name": "NewsNow"
+        "id": "b6c3538fc5109e901d1c141e545e5a662db9d8b9",
+        "title": "AI主导 Hacker News：所有头条故事都与AI有关，其中6条涉及Anthropic",
+        "url": "https://news.ycombinator.com/item?id=51109643",
+        "source": "news.ycombinator.com",
+        "source_name": "Buzzing"
       }
     },
     {
@@ -1093,14 +1143,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5442,
-      "importance": 0.5442,
-      "importance_score": 0.5442,
+      "score": 0.4987,
+      "importance": 0.4987,
+      "importance_score": 0.4987,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8558,
+        "recency": 0.6283,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1115,143 +1165,6 @@
         "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
         "source": "twitter.com",
         "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_316265e313d8",
-      "title": "人择：可怕、可怕、不好、坏的公司 / Anthropic: The Terrible, Horrible, No Good, Bad Company",
-      "url": "https://osano.ai/words/anthropic-is-evil",
-      "primary_url": "https://osano.ai/words/anthropic-is-evil",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "ce4529d53569fcf747d2e1f895b4aed1ed591675",
-          "title": "人择：可怕、可怕、不好、坏的公司 / Anthropic: The Terrible, Horrible, No Good, Bad Company",
-          "url": "https://osano.ai/words/anthropic-is-evil",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-29T18:35:08Z"
-        },
-        {
-          "id": "5c73d792aced80f76eecc983fc6b67eaf67b6b05",
-          "title": "人择：可怕、可怕、不好、坏的公司 / Anthropic: The Terrible, Horrible, No Good, Bad Company",
-          "url": "https://news.ycombinator.com/item?id=51107845",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-29T18:35:08Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "ce4529d53569fcf747d2e1f895b4aed1ed591675",
-          "title": "人择：可怕、可怕、不好、坏的公司 / Anthropic: The Terrible, Horrible, No Good, Bad Company",
-          "url": "https://osano.ai/words/anthropic-is-evil",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-29T18:35:08Z"
-        },
-        {
-          "id": "5c73d792aced80f76eecc983fc6b67eaf67b6b05",
-          "title": "人择：可怕、可怕、不好、坏的公司 / Anthropic: The Terrible, Horrible, No Good, Bad Company",
-          "url": "https://news.ycombinator.com/item?id=51107845",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-29T18:35:08Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5407,
-      "importance": 0.5407,
-      "importance_score": 0.5407,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9637,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-29T18:35:08Z",
-      "latest_at": "2026-12-29T18:35:08Z",
-      "primary_item": {
-        "id": "ce4529d53569fcf747d2e1f895b4aed1ed591675",
-        "title": "人择：可怕、可怕、不好、坏的公司 / Anthropic: The Terrible, Horrible, No Good, Bad Company",
-        "url": "https://osano.ai/words/anthropic-is-evil",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      }
-    },
-    {
-      "story_id": "story_6b42a4710a33",
-      "title": "算账别让 AI 瞎猜！谷歌用 ADK 和 MCP 管住数据中心供应链",
-      "url": "https://www.aibase.com/news/43162",
-      "primary_url": "https://www.aibase.com/news/43162",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "e2c8e2e20a6a20a1247085780470a76f8055a23e",
-          "title": "算账别让 AI 瞎猜！谷歌用 ADK 和 MCP 管住数据中心供应链",
-          "url": "https://www.aibase.com/news/43162",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T11:52:51.945932Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "e2c8e2e20a6a20a1247085780470a76f8055a23e",
-          "title": "算账别让 AI 瞎猜！谷歌用 ADK 和 MCP 管住数据中心供应链",
-          "url": "https://www.aibase.com/news/43162",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T11:52:51.945932Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7489,
-      "importance": 0.7489,
-      "importance_score": 0.7489,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.6843,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-29T11:52:51.945932Z",
-      "latest_at": "2026-12-29T11:52:51.945932Z",
-      "primary_item": {
-        "id": "e2c8e2e20a6a20a1247085780470a76f8055a23e",
-        "title": "算账别让 AI 瞎猜！谷歌用 ADK 和 MCP 管住数据中心供应链",
-        "url": "https://www.aibase.com/news/43162",
-        "source": "AIbase",
-        "source_name": "AIbase"
       }
     },
     {
@@ -1308,14 +1221,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5281,
-      "importance": 0.5281,
-      "importance_score": 0.5281,
+      "score": 0.4825,
+      "importance": 0.4825,
+      "importance_score": 0.4825,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9003,
+        "recency": 0.6727,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1385,14 +1298,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5258,
-      "importance": 0.5258,
-      "importance_score": 0.5258,
+      "score": 0.4803,
+      "importance": 0.4803,
+      "importance_score": 0.4803,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8891,
+        "recency": 0.6616,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1406,6 +1319,375 @@
         "title": "谷歌称黑客在圣诞节期间窃取了与 Gemini AI 模型相关的代码 - The Guardian",
         "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
         "source": "www.theguardian.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_a7b7571bad22",
+      "title": "Anthropic 已经迷失方向",
+      "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+      "primary_url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+      "source": "garymarcus.substack.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "752a50b2ef5396f2cac817f0dc9fa2415a578490",
+          "title": "Anthropic 已经迷失方向",
+          "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+          "source": "garymarcus.substack.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T16:32:07.352000Z"
+        },
+        {
+          "id": "a8ae5b3d7e80c00864f40c9f7a9b01469dee39f6",
+          "title": "Anthropic 已经迷失方向 / Anthropic has lost the plot",
+          "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-29T10:49:54Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "garymarcus.substack.com"
+      ],
+      "items": [
+        {
+          "id": "752a50b2ef5396f2cac817f0dc9fa2415a578490",
+          "title": "Anthropic 已经迷失方向",
+          "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+          "source": "garymarcus.substack.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T16:32:07.352000Z"
+        },
+        {
+          "id": "a8ae5b3d7e80c00864f40c9f7a9b01469dee39f6",
+          "title": "Anthropic 已经迷失方向 / Anthropic has lost the plot",
+          "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-29T10:49:54Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.4781,
+      "importance": 0.4781,
+      "importance_score": 0.4781,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.6507,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-29T10:49:54Z",
+      "latest_at": "2026-12-29T16:32:07.352000Z",
+      "primary_item": {
+        "id": "752a50b2ef5396f2cac817f0dc9fa2415a578490",
+        "title": "Anthropic 已经迷失方向",
+        "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+        "source": "garymarcus.substack.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_711573dcb633",
+      "title": "Anthropic 移除会在后台扫描用户设备的 Claude 功能",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "primary_url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "www.theverge.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "337a9c8d55bc30620bbb0ebbaa5921baf479591a",
+          "title": "Anthropic 移除会在后台扫描用户设备的 Claude 功能",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "source": "www.theverge.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T13:03:52.546000Z"
+        },
+        {
+          "id": "302bdc49a7fc0771996b37049ff2be87a6e8b460",
+          "title": "Anthropic 移除会在后台扫描用户设备的 Claude 功能 / Anthropic removes Claude feature that silently scanned your devices",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-29T11:12:53Z"
+        },
+        {
+          "id": "b06ce9ceb71098fec0052b14f42deb04b8d7bd5a",
+          "title": "Anthropic 删除了 Claude 静默扫描您设备的功能 / Anthropic removes Claude feature that silently scanned your devices",
+          "url": "https://news.ycombinator.com/item?id=51101985",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-29T11:12:53Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews",
+        "www.theverge.com"
+      ],
+      "items": [
+        {
+          "id": "337a9c8d55bc30620bbb0ebbaa5921baf479591a",
+          "title": "Anthropic 移除会在后台扫描用户设备的 Claude 功能",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "source": "www.theverge.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T13:03:52.546000Z"
+        },
+        {
+          "id": "302bdc49a7fc0771996b37049ff2be87a6e8b460",
+          "title": "Anthropic 移除会在后台扫描用户设备的 Claude 功能 / Anthropic removes Claude feature that silently scanned your devices",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-29T11:12:53Z"
+        },
+        {
+          "id": "b06ce9ceb71098fec0052b14f42deb04b8d7bd5a",
+          "title": "Anthropic 删除了 Claude 静默扫描您设备的功能 / Anthropic removes Claude feature that silently scanned your devices",
+          "url": "https://news.ycombinator.com/item?id=51101985",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-29T11:12:53Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.4742,
+      "importance": 0.4742,
+      "importance_score": 0.4742,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.5061,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-29T11:12:53Z",
+      "latest_at": "2026-12-29T13:03:52.546000Z",
+      "primary_item": {
+        "id": "337a9c8d55bc30620bbb0ebbaa5921baf479591a",
+        "title": "Anthropic 移除会在后台扫描用户设备的 Claude 功能",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+        "source": "www.theverge.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_cd103dbeb6bf",
+      "title": "索尼更新 PlayStation 隐私政策，加入用户无法选择退出的 AI 规则",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "primary_url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "source": "www.notebookcheck.net",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "ad2c364df0d9b1dcbd58e2b984f69ec397e2f65c",
+          "title": "索尼更新 PlayStation 隐私政策，加入用户无法选择退出的 AI 规则",
+          "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+          "source": "www.notebookcheck.net",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T12:47:34.660000Z"
+        },
+        {
+          "id": "78df462afc0994dcbb18c0a43cb9e3066f9d109b",
+          "title": "索尼更新 PlayStation 隐私政策，加入用户无法选择退出的 AI 规则 / Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+          "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-29T11:37:46Z"
+        },
+        {
+          "id": "f987e146482c56f012b705ed3f5634b29b43cbc8",
+          "title": "索尼更新 PlayStation 隐私政策，人工智能规则用户无法选择退出 / Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+          "url": "https://news.ycombinator.com/item?id=51102198",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-29T11:37:46Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews",
+        "www.notebookcheck.net"
+      ],
+      "items": [
+        {
+          "id": "ad2c364df0d9b1dcbd58e2b984f69ec397e2f65c",
+          "title": "索尼更新 PlayStation 隐私政策，加入用户无法选择退出的 AI 规则",
+          "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+          "source": "www.notebookcheck.net",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T12:47:34.660000Z"
+        },
+        {
+          "id": "78df462afc0994dcbb18c0a43cb9e3066f9d109b",
+          "title": "索尼更新 PlayStation 隐私政策，加入用户无法选择退出的 AI 规则 / Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+          "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-29T11:37:46Z"
+        },
+        {
+          "id": "f987e146482c56f012b705ed3f5634b29b43cbc8",
+          "title": "索尼更新 PlayStation 隐私政策，人工智能规则用户无法选择退出 / Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+          "url": "https://news.ycombinator.com/item?id=51102198",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-29T11:37:46Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.472,
+      "importance": 0.472,
+      "importance_score": 0.472,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.4948,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-29T11:37:46Z",
+      "latest_at": "2026-12-29T12:47:34.660000Z",
+      "primary_item": {
+        "id": "ad2c364df0d9b1dcbd58e2b984f69ec397e2f65c",
+        "title": "索尼更新 PlayStation 隐私政策，加入用户无法选择退出的 AI 规则",
+        "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+        "source": "www.notebookcheck.net",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_29fab4f810db",
+      "title": "Show HN: Trapman——面向 ARTEX 等 AI 攻击代理的无尽蜜罐迷宫",
+      "url": "https://github.com/colombo-77/trapman",
+      "primary_url": "https://github.com/colombo-77/trapman",
+      "source": "github.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "5ec4ae90cd0a72ea4cd23498ace1e401dd63648d",
+          "title": "Show HN: Trapman——面向 ARTEX 等 AI 攻击代理的无尽蜜罐迷宫",
+          "url": "https://github.com/colombo-77/trapman",
+          "source": "github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T11:43:39.711000Z"
+        },
+        {
+          "id": "5ab2750ea34580aaad52c6924d813cf9e20663b8",
+          "title": "Show HN: Trapman——面向 ARTEX 等 AI 攻击代理的无尽蜜罐迷宫 / Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+          "url": "https://github.com/colombo-77/trapman",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-29T11:30:35Z"
+        },
+        {
+          "id": "ec4729844fe944d757cb2c55d377ea2929611795",
+          "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+          "url": "https://news.ycombinator.com/item?id=51102137",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-29T11:30:35Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "github.com",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "5ec4ae90cd0a72ea4cd23498ace1e401dd63648d",
+          "title": "Show HN: Trapman——面向 ARTEX 等 AI 攻击代理的无尽蜜罐迷宫",
+          "url": "https://github.com/colombo-77/trapman",
+          "source": "github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T11:43:39.711000Z"
+        },
+        {
+          "id": "5ab2750ea34580aaad52c6924d813cf9e20663b8",
+          "title": "Show HN: Trapman——面向 ARTEX 等 AI 攻击代理的无尽蜜罐迷宫 / Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+          "url": "https://github.com/colombo-77/trapman",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-29T11:30:35Z"
+        },
+        {
+          "id": "ec4729844fe944d757cb2c55d377ea2929611795",
+          "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+          "url": "https://news.ycombinator.com/item?id=51102137",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-29T11:30:35Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.4631,
+      "importance": 0.4631,
+      "importance_score": 0.4631,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.4504,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-29T11:30:35Z",
+      "latest_at": "2026-12-29T11:43:39.711000Z",
+      "primary_item": {
+        "id": "5ec4ae90cd0a72ea4cd23498ace1e401dd63648d",
+        "title": "Show HN: Trapman——面向 ARTEX 等 AI 攻击代理的无尽蜜罐迷宫",
+        "url": "https://github.com/colombo-77/trapman",
+        "source": "github.com",
         "source_name": "Buzzing"
       }
     },
@@ -1463,14 +1745,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5258,
-      "importance": 0.5258,
-      "importance_score": 0.5258,
+      "score": 0.4803,
+      "importance": 0.4803,
+      "importance_score": 0.4803,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8891,
+        "recency": 0.6616,
         "story_heat": 0.25
       },
       "category": "watch",
