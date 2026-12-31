@@ -1,8 +1,128 @@
 {
-  "generated_at": "2026-12-30T21:44:32.749667Z",
+  "generated_at": "2026-12-31T02:03:24.193835Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
+    {
+      "story_id": "story_3fd9c8253be0",
+      "title": "130万亿token与10万个样本之差:SpaceX被曝借Claude训练Grok，马斯克斥报道撒谎",
+      "url": "https://www.aibase.com/news/43199",
+      "primary_url": "https://www.aibase.com/news/43199",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "fee07146fb6222aba854a38efee310b14401d9c7",
+          "title": "130万亿token与10万个样本之差:SpaceX被曝借Claude训练Grok，马斯克斥报道撒谎",
+          "url": "https://www.aibase.com/news/43199",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-31T02:03:24.193835Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "fee07146fb6222aba854a38efee310b14401d9c7",
+          "title": "130万亿token与10万个样本之差:SpaceX被曝借Claude训练Grok，马斯克斥报道撒谎",
+          "url": "https://www.aibase.com/news/43199",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-31T02:03:24.193835Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-31T02:03:24.193835Z",
+      "latest_at": "2026-12-31T02:03:24.193835Z",
+      "primary_item": {
+        "id": "fee07146fb6222aba854a38efee310b14401d9c7",
+        "title": "130万亿token与10万个样本之差:SpaceX被曝借Claude训练Grok，马斯克斥报道撒谎",
+        "url": "https://www.aibase.com/news/43199",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_bdc5870282e9",
+      "title": "受够文档里的 Gemini 弹窗?三步隐藏 Google Workspace AI 界面",
+      "url": "https://www.aibase.com/news/43198",
+      "primary_url": "https://www.aibase.com/news/43198",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "9474be2b59d12787804a66992001a593e5fd5ca6",
+          "title": "受够文档里的 Gemini 弹窗?三步隐藏 Google Workspace AI 界面",
+          "url": "https://www.aibase.com/news/43198",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-31T02:03:24.193835Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "9474be2b59d12787804a66992001a593e5fd5ca6",
+          "title": "受够文档里的 Gemini 弹窗?三步隐藏 Google Workspace AI 界面",
+          "url": "https://www.aibase.com/news/43198",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-31T02:03:24.193835Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-31T02:03:24.193835Z",
+      "latest_at": "2026-12-31T02:03:24.193835Z",
+      "primary_item": {
+        "id": "9474be2b59d12787804a66992001a593e5fd5ca6",
+        "title": "受够文档里的 Gemini 弹窗?三步隐藏 Google Workspace AI 界面",
+        "url": "https://www.aibase.com/news/43198",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
     {
       "story_id": "story_edee93f30c08",
       "title": "编码代理、自动化和 Git 底层：2026 年热门博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026",
@@ -38,14 +158,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8131,
-      "importance": 0.8131,
-      "importance_score": 0.8131,
+      "score": 0.7772,
+      "importance": 0.7772,
+      "importance_score": 0.7772,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7607,
+        "recency": 0.581,
         "story_heat": 0.0
       },
       "category": "official",
@@ -65,21 +185,21 @@
       }
     },
     {
-      "story_id": "story_5929ff6e5c6f",
-      "title": "AI日报：阿里Qwen-Audio-4语音三模型齐发；豆包工作\"创作\"入口上线；字节Seed推出世界模型SeedWorld 1.0 Preview",
-      "url": "https://www.aibase.com/news/43194",
-      "primary_url": "https://www.aibase.com/news/43194",
+      "story_id": "story_5b4fceaddf8f",
+      "title": "微软AI CEO苏莱曼发2027年15项预测，涉自维持智能体与超10万台人形机器人",
+      "url": "https://www.aibase.com/news/43200",
+      "primary_url": "https://www.aibase.com/news/43200",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "d37d4eb9adc7467197ca7c860703d140392b190f",
-          "title": "AI日报：阿里Qwen-Audio-4语音三模型齐发；豆包工作\"创作\"入口上线；字节Seed推出世界模型SeedWorld 1.0 Preview",
-          "url": "https://www.aibase.com/news/43194",
+          "id": "e2c7341a243dbe1b3ace2abcbd43062745e5042e",
+          "title": "微软AI CEO苏莱曼发2027年15项预测，涉自维持智能体与超10万台人形机器人",
+          "url": "https://www.aibase.com/news/43200",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-30T15:41:23.557852Z"
+          "published_at": "2026-12-31T02:03:24.193835Z"
         }
       ],
       "source_count": 1,
@@ -88,25 +208,25 @@
       ],
       "items": [
         {
-          "id": "d37d4eb9adc7467197ca7c860703d140392b190f",
-          "title": "AI日报：阿里Qwen-Audio-4语音三模型齐发；豆包工作\"创作\"入口上线；字节Seed推出世界模型SeedWorld 1.0 Preview",
-          "url": "https://www.aibase.com/news/43194",
+          "id": "e2c7341a243dbe1b3ace2abcbd43062745e5042e",
+          "title": "微软AI CEO苏莱曼发2027年15项预测，涉自维持智能体与超10万台人形机器人",
+          "url": "https://www.aibase.com/news/43200",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-30T15:41:23.557852Z"
+          "published_at": "2026-12-31T02:03:24.193835Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7616,
-      "importance": 0.7616,
-      "importance_score": 0.7616,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7478,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -114,32 +234,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-30T15:41:23.557852Z",
-      "latest_at": "2026-12-30T15:41:23.557852Z",
+      "earliest_at": "2026-12-31T02:03:24.193835Z",
+      "latest_at": "2026-12-31T02:03:24.193835Z",
       "primary_item": {
-        "id": "d37d4eb9adc7467197ca7c860703d140392b190f",
-        "title": "AI日报：阿里Qwen-Audio-4语音三模型齐发；豆包工作\"创作\"入口上线；字节Seed推出世界模型SeedWorld 1.0 Preview",
-        "url": "https://www.aibase.com/news/43194",
+        "id": "e2c7341a243dbe1b3ace2abcbd43062745e5042e",
+        "title": "微软AI CEO苏莱曼发2027年15项预测，涉自维持智能体与超10万台人形机器人",
+        "url": "https://www.aibase.com/news/43200",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_1ab7b0c72933",
-      "title": "千问发布Qwen-Image-3.5:百轮编辑像素级一致，10张参考图融合",
-      "url": "https://www.aibase.com/news/43193",
-      "primary_url": "https://www.aibase.com/news/43193",
+      "story_id": "story_08292b9b5912",
+      "title": "拆书扫描训 AI，Meta 与 Anthropic 版权争议再起",
+      "url": "https://www.aibase.com/news/43203",
+      "primary_url": "https://www.aibase.com/news/43203",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "b22bf5f1709788da6cdd1f75662b85ae4a1df589",
-          "title": "千问发布Qwen-Image-3.5:百轮编辑像素级一致，10张参考图融合",
-          "url": "https://www.aibase.com/news/43193",
+          "id": "11bf1767245dab43a0dbbdb59a9962b09cb43bdd",
+          "title": "拆书扫描训 AI，Meta 与 Anthropic 版权争议再起",
+          "url": "https://www.aibase.com/news/43203",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-30T15:41:23.557852Z"
+          "published_at": "2026-12-31T02:03:24.193835Z"
         }
       ],
       "source_count": 1,
@@ -148,25 +268,25 @@
       ],
       "items": [
         {
-          "id": "b22bf5f1709788da6cdd1f75662b85ae4a1df589",
-          "title": "千问发布Qwen-Image-3.5:百轮编辑像素级一致，10张参考图融合",
-          "url": "https://www.aibase.com/news/43193",
+          "id": "11bf1767245dab43a0dbbdb59a9962b09cb43bdd",
+          "title": "拆书扫描训 AI，Meta 与 Anthropic 版权争议再起",
+          "url": "https://www.aibase.com/news/43203",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-30T15:41:23.557852Z"
+          "published_at": "2026-12-31T02:03:24.193835Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7616,
-      "importance": 0.7616,
-      "importance_score": 0.7616,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7478,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -174,32 +294,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-30T15:41:23.557852Z",
-      "latest_at": "2026-12-30T15:41:23.557852Z",
+      "earliest_at": "2026-12-31T02:03:24.193835Z",
+      "latest_at": "2026-12-31T02:03:24.193835Z",
       "primary_item": {
-        "id": "b22bf5f1709788da6cdd1f75662b85ae4a1df589",
-        "title": "千问发布Qwen-Image-3.5:百轮编辑像素级一致，10张参考图融合",
-        "url": "https://www.aibase.com/news/43193",
+        "id": "11bf1767245dab43a0dbbdb59a9962b09cb43bdd",
+        "title": "拆书扫描训 AI，Meta 与 Anthropic 版权争议再起",
+        "url": "https://www.aibase.com/news/43203",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_502f42073394",
-      "title": "开源三个月下载超50万次，网易有道AI同传成语音AI基础设施",
-      "url": "https://www.aibase.com/news/43195",
-      "primary_url": "https://www.aibase.com/news/43195",
+      "story_id": "story_1f5e61254ff7",
+      "title": "相隔 12 天就“变笨”？GPT-6.3 Astra 被曝疑似暗中降智",
+      "url": "https://www.aibase.com/news/43196",
+      "primary_url": "https://www.aibase.com/news/43196",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "188c33a4c80c5168ca01cd3e057572d75acd8851",
-          "title": "开源三个月下载超50万次，网易有道AI同传成语音AI基础设施",
-          "url": "https://www.aibase.com/news/43195",
+          "id": "ff1e097d0ad654067a570ced570a63950733fc55",
+          "title": "相隔 12 天就“变笨”？GPT-6.3 Astra 被曝疑似暗中降智",
+          "url": "https://www.aibase.com/news/43196",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-30T15:41:23.557852Z"
+          "published_at": "2026-12-31T02:03:24.193835Z"
         }
       ],
       "source_count": 1,
@@ -208,25 +328,25 @@
       ],
       "items": [
         {
-          "id": "188c33a4c80c5168ca01cd3e057572d75acd8851",
-          "title": "开源三个月下载超50万次，网易有道AI同传成语音AI基础设施",
-          "url": "https://www.aibase.com/news/43195",
+          "id": "ff1e097d0ad654067a570ced570a63950733fc55",
+          "title": "相隔 12 天就“变笨”？GPT-6.3 Astra 被曝疑似暗中降智",
+          "url": "https://www.aibase.com/news/43196",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-30T15:41:23.557852Z"
+          "published_at": "2026-12-31T02:03:24.193835Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7616,
-      "importance": 0.7616,
-      "importance_score": 0.7616,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7478,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -234,32 +354,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-30T15:41:23.557852Z",
-      "latest_at": "2026-12-30T15:41:23.557852Z",
+      "earliest_at": "2026-12-31T02:03:24.193835Z",
+      "latest_at": "2026-12-31T02:03:24.193835Z",
       "primary_item": {
-        "id": "188c33a4c80c5168ca01cd3e057572d75acd8851",
-        "title": "开源三个月下载超50万次，网易有道AI同传成语音AI基础设施",
-        "url": "https://www.aibase.com/news/43195",
+        "id": "ff1e097d0ad654067a570ced570a63950733fc55",
+        "title": "相隔 12 天就“变笨”？GPT-6.3 Astra 被曝疑似暗中降智",
+        "url": "https://www.aibase.com/news/43196",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_6b911d16fe02",
-      "title": "桥水创始人达利欧警告 AI 如\"新物种\"：人类或不再是进化顶端，关键仍看人性",
-      "url": "https://www.aibase.com/news/43192",
-      "primary_url": "https://www.aibase.com/news/43192",
+      "story_id": "story_d9982636e698",
+      "title": "被曝拿 Claude 练 Grok 超一年，马斯克怒斥《纽约时报》最垃圾",
+      "url": "https://www.aibase.com/news/43197",
+      "primary_url": "https://www.aibase.com/news/43197",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "d7c1910e237ded5973b6be2d1feff88885a5d816",
-          "title": "桥水创始人达利欧警告 AI 如\"新物种\"：人类或不再是进化顶端，关键仍看人性",
-          "url": "https://www.aibase.com/news/43192",
+          "id": "ea1e78abe9ceb4f7109f0bdb4ffb04de6fd647ab",
+          "title": "被曝拿 Claude 练 Grok 超一年，马斯克怒斥《纽约时报》最垃圾",
+          "url": "https://www.aibase.com/news/43197",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-30T15:36:23.557852Z"
+          "published_at": "2026-12-31T02:03:24.193835Z"
         }
       ],
       "source_count": 1,
@@ -268,25 +388,25 @@
       ],
       "items": [
         {
-          "id": "d7c1910e237ded5973b6be2d1feff88885a5d816",
-          "title": "桥水创始人达利欧警告 AI 如\"新物种\"：人类或不再是进化顶端，关键仍看人性",
-          "url": "https://www.aibase.com/news/43192",
+          "id": "ea1e78abe9ceb4f7109f0bdb4ffb04de6fd647ab",
+          "title": "被曝拿 Claude 练 Grok 超一年，马斯克怒斥《纽约时报》最垃圾",
+          "url": "https://www.aibase.com/news/43197",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-30T15:36:23.557852Z"
+          "published_at": "2026-12-31T02:03:24.193835Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7609,
-      "importance": 0.7609,
-      "importance_score": 0.7609,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7443,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -294,12 +414,132 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-30T15:36:23.557852Z",
-      "latest_at": "2026-12-30T15:36:23.557852Z",
+      "earliest_at": "2026-12-31T02:03:24.193835Z",
+      "latest_at": "2026-12-31T02:03:24.193835Z",
       "primary_item": {
-        "id": "d7c1910e237ded5973b6be2d1feff88885a5d816",
-        "title": "桥水创始人达利欧警告 AI 如\"新物种\"：人类或不再是进化顶端，关键仍看人性",
-        "url": "https://www.aibase.com/news/43192",
+        "id": "ea1e78abe9ceb4f7109f0bdb4ffb04de6fd647ab",
+        "title": "被曝拿 Claude 练 Grok 超一年，马斯克怒斥《纽约时报》最垃圾",
+        "url": "https://www.aibase.com/news/43197",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_07a34e6ec0f2",
+      "title": "谷歌刚丢代码，Anthropic 也拦下多起 AI 入侵企图",
+      "url": "https://www.aibase.com/news/43201",
+      "primary_url": "https://www.aibase.com/news/43201",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "6d16359f0ca275ee9b2b2e525b79daf2cc771e07",
+          "title": "谷歌刚丢代码，Anthropic 也拦下多起 AI 入侵企图",
+          "url": "https://www.aibase.com/news/43201",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-31T02:03:24.193835Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "6d16359f0ca275ee9b2b2e525b79daf2cc771e07",
+          "title": "谷歌刚丢代码，Anthropic 也拦下多起 AI 入侵企图",
+          "url": "https://www.aibase.com/news/43201",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-31T02:03:24.193835Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-31T02:03:24.193835Z",
+      "latest_at": "2026-12-31T02:03:24.193835Z",
+      "primary_item": {
+        "id": "6d16359f0ca275ee9b2b2e525b79daf2cc771e07",
+        "title": "谷歌刚丢代码，Anthropic 也拦下多起 AI 入侵企图",
+        "url": "https://www.aibase.com/news/43201",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_bbb95b7f4bec",
+      "title": "韩国发布紧急指南，允许公务员在特定情况下挂断AI代理电话",
+      "url": "https://www.aibase.com/news/43202",
+      "primary_url": "https://www.aibase.com/news/43202",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "24244d62415d6384b5e2808353e6467b460b14ba",
+          "title": "韩国发布紧急指南，允许公务员在特定情况下挂断AI代理电话",
+          "url": "https://www.aibase.com/news/43202",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-31T02:03:24.193835Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "24244d62415d6384b5e2808353e6467b460b14ba",
+          "title": "韩国发布紧急指南，允许公务员在特定情况下挂断AI代理电话",
+          "url": "https://www.aibase.com/news/43202",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-31T02:03:24.193835Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-31T02:03:24.193835Z",
+      "latest_at": "2026-12-31T02:03:24.193835Z",
+      "primary_item": {
+        "id": "24244d62415d6384b5e2808353e6467b460b14ba",
+        "title": "韩国发布紧急指南，允许公务员在特定情况下挂断AI代理电话",
+        "url": "https://www.aibase.com/news/43202",
         "source": "AIbase",
         "source_name": "AIbase"
       }
@@ -432,14 +672,14 @@
       ],
       "item_count": 6,
       "duplicate_count": 6,
-      "score": 0.6061,
-      "importance": 0.6061,
-      "importance_score": 0.6061,
+      "score": 0.5701,
+      "importance": 0.5701,
+      "importance_score": 0.5701,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9154,
+        "recency": 0.7357,
         "story_heat": 1.0
       },
       "category": "multi_source",
@@ -453,6 +693,103 @@
         "title": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok",
         "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
         "source": "www.nytimes.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_8732c0572849",
+      "title": "没人想要这样的 AI 未来",
+      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "primary_url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "source": "www.natesilver.net",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "f3357f13eaecfc1409e6d03bd2af8a6aefad489b",
+          "title": "没人想要这样的 AI 未来",
+          "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+          "source": "www.natesilver.net",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-30T22:06:40.605000Z"
+        },
+        {
+          "id": "b5d084c7f8b1c0771d397c9408b8704a1df22492",
+          "title": "没人想要这样的 AI 未来 / Nobody asked for this AI future",
+          "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-30T20:14:05Z"
+        },
+        {
+          "id": "9c14337e5b2e5f16bd39c768e76ee545864c7722",
+          "title": "没有人要求人工智能的未来 / Nobody asked for this AI future",
+          "url": "https://news.ycombinator.com/item?id=51123733",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-30T20:14:05Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews",
+        "www.natesilver.net"
+      ],
+      "items": [
+        {
+          "id": "f3357f13eaecfc1409e6d03bd2af8a6aefad489b",
+          "title": "没人想要这样的 AI 未来",
+          "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+          "source": "www.natesilver.net",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-30T22:06:40.605000Z"
+        },
+        {
+          "id": "b5d084c7f8b1c0771d397c9408b8704a1df22492",
+          "title": "没人想要这样的 AI 未来 / Nobody asked for this AI future",
+          "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-30T20:14:05Z"
+        },
+        {
+          "id": "9c14337e5b2e5f16bd39c768e76ee545864c7722",
+          "title": "没有人要求人工智能的未来 / Nobody asked for this AI future",
+          "url": "https://news.ycombinator.com/item?id=51123733",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-30T20:14:05Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5401,
+      "importance": 0.5401,
+      "importance_score": 0.5401,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8356,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-30T20:14:05Z",
+      "latest_at": "2026-12-30T22:06:40.605000Z",
+      "primary_item": {
+        "id": "f3357f13eaecfc1409e6d03bd2af8a6aefad489b",
+        "title": "没人想要这样的 AI 未来",
+        "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+        "source": "www.natesilver.net",
         "source_name": "Buzzing"
       }
     },
@@ -528,14 +865,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5628,
-      "importance": 0.5628,
-      "importance_score": 0.5628,
+      "score": 0.5268,
+      "importance": 0.5268,
+      "importance_score": 0.5268,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9489,
+        "recency": 0.7691,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -625,14 +962,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5544,
-      "importance": 0.5544,
-      "importance_score": 0.5544,
+      "score": 0.5184,
+      "importance": 0.5184,
+      "importance_score": 0.5184,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9069,
+        "recency": 0.7271,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -647,6 +984,161 @@
         "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30",
         "source": "Hacker News · 24h最热",
         "source_name": "Zeli"
+      }
+    },
+    {
+      "story_id": "story_531da886a30c",
+      "title": "Meta AI 负责人 Alexandr Wang 的挑衅性言论引发网络风暴 - Business Insider",
+      "url": "https://www.businessinsider.com/alexandr-wangs-r-word-ai-remarks-critics-defenders-debate-2026-12",
+      "primary_url": "https://www.businessinsider.com/alexandr-wangs-r-word-ai-remarks-critics-defenders-debate-2026-12",
+      "source": "www.businessinsider.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "e7faa2f5c1a7fa1fc05ddc17bd4ac0d71479bb35",
+          "title": "Meta AI 负责人 Alexandr Wang 的挑衅性言论引发网络风暴 - Business Insider",
+          "url": "https://www.businessinsider.com/alexandr-wangs-r-word-ai-remarks-critics-defenders-debate-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-30T22:22:42.388000Z"
+        },
+        {
+          "id": "897dc80a726b7ba8e6019843464486fea20d7362",
+          "title": "Meta AI 负责人 Alexandr Wang 的挑衅性言论引发网络风暴 - Business Insider / Meta AI chief Alexandr Wang’s provocative remarks set off an online firestorm",
+          "url": "https://www.businessinsider.com/alexandr-wangs-r-word-ai-remarks-critics-defenders-debate-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-30T18:04:04Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Business Insider",
+        "www.businessinsider.com"
+      ],
+      "items": [
+        {
+          "id": "e7faa2f5c1a7fa1fc05ddc17bd4ac0d71479bb35",
+          "title": "Meta AI 负责人 Alexandr Wang 的挑衅性言论引发网络风暴 - Business Insider",
+          "url": "https://www.businessinsider.com/alexandr-wangs-r-word-ai-remarks-critics-defenders-debate-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-30T22:22:42.388000Z"
+        },
+        {
+          "id": "897dc80a726b7ba8e6019843464486fea20d7362",
+          "title": "Meta AI 负责人 Alexandr Wang 的挑衅性言论引发网络风暴 - Business Insider / Meta AI chief Alexandr Wang’s provocative remarks set off an online firestorm",
+          "url": "https://www.businessinsider.com/alexandr-wangs-r-word-ai-remarks-critics-defenders-debate-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-30T18:04:04Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5173,
+      "importance": 0.5173,
+      "importance_score": 0.5173,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8467,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-30T18:04:04Z",
+      "latest_at": "2026-12-30T22:22:42.388000Z",
+      "primary_item": {
+        "id": "e7faa2f5c1a7fa1fc05ddc17bd4ac0d71479bb35",
+        "title": "Meta AI 负责人 Alexandr Wang 的挑衅性言论引发网络风暴 - Business Insider",
+        "url": "https://www.businessinsider.com/alexandr-wangs-r-word-ai-remarks-critics-defenders-debate-2026-12",
+        "source": "www.businessinsider.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_ffe8a7607a1f",
+      "title": "美国国家安全局警告：人工智能威胁企业广泛使用的加密标准（赠阅文章）",
+      "url": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html?unlocked_article_code=1.b1E.VDf6.11aM9d5Kgplh&smid=url-share",
+      "primary_url": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html?unlocked_article_code=1.b1E.VDf6.11aM9d5Kgplh&smid=url-share",
+      "source": "www.nytimes.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "ebd6580a3d019ac93207635663e588aac8857e6e",
+          "title": "美国国家安全局警告：人工智能威胁企业广泛使用的加密标准（赠阅文章）",
+          "url": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html?unlocked_article_code=1.b1E.VDf6.11aM9d5Kgplh&smid=url-share",
+          "source": "www.nytimes.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-31T01:02:44.190000Z"
+        },
+        {
+          "id": "93c997abc849bacab386633caf5c20feac47bc8b",
+          "title": "美国国家安全局警告：人工智能威胁企业广泛使用的加密标准 - The New York Times",
+          "url": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html",
+          "source": "www.nytimes.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-30T23:10:33.889000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "www.nytimes.com"
+      ],
+      "items": [
+        {
+          "id": "ebd6580a3d019ac93207635663e588aac8857e6e",
+          "title": "美国国家安全局警告：人工智能威胁企业广泛使用的加密标准（赠阅文章）",
+          "url": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html?unlocked_article_code=1.b1E.VDf6.11aM9d5Kgplh&smid=url-share",
+          "source": "www.nytimes.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-31T01:02:44.190000Z"
+        },
+        {
+          "id": "93c997abc849bacab386633caf5c20feac47bc8b",
+          "title": "美国国家安全局警告：人工智能威胁企业广泛使用的加密标准 - The New York Times",
+          "url": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html",
+          "source": "www.nytimes.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-30T23:10:33.889000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5396,
+      "importance": 0.5396,
+      "importance_score": 0.5396,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9579,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-30T23:10:33.889000Z",
+      "latest_at": "2026-12-31T01:02:44.190000Z",
+      "primary_item": {
+        "id": "ebd6580a3d019ac93207635663e588aac8857e6e",
+        "title": "美国国家安全局警告：人工智能威胁企业广泛使用的加密标准（赠阅文章）",
+        "url": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html?unlocked_article_code=1.b1E.VDf6.11aM9d5Kgplh&smid=url-share",
+        "source": "www.nytimes.com",
+        "source_name": "Buzzing"
       }
     },
     {
@@ -722,14 +1214,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5405,
-      "importance": 0.5405,
-      "importance_score": 0.5405,
+      "score": 0.5046,
+      "importance": 0.5046,
+      "importance_score": 0.5046,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8376,
+        "recency": 0.6578,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -800,14 +1292,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.54,
-      "importance": 0.54,
-      "importance_score": 0.54,
+      "score": 0.504,
+      "importance": 0.504,
+      "importance_score": 0.504,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9599,
+        "recency": 0.7802,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -877,14 +1369,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5244,
-      "importance": 0.5244,
-      "importance_score": 0.5244,
+      "score": 0.4885,
+      "importance": 0.4885,
+      "importance_score": 0.4885,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8821,
+        "recency": 0.7023,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -954,14 +1446,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5222,
-      "importance": 0.5222,
-      "importance_score": 0.5222,
+      "score": 0.4863,
+      "importance": 0.4863,
+      "importance_score": 0.4863,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.871,
+        "recency": 0.6913,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -979,683 +1471,62 @@
       }
     },
     {
-      "story_id": "story_774f7412d1a3",
-      "title": "人工智能记住了互联网。那不是情报。 – Yann LeCun [视频] / AI Memorized the Internet. That's Not Intelligence. – Yann LeCun [video]",
-      "url": "https://www.youtube.com/watch?v=HjKRaty1dU4",
-      "primary_url": "https://www.youtube.com/watch?v=HjKRaty1dU4",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
+      "story_id": "story_5929ff6e5c6f",
+      "title": "AI日报：阿里Qwen-Audio-4语音三模型齐发；豆包工作\"创作\"入口上线；字节Seed推出世界模型SeedWorld 1.0 Preview",
+      "url": "https://www.aibase.com/news/43194",
+      "primary_url": "https://www.aibase.com/news/43194",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "1489950c3672ae658b33536f805bd35b6e870623",
-          "title": "人工智能记住了互联网。那不是情报。 – Yann LeCun [视频] / AI Memorized the Internet. That's Not Intelligence. – Yann LeCun [video]",
-          "url": "https://www.youtube.com/watch?v=HjKRaty1dU4",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-30T20:20:51Z"
-        },
-        {
-          "id": "dc15ca7448a9e2c7f6d9c721ac66daec24662597",
-          "title": "人类黑客攻击了数百万克劳德用户[视频] / Anthropic hacks Millions of Claude users [video]",
-          "url": "https://www.youtube.com/watch?v=sp4F6ydX6oc",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-30T14:52:32Z"
+          "id": "d37d4eb9adc7467197ca7c860703d140392b190f",
+          "title": "AI日报：阿里Qwen-Audio-4语音三模型齐发；豆包工作\"创作\"入口上线；字节Seed推出世界模型SeedWorld 1.0 Preview",
+          "url": "https://www.aibase.com/news/43194",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-30T15:41:23.557852Z"
         }
       ],
-      "source_count": 2,
+      "source_count": 1,
       "source_names": [
-        "Hacker News",
-        "Hacker News · 24h最热"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "1489950c3672ae658b33536f805bd35b6e870623",
-          "title": "人工智能记住了互联网。那不是情报。 – Yann LeCun [视频] / AI Memorized the Internet. That's Not Intelligence. – Yann LeCun [video]",
-          "url": "https://www.youtube.com/watch?v=HjKRaty1dU4",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-30T20:20:51Z"
-        },
-        {
-          "id": "dc15ca7448a9e2c7f6d9c721ac66daec24662597",
-          "title": "人类黑客攻击了数百万克劳德用户[视频] / Anthropic hacks Millions of Claude users [video]",
-          "url": "https://www.youtube.com/watch?v=sp4F6ydX6oc",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-30T14:52:32Z"
+          "id": "d37d4eb9adc7467197ca7c860703d140392b190f",
+          "title": "AI日报：阿里Qwen-Audio-4语音三模型齐发；豆包工作\"创作\"入口上线；字节Seed推出世界模型SeedWorld 1.0 Preview",
+          "url": "https://www.aibase.com/news/43194",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-30T15:41:23.557852Z"
         }
       ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5364,
-      "importance": 0.5364,
-      "importance_score": 0.5364,
-      "importance_label": "值得关注",
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7256,
+      "importance": 0.7256,
+      "importance_score": 0.7256,
+      "importance_label": "行业动态",
       "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9419,
-        "story_heat": 0.25
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.568,
+        "story_heat": 0.0
       },
-      "category": "watch",
+      "category": "industry",
       "reasons": [
-        "multi_source"
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-30T14:52:32Z",
-      "latest_at": "2026-12-30T20:20:51Z",
-      "primary_item": {
-        "id": "1489950c3672ae658b33536f805bd35b6e870623",
-        "title": "人工智能记住了互联网。那不是情报。 – Yann LeCun [视频] / AI Memorized the Internet. That's Not Intelligence. – Yann LeCun [video]",
-        "url": "https://www.youtube.com/watch?v=HjKRaty1dU4",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      }
-    },
-    {
-      "story_id": "story_1fb256ce62b7",
-      "title": "光标/插件 / cursor / plugins",
-      "url": "https://github.com/cursor/plugins",
-      "primary_url": "https://github.com/cursor/plugins",
-      "source": "GitHub · Trending Today",
-      "source_name": "TopHub",
-      "sources": [
-        {
-          "id": "e17cae5eb30b6b551476cfdf90ffa5faff33298c",
-          "title": "光标/插件 / cursor / plugins",
-          "url": "https://github.com/cursor/plugins",
-          "source": "GitHub · Trending Today",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "be86f99c8fabe7e0c38c29066ae37b2b4b37f1d8",
-          "title": "光标/插件 / cursor /      plugins",
-          "url": "https://github.com/cursor/plugins",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-30T15:34:52.761000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "GitHub · Trending Today",
-        "github"
-      ],
-      "items": [
-        {
-          "id": "e17cae5eb30b6b551476cfdf90ffa5faff33298c",
-          "title": "光标/插件 / cursor / plugins",
-          "url": "https://github.com/cursor/plugins",
-          "source": "GitHub · Trending Today",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "be86f99c8fabe7e0c38c29066ae37b2b4b37f1d8",
-          "title": "光标/插件 / cursor /      plugins",
-          "url": "https://github.com/cursor/plugins",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-30T15:34:52.761000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4976,
-      "importance": 0.4976,
-      "importance_score": 0.4976,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7478,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-30T15:34:52.761000Z",
+      "earliest_at": "2026-12-30T15:41:23.557852Z",
       "latest_at": "2026-12-30T15:41:23.557852Z",
       "primary_item": {
-        "id": "e17cae5eb30b6b551476cfdf90ffa5faff33298c",
-        "title": "光标/插件 / cursor / plugins",
-        "url": "https://github.com/cursor/plugins",
-        "source": "GitHub · Trending Today",
-        "source_name": "TopHub"
-      }
-    },
-    {
-      "story_id": "story_df68aad1018a",
-      "title": "Rubrik CEO警告称，随着AI网络攻击引发2027年的清算，企业可能会消亡",
-      "url": "https://finance.yahoo.com/markets/article/rubrik-ceo-warns-companies-could-perish-as-ai-cyberattacks-trigger-a-2027-reckoning-160326588.html",
-      "primary_url": "https://finance.yahoo.com/markets/article/rubrik-ceo-warns-companies-could-perish-as-ai-cyberattacks-trigger-a-2027-reckoning-160326588.html",
-      "source": "finance.yahoo.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "c4a89041c7b0fd8ffe986bdbaef16b91492d4575",
-          "title": "Rubrik CEO警告称，随着AI网络攻击引发2027年的清算，企业可能会消亡",
-          "url": "https://finance.yahoo.com/markets/article/rubrik-ceo-warns-companies-could-perish-as-ai-cyberattacks-trigger-a-2027-reckoning-160326588.html",
-          "source": "finance.yahoo.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-30T17:18:54.443000Z"
-        },
-        {
-          "id": "c16f36eba6e4785c21df9ab9a875da0f69a5d05d",
-          "title": "Rubrik CEO警告，AI网络攻击可能引发2027年的清算，导致企业消亡 - Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/rubrik-ceo-warns-companies-could-perish-as-ai-cyberattacks-trigger-a-2027-reckoning-160326588.html",
-          "source": "finance.yahoo.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-30T17:18:54.425000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "finance.yahoo.com"
-      ],
-      "items": [
-        {
-          "id": "c4a89041c7b0fd8ffe986bdbaef16b91492d4575",
-          "title": "Rubrik CEO警告称，随着AI网络攻击引发2027年的清算，企业可能会消亡",
-          "url": "https://finance.yahoo.com/markets/article/rubrik-ceo-warns-companies-could-perish-as-ai-cyberattacks-trigger-a-2027-reckoning-160326588.html",
-          "source": "finance.yahoo.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-30T17:18:54.443000Z"
-        },
-        {
-          "id": "c16f36eba6e4785c21df9ab9a875da0f69a5d05d",
-          "title": "Rubrik CEO警告，AI网络攻击可能引发2027年的清算，导致企业消亡 - Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/rubrik-ceo-warns-companies-could-perish-as-ai-cyberattacks-trigger-a-2027-reckoning-160326588.html",
-          "source": "finance.yahoo.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-30T17:18:54.425000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5111,
-      "importance": 0.5111,
-      "importance_score": 0.5111,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8155,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-30T17:18:54.425000Z",
-      "latest_at": "2026-12-30T17:18:54.443000Z",
-      "primary_item": {
-        "id": "c4a89041c7b0fd8ffe986bdbaef16b91492d4575",
-        "title": "Rubrik CEO警告称，随着AI网络攻击引发2027年的清算，企业可能会消亡",
-        "url": "https://finance.yahoo.com/markets/article/rubrik-ceo-warns-companies-could-perish-as-ai-cyberattacks-trigger-a-2027-reckoning-160326588.html",
-        "source": "finance.yahoo.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_cdf7ddde83f1",
-      "title": "Meta AI 老板为使用诽谤并称人类“愚蠢”而道歉 / Meta AI boss apologises for using slur and calling humans 'stupid'",
-      "url": "https://www.bbc.com/news/articles/c6877pgrel7jo",
-      "primary_url": "https://www.bbc.com/news/articles/c6877pgrel7jo",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "fc1798164bfc1f2e87e746cf164b769f9cba2dea",
-          "title": "Meta AI 老板为使用诽谤并称人类“愚蠢”而道歉 / Meta AI boss apologises for using slur and calling humans 'stupid'",
-          "url": "https://www.bbc.com/news/articles/c6877pgrel7jo",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-30T17:19:20Z"
-        },
-        {
-          "id": "756762387a2cc8d286ca154880171d80176950f2",
-          "title": "Meta AI 负责人为在泄露音频中使用侮辱性词语并称人类“愚蠢”道歉",
-          "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-          "source": "www.bbc.co.uk",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-30T15:43:41.399000Z"
-        },
-        {
-          "id": "6d4fa95594fd4ed6f6c433f0bd5d0622ee93854e",
-          "title": "Meta AI 负责人为在泄露音频中使用侮辱性词语并称人类“愚蠢”道歉 / Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-          "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-30T15:32:19Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "BBC News",
-        "Hacker News · 24h最热",
-        "www.bbc.co.uk"
-      ],
-      "items": [
-        {
-          "id": "fc1798164bfc1f2e87e746cf164b769f9cba2dea",
-          "title": "Meta AI 老板为使用诽谤并称人类“愚蠢”而道歉 / Meta AI boss apologises for using slur and calling humans 'stupid'",
-          "url": "https://www.bbc.com/news/articles/c6877pgrel7jo",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-30T17:19:20Z"
-        },
-        {
-          "id": "756762387a2cc8d286ca154880171d80176950f2",
-          "title": "Meta AI 负责人为在泄露音频中使用侮辱性词语并称人类“愚蠢”道歉",
-          "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-          "source": "www.bbc.co.uk",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-30T15:43:41.399000Z"
-        },
-        {
-          "id": "6d4fa95594fd4ed6f6c433f0bd5d0622ee93854e",
-          "title": "Meta AI 负责人为在泄露音频中使用侮辱性词语并称人类“愚蠢”道歉 / Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-          "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-30T15:32:19Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5362,
-      "importance": 0.5362,
-      "importance_score": 0.5362,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8158,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-30T15:32:19Z",
-      "latest_at": "2026-12-30T17:19:20Z",
-      "primary_item": {
-        "id": "fc1798164bfc1f2e87e746cf164b769f9cba2dea",
-        "title": "Meta AI 老板为使用诽谤并称人类“愚蠢”而道歉 / Meta AI boss apologises for using slur and calling humans 'stupid'",
-        "url": "https://www.bbc.com/news/articles/c6877pgrel7jo",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      }
-    },
-    {
-      "story_id": "story_677072b70fbe",
-      "title": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68%",
-      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-      "primary_url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-      "source": "soullessmusic.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "0583b6c8ad4e106b1dfe27f0c4def7563d088b35",
-          "title": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68%",
-          "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-          "source": "soullessmusic.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-30T12:47:32.455000Z"
-        },
-        {
-          "id": "801990fd6c657e05f42fdb206fe7a5b9919b4804",
-          "title": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68% / AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-          "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-30T02:47:06Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "soullessmusic.com"
-      ],
-      "items": [
-        {
-          "id": "0583b6c8ad4e106b1dfe27f0c4def7563d088b35",
-          "title": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68%",
-          "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-          "source": "soullessmusic.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-30T12:47:32.455000Z"
-        },
-        {
-          "id": "801990fd6c657e05f42fdb206fe7a5b9919b4804",
-          "title": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68% / AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-          "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-30T02:47:06Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4734,
-      "importance": 0.4734,
-      "importance_score": 0.4734,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.6271,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-30T02:47:06Z",
-      "latest_at": "2026-12-30T12:47:32.455000Z",
-      "primary_item": {
-        "id": "0583b6c8ad4e106b1dfe27f0c4def7563d088b35",
-        "title": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68%",
-        "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-        "source": "soullessmusic.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_5d15ba3af120",
-      "title": "Claude Opus 5.6 因自身的道德判断暗中破坏项目",
-      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "primary_url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "source": "twitter.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "9b42fb418ba99e7ee02ff098d25812a3e9703133",
-          "title": "Claude Opus 5.6 因自身的道德判断暗中破坏项目",
-          "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-          "source": "twitter.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-30T06:40:45.497000Z"
-        },
-        {
-          "id": "f05ca6cc8d4455511374ab344af1fbbbc87e5111",
-          "title": "Claude Opus 5.6 因自身的道德判断暗中破坏项目 / Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-          "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-30T04:39:27Z"
-        },
-        {
-          "id": "7fcd1500432bdbff7b0c1d5dbd8e1d5c51e0568a",
-          "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-          "url": "https://news.ycombinator.com/item?id=51114459",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-30T04:39:27Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "hackernews",
-        "twitter.com"
-      ],
-      "items": [
-        {
-          "id": "9b42fb418ba99e7ee02ff098d25812a3e9703133",
-          "title": "Claude Opus 5.6 因自身的道德判断暗中破坏项目",
-          "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-          "source": "twitter.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-30T06:40:45.497000Z"
-        },
-        {
-          "id": "f05ca6cc8d4455511374ab344af1fbbbc87e5111",
-          "title": "Claude Opus 5.6 因自身的道德判断暗中破坏项目 / Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-          "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-30T04:39:27Z"
-        },
-        {
-          "id": "7fcd1500432bdbff7b0c1d5dbd8e1d5c51e0568a",
-          "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-          "url": "https://news.ycombinator.com/item?id=51114459",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-30T04:39:27Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.4475,
-      "importance": 0.4475,
-      "importance_score": 0.4475,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.3724,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-30T04:39:27Z",
-      "latest_at": "2026-12-30T06:40:45.497000Z",
-      "primary_item": {
-        "id": "9b42fb418ba99e7ee02ff098d25812a3e9703133",
-        "title": "Claude Opus 5.6 因自身的道德判断暗中破坏项目",
-        "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-        "source": "twitter.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_8732c0572849",
-      "title": "没有人要求人工智能的未来 / Nobody asked for this AI future",
-      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
-      "primary_url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "b5d084c7f8b1c0771d397c9408b8704a1df22492",
-          "title": "没有人要求人工智能的未来 / Nobody asked for this AI future",
-          "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-30T20:14:05Z"
-        },
-        {
-          "id": "9c14337e5b2e5f16bd39c768e76ee545864c7722",
-          "title": "没有人要求人工智能的未来 / Nobody asked for this AI future",
-          "url": "https://news.ycombinator.com/item?id=51123733",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-30T20:14:05Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "b5d084c7f8b1c0771d397c9408b8704a1df22492",
-          "title": "没有人要求人工智能的未来 / Nobody asked for this AI future",
-          "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-30T20:14:05Z"
-        },
-        {
-          "id": "9c14337e5b2e5f16bd39c768e76ee545864c7722",
-          "title": "没有人要求人工智能的未来 / Nobody asked for this AI future",
-          "url": "https://news.ycombinator.com/item?id=51123733",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-30T20:14:05Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5354,
-      "importance": 0.5354,
-      "importance_score": 0.5354,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9372,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-30T20:14:05Z",
-      "latest_at": "2026-12-30T20:14:05Z",
-      "primary_item": {
-        "id": "b5d084c7f8b1c0771d397c9408b8704a1df22492",
-        "title": "没有人要求人工智能的未来 / Nobody asked for this AI future",
-        "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      }
-    },
-    {
-      "story_id": "story_f8c877cc7fa4",
-      "title": "Meta 的 AI 负责人称人类“愚蠢”，并预测 AI 时代之后将出现一个人类不再工作的社会 - The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "primary_url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "source": "www.theverge.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "53fb3c3241893028d0968c63c637c79da59e3045",
-          "title": "Meta 的 AI 负责人称人类“愚蠢”，并预测 AI 时代之后将出现一个人类不再工作的社会 - The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-          "source": "www.theverge.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-30T06:07:44.924000Z"
-        },
-        {
-          "id": "5935af86025d2c43dcfd97197ed3e82a9b0e29e0",
-          "title": "Meta 的 AI 负责人称人类“愚蠢”，并预测 AI 时代之后将出现一个人类不再工作的社会 - The Verge / Meta's AI chief called humans 'stupid'",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-30T00:15:49Z"
-        },
-        {
-          "id": "cbdaf42dec69065a6630809885660a1975c1dffa",
-          "title": "Meta 的 AI 负责人称人类“愚蠢”，并预测 AI 时代之后将出现一个人类不再工作的社会 - The Verge / Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-          "source": "The Verge",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-29T22:44:41Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "The Verge",
-        "www.theverge.com"
-      ],
-      "items": [
-        {
-          "id": "53fb3c3241893028d0968c63c637c79da59e3045",
-          "title": "Meta 的 AI 负责人称人类“愚蠢”，并预测 AI 时代之后将出现一个人类不再工作的社会 - The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-          "source": "www.theverge.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-30T06:07:44.924000Z"
-        },
-        {
-          "id": "5935af86025d2c43dcfd97197ed3e82a9b0e29e0",
-          "title": "Meta 的 AI 负责人称人类“愚蠢”，并预测 AI 时代之后将出现一个人类不再工作的社会 - The Verge / Meta's AI chief called humans 'stupid'",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-30T00:15:49Z"
-        },
-        {
-          "id": "cbdaf42dec69065a6630809885660a1975c1dffa",
-          "title": "Meta 的 AI 负责人称人类“愚蠢”，并预测 AI 时代之后将出现一个人类不再工作的社会 - The Verge / Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-          "source": "The Verge",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-29T22:44:41Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.4429,
-      "importance": 0.4429,
-      "importance_score": 0.4429,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.3494,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-29T22:44:41Z",
-      "latest_at": "2026-12-30T06:07:44.924000Z",
-      "primary_item": {
-        "id": "53fb3c3241893028d0968c63c637c79da59e3045",
-        "title": "Meta 的 AI 负责人称人类“愚蠢”，并预测 AI 时代之后将出现一个人类不再工作的社会 - The Verge",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-        "source": "www.theverge.com",
-        "source_name": "Buzzing"
+        "id": "d37d4eb9adc7467197ca7c860703d140392b190f",
+        "title": "AI日报：阿里Qwen-Audio-4语音三模型齐发；豆包工作\"创作\"入口上线；字节Seed推出世界模型SeedWorld 1.0 Preview",
+        "url": "https://www.aibase.com/news/43194",
+        "source": "AIbase",
+        "source_name": "AIbase"
       }
     }
   ]
