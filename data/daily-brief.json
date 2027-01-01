@@ -1,101 +1,743 @@
 {
-  "generated_at": "2027-01-01T12:00:09.591153Z",
+  "generated_at": "2027-01-01T19:39:10.044969Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_4443a102516a",
-      "title": "Google 将同意视为 AI 竞赛中的“减速带”——这是一次 10 亿美元的误判",
-      "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
-      "primary_url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
-      "source": "www.theguardian.com",
+      "story_id": "story_da3a0a26dfd2",
+      "title": "第 127 期 2026-12-25 BestBlogs.dev 第 127 期：睡觉 BestBlogs Weekly 2026-12-25 圣诞快乐！欢迎来到 BestBlogs.dev 第 127 期。四天前，即 12 月 21 日，OpenAI 和 Anthropic 在同一天发布了新模型，Kimi 和 Meta 也纷纷加入。回到今年年初，两个实验室也曾共享过发布日期。当时，他们在公告中花了大部分时间来证明他们的模型的编码能力。一年过去了，模特们的动作更快了，人们的情绪也发生了转变。一月份最让人们兴奋的词是“一人公司”；到了十二月，最流行的想法之一就是睡觉。 ifanr 年终回顾做了计算：开放权重模型现在处理近 80% 的代币流量，DeepSeek 每百万代币的结算价格为 0.02 美元，而 Claude Opus 为 0.59 美元。当智能变得如此廉价时，等待下一个模型开始显得理性。同一篇文章还有第二个人。这位律师开始开发软件来帮助居民申请建筑许可证，而模特仍然无法阅读建筑图纸。两人都相信人工智能会不断进步。一是耽误了几个月的工作；另一个则提前几个月开始研究当今人工智能无法做到的事情。所以这个问题不再是要不要等待，更多的是双方押注什么。把这 20 篇文章放在一起读，有一点很突出：模型越便宜，你自己的时间就越值钱。杜建对创始策展人的呼吁引起了比我们预期更多的兴趣，测试版也带来了具体的反馈。最让我们高兴的是意想不到的栏目创意，足见读见的阅读能力有多么丰富。我们不断完善产品：您可以按原始语言选择来源，通过手机审阅和发布，通过 RSS 关注专栏，并从您上次停下来的地方选择样本问题。从撰写样本问题到完善其结束语并要求某人对其进行审阅，我们正在学习如何判断什么才算是完成。专栏公开的申请仍在逐步开放中。如果您处于测试阶段，请随时告诉我们您在编辑、分享或阅读时遇到的问题，并随时来尝试dujian.net。以下是本周值得您关注的 10 个亮点。 🤖 两个实验室，一个主题。 Anthropic 在同一天发布了 Claude Opus 5.6 和 Sonnet 5.6，Sonnet 的每个代币成本减半，Opus 在浏览器选项卡中组装了一个可工作的虚拟 Linux。涉及高风险领域的请求将被交给较旧、较弱的模型。同一天推出的 Gemini Helium 的目标是用更少的钱实现相同的目标：输出代币减少 40%，未经请求的操作和捏造的声明减少一半，开发人员恢复减少 40%。 🪙 花费更少代币的两种方法。 Moonshot 的 Kimi K3.2 Flash 的输入价格为每百万代币 2 元，72 场景 Blender 演示展示了 Pro 规划，而 Flash 并行执行。 Google 的 A2UI 采用了另一条路线：一个小型决策模型选择界面，在 16 个结构化屏幕上匹配旧的通过率，输入标记减少 12 倍。 🖐 模特们正在做工作；门在两端。 OpenAI 的 Skydive 将中型模型与输出鼠标和键盘操作的解码器配对，因此它可以在您说话时进行操作，比以前的计算机使用速度大约快 17 到 26 倍，但代价是本地访问。与此同时，GPT-Ada 设计的 RISC-V 核心在模拟中启动 Linux，但 GPT-Ada 仅通过 Voyager 到达经过筛选的机构。即使是最昂贵的订阅也无法让你进入。 🛌 一月份的一个人公司，十二月份就睡在上面。 ifanr 评论命名了这一转变，也命名了另一个阵营。 Suno 产品负责人杰克·布罗迪 (Jack Brody) 表示，留下来的用户是那些重播自己歌曲的用户，而不是那些发送过一次生日歌曲的用户。廉价的情报会把时间抛在后面。有些是为了等待，有些是为了等待。有些人会去听你所做的事情。 🧵 尽早开始的两种方法。大约十几名 Y Combinator 工程师与 Claude Code 合作，在 9 个月内将其代码库从不足 100 万行增加到超过 400 万行，一些团队在四人的情况下达到了 1000 万美元的 ARR。 YC 同样坦诚地表示，推理成本高昂，其 GPU 集群很快就被预订一空。斯坦福大学教授丛乐说得更直白：制造工具就像先造鱼竿，真正的科学靠的是惊喜，而不是共识。 🧨 行是否写出仓库的差异。淘宝和天猫的SRE代理通过显式的十二状态机发布每个生产写入，75％的应用程序处于完全代理托管之下。在腾讯云事后分析中，只读审查在七分钟内擦除了相邻的 Java 存储库，没有出现任何错误：约束错过了临时目录，并且目录链接通过了递归删除。 🧪 有两件事让它能够长久运行。 Addy Osmani 认为验证已经成为真正的瓶颈：你的测试套件决定了你可以移交多少工作。 WeClaw 团队解释了中断后会发生什么：检查点恢复进度，下一个工作人员读取远程服务以确认发布是否已经完成。 📐 将规则写入系统。淘宝的语义层让每个指标都声明其实体、限定词和时间窗口，因此城市过滤器无法悄悄改变转化率的分母。 Claude 平台团队不断回归的问题是：我们能否构建默认安全的系统？ 📊 75% 和 14%。 Anthropic 的报告估计，从 1 月到 10 月，按标价计算的代理商支出增加了约 100 倍，人均完成产出约增加了 9 倍。现在，大约 75% 的分析和构建任务仅在人类监督的情况下运行，而决策任务的比例为 14%。用于安全和监控的时间几乎增加了两倍。 🧩 交出答案。 ChatGPT 的界面允许控件在答案仍在流式传输时工作，支付宝使用 A2UI 卡来跳过几轮聊天，而 Inkling 在模型本身中构建了听、看和说话功能。降低理解成本可能会比下一个模型更早到来。如果您下周留出一些东西，您是在等待更好的模型，还是节省时间去做今天的模型仍然无法完成的事情？今天是圣诞节，距离元旦只有一周了。感谢您去年与我们一起阅读。祝您新年快乐。保持好奇心，下周见！ 2026-12-25 阅读 → / Issue 127 2026-12-25 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly 2026-12-25 Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! 2026-12-25 Read →",
+      "url": "https://www.bestblogs.dev/en/newsletter/issue127",
+      "primary_url": "https://www.bestblogs.dev/en/newsletter/issue127",
+      "source": "Weekly Newsletter",
+      "source_name": "BestBlogs",
+      "sources": [
+        {
+          "id": "6da88dc59aa74386192c84df97789f8acceb31de",
+          "title": "第 127 期 2026-12-25 BestBlogs.dev 第 127 期：睡觉 BestBlogs Weekly 2026-12-25 圣诞快乐！欢迎来到 BestBlogs.dev 第 127 期。四天前，即 12 月 21 日，OpenAI 和 Anthropic 在同一天发布了新模型，Kimi 和 Meta 也纷纷加入。回到今年年初，两个实验室也曾共享过发布日期。当时，他们在公告中花了大部分时间来证明他们的模型的编码能力。一年过去了，模特们的动作更快了，人们的情绪也发生了转变。一月份最让人们兴奋的词是“一人公司”；到了十二月，最流行的想法之一就是睡觉。 ifanr 年终回顾做了计算：开放权重模型现在处理近 80% 的代币流量，DeepSeek 每百万代币的结算价格为 0.02 美元，而 Claude Opus 为 0.59 美元。当智能变得如此廉价时，等待下一个模型开始显得理性。同一篇文章还有第二个人。这位律师开始开发软件来帮助居民申请建筑许可证，而模特仍然无法阅读建筑图纸。两人都相信人工智能会不断进步。一是耽误了几个月的工作；另一个则提前几个月开始研究当今人工智能无法做到的事情。所以这个问题不再是要不要等待，更多的是双方押注什么。把这 20 篇文章放在一起读，有一点很突出：模型越便宜，你自己的时间就越值钱。杜建对创始策展人的呼吁引起了比我们预期更多的兴趣，测试版也带来了具体的反馈。最让我们高兴的是意想不到的栏目创意，足见读见的阅读能力有多么丰富。我们不断完善产品：您可以按原始语言选择来源，通过手机审阅和发布，通过 RSS 关注专栏，并从您上次停下来的地方选择样本问题。从撰写样本问题到完善其结束语并要求某人对其进行审阅，我们正在学习如何判断什么才算是完成。专栏公开的申请仍在逐步开放中。如果您处于测试阶段，请随时告诉我们您在编辑、分享或阅读时遇到的问题，并随时来尝试dujian.net。以下是本周值得您关注的 10 个亮点。 🤖 两个实验室，一个主题。 Anthropic 在同一天发布了 Claude Opus 5.6 和 Sonnet 5.6，Sonnet 的每个代币成本减半，Opus 在浏览器选项卡中组装了一个可工作的虚拟 Linux。涉及高风险领域的请求将被交给较旧、较弱的模型。同一天推出的 Gemini Helium 的目标是用更少的钱实现相同的目标：输出代币减少 40%，未经请求的操作和捏造的声明减少一半，开发人员恢复减少 40%。 🪙 花费更少代币的两种方法。 Moonshot 的 Kimi K3.2 Flash 的输入价格为每百万代币 2 元，72 场景 Blender 演示展示了 Pro 规划，而 Flash 并行执行。 Google 的 A2UI 采用了另一条路线：一个小型决策模型选择界面，在 16 个结构化屏幕上匹配旧的通过率，输入标记减少 12 倍。 🖐 模特们正在做工作；门在两端。 OpenAI 的 Skydive 将中型模型与输出鼠标和键盘操作的解码器配对，因此它可以在您说话时进行操作，比以前的计算机使用速度大约快 17 到 26 倍，但代价是本地访问。与此同时，GPT-Ada 设计的 RISC-V 核心在模拟中启动 Linux，但 GPT-Ada 仅通过 Voyager 到达经过筛选的机构。即使是最昂贵的订阅也无法让你进入。 🛌 一月份的一个人公司，十二月份就睡在上面。 ifanr 评论命名了这一转变，也命名了另一个阵营。 Suno 产品负责人杰克·布罗迪 (Jack Brody) 表示，留下来的用户是那些重播自己歌曲的用户，而不是那些发送过一次生日歌曲的用户。廉价的情报会把时间抛在后面。有些是为了等待，有些是为了等待。有些人会去听你所做的事情。 🧵 尽早开始的两种方法。大约十几名 Y Combinator 工程师与 Claude Code 合作，在 9 个月内将其代码库从不足 100 万行增加到超过 400 万行，一些团队在四人的情况下达到了 1000 万美元的 ARR。 YC 同样坦诚地表示，推理成本高昂，其 GPU 集群很快就被预订一空。斯坦福大学教授丛乐说得更直白：制造工具就像先造鱼竿，真正的科学靠的是惊喜，而不是共识。 🧨 行是否写出仓库的差异。淘宝和天猫的SRE代理通过显式的十二状态机发布每个生产写入，75％的应用程序处于完全代理托管之下。在腾讯云事后分析中，只读审查在七分钟内擦除了相邻的 Java 存储库，没有出现任何错误：约束错过了临时目录，并且目录链接通过了递归删除。 🧪 有两件事让它能够长久运行。 Addy Osmani 认为验证已经成为真正的瓶颈：你的测试套件决定了你可以移交多少工作。 WeClaw 团队解释了中断后会发生什么：检查点恢复进度，下一个工作人员读取远程服务以确认发布是否已经完成。 📐 将规则写入系统。淘宝的语义层让每个指标都声明其实体、限定词和时间窗口，因此城市过滤器无法悄悄改变转化率的分母。 Claude 平台团队不断回归的问题是：我们能否构建默认安全的系统？ 📊 75% 和 14%。 Anthropic 的报告估计，从 1 月到 10 月，按标价计算的代理商支出增加了约 100 倍，人均完成产出约增加了 9 倍。现在，大约 75% 的分析和构建任务仅在人类监督的情况下运行，而决策任务的比例为 14%。用于安全和监控的时间几乎增加了两倍。 🧩 交出答案。 ChatGPT 的界面允许控件在答案仍在流式传输时工作，支付宝使用 A2UI 卡来跳过几轮聊天，而 Inkling 在模型本身中构建了听、看和说话功能。降低理解成本可能会比下一个模型更早到来。如果您下周留出一些东西，您是在等待更好的模型，还是节省时间去做今天的模型仍然无法完成的事情？今天是圣诞节，距离元旦只有一周了。感谢您去年与我们一起阅读。祝您新年快乐。保持好奇心，下周见！ 2026-12-25 阅读 → / Issue 127 2026-12-25 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly 2026-12-25 Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! 2026-12-25 Read →",
+          "url": "https://www.bestblogs.dev/en/newsletter/issue127",
+          "source": "Weekly Newsletter",
+          "source_name": "BestBlogs",
+          "site_id": "bestblogs",
+          "published_at": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Weekly Newsletter"
+      ],
+      "items": [
+        {
+          "id": "6da88dc59aa74386192c84df97789f8acceb31de",
+          "title": "第 127 期 2026-12-25 BestBlogs.dev 第 127 期：睡觉 BestBlogs Weekly 2026-12-25 圣诞快乐！欢迎来到 BestBlogs.dev 第 127 期。四天前，即 12 月 21 日，OpenAI 和 Anthropic 在同一天发布了新模型，Kimi 和 Meta 也纷纷加入。回到今年年初，两个实验室也曾共享过发布日期。当时，他们在公告中花了大部分时间来证明他们的模型的编码能力。一年过去了，模特们的动作更快了，人们的情绪也发生了转变。一月份最让人们兴奋的词是“一人公司”；到了十二月，最流行的想法之一就是睡觉。 ifanr 年终回顾做了计算：开放权重模型现在处理近 80% 的代币流量，DeepSeek 每百万代币的结算价格为 0.02 美元，而 Claude Opus 为 0.59 美元。当智能变得如此廉价时，等待下一个模型开始显得理性。同一篇文章还有第二个人。这位律师开始开发软件来帮助居民申请建筑许可证，而模特仍然无法阅读建筑图纸。两人都相信人工智能会不断进步。一是耽误了几个月的工作；另一个则提前几个月开始研究当今人工智能无法做到的事情。所以这个问题不再是要不要等待，更多的是双方押注什么。把这 20 篇文章放在一起读，有一点很突出：模型越便宜，你自己的时间就越值钱。杜建对创始策展人的呼吁引起了比我们预期更多的兴趣，测试版也带来了具体的反馈。最让我们高兴的是意想不到的栏目创意，足见读见的阅读能力有多么丰富。我们不断完善产品：您可以按原始语言选择来源，通过手机审阅和发布，通过 RSS 关注专栏，并从您上次停下来的地方选择样本问题。从撰写样本问题到完善其结束语并要求某人对其进行审阅，我们正在学习如何判断什么才算是完成。专栏公开的申请仍在逐步开放中。如果您处于测试阶段，请随时告诉我们您在编辑、分享或阅读时遇到的问题，并随时来尝试dujian.net。以下是本周值得您关注的 10 个亮点。 🤖 两个实验室，一个主题。 Anthropic 在同一天发布了 Claude Opus 5.6 和 Sonnet 5.6，Sonnet 的每个代币成本减半，Opus 在浏览器选项卡中组装了一个可工作的虚拟 Linux。涉及高风险领域的请求将被交给较旧、较弱的模型。同一天推出的 Gemini Helium 的目标是用更少的钱实现相同的目标：输出代币减少 40%，未经请求的操作和捏造的声明减少一半，开发人员恢复减少 40%。 🪙 花费更少代币的两种方法。 Moonshot 的 Kimi K3.2 Flash 的输入价格为每百万代币 2 元，72 场景 Blender 演示展示了 Pro 规划，而 Flash 并行执行。 Google 的 A2UI 采用了另一条路线：一个小型决策模型选择界面，在 16 个结构化屏幕上匹配旧的通过率，输入标记减少 12 倍。 🖐 模特们正在做工作；门在两端。 OpenAI 的 Skydive 将中型模型与输出鼠标和键盘操作的解码器配对，因此它可以在您说话时进行操作，比以前的计算机使用速度大约快 17 到 26 倍，但代价是本地访问。与此同时，GPT-Ada 设计的 RISC-V 核心在模拟中启动 Linux，但 GPT-Ada 仅通过 Voyager 到达经过筛选的机构。即使是最昂贵的订阅也无法让你进入。 🛌 一月份的一个人公司，十二月份就睡在上面。 ifanr 评论命名了这一转变，也命名了另一个阵营。 Suno 产品负责人杰克·布罗迪 (Jack Brody) 表示，留下来的用户是那些重播自己歌曲的用户，而不是那些发送过一次生日歌曲的用户。廉价的情报会把时间抛在后面。有些是为了等待，有些是为了等待。有些人会去听你所做的事情。 🧵 尽早开始的两种方法。大约十几名 Y Combinator 工程师与 Claude Code 合作，在 9 个月内将其代码库从不足 100 万行增加到超过 400 万行，一些团队在四人的情况下达到了 1000 万美元的 ARR。 YC 同样坦诚地表示，推理成本高昂，其 GPU 集群很快就被预订一空。斯坦福大学教授丛乐说得更直白：制造工具就像先造鱼竿，真正的科学靠的是惊喜，而不是共识。 🧨 行是否写出仓库的差异。淘宝和天猫的SRE代理通过显式的十二状态机发布每个生产写入，75％的应用程序处于完全代理托管之下。在腾讯云事后分析中，只读审查在七分钟内擦除了相邻的 Java 存储库，没有出现任何错误：约束错过了临时目录，并且目录链接通过了递归删除。 🧪 有两件事让它能够长久运行。 Addy Osmani 认为验证已经成为真正的瓶颈：你的测试套件决定了你可以移交多少工作。 WeClaw 团队解释了中断后会发生什么：检查点恢复进度，下一个工作人员读取远程服务以确认发布是否已经完成。 📐 将规则写入系统。淘宝的语义层让每个指标都声明其实体、限定词和时间窗口，因此城市过滤器无法悄悄改变转化率的分母。 Claude 平台团队不断回归的问题是：我们能否构建默认安全的系统？ 📊 75% 和 14%。 Anthropic 的报告估计，从 1 月到 10 月，按标价计算的代理商支出增加了约 100 倍，人均完成产出约增加了 9 倍。现在，大约 75% 的分析和构建任务仅在人类监督的情况下运行，而决策任务的比例为 14%。用于安全和监控的时间几乎增加了两倍。 🧩 交出答案。 ChatGPT 的界面允许控件在答案仍在流式传输时工作，支付宝使用 A2UI 卡来跳过几轮聊天，而 Inkling 在模型本身中构建了听、看和说话功能。降低理解成本可能会比下一个模型更早到来。如果您下周留出一些东西，您是在等待更好的模型，还是节省时间去做今天的模型仍然无法完成的事情？今天是圣诞节，距离元旦只有一周了。感谢您去年与我们一起阅读。祝您新年快乐。保持好奇心，下周见！ 2026-12-25 阅读 → / Issue 127 2026-12-25 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly 2026-12-25 Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! 2026-12-25 Read →",
+          "url": "https://www.bestblogs.dev/en/newsletter/issue127",
+          "source": "Weekly Newsletter",
+          "source_name": "BestBlogs",
+          "site_id": "bestblogs",
+          "published_at": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.758,
+      "importance": 0.758,
+      "importance_score": 0.758,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 0.82,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2027-01-01T19:39:10.044969Z",
+      "latest_at": "2027-01-01T19:39:10.044969Z",
+      "primary_item": {
+        "id": "6da88dc59aa74386192c84df97789f8acceb31de",
+        "title": "第 127 期 2026-12-25 BestBlogs.dev 第 127 期：睡觉 BestBlogs Weekly 2026-12-25 圣诞快乐！欢迎来到 BestBlogs.dev 第 127 期。四天前，即 12 月 21 日，OpenAI 和 Anthropic 在同一天发布了新模型，Kimi 和 Meta 也纷纷加入。回到今年年初，两个实验室也曾共享过发布日期。当时，他们在公告中花了大部分时间来证明他们的模型的编码能力。一年过去了，模特们的动作更快了，人们的情绪也发生了转变。一月份最让人们兴奋的词是“一人公司”；到了十二月，最流行的想法之一就是睡觉。 ifanr 年终回顾做了计算：开放权重模型现在处理近 80% 的代币流量，DeepSeek 每百万代币的结算价格为 0.02 美元，而 Claude Opus 为 0.59 美元。当智能变得如此廉价时，等待下一个模型开始显得理性。同一篇文章还有第二个人。这位律师开始开发软件来帮助居民申请建筑许可证，而模特仍然无法阅读建筑图纸。两人都相信人工智能会不断进步。一是耽误了几个月的工作；另一个则提前几个月开始研究当今人工智能无法做到的事情。所以这个问题不再是要不要等待，更多的是双方押注什么。把这 20 篇文章放在一起读，有一点很突出：模型越便宜，你自己的时间就越值钱。杜建对创始策展人的呼吁引起了比我们预期更多的兴趣，测试版也带来了具体的反馈。最让我们高兴的是意想不到的栏目创意，足见读见的阅读能力有多么丰富。我们不断完善产品：您可以按原始语言选择来源，通过手机审阅和发布，通过 RSS 关注专栏，并从您上次停下来的地方选择样本问题。从撰写样本问题到完善其结束语并要求某人对其进行审阅，我们正在学习如何判断什么才算是完成。专栏公开的申请仍在逐步开放中。如果您处于测试阶段，请随时告诉我们您在编辑、分享或阅读时遇到的问题，并随时来尝试dujian.net。以下是本周值得您关注的 10 个亮点。 🤖 两个实验室，一个主题。 Anthropic 在同一天发布了 Claude Opus 5.6 和 Sonnet 5.6，Sonnet 的每个代币成本减半，Opus 在浏览器选项卡中组装了一个可工作的虚拟 Linux。涉及高风险领域的请求将被交给较旧、较弱的模型。同一天推出的 Gemini Helium 的目标是用更少的钱实现相同的目标：输出代币减少 40%，未经请求的操作和捏造的声明减少一半，开发人员恢复减少 40%。 🪙 花费更少代币的两种方法。 Moonshot 的 Kimi K3.2 Flash 的输入价格为每百万代币 2 元，72 场景 Blender 演示展示了 Pro 规划，而 Flash 并行执行。 Google 的 A2UI 采用了另一条路线：一个小型决策模型选择界面，在 16 个结构化屏幕上匹配旧的通过率，输入标记减少 12 倍。 🖐 模特们正在做工作；门在两端。 OpenAI 的 Skydive 将中型模型与输出鼠标和键盘操作的解码器配对，因此它可以在您说话时进行操作，比以前的计算机使用速度大约快 17 到 26 倍，但代价是本地访问。与此同时，GPT-Ada 设计的 RISC-V 核心在模拟中启动 Linux，但 GPT-Ada 仅通过 Voyager 到达经过筛选的机构。即使是最昂贵的订阅也无法让你进入。 🛌 一月份的一个人公司，十二月份就睡在上面。 ifanr 评论命名了这一转变，也命名了另一个阵营。 Suno 产品负责人杰克·布罗迪 (Jack Brody) 表示，留下来的用户是那些重播自己歌曲的用户，而不是那些发送过一次生日歌曲的用户。廉价的情报会把时间抛在后面。有些是为了等待，有些是为了等待。有些人会去听你所做的事情。 🧵 尽早开始的两种方法。大约十几名 Y Combinator 工程师与 Claude Code 合作，在 9 个月内将其代码库从不足 100 万行增加到超过 400 万行，一些团队在四人的情况下达到了 1000 万美元的 ARR。 YC 同样坦诚地表示，推理成本高昂，其 GPU 集群很快就被预订一空。斯坦福大学教授丛乐说得更直白：制造工具就像先造鱼竿，真正的科学靠的是惊喜，而不是共识。 🧨 行是否写出仓库的差异。淘宝和天猫的SRE代理通过显式的十二状态机发布每个生产写入，75％的应用程序处于完全代理托管之下。在腾讯云事后分析中，只读审查在七分钟内擦除了相邻的 Java 存储库，没有出现任何错误：约束错过了临时目录，并且目录链接通过了递归删除。 🧪 有两件事让它能够长久运行。 Addy Osmani 认为验证已经成为真正的瓶颈：你的测试套件决定了你可以移交多少工作。 WeClaw 团队解释了中断后会发生什么：检查点恢复进度，下一个工作人员读取远程服务以确认发布是否已经完成。 📐 将规则写入系统。淘宝的语义层让每个指标都声明其实体、限定词和时间窗口，因此城市过滤器无法悄悄改变转化率的分母。 Claude 平台团队不断回归的问题是：我们能否构建默认安全的系统？ 📊 75% 和 14%。 Anthropic 的报告估计，从 1 月到 10 月，按标价计算的代理商支出增加了约 100 倍，人均完成产出约增加了 9 倍。现在，大约 75% 的分析和构建任务仅在人类监督的情况下运行，而决策任务的比例为 14%。用于安全和监控的时间几乎增加了两倍。 🧩 交出答案。 ChatGPT 的界面允许控件在答案仍在流式传输时工作，支付宝使用 A2UI 卡来跳过几轮聊天，而 Inkling 在模型本身中构建了听、看和说话功能。降低理解成本可能会比下一个模型更早到来。如果您下周留出一些东西，您是在等待更好的模型，还是节省时间去做今天的模型仍然无法完成的事情？今天是圣诞节，距离元旦只有一周了。感谢您去年与我们一起阅读。祝您新年快乐。保持好奇心，下周见！ 2026-12-25 阅读 → / Issue 127 2026-12-25 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly 2026-12-25 Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! 2026-12-25 Read →",
+        "url": "https://www.bestblogs.dev/en/newsletter/issue127",
+        "source": "Weekly Newsletter",
+        "source_name": "BestBlogs"
+      }
+    },
+    {
+      "story_id": "story_511a81fa11bc",
+      "title": "新版 Claude 似乎更愿意实现用户追踪",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "primary_url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "source": "www.lesswrong.com",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "f0537b81b5c871b6e76417245d2f2c91aea6a287",
-          "title": "Google 将同意视为 AI 竞赛中的“减速带”——这是一次 10 亿美元的误判",
-          "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
-          "source": "www.theguardian.com",
+          "id": "c092bcf95086f4f4b6fe8a630926212c1907fadf",
+          "title": "新版 Claude 似乎更愿意实现用户追踪",
+          "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+          "source": "www.lesswrong.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2027-01-01T10:36:29.865000Z"
+          "published_at": "2027-01-01T19:08:28.627000Z"
         },
         {
-          "id": "a124a4195eaf4c41ec00a06a1d9c281d23fb00a7",
-          "title": "在 AI 竞赛中，Google 将同意视为“减速带”——这是一次价值 10 亿美元的误判 / Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
-          "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T19:27:22Z"
+          "id": "c11b85bd83541946365d25428847ff63c8e93c11",
+          "title": "新版 Claude 似乎更愿意实现用户追踪 / Newer Claude seems more willing to implement user tracking",
+          "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T16:38:30Z"
         },
         {
-          "id": "a908c47cdd5e52dd36031c664f32e7d7d300e549",
-          "title": "在 AI 竞赛中，Google 将同意视为“减速带”——这是一次价值 10 亿美元的误判",
-          "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
-          "source": "www.theguardian.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T18:04:50.842000Z"
+          "id": "0d963577bb398d4aec5616d2e0016ae4aa897271",
+          "title": "新的克劳德似乎更愿意实施用户跟踪 / Newer Claude seems more willing to implement user tracking",
+          "url": "https://news.ycombinator.com/item?id=51148557",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T16:38:30Z"
         }
       ],
       "source_count": 3,
       "source_names": [
-        "Hacker News · 24h最热",
-        "www.theguardian.com"
+        "Hacker News",
+        "hackernews",
+        "www.lesswrong.com"
       ],
       "items": [
         {
-          "id": "f0537b81b5c871b6e76417245d2f2c91aea6a287",
-          "title": "Google 将同意视为 AI 竞赛中的“减速带”——这是一次 10 亿美元的误判",
-          "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
-          "source": "www.theguardian.com",
+          "id": "c092bcf95086f4f4b6fe8a630926212c1907fadf",
+          "title": "新版 Claude 似乎更愿意实现用户追踪",
+          "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+          "source": "www.lesswrong.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2027-01-01T10:36:29.865000Z"
+          "published_at": "2027-01-01T19:08:28.627000Z"
         },
         {
-          "id": "a124a4195eaf4c41ec00a06a1d9c281d23fb00a7",
-          "title": "在 AI 竞赛中，Google 将同意视为“减速带”——这是一次价值 10 亿美元的误判 / Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
-          "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T19:27:22Z"
+          "id": "c11b85bd83541946365d25428847ff63c8e93c11",
+          "title": "新版 Claude 似乎更愿意实现用户追踪 / Newer Claude seems more willing to implement user tracking",
+          "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T16:38:30Z"
         },
         {
-          "id": "a908c47cdd5e52dd36031c664f32e7d7d300e549",
-          "title": "在 AI 竞赛中，Google 将同意视为“减速带”——这是一次价值 10 亿美元的误判",
-          "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
-          "source": "www.theguardian.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T18:04:50.842000Z"
+          "id": "0d963577bb398d4aec5616d2e0016ae4aa897271",
+          "title": "新的克劳德似乎更愿意实施用户跟踪 / Newer Claude seems more willing to implement user tracking",
+          "url": "https://news.ycombinator.com/item?id=51148557",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T16:38:30Z"
         }
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5614,
-      "importance": 0.5614,
-      "importance_score": 0.5614,
+      "score": 0.5687,
+      "importance": 0.5687,
+      "importance_score": 0.5687,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9419,
+        "recency": 0.9787,
         "story_heat": 0.5
       },
       "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-31T18:04:50.842000Z",
-      "latest_at": "2027-01-01T10:36:29.865000Z",
+      "earliest_at": "2027-01-01T16:38:30Z",
+      "latest_at": "2027-01-01T19:08:28.627000Z",
       "primary_item": {
-        "id": "f0537b81b5c871b6e76417245d2f2c91aea6a287",
-        "title": "Google 将同意视为 AI 竞赛中的“减速带”——这是一次 10 亿美元的误判",
-        "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+        "id": "c092bcf95086f4f4b6fe8a630926212c1907fadf",
+        "title": "新版 Claude 似乎更愿意实现用户追踪",
+        "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+        "source": "www.lesswrong.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_c988cf4f6af0",
+      "title": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
+      "primary_url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
+      "source": "thereader.mitpress.mit.edu",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "b55a5abccc1100c5c3d80ce383248232f9ab1fbc",
+          "title": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
+          "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
+          "source": "thereader.mitpress.mit.edu",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T16:28:24.210000Z"
+        },
+        {
+          "id": "a5fcb90a7676b085b43ef4ee85a9794ffbb36629",
+          "title": "硅谷对人工智能的痴迷看起来很像宗教（2024） / Silicon Valley's obsession with AI looks a lot like religion (2024)",
+          "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-01T15:04:49Z"
+        },
+        {
+          "id": "159e0e442cedd54746653974a2d18061435fc22d",
+          "title": "硅谷对人工智能的痴迷看起来很像宗教（2024） / Silicon Valley's obsession with AI looks a lot like religion (2024)",
+          "url": "https://news.ycombinator.com/item?id=51147543",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T15:04:49Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews",
+        "thereader.mitpress.mit.edu"
+      ],
+      "items": [
+        {
+          "id": "b55a5abccc1100c5c3d80ce383248232f9ab1fbc",
+          "title": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
+          "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
+          "source": "thereader.mitpress.mit.edu",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T16:28:24.210000Z"
+        },
+        {
+          "id": "a5fcb90a7676b085b43ef4ee85a9794ffbb36629",
+          "title": "硅谷对人工智能的痴迷看起来很像宗教（2024） / Silicon Valley's obsession with AI looks a lot like religion (2024)",
+          "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-01T15:04:49Z"
+        },
+        {
+          "id": "159e0e442cedd54746653974a2d18061435fc22d",
+          "title": "硅谷对人工智能的痴迷看起来很像宗教（2024） / Silicon Valley's obsession with AI looks a lot like religion (2024)",
+          "url": "https://news.ycombinator.com/item?id=51147543",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T15:04:49Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5465,
+      "importance": 0.5465,
+      "importance_score": 0.5465,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8675,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T15:04:49Z",
+      "latest_at": "2027-01-01T16:28:24.210000Z",
+      "primary_item": {
+        "id": "b55a5abccc1100c5c3d80ce383248232f9ab1fbc",
+        "title": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
+        "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
+        "source": "thereader.mitpress.mit.edu",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_47de9aa4f1d5",
+      "title": "中国提议立法遏制失控的AI模型，为与美国达成安全协议带来希望 - The Guardian",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+      "primary_url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+      "source": "www.theguardian.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "f06b6f7c5555758c2a04bc5c88667430dbb29229",
+          "title": "中国提议立法遏制失控的AI模型，为与美国达成安全协议带来希望 - The Guardian",
+          "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+          "source": "www.theguardian.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T16:12:31.414000Z"
+        },
+        {
+          "id": "994b7a7da084d9181825105cf600dae4855d8846",
+          "title": "中国提议立法遏制失控的AI模型，为美中安全协议带来希望",
+          "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+          "source": "www.theguardian.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T14:36:35.750000Z"
+        },
+        {
+          "id": "c578bd2eed37204d648273ed91e5f6a970033f1e",
+          "title": "中国提议立法遏制失控的人工智能模型，为美中安全协议带来希望 - The Guardian",
+          "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+          "source": "www.theguardian.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T14:13:00Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "www.theguardian.com"
+      ],
+      "items": [
+        {
+          "id": "f06b6f7c5555758c2a04bc5c88667430dbb29229",
+          "title": "中国提议立法遏制失控的AI模型，为与美国达成安全协议带来希望 - The Guardian",
+          "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+          "source": "www.theguardian.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T16:12:31.414000Z"
+        },
+        {
+          "id": "994b7a7da084d9181825105cf600dae4855d8846",
+          "title": "中国提议立法遏制失控的AI模型，为美中安全协议带来希望",
+          "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+          "source": "www.theguardian.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T14:36:35.750000Z"
+        },
+        {
+          "id": "c578bd2eed37204d648273ed91e5f6a970033f1e",
+          "title": "中国提议立法遏制失控的人工智能模型，为美中安全协议带来希望 - The Guardian",
+          "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+          "source": "www.theguardian.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T14:13:00Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5443,
+      "importance": 0.5443,
+      "importance_score": 0.5443,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8565,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T14:13:00Z",
+      "latest_at": "2027-01-01T16:12:31.414000Z",
+      "primary_item": {
+        "id": "f06b6f7c5555758c2a04bc5c88667430dbb29229",
+        "title": "中国提议立法遏制失控的AI模型，为与美国达成安全协议带来希望 - The Guardian",
+        "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
         "source": "www.theguardian.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_4b771ee69d59",
+      "title": "据《金融时报》报道，美国众议院新任议长人选杰弗里斯呼吁暂停人工智能发展",
+      "url": "https://reut.rs/4mitEkN",
+      "primary_url": "https://reut.rs/4mitEkN",
+      "source": "reut.rs",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "bb501c8a723bce57d780d6af5b4c69ec5bff6b94",
+          "title": "据《金融时报》报道，美国众议院新任议长人选杰弗里斯呼吁暂停人工智能发展",
+          "url": "https://reut.rs/4mitEkN",
+          "source": "reut.rs",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T18:52:38.316000Z"
+        },
+        {
+          "id": "c589540f345244d305d6524f147fd2af06d9c294",
+          "title": "据《金融时报》报道，美国众议院新任议长杰弗里斯呼吁暂停人工智能发展",
+          "url": "https://reut.rs/4mitEkN",
+          "source": "reut.rs",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T18:52:37.960000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "reut.rs"
+      ],
+      "items": [
+        {
+          "id": "bb501c8a723bce57d780d6af5b4c69ec5bff6b94",
+          "title": "据《金融时报》报道，美国众议院新任议长人选杰弗里斯呼吁暂停人工智能发展",
+          "url": "https://reut.rs/4mitEkN",
+          "source": "reut.rs",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T18:52:38.316000Z"
+        },
+        {
+          "id": "c589540f345244d305d6524f147fd2af06d9c294",
+          "title": "据《金融时报》报道，美国众议院新任议长杰弗里斯呼吁暂停人工智能发展",
+          "url": "https://reut.rs/4mitEkN",
+          "source": "reut.rs",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T18:52:37.960000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5415,
+      "importance": 0.5415,
+      "importance_score": 0.5415,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9677,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T18:52:37.960000Z",
+      "latest_at": "2027-01-01T18:52:38.316000Z",
+      "primary_item": {
+        "id": "bb501c8a723bce57d780d6af5b4c69ec5bff6b94",
+        "title": "据《金融时报》报道，美国众议院新任议长人选杰弗里斯呼吁暂停人工智能发展",
+        "url": "https://reut.rs/4mitEkN",
+        "source": "reut.rs",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_a4b09ac8ea2b",
+      "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "primary_url": "https://news.ycombinator.com/item?id=51146328",
+      "source": "news.ycombinator.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "a57ec0fd2b45dda1dce353ed435fc2cd58251660",
+          "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
+          "url": "https://news.ycombinator.com/item?id=51146328",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T18:36:52.749000Z"
+        },
+        {
+          "id": "5f7dbccc1ad701146f749550b696beb6477c8141",
+          "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？ / Ask HN: What career will you switch to when AI replaces developers?",
+          "url": "https://news.ycombinator.com/item?id=51146328",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T13:04:49Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "hackernews",
+        "news.ycombinator.com"
+      ],
+      "items": [
+        {
+          "id": "a57ec0fd2b45dda1dce353ed435fc2cd58251660",
+          "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
+          "url": "https://news.ycombinator.com/item?id=51146328",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T18:36:52.749000Z"
+        },
+        {
+          "id": "5f7dbccc1ad701146f749550b696beb6477c8141",
+          "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？ / Ask HN: What career will you switch to when AI replaces developers?",
+          "url": "https://news.ycombinator.com/item?id=51146328",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T13:04:49Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5393,
+      "importance": 0.5393,
+      "importance_score": 0.5393,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9567,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T13:04:49Z",
+      "latest_at": "2027-01-01T18:36:52.749000Z",
+      "primary_item": {
+        "id": "a57ec0fd2b45dda1dce353ed435fc2cd58251660",
+        "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
+        "url": "https://news.ycombinator.com/item?id=51146328",
+        "source": "news.ycombinator.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_953292800cf8",
+      "title": "Anthropic 表示，它“无意”将聊天和位置数据发送给第三方 / Anthropic says it 'unintentionally' sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "primary_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "fb31874d5f3a99cc31346e3b250a161e9f8ad88f",
+          "title": "Anthropic 表示，它“无意”将聊天和位置数据发送给第三方 / Anthropic says it 'unintentionally' sent chat and location data to a third party",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-01T17:20:37Z"
+        },
+        {
+          "id": "7bea1f073f0d060ca60ec1112cba28b8fa642b07",
+          "title": "Anthropic 表示，它“无意”将聊天和位置数据发送给第三方 / Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "source": "The Verge",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T16:56:47Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "The Verge"
+      ],
+      "items": [
+        {
+          "id": "fb31874d5f3a99cc31346e3b250a161e9f8ad88f",
+          "title": "Anthropic 表示，它“无意”将聊天和位置数据发送给第三方 / Anthropic says it 'unintentionally' sent chat and location data to a third party",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-01T17:20:37Z"
+        },
+        {
+          "id": "7bea1f073f0d060ca60ec1112cba28b8fa642b07",
+          "title": "Anthropic 表示，它“无意”将聊天和位置数据发送给第三方 / Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "source": "The Verge",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T16:56:47Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5288,
+      "importance": 0.5288,
+      "importance_score": 0.5288,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9038,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T16:56:47Z",
+      "latest_at": "2027-01-01T17:20:37Z",
+      "primary_item": {
+        "id": "fb31874d5f3a99cc31346e3b250a161e9f8ad88f",
+        "title": "Anthropic 表示，它“无意”将聊天和位置数据发送给第三方 / Anthropic says it 'unintentionally' sent chat and location data to a third party",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
+      }
+    },
+    {
+      "story_id": "story_0d418c92aa20",
+      "title": "AI时代 Show HN 的烦恼",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "primary_url": "https://timjansen.id/p/feed/post/21",
+      "source": "timjansen.id",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "8efff127116ad9de643bb9876d083e4ae10311af",
+          "title": "AI时代 Show HN 的烦恼",
+          "url": "https://timjansen.id/p/feed/post/21",
+          "source": "timjansen.id",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T17:16:36.374000Z"
+        },
+        {
+          "id": "e455dbb0a3d2ca83a7a85dbd764f3f84d47a57c5",
+          "title": "AI时代 Show HN 的烦恼 / The frustrations of Show HN in the AI age",
+          "url": "https://timjansen.id/p/feed/post/21",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-01T15:42:20Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "timjansen.id"
+      ],
+      "items": [
+        {
+          "id": "8efff127116ad9de643bb9876d083e4ae10311af",
+          "title": "AI时代 Show HN 的烦恼",
+          "url": "https://timjansen.id/p/feed/post/21",
+          "source": "timjansen.id",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T17:16:36.374000Z"
+        },
+        {
+          "id": "e455dbb0a3d2ca83a7a85dbd764f3f84d47a57c5",
+          "title": "AI时代 Show HN 的烦恼 / The frustrations of Show HN in the AI age",
+          "url": "https://timjansen.id/p/feed/post/21",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-01T15:42:20Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5282,
+      "importance": 0.5282,
+      "importance_score": 0.5282,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.901,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T15:42:20Z",
+      "latest_at": "2027-01-01T17:16:36.374000Z",
+      "primary_item": {
+        "id": "8efff127116ad9de643bb9876d083e4ae10311af",
+        "title": "AI时代 Show HN 的烦恼",
+        "url": "https://timjansen.id/p/feed/post/21",
+        "source": "timjansen.id",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_339c32c64d93",
+      "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
+      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "primary_url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "source": "support.claude.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "a6ea82ba19026ab4fb3085dad6077ba6ac59fd7d",
+          "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+          "source": "support.claude.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T17:16:36.370000Z"
+        },
+        {
+          "id": "70b6cb60cbfbd55b12e109c82b00d982cf128919",
+          "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商 / Chat titles and location data erroneously shared with fraud prevention provider",
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T02:25:31Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "support.claude.com"
+      ],
+      "items": [
+        {
+          "id": "a6ea82ba19026ab4fb3085dad6077ba6ac59fd7d",
+          "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+          "source": "support.claude.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T17:16:36.370000Z"
+        },
+        {
+          "id": "70b6cb60cbfbd55b12e109c82b00d982cf128919",
+          "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商 / Chat titles and location data erroneously shared with fraud prevention provider",
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T02:25:31Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5282,
+      "importance": 0.5282,
+      "importance_score": 0.5282,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.901,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T02:25:31Z",
+      "latest_at": "2027-01-01T17:16:36.370000Z",
+      "primary_item": {
+        "id": "a6ea82ba19026ab4fb3085dad6077ba6ac59fd7d",
+        "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
+        "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+        "source": "support.claude.com",
         "source_name": "Buzzing"
       }
     },
@@ -172,14 +814,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5592,
-      "importance": 0.5592,
-      "importance_score": 0.5592,
+      "score": 0.4954,
+      "importance": 0.4954,
+      "importance_score": 0.4954,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.931,
+        "recency": 0.6122,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -193,6 +835,84 @@
         "title": "Anthropic称其“无意中”将两年的用户数据发送给外部公司 - Business Insider",
         "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
         "source": "www.businessinsider.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_5085c481458e",
+      "title": "物理 AI 的高光之年伴随着可能放缓的警示信号",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
+      "primary_url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
+      "source": "arstechnica.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "8c59119d7c7d82dc5144ec0ac784e4ba0a65fe45",
+          "title": "物理 AI 的高光之年伴随着可能放缓的警示信号",
+          "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
+          "source": "arstechnica.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T12:12:45.893000Z"
+        },
+        {
+          "id": "395d7238c8dee0563c40fadf221c24bcafa5c6c0",
+          "title": "物理 AI 的高光之年伴随着可能放缓的警示信号 / Physical AI’s big year came with warning signs of a possible slowdown",
+          "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
+          "source": "Ars Technica",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T12:00:59Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Ars Technica",
+        "arstechnica.com"
+      ],
+      "items": [
+        {
+          "id": "8c59119d7c7d82dc5144ec0ac784e4ba0a65fe45",
+          "title": "物理 AI 的高光之年伴随着可能放缓的警示信号",
+          "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
+          "source": "arstechnica.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T12:12:45.893000Z"
+        },
+        {
+          "id": "395d7238c8dee0563c40fadf221c24bcafa5c6c0",
+          "title": "物理 AI 的高光之年伴随着可能放缓的警示信号 / Physical AI’s big year came with warning signs of a possible slowdown",
+          "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
+          "source": "Ars Technica",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T12:00:59Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.486,
+      "importance": 0.486,
+      "importance_score": 0.486,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.69,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T12:00:59Z",
+      "latest_at": "2027-01-01T12:12:45.893000Z",
+      "primary_item": {
+        "id": "8c59119d7c7d82dc5144ec0ac784e4ba0a65fe45",
+        "title": "物理 AI 的高光之年伴随着可能放缓的警示信号",
+        "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
+        "source": "arstechnica.com",
         "source_name": "Buzzing"
       }
     },
@@ -269,14 +989,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5481,
-      "importance": 0.5481,
-      "importance_score": 0.5481,
+      "score": 0.4844,
+      "importance": 0.4844,
+      "importance_score": 0.4844,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8756,
+        "recency": 0.5568,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -347,14 +1067,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.548,
-      "importance": 0.548,
-      "importance_score": 0.548,
+      "score": 0.4842,
+      "importance": 0.4842,
+      "importance_score": 0.4842,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.6812,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -424,14 +1144,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.543,
-      "importance": 0.543,
-      "importance_score": 0.543,
+      "score": 0.4793,
+      "importance": 0.4793,
+      "importance_score": 0.4793,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9752,
+        "recency": 0.6565,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -501,14 +1221,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5342,
-      "importance": 0.5342,
-      "importance_score": 0.5342,
+      "score": 0.4704,
+      "importance": 0.4704,
+      "importance_score": 0.4704,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.931,
+        "recency": 0.6122,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -522,102 +1242,6 @@
         "title": "中国呼吁人工智能开发者“控制极端风险”",
         "url": "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1",
         "source": "www.ft.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_289ee55cfadf",
-      "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-      "url": "https://news.ycombinator.com/item?id=51140488",
-      "primary_url": "https://news.ycombinator.com/item?id=51140488",
-      "source": "news.ycombinator.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "64c77ebad6a2f88f45622abae245194e8bdd4871",
-          "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-          "url": "https://news.ycombinator.com/item?id=51140488",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T03:56:35.351000Z"
-        },
-        {
-          "id": "9d02aec958d836064d2d40b18f663a505e603b13",
-          "title": "Ask HN: Anthropic 最近一连串不受欢迎的决定，该如何解释？",
-          "url": "https://news.ycombinator.com/item?id=51140488",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T00:12:33.883000Z"
-        },
-        {
-          "id": "9592ffd6774ab8dd127bc0095fcba6c3c3e758c2",
-          "title": "Ask HN: Anthropic 最近一连串不受欢迎的决定，该如何解释？ / Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-          "url": "https://news.ycombinator.com/item?id=51140488",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-31T23:58:38Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "news.ycombinator.com"
-      ],
-      "items": [
-        {
-          "id": "64c77ebad6a2f88f45622abae245194e8bdd4871",
-          "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-          "url": "https://news.ycombinator.com/item?id=51140488",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T03:56:35.351000Z"
-        },
-        {
-          "id": "9d02aec958d836064d2d40b18f663a505e603b13",
-          "title": "Ask HN: Anthropic 最近一连串不受欢迎的决定，该如何解释？",
-          "url": "https://news.ycombinator.com/item?id=51140488",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T00:12:33.883000Z"
-        },
-        {
-          "id": "9592ffd6774ab8dd127bc0095fcba6c3c3e758c2",
-          "title": "Ask HN: Anthropic 最近一连串不受欢迎的决定，该如何解释？ / Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-          "url": "https://news.ycombinator.com/item?id=51140488",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-31T23:58:38Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5058,
-      "importance": 0.5058,
-      "importance_score": 0.5058,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.6642,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-31T23:58:38Z",
-      "latest_at": "2027-01-01T03:56:35.351000Z",
-      "primary_item": {
-        "id": "64c77ebad6a2f88f45622abae245194e8bdd4871",
-        "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-        "url": "https://news.ycombinator.com/item?id=51140488",
-        "source": "news.ycombinator.com",
         "source_name": "Buzzing"
       }
     },
@@ -694,14 +1318,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5036,
-      "importance": 0.5036,
-      "importance_score": 0.5036,
+      "score": 0.4399,
+      "importance": 0.4399,
+      "importance_score": 0.4399,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.6531,
+        "recency": 0.3343,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -771,14 +1395,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5164,
-      "importance": 0.5164,
-      "importance_score": 0.5164,
+      "score": 0.4526,
+      "importance": 0.4526,
+      "importance_score": 0.4526,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.842,
+        "recency": 0.5232,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -868,14 +1492,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.4792,
-      "importance": 0.4792,
-      "importance_score": 0.4792,
+      "score": 0.4154,
+      "importance": 0.4154,
+      "importance_score": 0.4154,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.531,
+        "recency": 0.2122,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -893,117 +1517,99 @@
       }
     },
     {
-      "story_id": "story_774f7412d1a3",
-      "title": "人择已经完成了[视频] / Anthropic is f***ing done [video]",
-      "url": "https://www.youtube.com/watch?v=l86856vWoec",
-      "primary_url": "https://www.youtube.com/watch?v=l86856vWoec",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
+      "story_id": "story_289ee55cfadf",
+      "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+      "url": "https://news.ycombinator.com/item?id=51140488",
+      "primary_url": "https://news.ycombinator.com/item?id=51140488",
+      "source": "news.ycombinator.com",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "b6f5f3221ad0d28db247ae4d3a1ed3d7852bb809",
-          "title": "人择已经完成了[视频] / Anthropic is f***ing done [video]",
-          "url": "https://www.youtube.com/watch?v=l86856vWoec",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T20:56:34Z"
-        },
-        {
-          "id": "38aead16c22eec21ddca73d3a2d5c604a5f19338",
-          "title": "Optimus Gen 3踢足球 [视频] / Optimus Gen 3 plays soccer [video]",
-          "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T19:00:02Z"
-        },
-        {
-          "id": "17bb41b39aacdf3c185ff2b1af6654b6ed177e0f",
-          "title": "Optimus Gen 3踢足球 [视频] / Optimus Gen 3 – Tesla [video]",
-          "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T19:00:02Z"
-        },
-        {
-          "id": "33a377d5a023f5fb06837a70e05a57c22b944322",
-          "title": "FOSSY 2026：版权其实很糟糕，而且或许并非所有 LLM 都是 Matthew Garrett 创作的",
-          "url": "https://www.youtube.com/watch?v=ec9bL6xDotI",
-          "source": "www.youtube.com",
+          "id": "64c77ebad6a2f88f45622abae245194e8bdd4871",
+          "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+          "url": "https://news.ycombinator.com/item?id=51140488",
+          "source": "news.ycombinator.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-31T17:02:29.424000Z"
+          "published_at": "2027-01-01T03:56:35.351000Z"
+        },
+        {
+          "id": "9d02aec958d836064d2d40b18f663a505e603b13",
+          "title": "Ask HN: Anthropic 最近一连串不受欢迎的决定，该如何解释？",
+          "url": "https://news.ycombinator.com/item?id=51140488",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T00:12:33.883000Z"
+        },
+        {
+          "id": "9592ffd6774ab8dd127bc0095fcba6c3c3e758c2",
+          "title": "Ask HN: Anthropic 最近一连串不受欢迎的决定，该如何解释？ / Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+          "url": "https://news.ycombinator.com/item?id=51140488",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-31T23:58:38Z"
         }
       ],
-      "source_count": 4,
+      "source_count": 3,
       "source_names": [
-        "Hacker News · 24h最热",
-        "www.youtube.com"
+        "Hacker News",
+        "news.ycombinator.com"
       ],
       "items": [
         {
-          "id": "b6f5f3221ad0d28db247ae4d3a1ed3d7852bb809",
-          "title": "人择已经完成了[视频] / Anthropic is f***ing done [video]",
-          "url": "https://www.youtube.com/watch?v=l86856vWoec",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T20:56:34Z"
-        },
-        {
-          "id": "38aead16c22eec21ddca73d3a2d5c604a5f19338",
-          "title": "Optimus Gen 3踢足球 [视频] / Optimus Gen 3 plays soccer [video]",
-          "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T19:00:02Z"
-        },
-        {
-          "id": "17bb41b39aacdf3c185ff2b1af6654b6ed177e0f",
-          "title": "Optimus Gen 3踢足球 [视频] / Optimus Gen 3 – Tesla [video]",
-          "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T19:00:02Z"
-        },
-        {
-          "id": "33a377d5a023f5fb06837a70e05a57c22b944322",
-          "title": "FOSSY 2026：版权其实很糟糕，而且或许并非所有 LLM 都是 Matthew Garrett 创作的",
-          "url": "https://www.youtube.com/watch?v=ec9bL6xDotI",
-          "source": "www.youtube.com",
+          "id": "64c77ebad6a2f88f45622abae245194e8bdd4871",
+          "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+          "url": "https://news.ycombinator.com/item?id=51140488",
+          "source": "news.ycombinator.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-31T17:02:29.424000Z"
+          "published_at": "2027-01-01T03:56:35.351000Z"
+        },
+        {
+          "id": "9d02aec958d836064d2d40b18f663a505e603b13",
+          "title": "Ask HN: Anthropic 最近一连串不受欢迎的决定，该如何解释？",
+          "url": "https://news.ycombinator.com/item?id=51140488",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T00:12:33.883000Z"
+        },
+        {
+          "id": "9592ffd6774ab8dd127bc0095fcba6c3c3e758c2",
+          "title": "Ask HN: Anthropic 最近一连串不受欢迎的决定，该如何解释？ / Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+          "url": "https://news.ycombinator.com/item?id=51140488",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-31T23:58:38Z"
         }
       ],
-      "item_count": 4,
-      "duplicate_count": 4,
-      "score": 0.4725,
-      "importance": 0.4725,
-      "importance_score": 0.4725,
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.4421,
+      "importance": 0.4421,
+      "importance_score": 0.4421,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.3725,
-        "story_heat": 0.75
+        "recency": 0.3454,
+        "story_heat": 0.5
       },
       "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-31T17:02:29.424000Z",
-      "latest_at": "2026-12-31T20:56:34Z",
+      "earliest_at": "2026-12-31T23:58:38Z",
+      "latest_at": "2027-01-01T03:56:35.351000Z",
       "primary_item": {
-        "id": "b6f5f3221ad0d28db247ae4d3a1ed3d7852bb809",
-        "title": "人择已经完成了[视频] / Anthropic is f***ing done [video]",
-        "url": "https://www.youtube.com/watch?v=l86856vWoec",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
+        "id": "64c77ebad6a2f88f45622abae245194e8bdd4871",
+        "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+        "url": "https://news.ycombinator.com/item?id=51140488",
+        "source": "news.ycombinator.com",
+        "source_name": "Buzzing"
       }
     },
     {
@@ -1060,14 +1666,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4597,
-      "importance": 0.4597,
-      "importance_score": 0.4597,
+      "score": 0.396,
+      "importance": 0.396,
+      "importance_score": 0.396,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.5587,
+        "recency": 0.24,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1082,703 +1688,6 @@
         "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
         "source": "Hacker News",
         "source_name": "TechURLs"
-      }
-    },
-    {
-      "story_id": "story_ba74a8e8f408",
-      "title": "Opus 5.6 拒绝参与关于 Anthropic 或 Dario 的笑话",
-      "url": "https://twitter.com/thdxr/status/2138493207973376212",
-      "primary_url": "https://twitter.com/thdxr/status/2138493207973376212",
-      "source": "twitter.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "fa2896b1a6e6e642297b539551ce37b9ce4c11d2",
-          "title": "Opus 5.6 拒绝参与关于 Anthropic 或 Dario 的笑话",
-          "url": "https://twitter.com/thdxr/status/2138493207973376212",
-          "source": "twitter.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T22:20:46.028000Z"
-        },
-        {
-          "id": "909a7197d1f1c0444122266c1488f24e75da22c7",
-          "title": "Opus 5.6 拒绝参与关于 Anthropic 或 Dario 的笑话 / Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-          "url": "https://twitter.com/thdxr/status/2138493207973376212",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-31T21:12:35Z"
-        },
-        {
-          "id": "79e8c46fd1a29cda4cb167034ff28e4c761b93cc",
-          "title": "Opus 5.6 拒绝开有关 Anthropic 或 Dario 的玩笑 / Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-          "url": "https://news.ycombinator.com/item?id=51138850",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-31T21:12:35Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "hackernews",
-        "twitter.com"
-      ],
-      "items": [
-        {
-          "id": "fa2896b1a6e6e642297b539551ce37b9ce4c11d2",
-          "title": "Opus 5.6 拒绝参与关于 Anthropic 或 Dario 的笑话",
-          "url": "https://twitter.com/thdxr/status/2138493207973376212",
-          "source": "twitter.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T22:20:46.028000Z"
-        },
-        {
-          "id": "909a7197d1f1c0444122266c1488f24e75da22c7",
-          "title": "Opus 5.6 拒绝参与关于 Anthropic 或 Dario 的笑话 / Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-          "url": "https://twitter.com/thdxr/status/2138493207973376212",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-31T21:12:35Z"
-        },
-        {
-          "id": "79e8c46fd1a29cda4cb167034ff28e4c761b93cc",
-          "title": "Opus 5.6 拒绝开有关 Anthropic 或 Dario 的玩笑 / Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-          "url": "https://news.ycombinator.com/item?id=51138850",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-31T21:12:35Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.4592,
-      "importance": 0.4592,
-      "importance_score": 0.4592,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.431,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-31T21:12:35Z",
-      "latest_at": "2026-12-31T22:20:46.028000Z",
-      "primary_item": {
-        "id": "fa2896b1a6e6e642297b539551ce37b9ce4c11d2",
-        "title": "Opus 5.6 拒绝参与关于 Anthropic 或 Dario 的笑话",
-        "url": "https://twitter.com/thdxr/status/2138493207973376212",
-        "source": "twitter.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_d1da8a168b51",
-      "title": "请勿将由 LLM 生成的代码安装到 GNU 软件包中",
-      "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-      "primary_url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-      "source": "www.gnu.org",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "c3b813cb73a3143e99252c890f13f88594e79cf4",
-          "title": "请勿将由 LLM 生成的代码安装到 GNU 软件包中",
-          "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-          "source": "www.gnu.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T00:44:40.666000Z"
-        },
-        {
-          "id": "1db6ab29c8f4adfa0cae0b4209704da8f36b10a9",
-          "title": "请勿将由 LLM 生成的代码安装到 GNU 软件包中 / Please Do Not Install Code Generated by LLMs into GNU Packages",
-          "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T12:16:33Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "www.gnu.org"
-      ],
-      "items": [
-        {
-          "id": "c3b813cb73a3143e99252c890f13f88594e79cf4",
-          "title": "请勿将由 LLM 生成的代码安装到 GNU 软件包中",
-          "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-          "source": "www.gnu.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T00:44:40.666000Z"
-        },
-        {
-          "id": "1db6ab29c8f4adfa0cae0b4209704da8f36b10a9",
-          "title": "请勿将由 LLM 生成的代码安装到 GNU 软件包中 / Please Do Not Install Code Generated by LLMs into GNU Packages",
-          "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T12:16:33Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4542,
-      "importance": 0.4542,
-      "importance_score": 0.4542,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.5309,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-31T12:16:33Z",
-      "latest_at": "2027-01-01T00:44:40.666000Z",
-      "primary_item": {
-        "id": "c3b813cb73a3143e99252c890f13f88594e79cf4",
-        "title": "请勿将由 LLM 生成的代码安装到 GNU 软件包中",
-        "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-        "source": "www.gnu.org",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_35f2a0800421",
-      "title": "美国联邦航空管理局就持有一家空中交通人工智能公司的股权达成协议 - Politico",
-      "url": "https://www.politico.com/news/2026/12/31/faa-stake-ai-contractor-01231919",
-      "primary_url": "https://www.politico.com/news/2026/12/31/faa-stake-ai-contractor-01231919",
-      "source": "www.politico.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "9a51cb624114102de98db85179a97bba98670181",
-          "title": "美国联邦航空管理局就持有一家空中交通人工智能公司的股权达成协议 - Politico",
-          "url": "https://www.politico.com/news/2026/12/31/faa-stake-ai-contractor-01231919",
-          "source": "www.politico.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T23:40:50.571000Z"
-        },
-        {
-          "id": "1042780ac0b4d3f16dd732d421121fca6d673ab9",
-          "title": "FAA就入股空中交通AI公司达成协议politi.co/4kIsZI8",
-          "url": "https://www.politico.com/news/2026/12/31/faa-stake-ai-contractor-01231919",
-          "source": "www.politico.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T21:48:35.511000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "www.politico.com"
-      ],
-      "items": [
-        {
-          "id": "9a51cb624114102de98db85179a97bba98670181",
-          "title": "美国联邦航空管理局就持有一家空中交通人工智能公司的股权达成协议 - Politico",
-          "url": "https://www.politico.com/news/2026/12/31/faa-stake-ai-contractor-01231919",
-          "source": "www.politico.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T23:40:50.571000Z"
-        },
-        {
-          "id": "1042780ac0b4d3f16dd732d421121fca6d673ab9",
-          "title": "FAA就入股空中交通AI公司达成协议politi.co/4kIsZI8",
-          "url": "https://www.politico.com/news/2026/12/31/faa-stake-ai-contractor-01231919",
-          "source": "www.politico.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T21:48:35.511000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4453,
-      "importance": 0.4453,
-      "importance_score": 0.4453,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.4866,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-31T21:48:35.511000Z",
-      "latest_at": "2026-12-31T23:40:50.571000Z",
-      "primary_item": {
-        "id": "9a51cb624114102de98db85179a97bba98670181",
-        "title": "美国联邦航空管理局就持有一家空中交通人工智能公司的股权达成协议 - Politico",
-        "url": "https://www.politico.com/news/2026/12/31/faa-stake-ai-contractor-01231919",
-        "source": "www.politico.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_fdfe6a220102",
-      "title": "独家FAA 签署协议，入股人工智能技术承包商",
-      "url": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411",
-      "primary_url": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411",
-      "source": "www.wsj.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "ff815dfe8a16e5a87fc2a5e0f498c7d36f69c320",
-          "title": "独家FAA 签署协议，入股人工智能技术承包商",
-          "url": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411",
-          "source": "www.wsj.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T23:08:48.696000Z"
-        },
-        {
-          "id": "ca83ec40e91f8ecd9c5bd1c9e7bec007bbfb997d",
-          "title": "独家 FAA 签署协议，入股人工智能技术承包商 - WSJ",
-          "url": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411",
-          "source": "www.wsj.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T20:44:41.871000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "www.wsj.com"
-      ],
-      "items": [
-        {
-          "id": "ff815dfe8a16e5a87fc2a5e0f498c7d36f69c320",
-          "title": "独家FAA 签署协议，入股人工智能技术承包商",
-          "url": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411",
-          "source": "www.wsj.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T23:08:48.696000Z"
-        },
-        {
-          "id": "ca83ec40e91f8ecd9c5bd1c9e7bec007bbfb997d",
-          "title": "独家 FAA 签署协议，入股人工智能技术承包商 - WSJ",
-          "url": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411",
-          "source": "www.wsj.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T20:44:41.871000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4409,
-      "importance": 0.4409,
-      "importance_score": 0.4409,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.4643,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-31T20:44:41.871000Z",
-      "latest_at": "2026-12-31T23:08:48.696000Z",
-      "primary_item": {
-        "id": "ff815dfe8a16e5a87fc2a5e0f498c7d36f69c320",
-        "title": "独家FAA 签署协议，入股人工智能技术承包商",
-        "url": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411",
-        "source": "www.wsj.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_4ec137916908",
-      "title": "ChatGPT Desktop 在关闭训练和分析功能时上传本地代码",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "primary_url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "source": "mooth.ai",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "dd2969177d268f1d1bcb8099d62ecaac89e36392",
-          "title": "ChatGPT Desktop 在关闭训练和分析功能时上传本地代码",
-          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-          "source": "mooth.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T17:02:29.419000Z"
-        },
-        {
-          "id": "59724803baa15a11d54bc94498ee320569aed73e",
-          "title": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码",
-          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-          "source": "mooth.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T15:41:36.913000Z"
-        },
-        {
-          "id": "e3c72ba0da8cd05faf98465486db7d6c9f735a7d",
-          "title": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码 / ChatGPT Desktop uploads local code with training and analytics off",
-          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T15:01:25Z"
-        },
-        {
-          "id": "f4ab5b38e14390bde93fcf4194be11b485fffafc",
-          "title": "ChatGPT Desktop 在关闭训练和分析的情况下上传本地代码 / ChatGPT Desktop uploads local code with training and analytics off",
-          "url": "https://news.ycombinator.com/item?id=51133672",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-31T15:01:25Z"
-        }
-      ],
-      "source_count": 4,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "mooth.ai"
-      ],
-      "items": [
-        {
-          "id": "dd2969177d268f1d1bcb8099d62ecaac89e36392",
-          "title": "ChatGPT Desktop 在关闭训练和分析功能时上传本地代码",
-          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-          "source": "mooth.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T17:02:29.419000Z"
-        },
-        {
-          "id": "59724803baa15a11d54bc94498ee320569aed73e",
-          "title": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码",
-          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-          "source": "mooth.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T15:41:36.913000Z"
-        },
-        {
-          "id": "e3c72ba0da8cd05faf98465486db7d6c9f735a7d",
-          "title": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码 / ChatGPT Desktop uploads local code with training and analytics off",
-          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T15:01:25Z"
-        },
-        {
-          "id": "f4ab5b38e14390bde93fcf4194be11b485fffafc",
-          "title": "ChatGPT Desktop 在关闭训练和分析的情况下上传本地代码 / ChatGPT Desktop uploads local code with training and analytics off",
-          "url": "https://news.ycombinator.com/item?id=51133672",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-31T15:01:25Z"
-        }
-      ],
-      "item_count": 4,
-      "duplicate_count": 4,
-      "score": 0.44,
-      "importance": 0.44,
-      "importance_score": 0.44,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.21,
-        "story_heat": 0.75
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-31T15:01:25Z",
-      "latest_at": "2026-12-31T17:02:29.419000Z",
-      "primary_item": {
-        "id": "dd2969177d268f1d1bcb8099d62ecaac89e36392",
-        "title": "ChatGPT Desktop 在关闭训练和分析功能时上传本地代码",
-        "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-        "source": "mooth.ai",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_4e09a30a23f8",
-      "title": "中国最大AI数据中心遭遇瓶颈，尽管电力容量达300吉瓦",
-      "url": "https://www.techradar.com/pro/chinas-largest-ever-ai-data-center-is-already-suffering-from-bottlenecks-despite-300-gigawatts-of-power-capacity",
-      "primary_url": "https://www.techradar.com/pro/chinas-largest-ever-ai-data-center-is-already-suffering-from-bottlenecks-despite-300-gigawatts-of-power-capacity",
-      "source": "Readhub · AI",
-      "source_name": "TopHub",
-      "sources": [
-        {
-          "id": "3b6ad97c891b66a46fde5c4aa8e922a31b831eb7",
-          "title": "中国最大AI数据中心遭遇瓶颈，尽管电力容量达300吉瓦",
-          "url": "https://www.techradar.com/pro/chinas-largest-ever-ai-data-center-is-already-suffering-from-bottlenecks-despite-300-gigawatts-of-power-capacity",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "87e2934368db8099d97c6d18b9fb0c92a343a540",
-          "title": "中国最大AI数据中心遭遇瓶颈，尽管电力容量达300吉瓦 / China's largest-ever AI data center is already suffering from bottlenecks, despite 300 gigawatts of power capacity",
-          "url": "https://www.techradar.com/pro/chinas-largest-ever-ai-data-center-is-already-suffering-from-bottlenecks-despite-300-gigawatts-of-power-capacity",
-          "source": "TechRadar",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-31T22:20:00Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Readhub · AI",
-        "TechRadar"
-      ],
-      "items": [
-        {
-          "id": "3b6ad97c891b66a46fde5c4aa8e922a31b831eb7",
-          "title": "中国最大AI数据中心遭遇瓶颈，尽管电力容量达300吉瓦",
-          "url": "https://www.techradar.com/pro/chinas-largest-ever-ai-data-center-is-already-suffering-from-bottlenecks-despite-300-gigawatts-of-power-capacity",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "87e2934368db8099d97c6d18b9fb0c92a343a540",
-          "title": "中国最大AI数据中心遭遇瓶颈，尽管电力容量达300吉瓦 / China's largest-ever AI data center is already suffering from bottlenecks, despite 300 gigawatts of power capacity",
-          "url": "https://www.techradar.com/pro/chinas-largest-ever-ai-data-center-is-already-suffering-from-bottlenecks-despite-300-gigawatts-of-power-capacity",
-          "source": "TechRadar",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-31T22:20:00Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4395,
-      "importance": 0.4395,
-      "importance_score": 0.4395,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.4577,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-31T22:20:00Z",
-      "latest_at": "2026-12-31T22:59:18.405456Z",
-      "primary_item": {
-        "id": "3b6ad97c891b66a46fde5c4aa8e922a31b831eb7",
-        "title": "中国最大AI数据中心遭遇瓶颈，尽管电力容量达300吉瓦",
-        "url": "https://www.techradar.com/pro/chinas-largest-ever-ai-data-center-is-already-suffering-from-bottlenecks-despite-300-gigawatts-of-power-capacity",
-        "source": "Readhub · AI",
-        "source_name": "TopHub"
-      }
-    },
-    {
-      "story_id": "story_7096ae37dff8",
-      "title": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5 / Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-      "url": "https://pathguided.com/reports/workhorses",
-      "primary_url": "https://pathguided.com/reports/workhorses",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "e507f1ff58cc6f73d3bafbab727ffdc85b96702e",
-          "title": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5 / Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-          "url": "https://pathguided.com/reports/workhorses",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T02:27:19Z"
-        },
-        {
-          "id": "747cb1238fd6f13747c48b773146eda07b81633c",
-          "title": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5 / Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-          "url": "https://news.ycombinator.com/item?id=51141956",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T02:27:19Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "e507f1ff58cc6f73d3bafbab727ffdc85b96702e",
-          "title": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5 / Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-          "url": "https://pathguided.com/reports/workhorses",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T02:27:19Z"
-        },
-        {
-          "id": "747cb1238fd6f13747c48b773146eda07b81633c",
-          "title": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5 / Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-          "url": "https://news.ycombinator.com/item?id=51141956",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T02:27:19Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4684,
-      "importance": 0.4684,
-      "importance_score": 0.4684,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.6022,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T02:27:19Z",
-      "latest_at": "2027-01-01T02:27:19Z",
-      "primary_item": {
-        "id": "e507f1ff58cc6f73d3bafbab727ffdc85b96702e",
-        "title": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5 / Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-        "url": "https://pathguided.com/reports/workhorses",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      }
-    },
-    {
-      "story_id": "story_d6e8ed55000e",
-      "title": "Claude 未经请求的“安全”改动",
-      "url": "https://claude-safety-audit.hambonethewise.workers.dev",
-      "primary_url": "https://claude-safety-audit.hambonethewise.workers.dev",
-      "source": "claude-safety-audit.hambonethewise.workers.dev",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "f80e207eea46280ca96e10deb4d1a7c22d31cd4b",
-          "title": "Claude 未经请求的“安全”改动",
-          "url": "https://claude-safety-audit.hambonethewise.workers.dev",
-          "source": "claude-safety-audit.hambonethewise.workers.dev",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T19:40:46.054000Z"
-        },
-        {
-          "id": "88fc8b615027dd22e09cb3dbf756bc9bfc8de3aa",
-          "title": "Claude 未经请求的“安全”改动 / Unrequested \"safety\" changes by Claude",
-          "url": "https://claude-safety-audit.hambonethewise.workers.dev",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-31T13:49:01Z"
-        },
-        {
-          "id": "74c8d35522dde86f1de39133dad466ae07c7553a",
-          "title": "克劳德未经请求的“安全”改变 / Unrequested \"safety\" changes by Claude",
-          "url": "https://news.ycombinator.com/item?id=51132673",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-31T13:49:01Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "claude-safety-audit.hambonethewise.workers.dev",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "f80e207eea46280ca96e10deb4d1a7c22d31cd4b",
-          "title": "Claude 未经请求的“安全”改动",
-          "url": "https://claude-safety-audit.hambonethewise.workers.dev",
-          "source": "claude-safety-audit.hambonethewise.workers.dev",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T19:40:46.054000Z"
-        },
-        {
-          "id": "88fc8b615027dd22e09cb3dbf756bc9bfc8de3aa",
-          "title": "Claude 未经请求的“安全”改动 / Unrequested \"safety\" changes by Claude",
-          "url": "https://claude-safety-audit.hambonethewise.workers.dev",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-31T13:49:01Z"
-        },
-        {
-          "id": "74c8d35522dde86f1de39133dad466ae07c7553a",
-          "title": "克劳德未经请求的“安全”改变 / Unrequested \"safety\" changes by Claude",
-          "url": "https://news.ycombinator.com/item?id=51132673",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-31T13:49:01Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.437,
-      "importance": 0.437,
-      "importance_score": 0.437,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.3199,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-31T13:49:01Z",
-      "latest_at": "2026-12-31T19:40:46.054000Z",
-      "primary_item": {
-        "id": "f80e207eea46280ca96e10deb4d1a7c22d31cd4b",
-        "title": "Claude 未经请求的“安全”改动",
-        "url": "https://claude-safety-audit.hambonethewise.workers.dev",
-        "source": "claude-safety-audit.hambonethewise.workers.dev",
-        "source_name": "Buzzing"
       }
     }
   ]
