@@ -1,8 +1,319 @@
 {
-  "generated_at": "2027-01-02T01:00:23.696727Z",
+  "generated_at": "2027-01-02T07:59:17.884192Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
+    {
+      "story_id": "story_ca07ed9e350d",
+      "title": "LLM 的 2026 年：工具循环之年 / 2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+      "primary_url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+      "source": "Readhub · AI",
+      "source_name": "TopHub",
+      "sources": [
+        {
+          "id": "f7be72c75e8cd46185b5d6a82535b532d73edc5b",
+          "title": "LLM 的 2026 年：工具循环之年 / 2026 in LLMs: The year of tools in a loop",
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        },
+        {
+          "id": "d0f9cd16c68807036861cc322c21856f144ea0e2",
+          "title": "LLM 的 2026 年：工具循环之年",
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+          "source": "simonwillison.net",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-02T04:43:52.633000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Readhub · AI",
+        "simonwillison.net"
+      ],
+      "items": [
+        {
+          "id": "f7be72c75e8cd46185b5d6a82535b532d73edc5b",
+          "title": "LLM 的 2026 年：工具循环之年 / 2026 in LLMs: The year of tools in a loop",
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        },
+        {
+          "id": "d0f9cd16c68807036861cc322c21856f144ea0e2",
+          "title": "LLM 的 2026 年：工具循环之年",
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+          "source": "simonwillison.net",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-02T04:43:52.633000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.548,
+      "importance": 0.548,
+      "importance_score": 0.548,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-02T04:43:52.633000Z",
+      "latest_at": "2027-01-02T07:59:17.884192Z",
+      "primary_item": {
+        "id": "f7be72c75e8cd46185b5d6a82535b532d73edc5b",
+        "title": "LLM 的 2026 年：工具循环之年 / 2026 in LLMs: The year of tools in a loop",
+        "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+        "source": "Readhub · AI",
+        "source_name": "TopHub"
+      }
+    },
+    {
+      "story_id": "story_cdf2e25dcc0d",
+      "title": "埃隆·马斯克称，SpaceX不会限制其新款Grok模型用于竞争对手的AI研究 - Business Insider",
+      "url": "https://www.businessinsider.com/elon-musk-grok-5-building-rival-ai-research-spacex-anthropic-2027-1",
+      "primary_url": "https://www.businessinsider.com/elon-musk-grok-5-building-rival-ai-research-spacex-anthropic-2027-1",
+      "source": "www.businessinsider.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "95695c798f074486f468339b8626f47b310c45f2",
+          "title": "埃隆·马斯克称，SpaceX不会限制其新款Grok模型用于竞争对手的AI研究 - Business Insider",
+          "url": "https://www.businessinsider.com/elon-musk-grok-5-building-rival-ai-research-spacex-anthropic-2027-1",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-02T06:51:37.367000Z"
+        },
+        {
+          "id": "4fc88508de87b9590335ad83f9ab4de00108a229",
+          "title": "埃隆·马斯克称，SpaceX不会限制其新款Grok模型用于竞争对手的AI研究 - Business Insider / Elon Musk says SpaceX won't limit its new Grok model when used in rival AI research",
+          "url": "https://www.businessinsider.com/elon-musk-grok-5-building-rival-ai-research-spacex-anthropic-2027-1",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T11:11:52Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Business Insider",
+        "www.businessinsider.com"
+      ],
+      "items": [
+        {
+          "id": "95695c798f074486f468339b8626f47b310c45f2",
+          "title": "埃隆·马斯克称，SpaceX不会限制其新款Grok模型用于竞争对手的AI研究 - Business Insider",
+          "url": "https://www.businessinsider.com/elon-musk-grok-5-building-rival-ai-research-spacex-anthropic-2027-1",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-02T06:51:37.367000Z"
+        },
+        {
+          "id": "4fc88508de87b9590335ad83f9ab4de00108a229",
+          "title": "埃隆·马斯克称，SpaceX不会限制其新款Grok模型用于竞争对手的AI研究 - Business Insider / Elon Musk says SpaceX won't limit its new Grok model when used in rival AI research",
+          "url": "https://www.businessinsider.com/elon-musk-grok-5-building-rival-ai-research-spacex-anthropic-2027-1",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T11:11:52Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5386,
+      "importance": 0.5386,
+      "importance_score": 0.5386,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.953,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T11:11:52Z",
+      "latest_at": "2027-01-02T06:51:37.367000Z",
+      "primary_item": {
+        "id": "95695c798f074486f468339b8626f47b310c45f2",
+        "title": "埃隆·马斯克称，SpaceX不会限制其新款Grok模型用于竞争对手的AI研究 - Business Insider",
+        "url": "https://www.businessinsider.com/elon-musk-grok-5-building-rival-ai-research-spacex-anthropic-2027-1",
+        "source": "www.businessinsider.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_8e82b1e5067f",
+      "title": "Anthropic 就分享 Claude 聊天记录和位置数据道歉 - Bloomberg.com",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+      "primary_url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+      "source": "www.bloomberg.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "b334fb7dbff1c041556a221b5e6da26832699ba5",
+          "title": "Anthropic 就分享 Claude 聊天记录和位置数据道歉 - Bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-02T04:43:52.644000Z"
+        },
+        {
+          "id": "9f375ebefa20d33f967d64315b8102d7ebe1b809",
+          "title": "Anthropic 就分享 Claude 聊天记录和位置数据道歉",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T20:28:39.657000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "www.bloomberg.com"
+      ],
+      "items": [
+        {
+          "id": "b334fb7dbff1c041556a221b5e6da26832699ba5",
+          "title": "Anthropic 就分享 Claude 聊天记录和位置数据道歉 - Bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-02T04:43:52.644000Z"
+        },
+        {
+          "id": "9f375ebefa20d33f967d64315b8102d7ebe1b809",
+          "title": "Anthropic 就分享 Claude 聊天记录和位置数据道歉",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T20:28:39.657000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5209,
+      "importance": 0.5209,
+      "importance_score": 0.5209,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8643,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T20:28:39.657000Z",
+      "latest_at": "2027-01-02T04:43:52.644000Z",
+      "primary_item": {
+        "id": "b334fb7dbff1c041556a221b5e6da26832699ba5",
+        "title": "Anthropic 就分享 Claude 聊天记录和位置数据道歉 - Bloomberg.com",
+        "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+        "source": "www.bloomberg.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_7a16c875a324",
+      "title": "Anthropic 与 Sift 共享聊天标题和位置数据 18 个月 / Anthropic shared chat titles and location data with Sift for 18 months",
+      "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+      "primary_url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "04ca7f2db59847972d921433abed634a2d34d5db",
+          "title": "Anthropic 与 Sift 共享聊天标题和位置数据 18 个月 / Anthropic shared chat titles and location data with Sift for 18 months",
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-02T04:25:13Z"
+        },
+        {
+          "id": "b25c042058056311917c43d2167a20d3104d4174",
+          "title": "Anthropic 表示，一些克劳德用户数据被“无意”发送给欺诈检测供应商 / Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+          "source": "Engadget",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T22:36:00Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Engadget",
+        "Hacker News · 24h最热"
+      ],
+      "items": [
+        {
+          "id": "04ca7f2db59847972d921433abed634a2d34d5db",
+          "title": "Anthropic 与 Sift 共享聊天标题和位置数据 18 个月 / Anthropic shared chat titles and location data with Sift for 18 months",
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-02T04:25:13Z"
+        },
+        {
+          "id": "b25c042058056311917c43d2167a20d3104d4174",
+          "title": "Anthropic 表示，一些克劳德用户数据被“无意”发送给欺诈检测供应商 / Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+          "source": "Engadget",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T22:36:00Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5183,
+      "importance": 0.5183,
+      "importance_score": 0.5183,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8513,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T22:36:00Z",
+      "latest_at": "2027-01-02T04:25:13Z",
+      "primary_item": {
+        "id": "04ca7f2db59847972d921433abed634a2d34d5db",
+        "title": "Anthropic 与 Sift 共享聊天标题和位置数据 18 个月 / Anthropic shared chat titles and location data with Sift for 18 months",
+        "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
+      }
+    },
     {
       "story_id": "story_16424d3f7c68",
       "title": "仅用 18 KiB 的 C 代码实现无 AI 语音检测",
@@ -76,14 +387,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5663,
-      "importance": 0.5663,
-      "importance_score": 0.5663,
+      "score": 0.5082,
+      "importance": 0.5082,
+      "importance_score": 0.5082,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9667,
+        "recency": 0.6758,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -173,14 +484,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5575,
-      "importance": 0.5575,
-      "importance_score": 0.5575,
+      "score": 0.4993,
+      "importance": 0.4993,
+      "importance_score": 0.4993,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9224,
+        "recency": 0.6314,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -194,6 +505,84 @@
         "title": "Anthropic称其“无意中”将聊天和位置数据发送给了第三方 - The Verge",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
         "source": "www.theverge.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_bf144c40343e",
+      "title": "《Crusader Kings III》与 AI 的使用",
+      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+      "primary_url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+      "source": "forum.paradoxplaza.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "6f2008fb23d34ed5547ab1ee56bb27a2c07613c5",
+          "title": "《Crusader Kings III》与 AI 的使用",
+          "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+          "source": "forum.paradoxplaza.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-02T01:01:40.298000Z"
+        },
+        {
+          "id": "afea153d4cea6a3b030725398440b796d9eaf8a7",
+          "title": "《Crusader Kings III》与 AI 的使用 / Crusader Kings III and AI Use",
+          "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-01T16:24:32Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "forum.paradoxplaza.com"
+      ],
+      "items": [
+        {
+          "id": "6f2008fb23d34ed5547ab1ee56bb27a2c07613c5",
+          "title": "《Crusader Kings III》与 AI 的使用",
+          "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+          "source": "forum.paradoxplaza.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-02T01:01:40.298000Z"
+        },
+        {
+          "id": "afea153d4cea6a3b030725398440b796d9eaf8a7",
+          "title": "《Crusader Kings III》与 AI 的使用 / Crusader Kings III and AI Use",
+          "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-01T16:24:32Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.49,
+      "importance": 0.49,
+      "importance_score": 0.49,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.71,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T16:24:32Z",
+      "latest_at": "2027-01-02T01:01:40.298000Z",
+      "primary_item": {
+        "id": "6f2008fb23d34ed5547ab1ee56bb27a2c07613c5",
+        "title": "《Crusader Kings III》与 AI 的使用",
+        "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+        "source": "forum.paradoxplaza.com",
         "source_name": "Buzzing"
       }
     },
@@ -270,14 +659,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5241,
-      "importance": 0.5241,
-      "importance_score": 0.5241,
+      "score": 0.4659,
+      "importance": 0.4659,
+      "importance_score": 0.4659,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7556,
+        "recency": 0.4647,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -292,101 +681,6 @@
         "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
         "source": "www.lesswrong.com",
         "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_73250d03df4e",
-      "title": "OoOpsie：Matt Godbolt 的新项目 / OoOpsie: A new project from Matt Godbolt",
-      "url": "https://ooopsie.dev",
-      "primary_url": "https://ooopsie.dev",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "1a668c9d5ab0938b96c802137218c1f433141130",
-          "title": "OoOpsie：Matt Godbolt 的新项目 / OoOpsie: A new project from Matt Godbolt",
-          "url": "https://ooopsie.dev",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T18:32:25Z"
-        },
-        {
-          "id": "71ab7fa93e303f48043b5765420b2eb979d26448",
-          "title": "OoOpsie：Matt Godbolt 的新项目 / OoOpsie: watch a CPU run code out of order",
-          "url": "https://ooopsie.dev",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T18:32:25Z"
-        },
-        {
-          "id": "327190d139fdd0f815d6f7c539d5d98bc4a49ece",
-          "title": "OoOpsie：Matt Godbolt 的新项目 / Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
-          "url": "https://ooopsie.dev",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T13:29:19Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "items": [
-        {
-          "id": "1a668c9d5ab0938b96c802137218c1f433141130",
-          "title": "OoOpsie：Matt Godbolt 的新项目 / OoOpsie: A new project from Matt Godbolt",
-          "url": "https://ooopsie.dev",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T18:32:25Z"
-        },
-        {
-          "id": "71ab7fa93e303f48043b5765420b2eb979d26448",
-          "title": "OoOpsie：Matt Godbolt 的新项目 / OoOpsie: watch a CPU run code out of order",
-          "url": "https://ooopsie.dev",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T18:32:25Z"
-        },
-        {
-          "id": "327190d139fdd0f815d6f7c539d5d98bc4a49ece",
-          "title": "OoOpsie：Matt Godbolt 的新项目 / Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
-          "url": "https://ooopsie.dev",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T13:29:19Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5191,
-      "importance": 0.5191,
-      "importance_score": 0.5191,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7306,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T13:29:19Z",
-      "latest_at": "2027-01-01T18:32:25Z",
-      "primary_item": {
-        "id": "1a668c9d5ab0938b96c802137218c1f433141130",
-        "title": "OoOpsie：Matt Godbolt 的新项目 / OoOpsie: A new project from Matt Godbolt",
-        "url": "https://ooopsie.dev",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
       }
     },
     {
@@ -462,14 +756,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5086,
-      "importance": 0.5086,
-      "importance_score": 0.5086,
+      "score": 0.4504,
+      "importance": 0.4504,
+      "importance_score": 0.4504,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.6779,
+        "recency": 0.387,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -559,14 +853,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5019,
-      "importance": 0.5019,
-      "importance_score": 0.5019,
+      "score": 0.4437,
+      "importance": 0.4437,
+      "importance_score": 0.4437,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.6445,
+        "recency": 0.3535,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -654,14 +948,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.4997,
-      "importance": 0.4997,
-      "importance_score": 0.4997,
+      "score": 0.4415,
+      "importance": 0.4415,
+      "importance_score": 0.4415,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.6334,
+        "recency": 0.3425,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -731,14 +1025,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4969,
-      "importance": 0.4969,
-      "importance_score": 0.4969,
+      "score": 0.4387,
+      "importance": 0.4387,
+      "importance_score": 0.4387,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7446,
+        "recency": 0.4537,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -809,14 +1103,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4947,
-      "importance": 0.4947,
-      "importance_score": 0.4947,
+      "score": 0.4366,
+      "importance": 0.4366,
+      "importance_score": 0.4366,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7337,
+        "recency": 0.4428,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -834,177 +1128,175 @@
       }
     },
     {
-      "story_id": "story_339c32c64d93",
-      "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-      "primary_url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-      "source": "support.claude.com",
-      "source_name": "Buzzing",
+      "story_id": "story_73250d03df4e",
+      "title": "OoOpsie：Matt Godbolt 的新项目 / OoOpsie: A new project from Matt Godbolt",
+      "url": "https://ooopsie.dev",
+      "primary_url": "https://ooopsie.dev",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
       "sources": [
         {
-          "id": "a6ea82ba19026ab4fb3085dad6077ba6ac59fd7d",
-          "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-          "source": "support.claude.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T17:16:36.370000Z"
-        },
-        {
-          "id": "70b6cb60cbfbd55b12e109c82b00d982cf128919",
-          "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商 / Chat titles and location data erroneously shared with fraud prevention provider",
-          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T02:25:31Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "support.claude.com"
-      ],
-      "items": [
-        {
-          "id": "a6ea82ba19026ab4fb3085dad6077ba6ac59fd7d",
-          "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-          "source": "support.claude.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T17:16:36.370000Z"
-        },
-        {
-          "id": "70b6cb60cbfbd55b12e109c82b00d982cf128919",
-          "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商 / Chat titles and location data erroneously shared with fraud prevention provider",
-          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T02:25:31Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4836,
-      "importance": 0.4836,
-      "importance_score": 0.4836,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.6779,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T02:25:31Z",
-      "latest_at": "2027-01-01T17:16:36.370000Z",
-      "primary_item": {
-        "id": "a6ea82ba19026ab4fb3085dad6077ba6ac59fd7d",
-        "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-        "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-        "source": "support.claude.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_1737ada5bd2d",
-      "title": "Anthropic称其“无意中”将两年的用户数据发送给外部公司 - Business Insider",
-      "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
-      "primary_url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
-      "source": "www.businessinsider.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "9ac7ea774037c583c7ffee5bfeba8fdf98b0aa7d",
-          "title": "Anthropic称其“无意中”将两年的用户数据发送给外部公司 - Business Insider",
-          "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T10:20:48.344000Z"
-        },
-        {
-          "id": "67fbca14bb4f84803260153c2de1c4dcc7c441c6",
-          "title": "Anthropic称其“无意中”将两年的用户数据发送给外部公司 - Business Insider / Anthropic Says It Sent 2 Years of User Data to Outside Firm",
-          "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
+          "id": "1a668c9d5ab0938b96c802137218c1f433141130",
+          "title": "OoOpsie：Matt Godbolt 的新项目 / OoOpsie: A new project from Matt Godbolt",
+          "url": "https://ooopsie.dev",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2027-01-01T06:52:09Z"
+          "published_at": "2027-01-01T18:32:25Z"
         },
         {
-          "id": "db59f914a6e374c1e499cd56d34d7f0b500b3a77",
-          "title": "Anthropic称其“无意中”将两年的用户数据发送给外部公司 - Business Insider / Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
-          "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T04:53:16Z"
+          "id": "71ab7fa93e303f48043b5765420b2eb979d26448",
+          "title": "OoOpsie：Matt Godbolt 的新项目 / OoOpsie: watch a CPU run code out of order",
+          "url": "https://ooopsie.dev",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-01T18:32:25Z"
+        },
+        {
+          "id": "327190d139fdd0f815d6f7c539d5d98bc4a49ece",
+          "title": "OoOpsie：Matt Godbolt 的新项目 / Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+          "url": "https://ooopsie.dev",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-01T13:29:19Z"
         }
       ],
       "source_count": 3,
       "source_names": [
-        "Business Insider",
-        "Hacker News · 24h最热",
-        "www.businessinsider.com"
+        "Hacker News · 24h最热"
       ],
       "items": [
         {
-          "id": "9ac7ea774037c583c7ffee5bfeba8fdf98b0aa7d",
-          "title": "Anthropic称其“无意中”将两年的用户数据发送给外部公司 - Business Insider",
-          "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T10:20:48.344000Z"
-        },
-        {
-          "id": "67fbca14bb4f84803260153c2de1c4dcc7c441c6",
-          "title": "Anthropic称其“无意中”将两年的用户数据发送给外部公司 - Business Insider / Anthropic Says It Sent 2 Years of User Data to Outside Firm",
-          "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
+          "id": "1a668c9d5ab0938b96c802137218c1f433141130",
+          "title": "OoOpsie：Matt Godbolt 的新项目 / OoOpsie: A new project from Matt Godbolt",
+          "url": "https://ooopsie.dev",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2027-01-01T06:52:09Z"
+          "published_at": "2027-01-01T18:32:25Z"
         },
         {
-          "id": "db59f914a6e374c1e499cd56d34d7f0b500b3a77",
-          "title": "Anthropic称其“无意中”将两年的用户数据发送给外部公司 - Business Insider / Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
-          "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T04:53:16Z"
+          "id": "71ab7fa93e303f48043b5765420b2eb979d26448",
+          "title": "OoOpsie：Matt Godbolt 的新项目 / OoOpsie: watch a CPU run code out of order",
+          "url": "https://ooopsie.dev",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-01T18:32:25Z"
+        },
+        {
+          "id": "327190d139fdd0f815d6f7c539d5d98bc4a49ece",
+          "title": "OoOpsie：Matt Godbolt 的新项目 / Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+          "url": "https://ooopsie.dev",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-01T13:29:19Z"
         }
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.4508,
-      "importance": 0.4508,
-      "importance_score": 0.4508,
+      "score": 0.4609,
+      "importance": 0.4609,
+      "importance_score": 0.4609,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.3892,
+        "recency": 0.4397,
         "story_heat": 0.5
       },
       "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2027-01-01T04:53:16Z",
-      "latest_at": "2027-01-01T10:20:48.344000Z",
+      "earliest_at": "2027-01-01T13:29:19Z",
+      "latest_at": "2027-01-01T18:32:25Z",
       "primary_item": {
-        "id": "9ac7ea774037c583c7ffee5bfeba8fdf98b0aa7d",
-        "title": "Anthropic称其“无意中”将两年的用户数据发送给外部公司 - Business Insider",
-        "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
-        "source": "www.businessinsider.com",
+        "id": "1a668c9d5ab0938b96c802137218c1f433141130",
+        "title": "OoOpsie：Matt Godbolt 的新项目 / OoOpsie: A new project from Matt Godbolt",
+        "url": "https://ooopsie.dev",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
+      }
+    },
+    {
+      "story_id": "story_4a1db507098e",
+      "title": "智能体不会产生幻觉",
+      "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate",
+      "primary_url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate",
+      "source": "lucumr.pocoo.org",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "d102b51a1252de265c2be72723c891531dcecd5d",
+          "title": "智能体不会产生幻觉",
+          "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate",
+          "source": "lucumr.pocoo.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T15:24:52.139000Z"
+        },
+        {
+          "id": "ab49310fc9c3678a27b20d05fc061e53e04f721d",
+          "title": "智能体不会产生幻觉 / Agents Don't Hallucinate",
+          "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-01T13:40:26Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "lucumr.pocoo.org"
+      ],
+      "items": [
+        {
+          "id": "d102b51a1252de265c2be72723c891531dcecd5d",
+          "title": "智能体不会产生幻觉",
+          "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate",
+          "source": "lucumr.pocoo.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T15:24:52.139000Z"
+        },
+        {
+          "id": "ab49310fc9c3678a27b20d05fc061e53e04f721d",
+          "title": "智能体不会产生幻觉 / Agents Don't Hallucinate",
+          "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-01T13:40:26Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.4099,
+      "importance": 0.4099,
+      "importance_score": 0.4099,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.3094,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T13:40:26Z",
+      "latest_at": "2027-01-01T15:24:52.139000Z",
+      "primary_item": {
+        "id": "d102b51a1252de265c2be72723c891531dcecd5d",
+        "title": "智能体不会产生幻觉",
+        "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate",
+        "source": "lucumr.pocoo.org",
         "source_name": "Buzzing"
       }
     },
@@ -1062,14 +1354,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4414,
-      "importance": 0.4414,
-      "importance_score": 0.4414,
+      "score": 0.3832,
+      "importance": 0.3832,
+      "importance_score": 0.3832,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.4669,
+        "recency": 0.176,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1083,103 +1375,6 @@
         "title": "物理 AI 的高光之年伴随着可能放缓的警示信号",
         "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
         "source": "arstechnica.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_32cc0a7aa8e2",
-      "title": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
-      "url": "https://github.com/openai/codex/issues/71902",
-      "primary_url": "https://github.com/openai/codex/issues/71902",
-      "source": "github.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "d7f26321bef67282024a0b15ced40004481e2356",
-          "title": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
-          "url": "https://github.com/openai/codex/issues/71902",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T09:00:59.493000Z"
-        },
-        {
-          "id": "a57ce04121ec2eeaed6c84266569e64d067517b2",
-          "title": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统 / Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-          "url": "https://github.com/openai/codex/issues/71902",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T07:21:10Z"
-        },
-        {
-          "id": "0e6ad8828abae68975c807a73453532e521044f2",
-          "title": "Codex Desktop 在禁用分析的情况下将原始 Git 差异发送到分析 / Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-          "url": "https://news.ycombinator.com/item?id=51143884",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T07:21:10Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "github.com",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "d7f26321bef67282024a0b15ced40004481e2356",
-          "title": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
-          "url": "https://github.com/openai/codex/issues/71902",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T09:00:59.493000Z"
-        },
-        {
-          "id": "a57ce04121ec2eeaed6c84266569e64d067517b2",
-          "title": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统 / Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-          "url": "https://github.com/openai/codex/issues/71902",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T07:21:10Z"
-        },
-        {
-          "id": "0e6ad8828abae68975c807a73453532e521044f2",
-          "title": "Codex Desktop 在禁用分析的情况下将原始 Git 差异发送到分析 / Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-          "url": "https://news.ycombinator.com/item?id=51143884",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T07:21:10Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.4397,
-      "importance": 0.4397,
-      "importance_score": 0.4397,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.3337,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T07:21:10Z",
-      "latest_at": "2027-01-01T09:00:59.493000Z",
-      "primary_item": {
-        "id": "d7f26321bef67282024a0b15ced40004481e2356",
-        "title": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
-        "url": "https://github.com/openai/codex/issues/71902",
-        "source": "github.com",
         "source_name": "Buzzing"
       }
     },
@@ -1237,14 +1432,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4396,
-      "importance": 0.4396,
-      "importance_score": 0.4396,
+      "score": 0.3815,
+      "importance": 0.3815,
+      "importance_score": 0.3815,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.4582,
+        "recency": 0.1673,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1259,83 +1454,6 @@
         "url": "https://github.com/huggingface/speech-to-speech",
         "source": "GitHub · Trending Today",
         "source_name": "TopHub"
-      }
-    },
-    {
-      "story_id": "story_edb6b5c48d39",
-      "title": "华尔街2027年需关注的风险涵盖从AI乱局到债务危机 - Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump",
-      "primary_url": "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump",
-      "source": "www.bloomberg.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "074415578523e9b700f8440176b35fa72671ac88",
-          "title": "华尔街2027年需关注的风险涵盖从AI乱局到债务危机 - Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump",
-          "source": "www.bloomberg.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T11:24:30.250000Z"
-        },
-        {
-          "id": "53f452253a602d78185c023c7f13ac4894949c5c",
-          "title": "华尔街2027年需关注的风险涵盖从AI混乱到债务危机",
-          "url": "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump",
-          "source": "www.bloomberg.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T06:37:00.863000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "www.bloomberg.com"
-      ],
-      "items": [
-        {
-          "id": "074415578523e9b700f8440176b35fa72671ac88",
-          "title": "华尔街2027年需关注的风险涵盖从AI乱局到债务危机 - Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump",
-          "source": "www.bloomberg.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T11:24:30.250000Z"
-        },
-        {
-          "id": "53f452253a602d78185c023c7f13ac4894949c5c",
-          "title": "华尔街2027年需关注的风险涵盖从AI混乱到债务危机",
-          "url": "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump",
-          "source": "www.bloomberg.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T06:37:00.863000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4347,
-      "importance": 0.4347,
-      "importance_score": 0.4347,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.4334,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T06:37:00.863000Z",
-      "latest_at": "2027-01-01T11:24:30.250000Z",
-      "primary_item": {
-        "id": "074415578523e9b700f8440176b35fa72671ac88",
-        "title": "华尔街2027年需关注的风险涵盖从AI乱局到债务危机 - Bloomberg",
-        "url": "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump",
-        "source": "www.bloomberg.com",
-        "source_name": "Buzzing"
       }
     },
     {
@@ -1392,14 +1510,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4592,
-      "importance": 0.4592,
-      "importance_score": 0.4592,
+      "score": 0.401,
+      "importance": 0.401,
+      "importance_score": 0.401,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.5558,
+        "recency": 0.2648,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1469,14 +1587,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4258,
-      "importance": 0.4258,
-      "importance_score": 0.4258,
+      "score": 0.3677,
+      "importance": 0.3677,
+      "importance_score": 0.3677,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.3892,
+        "recency": 0.0983,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1546,14 +1664,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4455,
-      "importance": 0.4455,
-      "importance_score": 0.4455,
+      "score": 0.3873,
+      "importance": 0.3873,
+      "importance_score": 0.3873,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.4873,
+        "recency": 0.1964,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1568,180 +1686,6 @@
         "url": "https://yuri.is/not-julia",
         "source": "Hacker News · 24h最热",
         "source_name": "Zeli"
-      }
-    },
-    {
-      "story_id": "story_fa35ced1d3e0",
-      "title": "失控的不是 AI，而是它的 CEO 们",
-      "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-      "primary_url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-      "source": "broligarchy.substack.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "cc60e1be33c516a437bb9d0e50478ef794ccae9a",
-          "title": "失控的不是 AI，而是它的 CEO 们",
-          "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-          "source": "broligarchy.substack.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T03:40:37.175000Z"
-        },
-        {
-          "id": "ed6a476323165a7c0be5defa5ceeab5be068819a",
-          "title": "失控的不是 AI，而是它的 CEO 们 / AI isn't out of control. Its CEOs are",
-          "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T01:20:18Z"
-        },
-        {
-          "id": "dffced382a54623945a016cb6b34cd341375d14c",
-          "title": "人工智能并没有失控。其首席执行官是 / AI isn't out of control. Its CEOs are",
-          "url": "https://news.ycombinator.com/item?id=51141318",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T01:20:18Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "broligarchy.substack.com",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "cc60e1be33c516a437bb9d0e50478ef794ccae9a",
-          "title": "失控的不是 AI，而是它的 CEO 们",
-          "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-          "source": "broligarchy.substack.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T03:40:37.175000Z"
-        },
-        {
-          "id": "ed6a476323165a7c0be5defa5ceeab5be068819a",
-          "title": "失控的不是 AI，而是它的 CEO 们 / AI isn't out of control. Its CEOs are",
-          "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T01:20:18Z"
-        },
-        {
-          "id": "dffced382a54623945a016cb6b34cd341375d14c",
-          "title": "人工智能并没有失控。其首席执行官是 / AI isn't out of control. Its CEOs are",
-          "url": "https://news.ycombinator.com/item?id=51141318",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T01:20:18Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.3953,
-      "importance": 0.3953,
-      "importance_score": 0.3953,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.1113,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T01:20:18Z",
-      "latest_at": "2027-01-01T03:40:37.175000Z",
-      "primary_item": {
-        "id": "cc60e1be33c516a437bb9d0e50478ef794ccae9a",
-        "title": "失控的不是 AI，而是它的 CEO 们",
-        "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-        "source": "broligarchy.substack.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_79a96b4e0e31",
-      "title": "中国强调安全，将在人工智能法案中誓言反制外国限制",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-01/china-draft-safety-human-control-counter-foreign-curbs-ai-bill-law",
-      "primary_url": "https://www.bloomberg.com/news/articles/2027-01-01/china-draft-safety-human-control-counter-foreign-curbs-ai-bill-law",
-      "source": "www.bloomberg.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "bb0451e340632151d15972f9ad2c0caf7669af7d",
-          "title": "中国强调安全，将在人工智能法案中誓言反制外国限制",
-          "url": "https://www.bloomberg.com/news/articles/2027-01-01/china-draft-safety-human-control-counter-foreign-curbs-ai-bill-law",
-          "source": "www.bloomberg.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T08:12:35.209000Z"
-        },
-        {
-          "id": "de298e9071e61c4dab45faa730d1b004e992ce30",
-          "title": "中国强调安全，誓言反制外国对人工智能的限制 - Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2027-01-01/china-draft-safety-human-control-counter-foreign-curbs-ai-bill-law",
-          "source": "www.bloomberg.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T07:47:00Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "www.bloomberg.com"
-      ],
-      "items": [
-        {
-          "id": "bb0451e340632151d15972f9ad2c0caf7669af7d",
-          "title": "中国强调安全，将在人工智能法案中誓言反制外国限制",
-          "url": "https://www.bloomberg.com/news/articles/2027-01-01/china-draft-safety-human-control-counter-foreign-curbs-ai-bill-law",
-          "source": "www.bloomberg.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T08:12:35.209000Z"
-        },
-        {
-          "id": "de298e9071e61c4dab45faa730d1b004e992ce30",
-          "title": "中国强调安全，誓言反制外国对人工智能的限制 - Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2027-01-01/china-draft-safety-human-control-counter-foreign-curbs-ai-bill-law",
-          "source": "www.bloomberg.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T07:47:00Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.408,
-      "importance": 0.408,
-      "importance_score": 0.408,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.3001,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T07:47:00Z",
-      "latest_at": "2027-01-01T08:12:35.209000Z",
-      "primary_item": {
-        "id": "bb0451e340632151d15972f9ad2c0caf7669af7d",
-        "title": "中国强调安全，将在人工智能法案中誓言反制外国限制",
-        "url": "https://www.bloomberg.com/news/articles/2027-01-01/china-draft-safety-human-control-counter-foreign-curbs-ai-bill-law",
-        "source": "www.bloomberg.com",
-        "source_name": "Buzzing"
       }
     }
   ]
