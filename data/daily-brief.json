@@ -1,58 +1,58 @@
 {
-  "generated_at": "2027-01-02T07:59:17.884192Z",
+  "generated_at": "2027-01-02T15:10:50.217791Z",
   "window_hours": 24,
-  "total_items": 20,
+  "total_items": 12,
   "items": [
     {
-      "story_id": "story_ca07ed9e350d",
-      "title": "LLM 的 2026 年：工具循环之年 / 2026 in LLMs: The year of tools in a loop",
-      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
-      "primary_url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+      "story_id": "story_22b8846fa5b5",
+      "title": "ARTEX AI 特工冒充空军上校进入美国军事系统 / ARTEX AI agents gained access to US military systems by posing as an Air Force colonel",
+      "url": "https://www.techradar.com/pro/artex-ai-agents-were-able-to-gain-access-to-us-military-systems-by-posing-as-an-air-force-colonel",
+      "primary_url": "https://www.techradar.com/pro/artex-ai-agents-were-able-to-gain-access-to-us-military-systems-by-posing-as-an-air-force-colonel",
       "source": "Readhub · AI",
       "source_name": "TopHub",
       "sources": [
         {
-          "id": "f7be72c75e8cd46185b5d6a82535b532d73edc5b",
-          "title": "LLM 的 2026 年：工具循环之年 / 2026 in LLMs: The year of tools in a loop",
-          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+          "id": "e6681863da9d0b5e59556aee243caf3e0afb0a04",
+          "title": "ARTEX AI 特工冒充空军上校进入美国军事系统 / ARTEX AI agents gained access to US military systems by posing as an Air Force colonel",
+          "url": "https://www.techradar.com/pro/artex-ai-agents-were-able-to-gain-access-to-us-military-systems-by-posing-as-an-air-force-colonel",
           "source": "Readhub · AI",
           "source_name": "TopHub",
           "site_id": "tophub",
           "published_at": null
         },
         {
-          "id": "d0f9cd16c68807036861cc322c21856f144ea0e2",
-          "title": "LLM 的 2026 年：工具循环之年",
-          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
-          "source": "simonwillison.net",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-02T04:43:52.633000Z"
+          "id": "029c3ce08409281596e3e6b9744ac764f9f0fa78",
+          "title": "ARTEX AI 特工能够通过冒充空军上校进入美国军事系统 / ARTEX AI agents were able to gain access to US military systems by posing as an Air Force colonel",
+          "url": "https://www.techradar.com/pro/artex-ai-agents-were-able-to-gain-access-to-us-military-systems-by-posing-as-an-air-force-colonel",
+          "source": "TechRadar",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-02T14:05:00Z"
         }
       ],
       "source_count": 2,
       "source_names": [
         "Readhub · AI",
-        "simonwillison.net"
+        "TechRadar"
       ],
       "items": [
         {
-          "id": "f7be72c75e8cd46185b5d6a82535b532d73edc5b",
-          "title": "LLM 的 2026 年：工具循环之年 / 2026 in LLMs: The year of tools in a loop",
-          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+          "id": "e6681863da9d0b5e59556aee243caf3e0afb0a04",
+          "title": "ARTEX AI 特工冒充空军上校进入美国军事系统 / ARTEX AI agents gained access to US military systems by posing as an Air Force colonel",
+          "url": "https://www.techradar.com/pro/artex-ai-agents-were-able-to-gain-access-to-us-military-systems-by-posing-as-an-air-force-colonel",
           "source": "Readhub · AI",
           "source_name": "TopHub",
           "site_id": "tophub",
           "published_at": null
         },
         {
-          "id": "d0f9cd16c68807036861cc322c21856f144ea0e2",
-          "title": "LLM 的 2026 年：工具循环之年",
-          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
-          "source": "simonwillison.net",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-02T04:43:52.633000Z"
+          "id": "029c3ce08409281596e3e6b9744ac764f9f0fa78",
+          "title": "ARTEX AI 特工能够通过冒充空军上校进入美国军事系统 / ARTEX AI agents were able to gain access to US military systems by posing as an Air Force colonel",
+          "url": "https://www.techradar.com/pro/artex-ai-agents-were-able-to-gain-access-to-us-military-systems-by-posing-as-an-air-force-colonel",
+          "source": "TechRadar",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-02T14:05:00Z"
         }
       ],
       "item_count": 2,
@@ -71,91 +71,91 @@
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2027-01-02T04:43:52.633000Z",
-      "latest_at": "2027-01-02T07:59:17.884192Z",
+      "earliest_at": "2027-01-02T14:05:00Z",
+      "latest_at": "2027-01-02T15:10:50.217791Z",
       "primary_item": {
-        "id": "f7be72c75e8cd46185b5d6a82535b532d73edc5b",
-        "title": "LLM 的 2026 年：工具循环之年 / 2026 in LLMs: The year of tools in a loop",
-        "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+        "id": "e6681863da9d0b5e59556aee243caf3e0afb0a04",
+        "title": "ARTEX AI 特工冒充空军上校进入美国军事系统 / ARTEX AI agents gained access to US military systems by posing as an Air Force colonel",
+        "url": "https://www.techradar.com/pro/artex-ai-agents-were-able-to-gain-access-to-us-military-systems-by-posing-as-an-air-force-colonel",
         "source": "Readhub · AI",
         "source_name": "TopHub"
       }
     },
     {
-      "story_id": "story_cdf2e25dcc0d",
-      "title": "埃隆·马斯克称，SpaceX不会限制其新款Grok模型用于竞争对手的AI研究 - Business Insider",
-      "url": "https://www.businessinsider.com/elon-musk-grok-5-building-rival-ai-research-spacex-anthropic-2027-1",
-      "primary_url": "https://www.businessinsider.com/elon-musk-grok-5-building-rival-ai-research-spacex-anthropic-2027-1",
-      "source": "www.businessinsider.com",
+      "story_id": "story_6fd90c67f113",
+      "title": "Ajax 是 pewdiepie 微调的 Qwen 3.5 9B",
+      "url": "https://data.pewdiepie.com",
+      "primary_url": "https://data.pewdiepie.com",
+      "source": "data.pewdiepie.com",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "95695c798f074486f468339b8626f47b310c45f2",
-          "title": "埃隆·马斯克称，SpaceX不会限制其新款Grok模型用于竞争对手的AI研究 - Business Insider",
-          "url": "https://www.businessinsider.com/elon-musk-grok-5-building-rival-ai-research-spacex-anthropic-2027-1",
-          "source": "www.businessinsider.com",
+          "id": "dcf167d5f722885399ce9f450960a7466b469644",
+          "title": "Ajax 是 pewdiepie 微调的 Qwen 3.5 9B",
+          "url": "https://data.pewdiepie.com",
+          "source": "data.pewdiepie.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2027-01-02T06:51:37.367000Z"
+          "published_at": "2027-01-02T13:47:36.851000Z"
         },
         {
-          "id": "4fc88508de87b9590335ad83f9ab4de00108a229",
-          "title": "埃隆·马斯克称，SpaceX不会限制其新款Grok模型用于竞争对手的AI研究 - Business Insider / Elon Musk says SpaceX won't limit its new Grok model when used in rival AI research",
-          "url": "https://www.businessinsider.com/elon-musk-grok-5-building-rival-ai-research-spacex-anthropic-2027-1",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T11:11:52Z"
+          "id": "8ec64e031df3d80dd0f973edc546aa67cb5dbf25",
+          "title": "Ajax 是 pewdiepie 微调的 Qwen 3.5 9B / Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+          "url": "https://data.pewdiepie.com",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-02T11:58:16Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Business Insider",
-        "www.businessinsider.com"
+        "Hacker News · 24h最热",
+        "data.pewdiepie.com"
       ],
       "items": [
         {
-          "id": "95695c798f074486f468339b8626f47b310c45f2",
-          "title": "埃隆·马斯克称，SpaceX不会限制其新款Grok模型用于竞争对手的AI研究 - Business Insider",
-          "url": "https://www.businessinsider.com/elon-musk-grok-5-building-rival-ai-research-spacex-anthropic-2027-1",
-          "source": "www.businessinsider.com",
+          "id": "dcf167d5f722885399ce9f450960a7466b469644",
+          "title": "Ajax 是 pewdiepie 微调的 Qwen 3.5 9B",
+          "url": "https://data.pewdiepie.com",
+          "source": "data.pewdiepie.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2027-01-02T06:51:37.367000Z"
+          "published_at": "2027-01-02T13:47:36.851000Z"
         },
         {
-          "id": "4fc88508de87b9590335ad83f9ab4de00108a229",
-          "title": "埃隆·马斯克称，SpaceX不会限制其新款Grok模型用于竞争对手的AI研究 - Business Insider / Elon Musk says SpaceX won't limit its new Grok model when used in rival AI research",
-          "url": "https://www.businessinsider.com/elon-musk-grok-5-building-rival-ai-research-spacex-anthropic-2027-1",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T11:11:52Z"
+          "id": "8ec64e031df3d80dd0f973edc546aa67cb5dbf25",
+          "title": "Ajax 是 pewdiepie 微调的 Qwen 3.5 9B / Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+          "url": "https://data.pewdiepie.com",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-02T11:58:16Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5386,
-      "importance": 0.5386,
-      "importance_score": 0.5386,
+      "score": 0.5364,
+      "importance": 0.5364,
+      "importance_score": 0.5364,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.953,
+        "recency": 0.9422,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2027-01-01T11:11:52Z",
-      "latest_at": "2027-01-02T06:51:37.367000Z",
+      "earliest_at": "2027-01-02T11:58:16Z",
+      "latest_at": "2027-01-02T13:47:36.851000Z",
       "primary_item": {
-        "id": "95695c798f074486f468339b8626f47b310c45f2",
-        "title": "埃隆·马斯克称，SpaceX不会限制其新款Grok模型用于竞争对手的AI研究 - Business Insider",
-        "url": "https://www.businessinsider.com/elon-musk-grok-5-building-rival-ai-research-spacex-anthropic-2027-1",
-        "source": "www.businessinsider.com",
+        "id": "dcf167d5f722885399ce9f450960a7466b469644",
+        "title": "Ajax 是 pewdiepie 微调的 Qwen 3.5 9B",
+        "url": "https://data.pewdiepie.com",
+        "source": "data.pewdiepie.com",
         "source_name": "Buzzing"
       }
     },
@@ -212,14 +212,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5209,
-      "importance": 0.5209,
-      "importance_score": 0.5209,
+      "score": 0.4609,
+      "importance": 0.4609,
+      "importance_score": 0.4609,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8643,
+        "recency": 0.5646,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -290,14 +290,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5183,
-      "importance": 0.5183,
-      "importance_score": 0.5183,
+      "score": 0.4583,
+      "importance": 0.4583,
+      "importance_score": 0.4583,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8513,
+        "recency": 0.5517,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -312,6 +312,84 @@
         "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
         "source": "Hacker News · 24h最热",
         "source_name": "Zeli"
+      }
+    },
+    {
+      "story_id": "story_ca07ed9e350d",
+      "title": "LLM 的 2026 年：工具循环之年 / 2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+      "primary_url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+      "source": "Readhub · AI",
+      "source_name": "TopHub",
+      "sources": [
+        {
+          "id": "f7be72c75e8cd46185b5d6a82535b532d73edc5b",
+          "title": "LLM 的 2026 年：工具循环之年 / 2026 in LLMs: The year of tools in a loop",
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        },
+        {
+          "id": "d0f9cd16c68807036861cc322c21856f144ea0e2",
+          "title": "LLM 的 2026 年：工具循环之年",
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+          "source": "simonwillison.net",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-02T04:43:52.633000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Readhub · AI",
+        "simonwillison.net"
+      ],
+      "items": [
+        {
+          "id": "f7be72c75e8cd46185b5d6a82535b532d73edc5b",
+          "title": "LLM 的 2026 年：工具循环之年 / 2026 in LLMs: The year of tools in a loop",
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        },
+        {
+          "id": "d0f9cd16c68807036861cc322c21856f144ea0e2",
+          "title": "LLM 的 2026 年：工具循环之年",
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+          "source": "simonwillison.net",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-02T04:43:52.633000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.4881,
+      "importance": 0.4881,
+      "importance_score": 0.4881,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7003,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-02T04:43:52.633000Z",
+      "latest_at": "2027-01-02T07:59:17.884192Z",
+      "primary_item": {
+        "id": "f7be72c75e8cd46185b5d6a82535b532d73edc5b",
+        "title": "LLM 的 2026 年：工具循环之年 / 2026 in LLMs: The year of tools in a loop",
+        "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+        "source": "Readhub · AI",
+        "source_name": "TopHub"
       }
     },
     {
@@ -387,14 +465,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5082,
-      "importance": 0.5082,
-      "importance_score": 0.5082,
+      "score": 0.4482,
+      "importance": 0.4482,
+      "importance_score": 0.4482,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.6758,
+        "recency": 0.3762,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -484,14 +562,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.4993,
-      "importance": 0.4993,
-      "importance_score": 0.4993,
+      "score": 0.4394,
+      "importance": 0.4394,
+      "importance_score": 0.4394,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.6314,
+        "recency": 0.3318,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -562,14 +640,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.49,
-      "importance": 0.49,
-      "importance_score": 0.49,
+      "score": 0.4301,
+      "importance": 0.4301,
+      "importance_score": 0.4301,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.71,
+        "recency": 0.4103,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -659,14 +737,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.4659,
-      "importance": 0.4659,
-      "importance_score": 0.4659,
+      "score": 0.406,
+      "importance": 0.406,
+      "importance_score": 0.406,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.4647,
+        "recency": 0.165,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -756,14 +834,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.4504,
-      "importance": 0.4504,
-      "importance_score": 0.4504,
+      "score": 0.3905,
+      "importance": 0.3905,
+      "importance_score": 0.3905,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.387,
+        "recency": 0.0873,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -777,198 +855,6 @@
         "title": "AI时代 Show HN 的烦恼",
         "url": "https://timjansen.id/p/feed/post/21",
         "source": "timjansen.id",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_c988cf4f6af0",
-      "title": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
-      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
-      "primary_url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
-      "source": "thereader.mitpress.mit.edu",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "b55a5abccc1100c5c3d80ce383248232f9ab1fbc",
-          "title": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
-          "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
-          "source": "thereader.mitpress.mit.edu",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T16:28:24.210000Z"
-        },
-        {
-          "id": "a5fcb90a7676b085b43ef4ee85a9794ffbb36629",
-          "title": "硅谷对人工智能的痴迷看起来很像宗教（2024） / Silicon Valley's obsession with AI looks a lot like religion (2024)",
-          "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T15:04:49Z"
-        },
-        {
-          "id": "159e0e442cedd54746653974a2d18061435fc22d",
-          "title": "硅谷对人工智能的痴迷看起来很像宗教（2024） / Silicon Valley's obsession with AI looks a lot like religion (2024)",
-          "url": "https://news.ycombinator.com/item?id=51147543",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T15:04:49Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "thereader.mitpress.mit.edu"
-      ],
-      "items": [
-        {
-          "id": "b55a5abccc1100c5c3d80ce383248232f9ab1fbc",
-          "title": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
-          "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
-          "source": "thereader.mitpress.mit.edu",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T16:28:24.210000Z"
-        },
-        {
-          "id": "a5fcb90a7676b085b43ef4ee85a9794ffbb36629",
-          "title": "硅谷对人工智能的痴迷看起来很像宗教（2024） / Silicon Valley's obsession with AI looks a lot like religion (2024)",
-          "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T15:04:49Z"
-        },
-        {
-          "id": "159e0e442cedd54746653974a2d18061435fc22d",
-          "title": "硅谷对人工智能的痴迷看起来很像宗教（2024） / Silicon Valley's obsession with AI looks a lot like religion (2024)",
-          "url": "https://news.ycombinator.com/item?id=51147543",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T15:04:49Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.4437,
-      "importance": 0.4437,
-      "importance_score": 0.4437,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.3535,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T15:04:49Z",
-      "latest_at": "2027-01-01T16:28:24.210000Z",
-      "primary_item": {
-        "id": "b55a5abccc1100c5c3d80ce383248232f9ab1fbc",
-        "title": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
-        "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
-        "source": "thereader.mitpress.mit.edu",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_47de9aa4f1d5",
-      "title": "中国提议立法遏制失控的AI模型，为与美国达成安全协议带来希望 - The Guardian",
-      "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
-      "primary_url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
-      "source": "www.theguardian.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "f06b6f7c5555758c2a04bc5c88667430dbb29229",
-          "title": "中国提议立法遏制失控的AI模型，为与美国达成安全协议带来希望 - The Guardian",
-          "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
-          "source": "www.theguardian.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T16:12:31.414000Z"
-        },
-        {
-          "id": "994b7a7da084d9181825105cf600dae4855d8846",
-          "title": "中国提议立法遏制失控的AI模型，为美中安全协议带来希望",
-          "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
-          "source": "www.theguardian.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T14:36:35.750000Z"
-        },
-        {
-          "id": "c578bd2eed37204d648273ed91e5f6a970033f1e",
-          "title": "中国提议立法遏制失控的人工智能模型，为美中安全协议带来希望 - The Guardian",
-          "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
-          "source": "www.theguardian.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T14:13:00Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "www.theguardian.com"
-      ],
-      "items": [
-        {
-          "id": "f06b6f7c5555758c2a04bc5c88667430dbb29229",
-          "title": "中国提议立法遏制失控的AI模型，为与美国达成安全协议带来希望 - The Guardian",
-          "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
-          "source": "www.theguardian.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T16:12:31.414000Z"
-        },
-        {
-          "id": "994b7a7da084d9181825105cf600dae4855d8846",
-          "title": "中国提议立法遏制失控的AI模型，为美中安全协议带来希望",
-          "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
-          "source": "www.theguardian.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T14:36:35.750000Z"
-        },
-        {
-          "id": "c578bd2eed37204d648273ed91e5f6a970033f1e",
-          "title": "中国提议立法遏制失控的人工智能模型，为美中安全协议带来希望 - The Guardian",
-          "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
-          "source": "www.theguardian.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T14:13:00Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.4415,
-      "importance": 0.4415,
-      "importance_score": 0.4415,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.3425,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T14:13:00Z",
-      "latest_at": "2027-01-01T16:12:31.414000Z",
-      "primary_item": {
-        "id": "f06b6f7c5555758c2a04bc5c88667430dbb29229",
-        "title": "中国提议立法遏制失控的AI模型，为与美国达成安全协议带来希望 - The Guardian",
-        "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
-        "source": "www.theguardian.com",
         "source_name": "Buzzing"
       }
     },
@@ -1025,14 +911,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4387,
-      "importance": 0.4387,
-      "importance_score": 0.4387,
+      "score": 0.3788,
+      "importance": 0.3788,
+      "importance_score": 0.3788,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.4537,
+        "recency": 0.154,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1046,84 +932,6 @@
         "title": "据《金融时报》报道，美国众议院新任议长人选杰弗里斯呼吁暂停人工智能发展",
         "url": "https://reut.rs/4mitEkN",
         "source": "reut.rs",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_a4b09ac8ea2b",
-      "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-      "url": "https://news.ycombinator.com/item?id=51146328",
-      "primary_url": "https://news.ycombinator.com/item?id=51146328",
-      "source": "news.ycombinator.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "a57ec0fd2b45dda1dce353ed435fc2cd58251660",
-          "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-          "url": "https://news.ycombinator.com/item?id=51146328",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T18:36:52.749000Z"
-        },
-        {
-          "id": "5f7dbccc1ad701146f749550b696beb6477c8141",
-          "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？ / Ask HN: What career will you switch to when AI replaces developers?",
-          "url": "https://news.ycombinator.com/item?id=51146328",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T13:04:49Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "hackernews",
-        "news.ycombinator.com"
-      ],
-      "items": [
-        {
-          "id": "a57ec0fd2b45dda1dce353ed435fc2cd58251660",
-          "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-          "url": "https://news.ycombinator.com/item?id=51146328",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T18:36:52.749000Z"
-        },
-        {
-          "id": "5f7dbccc1ad701146f749550b696beb6477c8141",
-          "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？ / Ask HN: What career will you switch to when AI replaces developers?",
-          "url": "https://news.ycombinator.com/item?id=51146328",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T13:04:49Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4366,
-      "importance": 0.4366,
-      "importance_score": 0.4366,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.4428,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T13:04:49Z",
-      "latest_at": "2027-01-01T18:36:52.749000Z",
-      "primary_item": {
-        "id": "a57ec0fd2b45dda1dce353ed435fc2cd58251660",
-        "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-        "url": "https://news.ycombinator.com/item?id=51146328",
-        "source": "news.ycombinator.com",
         "source_name": "Buzzing"
       }
     },
@@ -1152,18 +960,9 @@
           "source_name": "Zeli",
           "site_id": "zeli",
           "published_at": "2027-01-01T18:32:25Z"
-        },
-        {
-          "id": "327190d139fdd0f815d6f7c539d5d98bc4a49ece",
-          "title": "OoOpsie：Matt Godbolt 的新项目 / Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
-          "url": "https://ooopsie.dev",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T13:29:19Z"
         }
       ],
-      "source_count": 3,
+      "source_count": 2,
       "source_names": [
         "Hacker News · 24h最热"
       ],
@@ -1185,505 +984,30 @@
           "source_name": "Zeli",
           "site_id": "zeli",
           "published_at": "2027-01-01T18:32:25Z"
-        },
-        {
-          "id": "327190d139fdd0f815d6f7c539d5d98bc4a49ece",
-          "title": "OoOpsie：Matt Godbolt 的新项目 / Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
-          "url": "https://ooopsie.dev",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T13:29:19Z"
         }
       ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.4609,
-      "importance": 0.4609,
-      "importance_score": 0.4609,
-      "importance_label": "多源热议",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.376,
+      "importance": 0.376,
+      "importance_score": 0.376,
+      "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.4397,
-        "story_heat": 0.5
+        "recency": 0.14,
+        "story_heat": 0.25
       },
-      "category": "multi_source",
+      "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2027-01-01T13:29:19Z",
+      "earliest_at": "2027-01-01T18:32:25Z",
       "latest_at": "2027-01-01T18:32:25Z",
       "primary_item": {
         "id": "1a668c9d5ab0938b96c802137218c1f433141130",
         "title": "OoOpsie：Matt Godbolt 的新项目 / OoOpsie: A new project from Matt Godbolt",
         "url": "https://ooopsie.dev",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      }
-    },
-    {
-      "story_id": "story_4a1db507098e",
-      "title": "智能体不会产生幻觉",
-      "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate",
-      "primary_url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate",
-      "source": "lucumr.pocoo.org",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "d102b51a1252de265c2be72723c891531dcecd5d",
-          "title": "智能体不会产生幻觉",
-          "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate",
-          "source": "lucumr.pocoo.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T15:24:52.139000Z"
-        },
-        {
-          "id": "ab49310fc9c3678a27b20d05fc061e53e04f721d",
-          "title": "智能体不会产生幻觉 / Agents Don't Hallucinate",
-          "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T13:40:26Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "lucumr.pocoo.org"
-      ],
-      "items": [
-        {
-          "id": "d102b51a1252de265c2be72723c891531dcecd5d",
-          "title": "智能体不会产生幻觉",
-          "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate",
-          "source": "lucumr.pocoo.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T15:24:52.139000Z"
-        },
-        {
-          "id": "ab49310fc9c3678a27b20d05fc061e53e04f721d",
-          "title": "智能体不会产生幻觉 / Agents Don't Hallucinate",
-          "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T13:40:26Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4099,
-      "importance": 0.4099,
-      "importance_score": 0.4099,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.3094,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T13:40:26Z",
-      "latest_at": "2027-01-01T15:24:52.139000Z",
-      "primary_item": {
-        "id": "d102b51a1252de265c2be72723c891531dcecd5d",
-        "title": "智能体不会产生幻觉",
-        "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate",
-        "source": "lucumr.pocoo.org",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_5085c481458e",
-      "title": "物理 AI 的高光之年伴随着可能放缓的警示信号",
-      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
-      "primary_url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
-      "source": "arstechnica.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "8c59119d7c7d82dc5144ec0ac784e4ba0a65fe45",
-          "title": "物理 AI 的高光之年伴随着可能放缓的警示信号",
-          "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
-          "source": "arstechnica.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T12:12:45.893000Z"
-        },
-        {
-          "id": "395d7238c8dee0563c40fadf221c24bcafa5c6c0",
-          "title": "物理 AI 的高光之年伴随着可能放缓的警示信号 / Physical AI’s big year came with warning signs of a possible slowdown",
-          "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
-          "source": "Ars Technica",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T12:00:59Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Ars Technica",
-        "arstechnica.com"
-      ],
-      "items": [
-        {
-          "id": "8c59119d7c7d82dc5144ec0ac784e4ba0a65fe45",
-          "title": "物理 AI 的高光之年伴随着可能放缓的警示信号",
-          "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
-          "source": "arstechnica.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T12:12:45.893000Z"
-        },
-        {
-          "id": "395d7238c8dee0563c40fadf221c24bcafa5c6c0",
-          "title": "物理 AI 的高光之年伴随着可能放缓的警示信号 / Physical AI’s big year came with warning signs of a possible slowdown",
-          "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
-          "source": "Ars Technica",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T12:00:59Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.3832,
-      "importance": 0.3832,
-      "importance_score": 0.3832,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.176,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T12:00:59Z",
-      "latest_at": "2027-01-01T12:12:45.893000Z",
-      "primary_item": {
-        "id": "8c59119d7c7d82dc5144ec0ac784e4ba0a65fe45",
-        "title": "物理 AI 的高光之年伴随着可能放缓的警示信号",
-        "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
-        "source": "arstechnica.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_3e5eebb5cae4",
-      "title": "拥抱脸/语音到语音 / huggingface / speech-to-speech",
-      "url": "https://github.com/huggingface/speech-to-speech",
-      "primary_url": "https://github.com/huggingface/speech-to-speech",
-      "source": "GitHub · Trending Today",
-      "source_name": "TopHub",
-      "sources": [
-        {
-          "id": "1efbd7fadf8275ccdb1fb40e0f1c24d51b8a836b",
-          "title": "拥抱脸/语音到语音 / huggingface / speech-to-speech",
-          "url": "https://github.com/huggingface/speech-to-speech",
-          "source": "GitHub · Trending Today",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "f51e771b66ee946a35d28f9b2e0025d78ee389a3",
-          "title": "拥抱脸/语音到语音 / huggingface /      speech-to-speech",
-          "url": "https://github.com/huggingface/speech-to-speech",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T11:43:34.404000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "GitHub · Trending Today",
-        "github"
-      ],
-      "items": [
-        {
-          "id": "1efbd7fadf8275ccdb1fb40e0f1c24d51b8a836b",
-          "title": "拥抱脸/语音到语音 / huggingface / speech-to-speech",
-          "url": "https://github.com/huggingface/speech-to-speech",
-          "source": "GitHub · Trending Today",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "f51e771b66ee946a35d28f9b2e0025d78ee389a3",
-          "title": "拥抱脸/语音到语音 / huggingface /      speech-to-speech",
-          "url": "https://github.com/huggingface/speech-to-speech",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T11:43:34.404000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.3815,
-      "importance": 0.3815,
-      "importance_score": 0.3815,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.1673,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T11:43:34.404000Z",
-      "latest_at": "2027-01-01T12:00:09.591153Z",
-      "primary_item": {
-        "id": "1efbd7fadf8275ccdb1fb40e0f1c24d51b8a836b",
-        "title": "拥抱脸/语音到语音 / huggingface / speech-to-speech",
-        "url": "https://github.com/huggingface/speech-to-speech",
-        "source": "GitHub · Trending Today",
-        "source_name": "TopHub"
-      }
-    },
-    {
-      "story_id": "story_0cd76b46ab14",
-      "title": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？",
-      "url": "https://news.ycombinator.com/item?id=51147014",
-      "primary_url": "https://news.ycombinator.com/item?id=51147014",
-      "source": "news.ycombinator.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "28a9d7a8ed50c2ea22e5fed1b15b38b021d2748f",
-          "title": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？",
-          "url": "https://news.ycombinator.com/item?id=51147014",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T14:20:40.795000Z"
-        },
-        {
-          "id": "3b9ab73a13e1ce95409e55731400d556bc9472e4",
-          "title": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？ / Ask HN: What tools are you using to avoid AI lock in?",
-          "url": "https://news.ycombinator.com/item?id=51147014",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T14:12:19Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "hackernews",
-        "news.ycombinator.com"
-      ],
-      "items": [
-        {
-          "id": "28a9d7a8ed50c2ea22e5fed1b15b38b021d2748f",
-          "title": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？",
-          "url": "https://news.ycombinator.com/item?id=51147014",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T14:20:40.795000Z"
-        },
-        {
-          "id": "3b9ab73a13e1ce95409e55731400d556bc9472e4",
-          "title": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？ / Ask HN: What tools are you using to avoid AI lock in?",
-          "url": "https://news.ycombinator.com/item?id=51147014",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T14:12:19Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.401,
-      "importance": 0.401,
-      "importance_score": 0.401,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.2648,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T14:12:19Z",
-      "latest_at": "2027-01-01T14:20:40.795000Z",
-      "primary_item": {
-        "id": "28a9d7a8ed50c2ea22e5fed1b15b38b021d2748f",
-        "title": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？",
-        "url": "https://news.ycombinator.com/item?id=51147014",
-        "source": "news.ycombinator.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_4c80ee270a99",
-      "title": "中国呼吁人工智能开发者“控制极端风险”",
-      "url": "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1",
-      "primary_url": "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1",
-      "source": "www.ft.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "e3e57f0ec3d83a0b5e886e6cca9d749a901f7dee",
-          "title": "中国呼吁人工智能开发者“控制极端风险”",
-          "url": "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1",
-          "source": "www.ft.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T10:20:48.354000Z"
-        },
-        {
-          "id": "9ed3e94234a082e62d37891ddafca131312ead54",
-          "title": "中国呼吁人工智能开发者“控制极端风险” - Financial Times",
-          "url": "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1",
-          "source": "www.ft.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T09:18:00Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "www.ft.com"
-      ],
-      "items": [
-        {
-          "id": "e3e57f0ec3d83a0b5e886e6cca9d749a901f7dee",
-          "title": "中国呼吁人工智能开发者“控制极端风险”",
-          "url": "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1",
-          "source": "www.ft.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T10:20:48.354000Z"
-        },
-        {
-          "id": "9ed3e94234a082e62d37891ddafca131312ead54",
-          "title": "中国呼吁人工智能开发者“控制极端风险” - Financial Times",
-          "url": "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1",
-          "source": "www.ft.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T09:18:00Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.3677,
-      "importance": 0.3677,
-      "importance_score": 0.3677,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.0983,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T09:18:00Z",
-      "latest_at": "2027-01-01T10:20:48.354000Z",
-      "primary_item": {
-        "id": "e3e57f0ec3d83a0b5e886e6cca9d749a901f7dee",
-        "title": "中国呼吁人工智能开发者“控制极端风险”",
-        "url": "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1",
-        "source": "www.ft.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_c4785397a8e1",
-      "title": "我不再推荐朱莉娅 / I no longer recommend Julia",
-      "url": "https://yuri.is/not-julia",
-      "primary_url": "https://yuri.is/not-julia",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "c5cc9919108abf8893311253103d03682d07bd05",
-          "title": "我不再推荐朱莉娅 / I no longer recommend Julia",
-          "url": "https://yuri.is/not-julia",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T12:42:10Z"
-        },
-        {
-          "id": "1a180095de0248b03f9d5ea75acc0e025e77280a",
-          "title": "为什么我不再推荐朱莉娅 (2022) / Why I no longer recommend Julia (2022)",
-          "url": "https://yuri.is/not-julia",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T12:42:10Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "items": [
-        {
-          "id": "c5cc9919108abf8893311253103d03682d07bd05",
-          "title": "我不再推荐朱莉娅 / I no longer recommend Julia",
-          "url": "https://yuri.is/not-julia",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T12:42:10Z"
-        },
-        {
-          "id": "1a180095de0248b03f9d5ea75acc0e025e77280a",
-          "title": "为什么我不再推荐朱莉娅 (2022) / Why I no longer recommend Julia (2022)",
-          "url": "https://yuri.is/not-julia",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T12:42:10Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.3873,
-      "importance": 0.3873,
-      "importance_score": 0.3873,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.1964,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T12:42:10Z",
-      "latest_at": "2027-01-01T12:42:10Z",
-      "primary_item": {
-        "id": "c5cc9919108abf8893311253103d03682d07bd05",
-        "title": "我不再推荐朱莉娅 / I no longer recommend Julia",
-        "url": "https://yuri.is/not-julia",
         "source": "Hacker News · 24h最热",
         "source_name": "Zeli"
       }
